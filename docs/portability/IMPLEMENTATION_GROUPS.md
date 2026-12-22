@@ -50,7 +50,7 @@ ResourceManager additionally rejects ill-typed configuration/manifest metadata
 with ResourceError. Native environment identity is corrected to actual Conda
 `ocp`, with explicit main/CAD Conda version/build specs. New guard/CWD run:
 45 resource/runner tests passed. Full qualified baseline from C:/Windows/Temp:
-440 passed, 2 skipped, 3 subtests passed (150.62s); no guard events. The starting
+440 passed, 2 skipped, 3 subtests passed (150.62s); one blocked directory-listing event from an interpreter-added historical import path. The starting
 pre-change rerun was 440/2/3 (162.32s). All 480 imported paths remain byte-identical
 in the active repository AND original thesis against Phase3A references.
 
@@ -74,3 +74,19 @@ selectors to a fresh argument file, using pytest's supported @file input
 (qualified pytest 9.1.1). Launch failures also get an explicit receipt. A targeted
 test verifies complete ordered selector preservation and refusal to overwrite
 an argument file. No scientific assertion or nodeid selection is modified.
+
+## Group 6: interpreter startup import isolation
+
+A read-only startup probe showed the installed interpreter adds historical
+`thesis/src` even when PYTHONPATH explicitly points at the clone. The new guard
+blocks that access; earlier guarded PASS runs recorded one denied os.listdir.
+The child guard now also removes sys.path entries within explicitly forbidden
+roots before collection. It reports the number removed and retains all audit
+barriers. No .pth, Conda environment or original file is modified. This qualifies
+the test child, not all arbitrary uses of the installed interpreter.
+
+The stricter clone run denying Downloads completed 429 passed, 5 failed, 6 setup
+errors, 2 skipped and 3 subtests passed. The eleven affected tests require the
+unchanged RCP/legacy hash chain Fanuc source. This diagnostic is preserved and
+must not be called a full PASS. User confirmed that historical RCP remains
+unchanged in Phase 4A, with versioned integration proposed for Phase 4B.

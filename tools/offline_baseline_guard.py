@@ -15,6 +15,11 @@ events=[];reports=[]
 def forbidden_path(candidate):
  return candidate and any(candidate==str(root).casefold() or candidate.startswith(str(root).casefold()+os.sep) for root in forbidden)
 
+# The installed interpreter may add an editable historical source through .pth.
+# Remove forbidden import roots in this child only; never edit the environment.
+removed_import_paths=[p for p in sys.path if p and forbidden_path(str(pathlib.Path(p).resolve()).casefold())]
+sys.path[:]=[p for p in sys.path if p not in removed_import_paths]
+
 def sanitize(reason):
  for root in forbidden:reason=reason.replace(str(root),'<FORBIDDEN_ROOT>')
  return reason.replace(str(N),'<REPO_ROOT>').replace(str(O),'<REPORT_ROOT>')
@@ -67,7 +72,7 @@ def pytest_runtest_logreport(report):
   reports.append(dict(nodeid=report.nodeid,phase=report.when,outcome=report.outcome,duration_s=report.duration,reason=reason))
 def pytest_sessionfinish(session,exitstatus):
  out=O/'offline_baseline_results.json'
- with out.open('x',encoding='utf8') as f:json.dump(dict(exit_status=exitstatus,tests=reports,guard_events=events,network_allowed=False,physics_allowed=False,subprocess_allowed=False,code_modified_for_pass=False),f,indent=2)
+ with out.open('x',encoding='utf8') as f:json.dump(dict(exit_status=exitstatus,tests=reports,guard_events=events,network_allowed=False,physics_allowed=False,subprocess_allowed=False,code_modified_for_pass=False,removed_forbidden_import_paths=len(removed_import_paths)),f,indent=2)
 
 def pytest_collectreport(report):
  if report.failed:
