@@ -53,3 +53,14 @@ with ResourceError. Native environment identity is corrected to actual Conda
 440 passed, 2 skipped, 3 subtests passed (150.62s); no guard events. The starting
 pre-change rerun was 440/2/3 (162.32s). All 480 imported paths remain byte-identical
 in the active repository AND original thesis against Phase3A references.
+
+## Group 4: Git checkout byte fidelity
+
+The first independent clone stopped at preflight: default Git EOL conversion
+changed tracked import bytes, including two registered JSON configurations.
+All mismatches were proven EOL-only against the active checkout. No asset copy or
+scientific tests were launched there. `.gitattributes` now disables EOL conversion
+for source, scripts, tests/fixtures, the historical fixture document and original
+environment YAML. Working scientific files stay unchanged. This is a repository
+transport fix; no pin is rewritten to accept altered content. A fresh clone will
+be compared against all tracked imported hashes before qualification.
