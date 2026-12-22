@@ -1,4 +1,5 @@
 """Explicit 22-slot technical smoke: new world refinement and literal Case1 selection. No physical evaluator entry point."""
+from thesis.proposers.rcp_resources import source_reference_hash
 import sys,json,copy,time,argparse,difflib,math,csv
 from pathlib import Path
 from contextlib import contextmanager
@@ -14,7 +15,7 @@ VERSION='case2_world_GA_technical_smoke_v1';METHODS=('base','rcp','ga');BASE_PAT
 
 def hashes():
     paths=list(BASE_PATHS)+[str(Path(m.__file__).relative_to(ROOT).as_posix()) for m in (world,ga)]+[Path(__file__).relative_to(ROOT).as_posix()]
-    return {p:sha(ROOT/p) for p in paths}
+    return {p:source_reference_hash(p,ROOT,sha) for p in paths}
 
 
 def snapshot():return {n:previous.frozen.inventory(ROOT/'results/case2'/n) for n in ('s5','s5c1','sv2')}

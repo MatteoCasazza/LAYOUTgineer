@@ -1,4 +1,5 @@
 """Prepare/resume ONLY an 18-slot world-target/GA6 smoke; no physical evaluator."""
+from thesis.proposers.rcp_resources import source_reference_hash
 import sys,json,copy,time,argparse,csv
 from pathlib import Path
 from contextlib import contextmanager
@@ -17,7 +18,7 @@ DEFAULT=ROOT/'results/case2/wt1'
 
 def hashes():
  paths=list(BASE_PATHS)+[Path(__file__).relative_to(ROOT).as_posix()]+[Path(m.__file__).relative_to(ROOT).as_posix() for m in (model,inverse,ga)]+['scripts/case2/offline_world_inverse_v1.py']
- return {p:sha(ROOT/p) for p in paths}
+ return {p:source_reference_hash(p,ROOT,sha) for p in paths}
 
 
 def snapshot():return {n:prior.previous.frozen.inventory(ROOT/'results/case2'/n) for n in PROTECTED}

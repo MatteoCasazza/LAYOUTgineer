@@ -1,0 +1,30 @@
+{
+  "baseline": "3fd67fb",
+  "legacy_profile_sha256": "0f4729bcd82021996f916deaf0fc11f852557e8e5ae643bb0a048cb303546b02",
+  "scientific_payload_sha256": "8e6db5325b6dfa9d6c5576c25bf94685faa15bdfae3f5dd9fba0e3c9bbee39ae",
+  "canonicalization": "case2_cycle_candidate.fingerprint: JSON sorted keys, compact separators, ASCII, allow_nan=False; SHA256",
+  "external_key": "external:fanuc_crx_10ia_l.urdf",
+  "external_sha256": "9395ec429fd56d1f0fd690ccbc9b73fdfe4f55af9a83b61d179ecadd9379b559",
+  "legacy_rcp_source_sha256": "44f9c7123d8a2707eb548151b75aa53602958863d5e620caec7e0d4b1b81f2b4",
+  "legacy_external_location_in_profile": false,
+  "source_inputs": {
+    "assets/case2/electronic_control_box/v2_1_1/design_manifest.json": "6209196e8ed0d6448aa38d79de1c4e1197e27ef3ea553491df58f74fe87d55a4",
+    "assets/case2/electronic_control_box/v2_1_1/validation_report.json": "ecfcde831ec3bd911c2e859eaf0d595c20f200e8ee3c68c33414925cb2fcf74c",
+    "assets/case2/task_frames/task_frame_spec_v1.json": "e3c58682feef3e5df5a7cc0717bf8b5769b4bffbf1fd67ad28dbb40c3fe0719a",
+    "assets/case2/task_frames/task_frame_spec_v2.json": "84f978643b8352d41522f107c3e1517f3862e38651f5f139bb20884d9b1157ec",
+    "scripts/case2/diagnostics/preview_case2_dual_robot_cell.py": "271b0d1a3ca8e09759fef42d04be9cdfad6b3cb1039f9612288cff70432bccc6",
+    "src/thesis/benchmarks/case2_capability_frames_v1.py": "12dc9a62f472e81548c65344025adb84be1cc8262e3888c2b47e0d5bee45ee9f",
+    "src/thesis/benchmarks/case2_p6_source_fixture.py": "ae3c038e8fbf7166f12b695c42b7c998e6cb2793cd49a8f5c6cc66da8a9ea1b3",
+    "src/thesis/benchmarks/case2_static_scene.py": "ffab7db69bc2e93d201e77901e98c2277eca21075bb876102bb5d9b6abedd6a4",
+    "src/thesis/benchmarks/case2_task_frames.py": "f848201b4014ddc9873e2df387a722706a420e1c2dfa7277d7d41df8cce82c90",
+    "src/thesis/models/robots/ur5e_hande/urdf/ur5e_hande_kitting.urdf": "c2bfa2cebdde8d6910ea5b6e8ac3f65dcb770d8eab2ef63912f0c2c0db7a499c",
+    "src/thesis/kinematics/ur5e_kinematics.py": "afeb2008860202096079b20249a57183b2cb35e78b876b7384d2285b3d4f31fb",
+    "src/thesis/kinematics/ur5e_analytic_ik.py": "cf8aeacc0a67bd332a12a89466d84caa7011e75b58818967a3e9da48e38df445",
+    "src/thesis/proposers/case2_rcp_v1.py": "44f9c7123d8a2707eb548151b75aa53602958863d5e620caec7e0d4b1b81f2b4",
+    "assets/case2/fanuc_proxy/v2/fanuc_vacuum_tool_v2.json": "7585f686bc5e85939221fe430c40438b1e9067d0f5d73a33b5591add46f0ff81",
+    "src/thesis/configs/robot_config.py": "a7866b48cdbd42a940346a49832b7d989d46120d04e722234b65f273fa60776e",
+    "src/thesis/configs/case2_fanuc_vacuum_config.py": "1870169ead248b3339d186579037ff6c4e253ab5cffae57120928663a100d8b4",
+    "src/thesis/benchmarks/case2_fanuc_proxy_pybullet.py": "bdc12be0f3ebacc3004caa7f2eecf861be57741972cf9aa078cddfaba962a42c",
+    "external:fanuc_crx_10ia_l.urdf": "9395ec429fd56d1f0fd690ccbc9b73fdfe4f55af9a83b61d179ecadd9379b559"
+  }
+}

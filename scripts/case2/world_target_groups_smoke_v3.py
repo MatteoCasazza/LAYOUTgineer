@@ -1,4 +1,5 @@
 """WT3: one grouped Base request, stop before decoder on incomplete response."""
+from thesis.proposers.rcp_resources import source_reference_hash
 import sys,json,copy,time,argparse,base64,hashlib,importlib.metadata,difflib
 from pathlib import Path
 from contextlib import contextmanager
@@ -12,7 +13,7 @@ VERSION='case2_WT3_grouped_Base_smoke_v3';SOURCE=ROOT/'results/case2/wt2';DEFAUL
 BASE_PATHS=tuple(transport.hashes())
 
 
-def hashes():return {p:sha(ROOT/p) for p in list(BASE_PATHS)+[Path(__file__).relative_to(ROOT).as_posix(),Path(grouped.__file__).relative_to(ROOT).as_posix()]}
+def hashes():return {p:source_reference_hash(p,ROOT,sha) for p in list(BASE_PATHS)+[Path(__file__).relative_to(ROOT).as_posix(),Path(grouped.__file__).relative_to(ROOT).as_posix()]}
 def snapshot():return {n:previous.prior.previous.frozen.inventory(ROOT/'results/case2'/n) for n in ('wt1','wt2')}
 def settings():return dict(unseal(SOURCE/'manifest.json')['model_settings'],api_max_attempts=1)
 

@@ -43,13 +43,16 @@ def main(argv=None):
     parser.add_argument("--output", type=Path)
     parser.add_argument("--working-directory", type=Path)
     parser.add_argument("--forbid-root", type=Path, action="append", default=[])
-    parser.add_argument("--suite", choices=["baseline", "resources"], default="baseline")
+    parser.add_argument("--suite", choices=["baseline", "resources", "simulation"], default="baseline")
     parser.add_argument("--resource-config", type=Path)
+    parser.add_argument("--resource-contract", choices=["legacy_v1", "fanuc_resources_v1"], default="legacy_v1")
     args = parser.parse_args(argv)
     resources = args.suite == "resources"
     selectors = (["tests/migration/test_resources.py", "tests/migration/test_portable_bindings.py",
                   "tests/migration/test_portability_runner.py"] if resources else
                  json.loads((ROOT / "docs/migration/offline_nodeids.json").read_text("utf-8"))["nodeids"])
+    if args.suite == "simulation":
+        selectors = ["tests/migration/test_rcp_resources.py", "tests/migration/test_extracted_helpers.py"]
     output = args.output.resolve() if args.output else ROOT / "outputs" / (
         "offline_" + datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%dT%H%M%S%fZ"))
     cwd = args.working_directory.resolve() if args.working_directory else ROOT
@@ -69,6 +72,7 @@ def main(argv=None):
     env.update(PYTHONDONTWRITEBYTECODE="1", PYTEST_DISABLE_PLUGIN_AUTOLOAD="1",
                LAYOUTGINEER_NEW_ROOT=str(ROOT), LAYOUTGINEER_REPORT_ROOT=str(output),
                LAYOUTGINEER_FORBIDDEN_ROOTS=json.dumps([str(p) for p in forbidden]))
+    env["LAYOUTGINEER_RCP_CONTRACT"] = args.resource_contract
     # Avoid ambient checkout-root or historical guard configuration leaking in.
     for name in ["LAYOUTGINEER_SOURCE_ROOT", "LAYOUTGINEER_ROOT", "LAYOUTGINEER_RESOURCE_CONFIG",
                  "GEMINI_API", "GEMINI_API_KEY", "GOOGLE_API_KEY", "OPENAI_API_KEY"]:
@@ -76,7 +80,7 @@ def main(argv=None):
     if args.resource_config:
         env["LAYOUTGINEER_RESOURCE_CONFIG"] = str(args.resource_config.resolve())
     start = datetime.datetime.now(datetime.timezone.utc)
-    receipt = {"suite": args.suite, "selectors": selectors, "selector_count": len(selectors),
+    receipt = {"suite": args.suite, "resource_contract": args.resource_contract, "selectors": selectors, "selector_count": len(selectors),
                "python": sys.version.split()[0], "working_directory": str(cwd),
                "checkout": str(ROOT), "forbidden_roots": [str(p) for p in forbidden],
                "start": start.isoformat(), "environment_changed_globally": False}

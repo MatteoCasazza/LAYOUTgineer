@@ -1,0 +1,49 @@
+{
+  "baseline": "3fd67fb",
+  "failures": [
+    {
+      "nodeid": "tests/test_fixed_reach_layout_v1.py::test_curved_numeric_cap_keeps_partial_cells_and_does_not_retry",
+      "phase": "call"
+    },
+    {
+      "nodeid": "tests/test_fixed_reach_layout_v1.py::test_disk_reduction_matches_matrix_for_yaws_and_boundaries",
+      "phase": "call"
+    },
+    {
+      "nodeid": "tests/test_fixed_reach_layout_v1.py::test_fixed_reference_and_deterministic_four_methods",
+      "phase": "call"
+    },
+    {
+      "nodeid": "tests/test_fixed_reach_layout_v1.py::test_original_gate_checks_all_seven_and_integrity",
+      "phase": "call"
+    },
+    {
+      "nodeid": "tests/test_fixed_reach_layout_v1.py::test_prompt_Base_RCP_only_fixed_block_no_source_nominal_examples",
+      "phase": "call"
+    },
+    {
+      "nodeid": "tests/test_ga_industrial_case2_v1.py::test_literal_selection_and_crossover[0]",
+      "phase": "setup"
+    },
+    {
+      "nodeid": "tests/test_ga_industrial_case2_v1.py::test_literal_selection_and_crossover[1]",
+      "phase": "setup"
+    },
+    {
+      "nodeid": "tests/test_ga_industrial_case2_v1.py::test_literal_selection_and_crossover[2]",
+      "phase": "setup"
+    },
+    {
+      "nodeid": "tests/test_ga_industrial_case2_v1.py::test_literal_selection_and_crossover[3]",
+      "phase": "setup"
+    },
+    {
+      "nodeid": "tests/test_ga_industrial_case2_v1.py::test_literal_selection_and_crossover[4]",
+      "phase": "setup"
+    },
+    {
+      "nodeid": "tests/test_ga_industrial_case2_v1.py::test_zero_feasible_fallback_is_literal_case1_rng",
+      "phase": "setup"
+    }
+  ]
+}

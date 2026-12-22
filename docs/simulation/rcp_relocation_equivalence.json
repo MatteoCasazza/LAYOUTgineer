@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "baseline": "3fd67fb",
+  "stage": "Before helper extraction; same scientific/reference source bytes",
+  "legacy_and_portable_entire_profile_equal": true,
+  "sha256": "0f4729bcd82021996f916deaf0fc11f852557e8e5ae643bb0a048cb303546b02",
+  "qualification": "Real pinned URDF at a second physical location; private function namespace, no global patch; no native execution"
+}

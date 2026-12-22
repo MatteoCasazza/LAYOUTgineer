@@ -27,3 +27,4 @@ api_key.sh
 # Machine-local resource locations and unqualified third-party assets.
 /config/resources.local.json
 /external/
+/config/resources.*.local.json

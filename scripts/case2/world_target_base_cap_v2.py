@@ -1,4 +1,5 @@
 """WT2: one Base batch, version enum + bounded output; unchanged local processing."""
+from thesis.proposers.rcp_resources import source_reference_hash
 import sys,json,copy,time,argparse,base64,hashlib,statistics,subprocess,importlib.metadata
 from pathlib import Path
 from contextlib import contextmanager
@@ -14,7 +15,7 @@ VERSION='case2_WT2_Base_enum_output_cap_v2';SOURCE=ROOT/'results/case2/wt1';DEFA
 CAP=4096;MAX_ATTEMPTS=2;BASE_PATHS=tuple(previous.hashes())
 
 
-def hashes():return {p:sha(ROOT/p) for p in list(BASE_PATHS)+[Path(__file__).relative_to(ROOT).as_posix()]}
+def hashes():return {p:source_reference_hash(p,ROOT,sha) for p in list(BASE_PATHS)+[Path(__file__).relative_to(ROOT).as_posix()]}
 def snapshot():return previous.prior.previous.frozen.inventory(SOURCE)
 def settings():return dict(unseal(SOURCE/'manifest.json')['model_settings'],api_max_attempts=MAX_ATTEMPTS)
 def schema():

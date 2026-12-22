@@ -4,7 +4,7 @@ import copy
 import json
 import math
 import numpy as np
-from thesis.proposers.case2_rcp_v1 import build_profile, ROOT, FANUC, TOOL
+from thesis.proposers.rcp_resources import build_profile, ROOT, FANUC, TOOL
 from thesis.benchmarks.case2_capability_frames_v1 import planar_frame, sha
 from thesis.benchmarks.case2_cycle_candidate import fingerprint
 from thesis.kinematics.ur5e_kinematics import origin_transform

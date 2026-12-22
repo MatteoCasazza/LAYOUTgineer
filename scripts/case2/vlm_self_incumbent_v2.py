@@ -1,4 +1,5 @@
 """Independent five-iteration Base/RCP v2; preparation is offline only."""
+from thesis.proposers.rcp_resources import source_reference_hash
 import argparse,copy,csv,difflib,hashlib,json,math,sys,time
 from datetime import datetime
 from pathlib import Path
@@ -15,7 +16,7 @@ HISTORY=ROOT/'results/case2/s5c1/work';SEED=107;N=5
 
 
 def hashes():
-    return {p:sha(ROOT/p) for p in list(BASE_PATHS)+[Path(__file__).relative_to(ROOT).as_posix(),Path(model.__file__).relative_to(ROOT).as_posix()]}
+    return {p:source_reference_hash(p,ROOT,sha) for p in list(BASE_PATHS)+[Path(__file__).relative_to(ROOT).as_posix(),Path(model.__file__).relative_to(ROOT).as_posix()]}
 
 
 def snapshot():return {n:frozen.inventory(ROOT/'results/case2'/n) for n in ('s5','s5c1')}

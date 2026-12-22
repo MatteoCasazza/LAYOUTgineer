@@ -20,11 +20,20 @@ def code_hashes():
  files+=list((ROOT/'src/thesis/benchmarks').glob('case2*.py'))
  files+=list((ROOT/'scripts/case2/diagnostics').glob('*.py'))
  for directory in ('task_frames','fanuc_proxy'):files+=list((ROOT/'assets/case2'/directory).rglob('*.json'))
- for path in (Path.home()/'Downloads/fanuc_crx_10ia_l.urdf',Path.home()/'Downloads/visual.zip'):
-  if path.exists():files.append(path)
+ from thesis.proposers.rcp_resources import selected_contract, PORTABLE, context
+ portable = selected_contract() == PORTABLE
+ if not portable:
+  for path in (Path.home()/'Downloads/fanuc_crx_10ia_l.urdf',Path.home()/'Downloads/visual.zip'):
+   if path.exists():files.append(path)
+ else:
+  files.append(ROOT/'src/thesis/proposers/rcp_resources.py')
  from thesis.benchmarks.case2_reachability_preflight_v1 import MODEL_PINS
  files += [ROOT/name for name in MODEL_PINS]
- return {str(p.relative_to(ROOT)) if p.is_relative_to(ROOT) else str(p):store.file_sha(p) for p in files}
+ result = {str(p.relative_to(ROOT)) if p.is_relative_to(ROOT) else str(p):store.file_sha(p) for p in files}
+ if portable:
+  result.update(context().external_hashes())
+  result['resource_contract:fanuc_resources_v1']=fingerprint({'contract':PORTABLE})
+ return result
 
 def validator_contract():
  from run_base_region_six_v1 import budgets

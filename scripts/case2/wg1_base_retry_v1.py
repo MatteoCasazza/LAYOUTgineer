@@ -1,4 +1,5 @@
 """One new Base-only technical batch, frozen SDK payload; never evaluate physics."""
+from thesis.proposers.rcp_resources import source_reference_hash
 import sys,json,copy,math,time,argparse,base64,csv
 from pathlib import Path
 from contextlib import contextmanager
@@ -9,7 +10,7 @@ old=prior.old;read=prior.read;sha=prior.sha;unseal=prior.unseal;put=prior.put
 VERSION='wg1_Base_infrastructure_retry_v1';SOURCE=ROOT/'results/case2/wg1';BASE_PATHS=tuple(prior.hashes())
 
 
-def hashes():return {p:sha(ROOT/p) for p in list(BASE_PATHS)+[Path(__file__).relative_to(ROOT).as_posix()]}
+def hashes():return {p:source_reference_hash(p,ROOT,sha) for p in list(BASE_PATHS)+[Path(__file__).relative_to(ROOT).as_posix()]}
 
 def snapshot():return prior.previous.frozen.inventory(SOURCE)
 
