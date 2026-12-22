@@ -30,3 +30,15 @@ def test_forbidden_root_cannot_contain_checkout(tmp_path):
         runner.main(["--forbid-root", str(ROOT), "--output", str(tmp_path / "unused")])
     assert exc.value.code == 2
     assert not (tmp_path / "unused").exists()
+
+
+
+def test_argument_file_preserves_every_explicit_selector_in_order(tmp_path):
+    nodes = ["tests/migration/test_resources.py::test_defaults_independent_of_cwd", "tests/migration/test_resources.py::test_path_traversal_and_cross_platform_absolute_paths_rejected[C:/absolute]"]
+    command = runner.build_command(ROOT, tmp_path, nodes, python=Path("/chosen/python"))
+    short = runner.selector_argument_file(command, len(nodes), tmp_path)
+    assert short[-1] == "@" + str(tmp_path / "pytest_selectors.txt")
+    assert (tmp_path / "pytest_selectors.txt").read_text("utf-8").splitlines() == command[-len(nodes):]
+    assert short[:-1] == command[:-len(nodes)]
+    with pytest.raises(FileExistsError):
+        runner.selector_argument_file(command, len(nodes), tmp_path)

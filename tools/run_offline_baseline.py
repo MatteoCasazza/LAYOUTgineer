@@ -25,6 +25,19 @@ def build_command(root, output, selectors, *, python):
             str(output / "baseline.xml"), "-q", *nodes]
 
 
+def selector_argument_file(command, count, output):
+    """Keep exact nodeids while avoiding Windows' command-line length limit.
+
+    pytest >= 8.2 accepts one argument per line through @file. The qualified
+    environment uses pytest 9.1.1. No selectors are shortened or dropped.
+    """
+    path = output / "pytest_selectors.txt"
+    selectors = command[-count:]
+    with path.open("x", encoding="utf-8") as stream:
+        stream.write("\n".join(selectors) + "\n")
+    return command[:-count] + ["@" + str(path)]
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path)
@@ -48,6 +61,7 @@ def main(argv=None):
     command = build_command(ROOT, output, selectors, python=sys.executable)
     # Never reuse output, temp files or previous receipts.
     output.mkdir(parents=True, exist_ok=False)
+    command = selector_argument_file(command, len(selectors), output)
     env = dict(os.environ)
     base = Path(sys.executable).parent
     env["PATH"] = os.pathsep.join(map(str, [base, base / "Library/bin", base / "Scripts"])) + os.pathsep + env.get("PATH", "")
@@ -69,7 +83,12 @@ def main(argv=None):
     (output / "execution_plan.json").write_text(json.dumps(receipt, indent=2), encoding="utf-8")
     # Capture complete failed attempts as well as successful runs.
     with (output / "console.log").open("x", encoding="utf-8") as console:
-        result = subprocess.run(command, cwd=cwd, env=env, stdout=console, stderr=subprocess.STDOUT)
+        try:
+            result = subprocess.run(command, cwd=cwd, env=env, stdout=console, stderr=subprocess.STDOUT)
+        except OSError as exc:
+            receipt.update(exit_code=None, launch_error=type(exc).__name__ + ": " + str(exc))
+            (output / "execution_receipt.json").write_text(json.dumps(receipt, indent=2), encoding="utf-8")
+            raise
     end = datetime.datetime.now(datetime.timezone.utc)
     receipt.update(exit_code=result.returncode, end=end.isoformat(), wall_s=(end-start).total_seconds())
     (output / "execution_receipt.json").write_text(json.dumps(receipt, indent=2), encoding="utf-8")

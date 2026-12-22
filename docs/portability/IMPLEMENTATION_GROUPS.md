@@ -64,3 +64,13 @@ for source, scripts, tests/fixtures, the historical fixture document and origina
 environment YAML. Working scientific files stay unchanged. This is a repository
 transport fix; no pin is rewritten to accept altered content. A fresh clone will
 be compared against all tracked imported hashes before qualification.
+
+## Group 5: Windows long-path test invocation
+
+The second clone passed resource preflight and all 45 targeted tests. Launching
+193 absolute baseline selectors in its longer path hit Windows CreateProcess
+error 206 before pytest started. The runner now writes the unchanged ordered
+selectors to a fresh argument file, using pytest's supported @file input
+(qualified pytest 9.1.1). Launch failures also get an explicit receipt. A targeted
+test verifies complete ordered selector preservation and refusal to overwrite
+an argument file. No scientific assertion or nodeid selection is modified.
