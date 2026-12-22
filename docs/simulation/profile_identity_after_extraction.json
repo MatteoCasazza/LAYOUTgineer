@@ -1,0 +1,77 @@
+{
+  "status": "PASS",
+  "baseline": "3fd67fb",
+  "qualified_source_revision": "92d9783",
+  "historical_profile_sha256": "0f4729bcd82021996f916deaf0fc11f852557e8e5ae643bb0a048cb303546b02",
+  "current_profile_sha256": "8e5403469746d4b6e01d1ed7fece58a2e4463fe96b1d48593658090bafa531cb",
+  "scientific_payload_sha256": "8e6db5325b6dfa9d6c5576c25bf94685faa15bdfae3f5dd9fba0e3c9bbee39ae",
+  "scientific_payload_equal": true,
+  "source_metadata_changes": {
+    "scripts/case2/diagnostics/preview_case2_dual_robot_cell.py": {
+      "old": "271b0d1a3ca8e09759fef42d04be9cdfad6b3cb1039f9612288cff70432bccc6",
+      "new": null
+    },
+    "src/thesis/benchmarks/case2_capability_frames_v1.py": {
+      "old": "12dc9a62f472e81548c65344025adb84be1cc8262e3888c2b47e0d5bee45ee9f",
+      "new": "9f8d976c21ed4c0ae09cc5c058a16bc8271f2780a17509a0477423292c73e087"
+    },
+    "src/thesis/benchmarks/industrial_kitting_pybullet.py": {
+      "old": null,
+      "new": "111d368f0331cea3cc6efa83896c9211e4853ea2d34e1274d481b63bff6061ce"
+    },
+    "src/thesis/simulation/__init__.py": {
+      "old": null,
+      "new": "4c2c5efa3fd7ae229d57544c5a6a5bca8a89c0ad12d4b5d10d5fc480b21abf53"
+    },
+    "src/thesis/simulation/case2/__init__.py": {
+      "old": null,
+      "new": "719531fd9f4832fb4b18136e4b1bfc198138d2a5afdc749b541679071dc75c12"
+    },
+    "src/thesis/simulation/case2/cad_primitives.py": {
+      "old": null,
+      "new": "6087e53201f43fd6be2bce6b9a1c6868954e48134a847195acd6ddf3d9b2309a"
+    },
+    "src/thesis/simulation/case2/cad_reference.py": {
+      "old": null,
+      "new": "6681a9e1a1085e605a27d936d82df558205bbc005e2a9c854dc8eb9bdb44adc6"
+    },
+    "src/thesis/simulation/case2/cad_worker.py": {
+      "old": null,
+      "new": "30310bb4c20e393367dbb2bdab8c6cd3cdec5abb05a297e740b18d612b0eeac5"
+    },
+    "src/thesis/simulation/case2/home.py": {
+      "old": null,
+      "new": "d90499fb8d9d522ab93769657d1ee708429a7b460884ebe5b2f35c28df7140cb"
+    },
+    "src/thesis/simulation/case2/p1_fallback.py": {
+      "old": null,
+      "new": "5f9b3a6aa2597074918f06d3e6b98e81d4618556366c991b50f8812e464557cb"
+    },
+    "src/thesis/simulation/case2/p3_fallback.py": {
+      "old": null,
+      "new": "cb475a9960dc55274c95ebd64e7d1bd199e102903456de118ce47b4cb3436a58"
+    },
+    "src/thesis/simulation/case2/release.py": {
+      "old": null,
+      "new": "a4fefe45d06a850db3bdb1fbc383c43e0b670f1f99846d0aeecfda7bb90cfcc5"
+    },
+    "src/thesis/simulation/case2/release_contact.py": {
+      "old": null,
+      "new": "da272a33468854deba567bb21f6ff6354fb3f3f19ffe06112a9e8db2c3d52523"
+    },
+    "src/thesis/simulation/case2/robot_loading.py": {
+      "old": null,
+      "new": "326af70d756a8c3f04ba6ab8c39fc88a99c0e5ffc8ee32b3829490df47934662"
+    },
+    "src/thesis/simulation/loading.py": {
+      "old": null,
+      "new": "fc541e256d511eee29be52ea001fb29aa1d82d00ac5da753268cd65ba59c72ab"
+    },
+    "src/thesis/simulation/resources.py": {
+      "old": null,
+      "new": "9bb3bbcef083d4040c057534e18c2f3f4bbb615e8c757b5ee14bdcb89f346f11"
+    }
+  },
+  "guard_events": [],
+  "note": "Source provenance is serialized in profile. Hash changes after extraction are explicit identity changes, not a historical reclassification."
+}

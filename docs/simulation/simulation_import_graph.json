@@ -1,0 +1,81 @@
+{
+  "eager_graph": {
+    "thesis.simulation.loading": [],
+    "thesis.simulation.resources": [],
+    "thesis.simulation.__init__": [],
+    "thesis.simulation.case2.cad_primitives": [],
+    "thesis.simulation.case2.cad_reference": [
+      "thesis.simulation.case2.cad_primitives"
+    ],
+    "thesis.simulation.case2.cad_worker": [],
+    "thesis.simulation.case2.home": [
+      "thesis.simulation.case2.robot_loading"
+    ],
+    "thesis.simulation.case2.p1_fallback": [
+      "thesis.simulation.case2.cad_reference",
+      "thesis.simulation.case2.p3_fallback",
+      "thesis.simulation.case2.release"
+    ],
+    "thesis.simulation.case2.p3_fallback": [
+      "thesis.simulation.case2.cad_reference"
+    ],
+    "thesis.simulation.case2.release": [],
+    "thesis.simulation.case2.release_contact": [],
+    "thesis.simulation.case2.robot_loading": [],
+    "thesis.simulation.case2.__init__": []
+  },
+  "eager_cycles_in_new_package": false,
+  "lazy_imports": [
+    {
+      "consumer": "thesis.simulation.case2.cad_primitives",
+      "import": "OCP.gp",
+      "line": 9
+    },
+    {
+      "consumer": "thesis.simulation.case2.cad_primitives",
+      "import": "OCP.BRepAlgoAPI",
+      "line": 17
+    },
+    {
+      "consumer": "thesis.simulation.case2.cad_worker",
+      "import": "thesis.simulation.case2.cad_primitives",
+      "line": 42
+    },
+    {
+      "consumer": "thesis.simulation.case2.home",
+      "import": "thesis.proposers.rcp_resources",
+      "line": 38
+    },
+    {
+      "consumer": "thesis.simulation.case2.home",
+      "import": "thesis.simulation.resources",
+      "line": 40
+    },
+    {
+      "consumer": "thesis.simulation.case2.p3_fallback",
+      "import": "thesis.benchmarks",
+      "line": 207
+    },
+    {
+      "consumer": "thesis.simulation.case2.p3_fallback",
+      "import": "thesis.simulation.resources",
+      "line": 30
+    },
+    {
+      "consumer": "thesis.simulation.case2.p3_fallback",
+      "import": "thesis.simulation.case2.release",
+      "line": 214
+    },
+    {
+      "consumer": "thesis.simulation.case2.release",
+      "import": "thesis.benchmarks",
+      "line": 135
+    },
+    {
+      "consumer": "thesis.simulation.case2.release",
+      "import": "scipy.spatial.transform",
+      "line": 163
+    }
+  ],
+  "qualification": "Static new-package graph and successful guarded imports; not a claim that the full historical repository has no lazy cycles."
+}

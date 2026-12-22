@@ -1,0 +1,476 @@
+{
+  "clone": "<ISOLATED_ROOT>",
+  "head": "92d978324586173e895d778d84fa274f03acb977",
+  "resources_verified": 122,
+  "copied": [
+    {
+      "id": "assets/case2/electronic_control_box/v2_1/README.md",
+      "bytes": 8064
+    },
+    {
+      "id": "assets/case2/electronic_control_box/v2_1/STEP/P0_lower_enclosure.step",
+      "bytes": 363310
+    },
+    {
+      "id": "assets/case2/electronic_control_box/v2_1/STEP/P1_pcb_mounting_tray.step",
+      "bytes": 176225
+    },
+    {
+      "id": "assets/case2/electronic_control_box/v2_1/STEP/P2_pcb_dummy.step",
+      "bytes": 187669
+    },
+    {
+      "id": "assets/case2/electronic_control_box/v2_1/STEP/P3_terminal_block_A.step",
+      "bytes": 40750
+    },
+    {
+      "id": "assets/case2/electronic_control_box/v2_1/STEP/P4_power_mounting_tray.step",
+      "bytes": 144439
+    },
+    {
+      "id": "assets/case2/electronic_control_box/v2_1/STEP/P5_power_module.step",
+      "bytes": 249504
+    },
+    {
+      "id": "assets/case2/electronic_control_box/v2_1/STEP/P6_terminal_block_B.step",
+      "bytes": 40750
+    },
+    {
+      "id": "assets/case2/electronic_control_box/v2_1/STEP/P7_ventilated_lid.step",
+      "bytes": 288147
+    },
+    {
+      "id": "assets/case2/electronic_control_box/v2_1/STL/P0_lower_enclosure.stl",
+      "bytes": 86284
+    },
+    {
+      "id": "assets/case2/electronic_control_box/v2_1/STL/P1_pcb_mounting_tray.stl",
+      "bytes": 210284
+    },
+    {
+      "id": "assets/case2/electronic_control_box/v2_1/STL/P2_pcb_dummy.stl",
+      "bytes": 77484
+    },
+    {
+      "id": "assets/case2/electronic_control_box/v2_1/STL/P3_terminal_block_A.stl",
+      "bytes": 51884
+    },
+    {
+      "id": "assets/case2/electronic_control_box/v2_1/STL/P4_power_mounting_tray.stl",
+      "bytes": 75084
+    },
+    {
+      "id": "assets/case2/electronic_control_box/v2_1/STL/P5_power_module.stl",
+      "bytes": 79884
+    },
+    {
+      "id": "assets/case2/electronic_control_box/v2_1/STL/P6_terminal_block_B.stl",
+      "bytes": 51884
+    },
+    {
+      "id": "assets/case2/electronic_control_box/v2_1/STL/P7_ventilated_lid.stl",
+      "bytes": 85884
+    },
+    {
+      "id": "assets/case2/electronic_control_box/v2_1/design_manifest.json",
+      "bytes": 12103
+    },
+    {
+      "id": "assets/case2/electronic_control_box/v2_1/electronic_control_box_v2_1_assembly.step",
+      "bytes": 1562996
+    },
+    {
+      "id": "assets/case2/electronic_control_box/v2_1/generate_cad.py",
+      "bytes": 11784
+    },
+    {
+      "id": "assets/case2/electronic_control_box/v2_1/validate_v2_1.py",
+      "bytes": 5999
+    },
+    {
+      "id": "assets/case2/electronic_control_box/v2_1/validation_report.json",
+      "bytes": 3720
+    },
+    {
+      "id": "assets/case2/electronic_control_box/v2_1_1/.gitattributes",
+      "bytes": 134
+    },
+    {
+      "id": "assets/case2/electronic_control_box/v2_1_1/README.md",
+      "bytes": 14014
+    },
+    {
+      "id": "assets/case2/electronic_control_box/v2_1_1/REVISION.diff",
+      "bytes": 191621
+    },
+    {
+      "id": "assets/case2/electronic_control_box/v2_1_1/STEP/P0_lower_enclosure.step",
+      "bytes": 275633
+    },
+    {
+      "id": "assets/case2/electronic_control_box/v2_1_1/STEP/P1_pcb_mounting_tray.step",
+      "bytes": 71151
+    },
+    {
+      "id": "assets/case2/electronic_control_box/v2_1_1/STEP/P2_pcb_dummy.step",
+      "bytes": 115847
+    },
+    {
+      "id": "assets/case2/electronic_control_box/v2_1_1/STEP/P3_terminal_block_A.step",
+      "bytes": 40750
+    },
+    {
+      "id": "assets/case2/electronic_control_box/v2_1_1/STEP/P4_power_mounting_tray.step",
+      "bytes": 100391
+    },
+    {
+      "id": "assets/case2/electronic_control_box/v2_1_1/STEP/P5_power_module.step",
+      "bytes": 163296
+    },
+    {
+      "id": "assets/case2/electronic_control_box/v2_1_1/STEP/P6_terminal_block_B.step",
+      "bytes": 40750
+    },
+    {
+      "id": "assets/case2/electronic_control_box/v2_1_1/STEP/P7_ventilated_lid.step",
+      "bytes": 3776051
+    },
+    {
+      "id": "assets/case2/electronic_control_box/v2_1_1/STL/P0_lower_enclosure.stl",
+      "bytes": 81884
+    },
+    {
+      "id": "assets/case2/electronic_control_box/v2_1_1/STL/P1_pcb_mounting_tray.stl",
+      "bytes": 120684
+    },
+    {
+      "id": "assets/case2/electronic_control_box/v2_1_1/STL/P2_pcb_dummy.stl",
+      "bytes": 73484
+    },
+    {
+      "id": "assets/case2/electronic_control_box/v2_1_1/STL/P3_terminal_block_A.stl",
+      "bytes": 51884
+    },
+    {
+      "id": "assets/case2/electronic_control_box/v2_1_1/STL/P4_power_mounting_tray.stl",
+      "bytes": 72684
+    },
+    {
+      "id": "assets/case2/electronic_control_box/v2_1_1/STL/P5_power_module.stl",
+      "bytes": 75084
+    },
+    {
+      "id": "assets/case2/electronic_control_box/v2_1_1/STL/P6_terminal_block_B.stl",
+      "bytes": 51884
+    },
+    {
+      "id": "assets/case2/electronic_control_box/v2_1_1/STL/P7_ventilated_lid.stl",
+      "bytes": 4778484
+    },
+    {
+      "id": "assets/case2/electronic_control_box/v2_1_1/design_manifest.json",
+      "bytes": 42177
+    },
+    {
+      "id": "assets/case2/electronic_control_box/v2_1_1/electronic_control_box_v2_1_1_assembly.step",
+      "bytes": 4646073
+    },
+    {
+      "id": "assets/case2/electronic_control_box/v2_1_1/generate_cad.py",
+      "bytes": 27174
+    },
+    {
+      "id": "assets/case2/electronic_control_box/v2_1_1/previews/assembly_closed_isometric.png",
+      "bytes": 49455
+    },
+    {
+      "id": "assets/case2/electronic_control_box/v2_1_1/previews/assembly_closed_side_section_gap.png",
+      "bytes": 71579
+    },
+    {
+      "id": "assets/case2/electronic_control_box/v2_1_1/render_previews.py",
+      "bytes": 11764
+    },
+    {
+      "id": "assets/case2/electronic_control_box/v2_1_1/validate_v2_1_1.py",
+      "bytes": 20950
+    },
+    {
+      "id": "assets/case2/electronic_control_box/v2_1_1/validate_vertical_assembly_sweep.py",
+      "bytes": 13452
+    },
+    {
+      "id": "assets/case2/electronic_control_box/v2_1_1/validation_report.json",
+      "bytes": 18402
+    },
+    {
+      "id": "assets/case2/electronic_control_box/v2_1_1/vertical_assembly_sweep_report.json",
+      "bytes": 10258
+    },
+    {
+      "id": "assets/case2/fanuc_proxy/v1/fanuc_collision_proxy_v1.json",
+      "bytes": 14643
+    },
+    {
+      "id": "assets/case2/fanuc_proxy/v1/fanuc_vacuum_tool_v1.json",
+      "bytes": 536
+    },
+    {
+      "id": "assets/case2/fanuc_proxy/v2/fanuc_vacuum_tool_v2.json",
+      "bytes": 683
+    },
+    {
+      "id": "assets/case2/task_frames/fanuc_lateral_candidates_v2.json",
+      "bytes": 2601
+    },
+    {
+      "id": "assets/case2/task_frames/task_frame_spec_v1.json",
+      "bytes": 4444
+    },
+    {
+      "id": "assets/case2/task_frames/task_frame_spec_v2.json",
+      "bytes": 734
+    },
+    {
+      "id": "assets/industrial_kitting/cad/source/07160-12X80.stp",
+      "bytes": 21167
+    },
+    {
+      "id": "assets/industrial_kitting/cad/source/22004-051524.stp",
+      "bytes": 224831
+    },
+    {
+      "id": "assets/industrial_kitting/cad/source/K2060.0030.stp",
+      "bytes": 39406
+    },
+    {
+      "id": "assets/industrial_kitting/meshes/collision/07160-12X80.stl",
+      "bytes": 562034
+    },
+    {
+      "id": "assets/industrial_kitting/meshes/collision/22004-051524.stl",
+      "bytes": 649084
+    },
+    {
+      "id": "assets/industrial_kitting/meshes/collision/K2060.0030.stl",
+      "bytes": 531084
+    },
+    {
+      "id": "assets/industrial_kitting/meshes/mesh_manifest.json",
+      "bytes": 7629
+    },
+    {
+      "id": "assets/industrial_kitting/meshes/visual/07160-12X80.stl",
+      "bytes": 562034
+    },
+    {
+      "id": "assets/industrial_kitting/meshes/visual/22004-051524.stl",
+      "bytes": 649084
+    },
+    {
+      "id": "assets/industrial_kitting/meshes/visual/K2060.0030.stl",
+      "bytes": 531084
+    },
+    {
+      "id": "results/case2/diagnostic/seed9_admitted_0124_cycles_20261023/e0/candidates/0000.json",
+      "bytes": 1587
+    },
+    {
+      "id": "results/case2/pc5/evaluation/candidates/0000.json",
+      "bytes": 1653
+    },
+    {
+      "id": "results/case2/pc5/manifest.json",
+      "bytes": 32982
+    },
+    {
+      "id": "results/case2/pc5/qualification.json",
+      "bytes": 3727
+    },
+    {
+      "id": "results/case2/pc5/report.json",
+      "bytes": 35172884
+    },
+    {
+      "id": "results/industrial_kitting/final_v1_ga_seed7_budget100.json",
+      "bytes": 6596380
+    },
+    {
+      "id": "results/industrial_kitting_calibration_seed2026_n50.json",
+      "bytes": 52580
+    },
+    {
+      "id": "src/thesis/models/robots/hande/meshes/finger.dae",
+      "bytes": 480348
+    },
+    {
+      "id": "src/thesis/models/robots/hande/meshes/finger_collision.dae",
+      "bytes": 7419
+    },
+    {
+      "id": "src/thesis/models/robots/hande/meshes/hande.dae",
+      "bytes": 4875997
+    },
+    {
+      "id": "src/thesis/models/robots/hande/meshes/io_coupler.dae",
+      "bytes": 9092287
+    },
+    {
+      "id": "src/thesis/models/robots/hande/urdf/hande_simple.urdf",
+      "bytes": 3699
+    },
+    {
+      "id": "src/thesis/models/robots/ur5e/meshes/ur5e/collision/base.stl",
+      "bytes": 21084
+    },
+    {
+      "id": "src/thesis/models/robots/ur5e/meshes/ur5e/collision/forearm.stl",
+      "bytes": 53284
+    },
+    {
+      "id": "src/thesis/models/robots/ur5e/meshes/ur5e/collision/shoulder.stl",
+      "bytes": 70084
+    },
+    {
+      "id": "src/thesis/models/robots/ur5e/meshes/ur5e/collision/upperarm.stl",
+      "bytes": 99684
+    },
+    {
+      "id": "src/thesis/models/robots/ur5e/meshes/ur5e/collision/wrist1.stl",
+      "bytes": 59584
+    },
+    {
+      "id": "src/thesis/models/robots/ur5e/meshes/ur5e/collision/wrist2.stl",
+      "bytes": 67584
+    },
+    {
+      "id": "src/thesis/models/robots/ur5e/meshes/ur5e/collision/wrist3.stl",
+      "bytes": 7184
+    },
+    {
+      "id": "src/thesis/models/robots/ur5e/meshes/ur5e/visual/base.dae",
+      "bytes": 358055
+    },
+    {
+      "id": "src/thesis/models/robots/ur5e/meshes/ur5e/visual/forearm.dae",
+      "bytes": 1140936
+    },
+    {
+      "id": "src/thesis/models/robots/ur5e/meshes/ur5e/visual/shoulder.dae",
+      "bytes": 1797082
+    },
+    {
+      "id": "src/thesis/models/robots/ur5e/meshes/ur5e/visual/upperarm.dae",
+      "bytes": 3082485
+    },
+    {
+      "id": "src/thesis/models/robots/ur5e/meshes/ur5e/visual/wrist1.dae",
+      "bytes": 1334662
+    },
+    {
+      "id": "src/thesis/models/robots/ur5e/meshes/ur5e/visual/wrist2.dae",
+      "bytes": 1554838
+    },
+    {
+      "id": "src/thesis/models/robots/ur5e/meshes/ur5e/visual/wrist3.dae",
+      "bytes": 66076
+    },
+    {
+      "id": "src/thesis/models/robots/ur5e/urdf/ur5e.urdf",
+      "bytes": 10832
+    },
+    {
+      "id": "src/thesis/models/robots/ur5e_hande/meshes/hande/finger.dae",
+      "bytes": 480348
+    },
+    {
+      "id": "src/thesis/models/robots/ur5e_hande/meshes/hande/finger_collision.dae",
+      "bytes": 7419
+    },
+    {
+      "id": "src/thesis/models/robots/ur5e_hande/meshes/hande/hande.dae",
+      "bytes": 4875997
+    },
+    {
+      "id": "src/thesis/models/robots/ur5e_hande/meshes/hande/io_coupler.dae",
+      "bytes": 9092287
+    },
+    {
+      "id": "src/thesis/models/robots/ur5e_hande/meshes/ur5e/collision/base.stl",
+      "bytes": 21084
+    },
+    {
+      "id": "src/thesis/models/robots/ur5e_hande/meshes/ur5e/collision/forearm.stl",
+      "bytes": 53284
+    },
+    {
+      "id": "src/thesis/models/robots/ur5e_hande/meshes/ur5e/collision/shoulder.stl",
+      "bytes": 70084
+    },
+    {
+      "id": "src/thesis/models/robots/ur5e_hande/meshes/ur5e/collision/upperarm.stl",
+      "bytes": 99684
+    },
+    {
+      "id": "src/thesis/models/robots/ur5e_hande/meshes/ur5e/collision/wrist1.stl",
+      "bytes": 59584
+    },
+    {
+      "id": "src/thesis/models/robots/ur5e_hande/meshes/ur5e/collision/wrist2.stl",
+      "bytes": 67584
+    },
+    {
+      "id": "src/thesis/models/robots/ur5e_hande/meshes/ur5e/collision/wrist3.stl",
+      "bytes": 7184
+    },
+    {
+      "id": "src/thesis/models/robots/ur5e_hande/meshes/ur5e/visual/base.dae",
+      "bytes": 358055
+    },
+    {
+      "id": "src/thesis/models/robots/ur5e_hande/meshes/ur5e/visual/forearm.dae",
+      "bytes": 1140936
+    },
+    {
+      "id": "src/thesis/models/robots/ur5e_hande/meshes/ur5e/visual/shoulder.dae",
+      "bytes": 1797082
+    },
+    {
+      "id": "src/thesis/models/robots/ur5e_hande/meshes/ur5e/visual/upperarm.dae",
+      "bytes": 3082485
+    },
+    {
+      "id": "src/thesis/models/robots/ur5e_hande/meshes/ur5e/visual/wrist1.dae",
+      "bytes": 1334662
+    },
+    {
+      "id": "src/thesis/models/robots/ur5e_hande/meshes/ur5e/visual/wrist2.dae",
+      "bytes": 1554838
+    },
+    {
+      "id": "src/thesis/models/robots/ur5e_hande/meshes/ur5e/visual/wrist3.dae",
+      "bytes": 66076
+    },
+    {
+      "id": "src/thesis/models/robots/ur5e_hande/urdf/ur5e_hande.urdf",
+      "bytes": 15370
+    },
+    {
+      "id": "src/thesis/models/robots/ur5e_hande/urdf/ur5e_hande_kitting.urdf",
+      "bytes": 17729
+    },
+    {
+      "id": "fanuc/fanuc_crx_10ia_l.urdf",
+      "bytes": 5221
+    },
+    {
+      "id": "fanuc/visual.zip",
+      "bytes": 1698075
+    }
+  ],
+  "copied_bytes": 114572269,
+  "source_test_bytes_verified": 384,
+  "no_hardlink_clone": true,
+  "same_qualified_interpreter": true,
+  "no_remotes": true
+}

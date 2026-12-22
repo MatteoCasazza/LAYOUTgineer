@@ -6,125 +6,146 @@
       "old": "scripts/case2/diagnostics/preview_case2_dual_robot_cell.py",
       "new": "src/thesis/simulation/case2/home.py",
       "symbol": "external_path",
-      "old_source_sha256": "1c9fa367dfe2991c7730b21489e3dc23ea4781f1971289032312f28b0aaacc96",
+      "old_source_sha256": "271b0d1a3ca8e09759fef42d04be9cdfad6b3cb1039f9612288cff70432bccc6",
       "ast_sha256": "3eae24a970597b9ab38e68b808baff0444dd0067138b60dac58c18e8bdb5135b",
-      "new_ast_sha256": "3eae24a970597b9ab38e68b808baff0444dd0067138b60dac58c18e8bdb5135b"
+      "new_ast_sha256": "3eae24a970597b9ab38e68b808baff0444dd0067138b60dac58c18e8bdb5135b",
+      "new_source_sha256": "d90499fb8d9d522ab93769657d1ee708429a7b460884ebe5b2f35c28df7140cb"
     },
     {
       "old": "scripts/case2/diagnostics/preview_case2_dual_robot_cell.py",
       "new": "src/thesis/simulation/case2/home.py",
       "symbol": "resolve_fanuc_inputs",
-      "old_source_sha256": "1c9fa367dfe2991c7730b21489e3dc23ea4781f1971289032312f28b0aaacc96",
+      "old_source_sha256": "271b0d1a3ca8e09759fef42d04be9cdfad6b3cb1039f9612288cff70432bccc6",
       "ast_sha256": "1bbec5b19afdbb36a1298fe1ae55a201c5f6fb006aa262222f97833bd5a9331d",
       "new_ast_sha256": "a2efc5b17e43fca041ccd205ad219b85201b8373d7f053d614656eb2a11db4fd",
-      "change": "Explicit portable contract validates pinned bytes; legacy external-path policy retained"
+      "change": "Explicit portable contract validates pinned bytes; legacy external-path policy retained",
+      "new_source_sha256": "d90499fb8d9d522ab93769657d1ee708429a7b460884ebe5b2f35c28df7140cb"
     },
     {
       "old": "scripts/case2/diagnostics/preview_case2_dual_robot_cell.py",
       "new": "src/thesis/simulation/case2/home.py",
       "symbol": "base_poses",
-      "old_source_sha256": "1c9fa367dfe2991c7730b21489e3dc23ea4781f1971289032312f28b0aaacc96",
+      "old_source_sha256": "271b0d1a3ca8e09759fef42d04be9cdfad6b3cb1039f9612288cff70432bccc6",
       "ast_sha256": "82d3580462d2356eda12a2bab9ef4e6c8ead48f1ccd3f410ce016247eec0ff05",
-      "new_ast_sha256": "82d3580462d2356eda12a2bab9ef4e6c8ead48f1ccd3f410ce016247eec0ff05"
+      "new_ast_sha256": "82d3580462d2356eda12a2bab9ef4e6c8ead48f1ccd3f410ce016247eec0ff05",
+      "new_source_sha256": "d90499fb8d9d522ab93769657d1ee708429a7b460884ebe5b2f35c28df7140cb"
     },
     {
       "old": "scripts/case2/diagnostics/preview_case2_dual_robot_cell.py",
       "new": "src/thesis/simulation/case2/home.py",
       "symbol": "body_mapping",
-      "old_source_sha256": "1c9fa367dfe2991c7730b21489e3dc23ea4781f1971289032312f28b0aaacc96",
+      "old_source_sha256": "271b0d1a3ca8e09759fef42d04be9cdfad6b3cb1039f9612288cff70432bccc6",
       "ast_sha256": "d8e3c88cd8a2286faf28f1872ff988c0e15bd544bf7f05c3aacfadbb1bc70615",
-      "new_ast_sha256": "d8e3c88cd8a2286faf28f1872ff988c0e15bd544bf7f05c3aacfadbb1bc70615"
+      "new_ast_sha256": "d8e3c88cd8a2286faf28f1872ff988c0e15bd544bf7f05c3aacfadbb1bc70615",
+      "new_source_sha256": "d90499fb8d9d522ab93769657d1ee708429a7b460884ebe5b2f35c28df7140cb"
     },
     {
       "old": "scripts/case2/diagnostics/preview_case2_dual_robot_cell.py",
       "new": "src/thesis/simulation/case2/home.py",
       "symbol": "physical_links",
-      "old_source_sha256": "1c9fa367dfe2991c7730b21489e3dc23ea4781f1971289032312f28b0aaacc96",
+      "old_source_sha256": "271b0d1a3ca8e09759fef42d04be9cdfad6b3cb1039f9612288cff70432bccc6",
       "ast_sha256": "b117a3cbeb649f5a89d5171e51efb52d67ad554c6dbaf7812f3f9ddfcf9fc109",
-      "new_ast_sha256": "b117a3cbeb649f5a89d5171e51efb52d67ad554c6dbaf7812f3f9ddfcf9fc109"
+      "new_ast_sha256": "b117a3cbeb649f5a89d5171e51efb52d67ad554c6dbaf7812f3f9ddfcf9fc109",
+      "new_source_sha256": "d90499fb8d9d522ab93769657d1ee708429a7b460884ebe5b2f35c28df7140cb"
     },
     {
       "old": "scripts/case2/diagnostics/preview_case2_dual_robot_cell.py",
       "new": "src/thesis/simulation/case2/home.py",
       "symbol": "classify_contact",
-      "old_source_sha256": "1c9fa367dfe2991c7730b21489e3dc23ea4781f1971289032312f28b0aaacc96",
+      "old_source_sha256": "271b0d1a3ca8e09759fef42d04be9cdfad6b3cb1039f9612288cff70432bccc6",
       "ast_sha256": "8167c64a9ce336f1ccf252cd9c30eca3b5824a83b063256b24782dc095611ef4",
-      "new_ast_sha256": "8167c64a9ce336f1ccf252cd9c30eca3b5824a83b063256b24782dc095611ef4"
+      "new_ast_sha256": "8167c64a9ce336f1ccf252cd9c30eca3b5824a83b063256b24782dc095611ef4",
+      "new_source_sha256": "d90499fb8d9d522ab93769657d1ee708429a7b460884ebe5b2f35c28df7140cb"
     },
     {
       "old": "scripts/case2/diagnostics/preview_case2_dual_robot_cell.py",
       "new": "src/thesis/simulation/case2/home.py",
       "symbol": "pair_row",
-      "old_source_sha256": "1c9fa367dfe2991c7730b21489e3dc23ea4781f1971289032312f28b0aaacc96",
+      "old_source_sha256": "271b0d1a3ca8e09759fef42d04be9cdfad6b3cb1039f9612288cff70432bccc6",
       "ast_sha256": "f0917856ae7459d7fcf8af0f537dcd4fc79d56b7ad09e02c805a770ffd4cdb83",
-      "new_ast_sha256": "f0917856ae7459d7fcf8af0f537dcd4fc79d56b7ad09e02c805a770ffd4cdb83"
+      "new_ast_sha256": "f0917856ae7459d7fcf8af0f537dcd4fc79d56b7ad09e02c805a770ffd4cdb83",
+      "new_source_sha256": "d90499fb8d9d522ab93769657d1ee708429a7b460884ebe5b2f35c28df7140cb"
     },
     {
       "old": "scripts/case2/diagnostics/preview_case2_dual_robot_cell.py",
       "new": "src/thesis/simulation/case2/home.py",
       "symbol": "ur5e_self_report",
-      "old_source_sha256": "1c9fa367dfe2991c7730b21489e3dc23ea4781f1971289032312f28b0aaacc96",
+      "old_source_sha256": "271b0d1a3ca8e09759fef42d04be9cdfad6b3cb1039f9612288cff70432bccc6",
       "ast_sha256": "b8a6ddf64c9056f6649abc6e1e0a9d2c16d4ff4dd81504af56bc3988c0abcd6e",
-      "new_ast_sha256": "b8a6ddf64c9056f6649abc6e1e0a9d2c16d4ff4dd81504af56bc3988c0abcd6e"
+      "new_ast_sha256": "b8a6ddf64c9056f6649abc6e1e0a9d2c16d4ff4dd81504af56bc3988c0abcd6e",
+      "new_source_sha256": "d90499fb8d9d522ab93769657d1ee708429a7b460884ebe5b2f35c28df7140cb"
     },
     {
       "old": "scripts/case2/diagnostics/preview_case2_dual_robot_cell.py",
       "new": "src/thesis/simulation/case2/home.py",
       "symbol": "fanuc_self_report",
-      "old_source_sha256": "1c9fa367dfe2991c7730b21489e3dc23ea4781f1971289032312f28b0aaacc96",
+      "old_source_sha256": "271b0d1a3ca8e09759fef42d04be9cdfad6b3cb1039f9612288cff70432bccc6",
       "ast_sha256": "3155125c55373472d2f8db4cf4e919ffe95a3ab0d4fa189c798fc3cb1a633210",
-      "new_ast_sha256": "3155125c55373472d2f8db4cf4e919ffe95a3ab0d4fa189c798fc3cb1a633210"
+      "new_ast_sha256": "3155125c55373472d2f8db4cf4e919ffe95a3ab0d4fa189c798fc3cb1a633210",
+      "new_source_sha256": "d90499fb8d9d522ab93769657d1ee708429a7b460884ebe5b2f35c28df7140cb"
     },
     {
       "old": "scripts/case2/diagnostics/preview_case2_dual_robot_cell.py",
       "new": "src/thesis/simulation/case2/home.py",
       "symbol": "load_home_robots",
-      "old_source_sha256": "1c9fa367dfe2991c7730b21489e3dc23ea4781f1971289032312f28b0aaacc96",
+      "old_source_sha256": "271b0d1a3ca8e09759fef42d04be9cdfad6b3cb1039f9612288cff70432bccc6",
       "ast_sha256": "96b152d90e8c3e3fa3d0392cc5c1b6be2c57e899dd467e30c5b0d27af56fcbae",
-      "new_ast_sha256": "96b152d90e8c3e3fa3d0392cc5c1b6be2c57e899dd467e30c5b0d27af56fcbae"
+      "new_ast_sha256": "96b152d90e8c3e3fa3d0392cc5c1b6be2c57e899dd467e30c5b0d27af56fcbae",
+      "new_source_sha256": "d90499fb8d9d522ab93769657d1ee708429a7b460884ebe5b2f35c28df7140cb"
     },
     {
       "old": "scripts/case2/diagnostics/preview_case2_dual_robot_cell.py",
       "new": "src/thesis/simulation/case2/home.py",
       "symbol": "inspect_configuration",
-      "old_source_sha256": "1c9fa367dfe2991c7730b21489e3dc23ea4781f1971289032312f28b0aaacc96",
+      "old_source_sha256": "271b0d1a3ca8e09759fef42d04be9cdfad6b3cb1039f9612288cff70432bccc6",
       "ast_sha256": "3b51fa86fd0d3f8501922657e87bc983a41d7b60fd67cbcb141e65979efe90b5",
-      "new_ast_sha256": "3b51fa86fd0d3f8501922657e87bc983a41d7b60fd67cbcb141e65979efe90b5"
+      "new_ast_sha256": "3b51fa86fd0d3f8501922657e87bc983a41d7b60fd67cbcb141e65979efe90b5",
+      "new_source_sha256": "d90499fb8d9d522ab93769657d1ee708429a7b460884ebe5b2f35c28df7140cb"
     },
     {
       "old": "scripts/case2/diagnostics/case2_exact_goal_release.py",
       "new": "src/thesis/simulation/case2/release.py",
       "symbol": "NamedCADCache",
       "ast_sha256": "ce76f156d51e7fbbe6aa11080a9a42ce6c03058b422ee765e9ad7dd59aae95b1",
-      "new_ast_sha256": "ce76f156d51e7fbbe6aa11080a9a42ce6c03058b422ee765e9ad7dd59aae95b1"
+      "new_ast_sha256": "ce76f156d51e7fbbe6aa11080a9a42ce6c03058b422ee765e9ad7dd59aae95b1",
+      "old_source_sha256": "e3a41c88e04c6ad0ea993e1bb9a0069f0e28810c78762b3bc1231cc1e4b19603",
+      "new_source_sha256": "a4fefe45d06a850db3bdb1fbc383c43e0b670f1f99846d0aeecfda7bb90cfcc5"
     },
     {
       "old": "scripts/case2/diagnostics/case2_exact_goal_release.py",
       "new": "src/thesis/simulation/case2/release.py",
       "symbol": "cad_decision",
       "ast_sha256": "f506a0fa3cf13cc1d35e38af156c083f2a505794a143bc45914ecacf9639d879",
-      "new_ast_sha256": "f506a0fa3cf13cc1d35e38af156c083f2a505794a143bc45914ecacf9639d879"
+      "new_ast_sha256": "f506a0fa3cf13cc1d35e38af156c083f2a505794a143bc45914ecacf9639d879",
+      "old_source_sha256": "e3a41c88e04c6ad0ea993e1bb9a0069f0e28810c78762b3bc1231cc1e4b19603",
+      "new_source_sha256": "a4fefe45d06a850db3bdb1fbc383c43e0b670f1f99846d0aeecfda7bb90cfcc5"
     },
     {
       "old": "scripts/case2/diagnostics/case2_exact_goal_release.py",
       "new": "src/thesis/simulation/case2/release.py",
       "symbol": "robot_gate",
       "ast_sha256": "83370883b2e4a016070b72a9b0fe3cf2b8605235606d525704fbe842ae5cc614",
-      "new_ast_sha256": "83370883b2e4a016070b72a9b0fe3cf2b8605235606d525704fbe842ae5cc614"
+      "new_ast_sha256": "83370883b2e4a016070b72a9b0fe3cf2b8605235606d525704fbe842ae5cc614",
+      "old_source_sha256": "e3a41c88e04c6ad0ea993e1bb9a0069f0e28810c78762b3bc1231cc1e4b19603",
+      "new_source_sha256": "a4fefe45d06a850db3bdb1fbc383c43e0b670f1f99846d0aeecfda7bb90cfcc5"
     },
     {
       "old": "scripts/case2/diagnostics/case2_exact_goal_release.py",
       "new": "src/thesis/simulation/case2/release.py",
       "symbol": "post_release",
       "ast_sha256": "4e2bdb69996950468c98e92453bdcca0e14f9b3fb704cc6f075d804b5faa3672",
-      "new_ast_sha256": "4e2bdb69996950468c98e92453bdcca0e14f9b3fb704cc6f075d804b5faa3672"
+      "new_ast_sha256": "4e2bdb69996950468c98e92453bdcca0e14f9b3fb704cc6f075d804b5faa3672",
+      "old_source_sha256": "e3a41c88e04c6ad0ea993e1bb9a0069f0e28810c78762b3bc1231cc1e4b19603",
+      "new_source_sha256": "a4fefe45d06a850db3bdb1fbc383c43e0b670f1f99846d0aeecfda7bb90cfcc5"
     },
     {
       "old": "scripts/case2/diagnostics/case2_exact_goal_release.py",
       "new": "src/thesis/simulation/case2/release.py",
       "symbol": "validate_edge",
       "ast_sha256": "970a305c2a105800d5609634912776a06da1a270265c43a55130b1e2b62f7d86",
-      "new_ast_sha256": "970a305c2a105800d5609634912776a06da1a270265c43a55130b1e2b62f7d86"
+      "new_ast_sha256": "970a305c2a105800d5609634912776a06da1a270265c43a55130b1e2b62f7d86",
+      "old_source_sha256": "e3a41c88e04c6ad0ea993e1bb9a0069f0e28810c78762b3bc1231cc1e4b19603",
+      "new_source_sha256": "a4fefe45d06a850db3bdb1fbc383c43e0b670f1f99846d0aeecfda7bb90cfcc5"
     },
     {
       "old": "scripts/case2/diagnostics/check_case2_p1_release_contact.py",
@@ -132,7 +153,8 @@
       "symbol": "contact_geometry",
       "old_source_sha256": "1857d42a87b1ec0fa9592f0bb4ccbaba638461beb2f43c8b89a31a2002e05847",
       "ast_sha256": "97853e582d1b4b330c13a13c8adb2104ab7db30deb9f5ccb1104a0d396c382ca",
-      "new_ast_sha256": "97853e582d1b4b330c13a13c8adb2104ab7db30deb9f5ccb1104a0d396c382ca"
+      "new_ast_sha256": "97853e582d1b4b330c13a13c8adb2104ab7db30deb9f5ccb1104a0d396c382ca",
+      "new_source_sha256": "da272a33468854deba567bb21f6ff6354fb3f3f19ffe06112a9e8db2c3d52523"
     },
     {
       "old": "scripts/case2/diagnostics/check_case2_p1_release_contact.py",
@@ -140,7 +162,8 @@
       "symbol": "probe",
       "old_source_sha256": "1857d42a87b1ec0fa9592f0bb4ccbaba638461beb2f43c8b89a31a2002e05847",
       "ast_sha256": "4cb4e87fbf7fca9020ae0009361e241f2a8199789067212e62346d9be3fbf614",
-      "new_ast_sha256": "4cb4e87fbf7fca9020ae0009361e241f2a8199789067212e62346d9be3fbf614"
+      "new_ast_sha256": "4cb4e87fbf7fca9020ae0009361e241f2a8199789067212e62346d9be3fbf614",
+      "new_source_sha256": "da272a33468854deba567bb21f6ff6354fb3f3f19ffe06112a9e8db2c3d52523"
     },
     {
       "old": "scripts/case2/diagnostics/check_case2_p1_release_contact.py",
@@ -148,53 +171,62 @@
       "symbol": "ReleaseLipRule",
       "old_source_sha256": "1857d42a87b1ec0fa9592f0bb4ccbaba638461beb2f43c8b89a31a2002e05847",
       "ast_sha256": "94842a1e2551a84a657abe60fcf26c1ef3732b97165b6913f7d1744fb1e28fc5",
-      "new_ast_sha256": "94842a1e2551a84a657abe60fcf26c1ef3732b97165b6913f7d1744fb1e28fc5"
+      "new_ast_sha256": "94842a1e2551a84a657abe60fcf26c1ef3732b97165b6913f7d1744fb1e28fc5",
+      "new_source_sha256": "da272a33468854deba567bb21f6ff6354fb3f3f19ffe06112a9e8db2c3d52523"
     },
     {
       "old": "scripts/case2/diagnostics/audit_case2_p3_p0_cad_segment.py",
       "new": "src/thesis/simulation/case2/cad_primitives.py",
       "symbol": "move_step",
-      "old_source_sha256": "75b08507fa0fbdcc601d80423283c307bd6f78655ff643853c79ebf29af20f5d",
+      "old_source_sha256": "df55e8e45e0f9599312cf69a1341fa0991876745eb643323f0cd0a259983bf61",
       "ast_sha256": "ea2dbaf33a8cf0fae7577dd6e30c7c5b4231d4c337d0813e19b4151f6e7773c6",
-      "new_ast_sha256": "ea2dbaf33a8cf0fae7577dd6e30c7c5b4231d4c337d0813e19b4151f6e7773c6"
+      "new_ast_sha256": "ea2dbaf33a8cf0fae7577dd6e30c7c5b4231d4c337d0813e19b4151f6e7773c6",
+      "new_source_sha256": "6087e53201f43fd6be2bce6b9a1c6868954e48134a847195acd6ddf3d9b2309a"
     },
     {
       "old": "scripts/case2/diagnostics/audit_case2_p3_p0_cad_segment.py",
       "new": "src/thesis/simulation/case2/cad_primitives.py",
       "symbol": "boolean_common",
-      "old_source_sha256": "75b08507fa0fbdcc601d80423283c307bd6f78655ff643853c79ebf29af20f5d",
+      "old_source_sha256": "df55e8e45e0f9599312cf69a1341fa0991876745eb643323f0cd0a259983bf61",
       "ast_sha256": "f80437c04ced57892e15fab1f28627372b0f195e3211752c21d06e8c5569d6cc",
-      "new_ast_sha256": "f80437c04ced57892e15fab1f28627372b0f195e3211752c21d06e8c5569d6cc"
+      "new_ast_sha256": "f80437c04ced57892e15fab1f28627372b0f195e3211752c21d06e8c5569d6cc",
+      "new_source_sha256": "6087e53201f43fd6be2bce6b9a1c6868954e48134a847195acd6ddf3d9b2309a"
     },
     {
       "old": "scripts/case2/diagnostics/audit_case2_p3_p0_cad_segment.py",
       "new": "src/thesis/simulation/case2/cad_primitives.py",
       "symbol": "shape_bounds",
-      "old_source_sha256": "75b08507fa0fbdcc601d80423283c307bd6f78655ff643853c79ebf29af20f5d",
+      "old_source_sha256": "df55e8e45e0f9599312cf69a1341fa0991876745eb643323f0cd0a259983bf61",
       "ast_sha256": "01a48b3aaa28c95bb4b4dc9440222429da9dffae686b3a50eac9bbafdcaaa1c6",
-      "new_ast_sha256": "01a48b3aaa28c95bb4b4dc9440222429da9dffae686b3a50eac9bbafdcaaa1c6"
+      "new_ast_sha256": "01a48b3aaa28c95bb4b4dc9440222429da9dffae686b3a50eac9bbafdcaaa1c6",
+      "new_source_sha256": "6087e53201f43fd6be2bce6b9a1c6868954e48134a847195acd6ddf3d9b2309a"
     },
     {
       "old": "scripts/case2/diagnostics/audit_case2_p3_p0_cad_segment.py",
       "new": "src/thesis/simulation/case2/cad_primitives.py",
       "symbol": "audit_pair",
-      "old_source_sha256": "75b08507fa0fbdcc601d80423283c307bd6f78655ff643853c79ebf29af20f5d",
+      "old_source_sha256": "df55e8e45e0f9599312cf69a1341fa0991876745eb643323f0cd0a259983bf61",
       "ast_sha256": "faf06be91b30aa43486418edac28336582c648164d77f2ee69c195cd297c2802",
-      "new_ast_sha256": "faf06be91b30aa43486418edac28336582c648164d77f2ee69c195cd297c2802"
+      "new_ast_sha256": "faf06be91b30aa43486418edac28336582c648164d77f2ee69c195cd297c2802",
+      "new_source_sha256": "6087e53201f43fd6be2bce6b9a1c6868954e48134a847195acd6ddf3d9b2309a"
     },
     {
       "old": "scripts/case2/diagnostics/case2_part_pair_cad_worker.py",
       "new": "src/thesis/simulation/case2/cad_worker.py",
       "symbol": "digest",
       "ast_sha256": "1f11e7f042a0e1f3e97091de90104aff47793adb4667f3b412d0623048b6066d",
-      "new_ast_sha256": "1f11e7f042a0e1f3e97091de90104aff47793adb4667f3b412d0623048b6066d"
+      "new_ast_sha256": "1f11e7f042a0e1f3e97091de90104aff47793adb4667f3b412d0623048b6066d",
+      "old_source_sha256": "8b0375887fde34a8961d923ac8dc15a19f1263423c3a50e5fef7fdc1c32fc17b",
+      "new_source_sha256": "30310bb4c20e393367dbb2bdab8c6cd3cdec5abb05a297e740b18d612b0eeac5"
     },
     {
       "old": "scripts/case2/diagnostics/case2_part_pair_cad_worker.py",
       "new": "src/thesis/simulation/case2/cad_worker.py",
       "symbol": "cad_inputs",
       "ast_sha256": "5a649b4c38fc4d391d093ceb6d6c00c5af7fa0663edca40a53d40ba31767d30b",
-      "new_ast_sha256": "5a649b4c38fc4d391d093ceb6d6c00c5af7fa0663edca40a53d40ba31767d30b"
+      "new_ast_sha256": "5a649b4c38fc4d391d093ceb6d6c00c5af7fa0663edca40a53d40ba31767d30b",
+      "old_source_sha256": "8b0375887fde34a8961d923ac8dc15a19f1263423c3a50e5fef7fdc1c32fc17b",
+      "new_source_sha256": "30310bb4c20e393367dbb2bdab8c6cd3cdec5abb05a297e740b18d612b0eeac5"
     },
     {
       "old": "scripts/case2/diagnostics/case2_p3_p0_cad_fallback.py",
@@ -202,7 +234,9 @@
       "symbol": "is_target",
       "ast_sha256": "e73f3fbfef2d5b44c2d979ea7433e1a089ad0a565698c0d9734b5a74d891c590",
       "new_ast_sha256": "e73f3fbfef2d5b44c2d979ea7433e1a089ad0a565698c0d9734b5a74d891c590",
-      "change": "none"
+      "change": "none",
+      "old_source_sha256": "c902ae4f3766e56c893fceca066d9c72c2b5bf347f701b5a4a5ad496c048ffce",
+      "new_source_sha256": "cb475a9960dc55274c95ebd64e7d1bd199e102903456de118ce47b4cb3436a58"
     },
     {
       "old": "scripts/case2/diagnostics/case2_p3_p0_cad_fallback.py",
@@ -210,7 +244,9 @@
       "symbol": "CADWorker",
       "ast_sha256": "05a7afd54041ed138724cab8a3fc1fc065fa593655c46475b7677adf0a5303a9",
       "new_ast_sha256": "5e8747346603682a7738ddf0142459daea0be8c0e7dcfc0027648106ab772f9e",
-      "change": "Worker CLI/reference namespace plumbing only; review diff, native unexecuted"
+      "change": "Worker CLI/reference namespace plumbing only; review diff, native unexecuted",
+      "old_source_sha256": "c902ae4f3766e56c893fceca066d9c72c2b5bf347f701b5a4a5ad496c048ffce",
+      "new_source_sha256": "cb475a9960dc55274c95ebd64e7d1bd199e102903456de118ce47b4cb3436a58"
     },
     {
       "old": "scripts/case2/diagnostics/case2_p3_p0_cad_fallback.py",
@@ -218,7 +254,9 @@
       "symbol": "P3P0Fallback",
       "ast_sha256": "c4b9d52ecd49e21bf1c7d779b16dfcb43e680b40bdb41fa3aa20c15ea1cd9c81",
       "new_ast_sha256": "c4b9d52ecd49e21bf1c7d779b16dfcb43e680b40bdb41fa3aa20c15ea1cd9c81",
-      "change": "none"
+      "change": "none",
+      "old_source_sha256": "c902ae4f3766e56c893fceca066d9c72c2b5bf347f701b5a4a5ad496c048ffce",
+      "new_source_sha256": "cb475a9960dc55274c95ebd64e7d1bd199e102903456de118ce47b4cb3436a58"
     },
     {
       "old": "scripts/case2/diagnostics/case2_p3_p0_cad_fallback.py",
@@ -226,7 +264,9 @@
       "symbol": "P3AssemblyFallback",
       "ast_sha256": "6c1c3ac80cfee5133491b8f517839d21b489c406487914a3985e1e31a4a27d74",
       "new_ast_sha256": "6c1c3ac80cfee5133491b8f517839d21b489c406487914a3985e1e31a4a27d74",
-      "change": "none"
+      "change": "none",
+      "old_source_sha256": "c902ae4f3766e56c893fceca066d9c72c2b5bf347f701b5a4a5ad496c048ffce",
+      "new_source_sha256": "cb475a9960dc55274c95ebd64e7d1bd199e102903456de118ce47b4cb3436a58"
     },
     {
       "old": "scripts/case2/diagnostics/case2_p3_p0_cad_fallback.py",
@@ -234,7 +274,9 @@
       "symbol": "CADFallbackWorld",
       "ast_sha256": "0848d5370b9b821abcc476ef83bc24d9c11b538563f97233667db057f1b7184d",
       "new_ast_sha256": "0848d5370b9b821abcc476ef83bc24d9c11b538563f97233667db057f1b7184d",
-      "change": "none"
+      "change": "none",
+      "old_source_sha256": "c902ae4f3766e56c893fceca066d9c72c2b5bf347f701b5a4a5ad496c048ffce",
+      "new_source_sha256": "cb475a9960dc55274c95ebd64e7d1bd199e102903456de118ce47b4cb3436a58"
     },
     {
       "old": "scripts/case2/diagnostics/case2_p3_p0_cad_fallback.py",
@@ -242,7 +284,9 @@
       "symbol": "search_with_fallback",
       "ast_sha256": "742e9d5714f2a0d5650ac635b1814c8eeebb24ed6cc4ad22b24663cba32bfcec",
       "new_ast_sha256": "2e68904d702b1e05eb7ea4e94d269bc7fff4a7fde47b8f2203104ab7eb904a15",
-      "change": "Worker CLI/reference namespace plumbing only; review diff, native unexecuted"
+      "change": "Worker CLI/reference namespace plumbing only; review diff, native unexecuted",
+      "old_source_sha256": "c902ae4f3766e56c893fceca066d9c72c2b5bf347f701b5a4a5ad496c048ffce",
+      "new_source_sha256": "cb475a9960dc55274c95ebd64e7d1bd199e102903456de118ce47b4cb3436a58"
     },
     {
       "old": "scripts/case2/diagnostics/case2_p3_p0_cad_fallback.py",
@@ -250,7 +294,9 @@
       "symbol": "worker_main",
       "ast_sha256": "1fa9622098d05d56f4280109ecee0a3b65eac3d9856902ebf8f60e02174458ab",
       "new_ast_sha256": "a202d3102f69f4226b1f9efedbf4d02a40c973b2298fb868595b2bd7fe8751ad",
-      "change": "Worker CLI/reference namespace plumbing only; review diff, native unexecuted"
+      "change": "Worker CLI/reference namespace plumbing only; review diff, native unexecuted",
+      "old_source_sha256": "c902ae4f3766e56c893fceca066d9c72c2b5bf347f701b5a4a5ad496c048ffce",
+      "new_source_sha256": "cb475a9960dc55274c95ebd64e7d1bd199e102903456de118ce47b4cb3436a58"
     },
     {
       "old": "scripts/case2/diagnostics/case2_p1_p0_cad_fallback.py",
@@ -258,7 +304,9 @@
       "symbol": "P1P0Worker",
       "ast_sha256": "8380da6f9a7589574cd28e24298cb03fbc54ca9cde81222ab0276d23b226772b",
       "new_ast_sha256": "7b3b03e01a382c836068f0c2f75aa317056ef1971ae0bbcb3d7812f1b74d5f5d",
-      "change": "Worker CLI/reference namespace plumbing only; review diff, native unexecuted"
+      "change": "Worker CLI/reference namespace plumbing only; review diff, native unexecuted",
+      "old_source_sha256": "f296df49cc4ee3cd59881c505c49af0a037c8a25178704f36a953645ad1e953c",
+      "new_source_sha256": "5f9b3a6aa2597074918f06d3e6b98e81d4618556366c991b50f8812e464557cb"
     },
     {
       "old": "scripts/case2/diagnostics/case2_p1_p0_cad_fallback.py",
@@ -266,7 +314,9 @@
       "symbol": "P1P0PlacementFallback",
       "ast_sha256": "e0bbb5c756f2dc74472ef64612722ea0220e99fd2401086a8b3562e2f68fc43c",
       "new_ast_sha256": "e0bbb5c756f2dc74472ef64612722ea0220e99fd2401086a8b3562e2f68fc43c",
-      "change": "none"
+      "change": "none",
+      "old_source_sha256": "f296df49cc4ee3cd59881c505c49af0a037c8a25178704f36a953645ad1e953c",
+      "new_source_sha256": "5f9b3a6aa2597074918f06d3e6b98e81d4618556366c991b50f8812e464557cb"
     },
     {
       "old": "scripts/case2/diagnostics/case2_p1_p0_cad_fallback.py",
@@ -274,7 +324,9 @@
       "symbol": "worker_main",
       "ast_sha256": "cab2287f130653aa05d2e76abbeea4ebda8e35340f0183212da9f940e0c89831",
       "new_ast_sha256": "4e78c90446e3d45d2a8b1ccdff57edcbdac51f103a01975a00413f2f9f4f7930",
-      "change": "Worker CLI/reference namespace plumbing only; review diff, native unexecuted"
+      "change": "Worker CLI/reference namespace plumbing only; review diff, native unexecuted",
+      "old_source_sha256": "f296df49cc4ee3cd59881c505c49af0a037c8a25178704f36a953645ad1e953c",
+      "new_source_sha256": "5f9b3a6aa2597074918f06d3e6b98e81d4618556366c991b50f8812e464557cb"
     }
   ],
   "compatibility_bridge": "preview base_poses retains literal AST for existing base_z reader; same body in library, equality verified"

@@ -34,3 +34,9 @@ new resource-aware entry points never search a sibling thesis or Downloads.
 Historical direct callers retain their documented legacy defaults and pins.
 
 Phase 4A outcomes and limits: [technical report](docs/portability/PHASE4A_REPORT.md).
+
+
+Phase 4B: [simulation architecture and RCP resource contracts](docs/simulation/PHASE4B_REPORT.md).
+For explicitly portable offline development, use `--resource-contract fanuc_resources_v1`
+and an explicit `--resource-config` with the offline runner. Legacy remains the
+unchanged lookup default; no historical resume compatibility is implied.

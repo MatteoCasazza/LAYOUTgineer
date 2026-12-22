@@ -1,0 +1,137 @@
+{
+  "exit_status": 0,
+  "tests": [
+    {
+      "nodeid": "tests/migration/test_rcp_resources.py::test_scientific_profile_matches_frozen_reference",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.14679140003863722,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_rcp_resources.py::test_relocation_preserves_entire_profile_and_hash_without_global_patch",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.12640829989686608,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_rcp_resources.py::test_corrupt_external_model_is_not_substituted",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.033063000068068504,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_rcp_resources.py::test_missing_external_model_fails_explicitly",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.029029700090177357,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_rcp_resources.py::test_default_legacy_contract_and_source_bytes_remain_unchanged",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0006951999384909868,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_rcp_resources.py::test_unknown_contract_fails_closed",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.02796970005147159,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_rcp_resources.py::test_runner_hash_contract_is_explicit_and_location_independent",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.14695770002435893,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_fixed_reach_layout_v1.py::test_curved_numeric_cap_keeps_partial_cells_and_does_not_retry",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.3506440999917686,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_fixed_reach_layout_v1.py::test_disk_reduction_matches_matrix_for_yaws_and_boundaries",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 3.678070000023581,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_fixed_reach_layout_v1.py::test_fixed_reference_and_deterministic_four_methods",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 6.054827200016007,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_fixed_reach_layout_v1.py::test_original_gate_checks_all_seven_and_integrity",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 1.7189591999631375,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_fixed_reach_layout_v1.py::test_prompt_Base_RCP_only_fixed_block_no_source_nominal_examples",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.26531429996248335,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_ga_industrial_case2_v1.py::test_literal_selection_and_crossover[0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.010703500011004508,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_ga_industrial_case2_v1.py::test_literal_selection_and_crossover[1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00853369990363717,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_ga_industrial_case2_v1.py::test_literal_selection_and_crossover[2]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.011226500035263598,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_ga_industrial_case2_v1.py::test_literal_selection_and_crossover[3]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.011031000060029328,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_ga_industrial_case2_v1.py::test_literal_selection_and_crossover[4]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.012549299979582429,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_ga_industrial_case2_v1.py::test_zero_feasible_fallback_is_literal_case1_rng",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.010269400081597269,
+      "reason": null
+    }
+  ],
+  "guard_events": [],
+  "network_allowed": false,
+  "physics_allowed": false,
+  "subprocess_allowed": false,
+  "code_modified_for_pass": false,
+  "removed_forbidden_import_paths": 1
+}

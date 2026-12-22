@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "default_contract": "legacy_v1",
+  "legacy_and_portable_entire_current_profile_equal": true,
+  "profile_sha256": "8e5403469746d4b6e01d1ed7fece58a2e4463fe96b1d48593658090bafa531cb",
+  "historical_Downloads_allowed_for_this_separate_characterization_only": true,
+  "original_source_tree_forbidden": true,
+  "guard_events": []
+}

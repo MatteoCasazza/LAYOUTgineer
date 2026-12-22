@@ -1,0 +1,473 @@
+{
+  "exit_status": 0,
+  "tests": [
+    {
+      "nodeid": "tests/migration/test_extracted_helpers.py::test_extracted_bodies_match_recorded_ast_and_explicit_exceptions",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.15551859990227968,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_extracted_helpers.py::test_backend_private_home_globals_are_independent",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.007376900059171021,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_extracted_helpers.py::test_existing_contact_threshold_is_exact[0.0-nominal_touch]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0001813999842852354,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_extracted_helpers.py::test_existing_contact_threshold_is_exact[1e-07-nominal_touch]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00016679998952895403,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_extracted_helpers.py::test_existing_contact_threshold_is_exact[1.00001e-07-unexpected_penetration]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0001612999476492405,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_extracted_helpers.py::test_parent_child_and_structural_pairs_preserve_existing_scope",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00015810003969818354,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_extracted_helpers.py::test_query_results_keep_measured_distances_and_nulls",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00016930000856518745,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_extracted_helpers.py::test_boolean_audit_both_orders_without_loading_CAD",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0001724999165162444,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_extracted_helpers.py::test_CAD_file_identity_and_private_compatibility_exports",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.027272899984382093,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_extracted_helpers.py::test_compatibility_release_and_lip_are_library_functions",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.010495400056242943,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_extracted_helpers.py::test_simulation_resource_boundaries_validate_external_bytes",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.09768120001535863,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_rcp_resources.py::test_scientific_profile_matches_frozen_reference",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.12970699998550117,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_rcp_resources.py::test_relocation_preserves_entire_profile_and_hash_without_global_patch",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.1328561999835074,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_rcp_resources.py::test_corrupt_external_model_is_not_substituted",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.03296009998302907,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_rcp_resources.py::test_missing_external_model_fails_explicitly",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.029373800032772124,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_rcp_resources.py::test_default_legacy_contract_and_source_bytes_remain_unchanged",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0006772999186068773,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_rcp_resources.py::test_unknown_contract_fails_closed",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.034371100016869605,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_rcp_resources.py::test_runner_hash_contract_is_explicit_and_location_independent",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.2543108999961987,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_exact_goal_release.py::test_nominal_release_exact_goal_open_tool_and_separate_carried_witness",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.40500969998538494,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_exact_goal_release.py::test_positive_collision_before_event_never_releases",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00040680007077753544,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_exact_goal_release.py::test_positive_volume_at_goal_is_fail_for_every_named_pair[P0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0010076999897137284,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_exact_goal_release.py::test_positive_volume_at_goal_is_fail_for_every_named_pair[P1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009918001014739275,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_exact_goal_release.py::test_positive_volume_at_goal_is_fail_for_every_named_pair[P2]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0008833999745547771,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_exact_goal_release.py::test_cad_error_or_indeterminate_at_goal_remains_unresolved[failure0-P0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.000813600025139749,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_exact_goal_release.py::test_cad_error_or_indeterminate_at_goal_remains_unresolved[failure0-P1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0013309000059962273,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_exact_goal_release.py::test_cad_error_or_indeterminate_at_goal_remains_unresolved[failure0-P2]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009838000405579805,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_exact_goal_release.py::test_cad_error_or_indeterminate_at_goal_remains_unresolved[failure1-P0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009429000783711672,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_exact_goal_release.py::test_cad_error_or_indeterminate_at_goal_remains_unresolved[failure1-P1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0010086999973282218,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_exact_goal_release.py::test_cad_error_or_indeterminate_at_goal_remains_unresolved[failure1-P2]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.000954899936914444,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_exact_goal_release.py::test_endpoint_robot_tool_passive_and_joint_gate_remains_blocking[robot]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0006855000974610448,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_exact_goal_release.py::test_endpoint_robot_tool_passive_and_joint_gate_remains_blocking[tool]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0008111000061035156,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_exact_goal_release.py::test_endpoint_robot_tool_passive_and_joint_gate_remains_blocking[passive]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0007682000286877155,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_exact_goal_release.py::test_endpoint_robot_tool_passive_and_joint_gate_remains_blocking[limits]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0007183999987319112,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_exact_goal_release.py::test_fk_failure_blocks_event",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0006612000288441777,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_exact_goal_release.py::test_post_release_robot_collision_is_not_overridden_by_zero_cad",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009794000070542097,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_exact_goal_release.py::test_policy_general_for_other_parts_without_p3_pair_exemptions",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0008427000138908625,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_exact_goal_release.py::test_nonrelease_waypoint_uses_original_carried_collision_checks",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0004980999510735273,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_exact_goal_release.py::test_exact_cad_cache_separates_goal_and_transport_and_pair",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00047660002019256353,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_exact_goal_release.py::test_false_boolean_validity_cannot_clear_goal",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009822000283747911,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_exact_goal_release.py::test_saved_recorded_edge_passes_only_after_explicit_release",
+      "phase": "call",
+      "outcome": "skipped",
+      "duration_s": 0.00025459995958954096,
+      "reason": "Skipped: Run targeted release replay first"
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_general_pair_valid_zero_and_positive[0.0-clear-P1-P0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0010065999813377857,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_general_pair_valid_zero_and_positive[0.0-clear-P3-P1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0008285000221803784,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_general_pair_valid_zero_and_positive[0.0-clear-P3-P2]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0007829999085515738,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_general_pair_valid_zero_and_positive[0.0-clear-P2-P0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.000929199974052608,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_general_pair_valid_zero_and_positive[0.0-clear-P2-P1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0008087999885901809,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_general_pair_valid_zero_and_positive[1e-30-collision-P1-P0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009875999530777335,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_general_pair_valid_zero_and_positive[1e-30-collision-P3-P1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0011484000133350492,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_general_pair_valid_zero_and_positive[1e-30-collision-P3-P2]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009677000343799591,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_general_pair_valid_zero_and_positive[1e-30-collision-P2-P0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0008160999277606606,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_general_pair_valid_zero_and_positive[1e-30-collision-P2-P1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0008177000563591719,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_both_boolean_orders_mandatory[missing]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0005639999872073531,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_both_boolean_orders_mandatory[not_done]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0007013999857008457,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_both_boolean_orders_mandatory[invalid]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0006080999737605453,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_both_boolean_orders_mandatory[bool]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.000888400012627244,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_both_boolean_orders_mandatory[negative]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0008916999213397503,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_both_boolean_orders_mandatory[nan]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0008968000765889883,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_both_boolean_orders_mandatory[disagree]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0006461000302806497,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_both_boolean_orders_mandatory[aggregate]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0006224000826478004,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_only_named_ambiguous_pairs_are_cleared_not_measured_tool_or_other_robot",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0008777000475674868,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_exact_cache_keys_both_ids_and_both_world_poses",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.001908399979583919,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_error_keeps_unresolved_reason_and_is_cached[error0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009205000242218375,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_error_keeps_unresolved_reason_and_is_cached[error1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.001459800056181848,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_elapsed_cad_exhaustion_stays_unresolved_with_budget_reason",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0011684000492095947,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_no_query_for_measured_only_released_or_bad_carried_transform",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0011620000004768372,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_unknown_static_or_anonymous_failure_never_cleared",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0011678999289870262,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_P2_direct_provenance_and_actual_STEP_exports",
+      "phase": "setup",
+      "outcome": "skipped",
+      "duration_s": 0.0001846998929977417,
+      "reason": "Skipped: Requires additional historical P2 checkpoint fixture closure not included in initial allowlist; primitive fake CAD decisions are tested separately."
+    }
+  ],
+  "guard_events": [],
+  "network_allowed": false,
+  "physics_allowed": false,
+  "subprocess_allowed": false,
+  "code_modified_for_pass": false,
+  "removed_forbidden_import_paths": 1
+}

@@ -1,0 +1,67 @@
+{
+  "exit_status": 2,
+  "tests": [
+    {
+      "nodeid": "tests/test_case2_vlm_benchmark_20261110_v1.py",
+      "phase": "collection",
+      "outcome": "failed",
+      "duration_s": 0.0,
+      "reason": "ImportError while importing test module '<REPO_ROOT>\\tests\\test_case2_vlm_benchmark_20261110_v1.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n..\\..\\miniconda3\\envs\\vlmgineer\\lib\\importlib\\__init__.py:126: in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\ntests\\test_case2_vlm_benchmark_20261110_v1.py:18: in <module>\n    from thesis.experiments import case2_vlm_benchmark_20261110_v1 as b\nE   ImportError: cannot import name 'case2_vlm_benchmark_20261110_v1' from 'thesis.experiments' (unknown location)"
+    },
+    {
+      "nodeid": "tests/test_case2_vlm_benchmark_503_20261110_v2.py",
+      "phase": "collection",
+      "outcome": "failed",
+      "duration_s": 0.0,
+      "reason": "ImportError while importing test module '<REPO_ROOT>\\tests\\test_case2_vlm_benchmark_503_20261110_v2.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n..\\..\\miniconda3\\envs\\vlmgineer\\lib\\importlib\\__init__.py:126: in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\ntests\\test_case2_vlm_benchmark_503_20261110_v2.py:16: in <module>\n    from thesis.experiments import case2_vlm_benchmark_503_20261110_v2 as b\nE   ImportError: cannot import name 'case2_vlm_benchmark_503_20261110_v2' from 'thesis.experiments' (unknown location)"
+    },
+    {
+      "nodeid": "tests/test_case2_vlm_benchmark_503_20261110_v3.py",
+      "phase": "collection",
+      "outcome": "failed",
+      "duration_s": 0.0,
+      "reason": "ImportError while importing test module '<REPO_ROOT>\\tests\\test_case2_vlm_benchmark_503_20261110_v3.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n..\\..\\miniconda3\\envs\\vlmgineer\\lib\\importlib\\__init__.py:126: in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\ntests\\test_case2_vlm_benchmark_503_20261110_v3.py:15: in <module>\n    from thesis.experiments import case2_vlm_benchmark_503_20261110_v3 as b\nE   ImportError: cannot import name 'case2_vlm_benchmark_503_20261110_v3' from 'thesis.experiments' (unknown location)"
+    },
+    {
+      "nodeid": "tests/test_world_campaign_20x4_API_v1.py",
+      "phase": "collection",
+      "outcome": "failed",
+      "duration_s": 0.0,
+      "reason": "tests\\test_world_campaign_20x4_API_v1.py:6: in <module>\n    import world_campaign_20x4_v1 as r\nscripts\\case2\\world_campaign_20x4_v1.py:7: in <module>\n    import world_campaign_20x4_review_v1 as previous\nscripts\\case2\\world_campaign_20x4_review_v1.py:7: in <module>\n    import world_campaign_20x4_core_v1 as old\nscripts\\case2\\world_campaign_20x4_core_v1.py:6: in <module>\n    import evaluate_world_groups_twelve_v1 as physical\nscripts\\case2\\evaluate_world_groups_twelve_v1.py:7: in <module>\n    import world_target_groups_RCP_smoke_v3 as source\nscripts\\case2\\world_target_groups_RCP_smoke_v3.py:8: in <module>\n    import world_target_base_cap_v2 as transport\nscripts\\case2\\world_target_base_cap_v2.py:10: in <module>\n    import world_target_smoke_v1 as previous\nscripts\\case2\\world_target_smoke_v1.py:7: in <module>\n    import world_ga_smoke_v1 as prior\nscripts\\case2\\world_ga_smoke_v1.py:12: in <module>\n    VERSION='case2_world_GA_technical_smoke_v1';METHODS=('base','rcp','ga');BASE_PATHS=tuple(previous.hashes());SOURCE=ROOT/'results/case2/sv2';GA_SOURCE=ROOT/'results/case2/s5'\nscripts\\case2\\vlm_self_incumbent_v2.py:18: in hashes\n    return {p:sha(ROOT/p) for p in list(BASE_PATHS)+[Path(__file__).relative_to(ROOT).as_posix(),Path(model.__file__).relative_to(ROOT).as_posix()]}\nscripts\\case2\\vlm_self_incumbent_v2.py:18: in <dictcomp>\n    return {p:sha(ROOT/p) for p in list(BASE_PATHS)+[Path(__file__).relative_to(ROOT).as_posix(),Path(model.__file__).relative_to(ROOT).as_posix()]}\nsrc\\thesis\\benchmarks\\case2_cycle_checkpoint_v2.py:29: in file_sha\n    with Path(path).open('rb') as stream:\n..\\..\\miniconda3\\envs\\vlmgineer\\lib\\pathlib.py:1119: in open\n    return self._accessor.open(self, mode, buffering, encoding, errors,\nE   FileNotFoundError: [Errno 2] No such file or directory: '<ACTIVE_ROOT>\\\\external:fanuc_crx_10ia_l.urdf'"
+    },
+    {
+      "nodeid": "tests/test_world_campaign_ten_v1.py",
+      "phase": "collection",
+      "outcome": "failed",
+      "duration_s": 0.0,
+      "reason": "tests\\test_world_campaign_ten_v1.py:5: in <module>\n    import world_campaign_ten_v1 as r\nscripts\\case2\\world_campaign_ten_v1.py:6: in <module>\n    import evaluate_world_groups_twelve_v1 as physical\nscripts\\case2\\evaluate_world_groups_twelve_v1.py:7: in <module>\n    import world_target_groups_RCP_smoke_v3 as source\nscripts\\case2\\world_target_groups_RCP_smoke_v3.py:8: in <module>\n    import world_target_base_cap_v2 as transport\nscripts\\case2\\world_target_base_cap_v2.py:10: in <module>\n    import world_target_smoke_v1 as previous\nscripts\\case2\\world_target_smoke_v1.py:7: in <module>\n    import world_ga_smoke_v1 as prior\nscripts\\case2\\world_ga_smoke_v1.py:12: in <module>\n    VERSION='case2_world_GA_technical_smoke_v1';METHODS=('base','rcp','ga');BASE_PATHS=tuple(previous.hashes());SOURCE=ROOT/'results/case2/sv2';GA_SOURCE=ROOT/'results/case2/s5'\nscripts\\case2\\vlm_self_incumbent_v2.py:18: in hashes\n    return {p:sha(ROOT/p) for p in list(BASE_PATHS)+[Path(__file__).relative_to(ROOT).as_posix(),Path(model.__file__).relative_to(ROOT).as_posix()]}\nscripts\\case2\\vlm_self_incumbent_v2.py:18: in <dictcomp>\n    return {p:sha(ROOT/p) for p in list(BASE_PATHS)+[Path(__file__).relative_to(ROOT).as_posix(),Path(model.__file__).relative_to(ROOT).as_posix()]}\nsrc\\thesis\\benchmarks\\case2_cycle_checkpoint_v2.py:29: in file_sha\n    with Path(path).open('rb') as stream:\n..\\..\\miniconda3\\envs\\vlmgineer\\lib\\pathlib.py:1119: in open\n    return self._accessor.open(self, mode, buffering, encoding, errors,\nE   FileNotFoundError: [Errno 2] No such file or directory: '<ACTIVE_ROOT>\\\\external:fanuc_crx_10ia_l.urdf'"
+    },
+    {
+      "nodeid": "tests/test_world_normalized_v2.py",
+      "phase": "collection",
+      "outcome": "failed",
+      "duration_s": 0.0,
+      "reason": "tests\\test_world_normalized_v2.py:5: in <module>\n    import smoke_world_normalized_v2 as r\nscripts\\case2\\smoke_world_normalized_v2.py:7: in <module>\n    import world_campaign_ten_v1 as old\nscripts\\case2\\world_campaign_ten_v1.py:6: in <module>\n    import evaluate_world_groups_twelve_v1 as physical\nscripts\\case2\\evaluate_world_groups_twelve_v1.py:7: in <module>\n    import world_target_groups_RCP_smoke_v3 as source\nscripts\\case2\\world_target_groups_RCP_smoke_v3.py:8: in <module>\n    import world_target_base_cap_v2 as transport\nscripts\\case2\\world_target_base_cap_v2.py:10: in <module>\n    import world_target_smoke_v1 as previous\nscripts\\case2\\world_target_smoke_v1.py:7: in <module>\n    import world_ga_smoke_v1 as prior\nscripts\\case2\\world_ga_smoke_v1.py:12: in <module>\n    VERSION='case2_world_GA_technical_smoke_v1';METHODS=('base','rcp','ga');BASE_PATHS=tuple(previous.hashes());SOURCE=ROOT/'results/case2/sv2';GA_SOURCE=ROOT/'results/case2/s5'\nscripts\\case2\\vlm_self_incumbent_v2.py:18: in hashes\n    return {p:sha(ROOT/p) for p in list(BASE_PATHS)+[Path(__file__).relative_to(ROOT).as_posix(),Path(model.__file__).relative_to(ROOT).as_posix()]}\nscripts\\case2\\vlm_self_incumbent_v2.py:18: in <dictcomp>\n    return {p:sha(ROOT/p) for p in list(BASE_PATHS)+[Path(__file__).relative_to(ROOT).as_posix(),Path(model.__file__).relative_to(ROOT).as_posix()]}\nsrc\\thesis\\benchmarks\\case2_cycle_checkpoint_v2.py:29: in file_sha\n    with Path(path).open('rb') as stream:\n..\\..\\miniconda3\\envs\\vlmgineer\\lib\\pathlib.py:1119: in open\n    return self._accessor.open(self, mode, buffering, encoding, errors,\nE   FileNotFoundError: [Errno 2] No such file or directory: '<ACTIVE_ROOT>\\\\external:fanuc_crx_10ia_l.urdf'"
+    },
+    {
+      "nodeid": "tests/test_world_target_groups_v3.py",
+      "phase": "collection",
+      "outcome": "failed",
+      "duration_s": 0.0,
+      "reason": "tests\\test_world_target_groups_v3.py:5: in <module>\n    import world_target_groups_smoke_v3 as r\nscripts\\case2\\world_target_groups_smoke_v3.py:8: in <module>\n    import world_target_base_cap_v2 as transport\nscripts\\case2\\world_target_base_cap_v2.py:10: in <module>\n    import world_target_smoke_v1 as previous\nscripts\\case2\\world_target_smoke_v1.py:7: in <module>\n    import world_ga_smoke_v1 as prior\nscripts\\case2\\world_ga_smoke_v1.py:12: in <module>\n    VERSION='case2_world_GA_technical_smoke_v1';METHODS=('base','rcp','ga');BASE_PATHS=tuple(previous.hashes());SOURCE=ROOT/'results/case2/sv2';GA_SOURCE=ROOT/'results/case2/s5'\nscripts\\case2\\vlm_self_incumbent_v2.py:18: in hashes\n    return {p:sha(ROOT/p) for p in list(BASE_PATHS)+[Path(__file__).relative_to(ROOT).as_posix(),Path(model.__file__).relative_to(ROOT).as_posix()]}\nscripts\\case2\\vlm_self_incumbent_v2.py:18: in <dictcomp>\n    return {p:sha(ROOT/p) for p in list(BASE_PATHS)+[Path(__file__).relative_to(ROOT).as_posix(),Path(model.__file__).relative_to(ROOT).as_posix()]}\nsrc\\thesis\\benchmarks\\case2_cycle_checkpoint_v2.py:29: in file_sha\n    with Path(path).open('rb') as stream:\n..\\..\\miniconda3\\envs\\vlmgineer\\lib\\pathlib.py:1119: in open\n    return self._accessor.open(self, mode, buffering, encoding, errors,\nE   FileNotFoundError: [Errno 2] No such file or directory: '<ACTIVE_ROOT>\\\\external:fanuc_crx_10ia_l.urdf'"
+    },
+    {
+      "nodeid": "tests/test_world_target_smoke_v1.py",
+      "phase": "collection",
+      "outcome": "failed",
+      "duration_s": 0.0,
+      "reason": "tests\\test_world_target_smoke_v1.py:5: in <module>\n    import world_target_smoke_v1 as r\nscripts\\case2\\world_target_smoke_v1.py:7: in <module>\n    import world_ga_smoke_v1 as prior\nscripts\\case2\\world_ga_smoke_v1.py:12: in <module>\n    VERSION='case2_world_GA_technical_smoke_v1';METHODS=('base','rcp','ga');BASE_PATHS=tuple(previous.hashes());SOURCE=ROOT/'results/case2/sv2';GA_SOURCE=ROOT/'results/case2/s5'\nscripts\\case2\\vlm_self_incumbent_v2.py:18: in hashes\n    return {p:sha(ROOT/p) for p in list(BASE_PATHS)+[Path(__file__).relative_to(ROOT).as_posix(),Path(model.__file__).relative_to(ROOT).as_posix()]}\nscripts\\case2\\vlm_self_incumbent_v2.py:18: in <dictcomp>\n    return {p:sha(ROOT/p) for p in list(BASE_PATHS)+[Path(__file__).relative_to(ROOT).as_posix(),Path(model.__file__).relative_to(ROOT).as_posix()]}\nsrc\\thesis\\benchmarks\\case2_cycle_checkpoint_v2.py:29: in file_sha\n    with Path(path).open('rb') as stream:\n..\\..\\miniconda3\\envs\\vlmgineer\\lib\\pathlib.py:1119: in open\n    return self._accessor.open(self, mode, buffering, encoding, errors,\nE   FileNotFoundError: [Errno 2] No such file or directory: '<ACTIVE_ROOT>\\\\external:fanuc_crx_10ia_l.urdf'"
+    }
+  ],
+  "guard_events": [],
+  "network_allowed": false,
+  "physics_allowed": false,
+  "subprocess_allowed": false,
+  "code_modified_for_pass": false,
+  "removed_forbidden_import_paths": 1
+}
