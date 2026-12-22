@@ -17,3 +17,7 @@ This checkout preserves the original `src/thesis` namespace, relative paths and 
 The selected offline tests use an explicit nodeid allowlist and an isolation guard. See `docs/migration/` for results, skips and provenance. A fake backend validates contracts, not physical feasibility. Do not execute the entire legacy test suite or historical runner defaults.
 
 No remote is configured. No project-wide software or asset license is inferred; review is pending.
+
+## Classification review
+
+Two conservative contact-pattern flags were reviewed as Python matrix-multiplication syntax. Their source bytes remain unchanged and are eligible for the local source commit; see `classification_review.json`. The remaining114 initial local-only paths are assets and historical model/fixture inputs.

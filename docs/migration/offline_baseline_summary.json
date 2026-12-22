@@ -1,0 +1,48 @@
+{
+  "status": "PASS_OFFLINE_ONLY",
+  "pytest_exit_code": 0,
+  "passed": 440,
+  "skipped": 2,
+  "subtests_passed": 3,
+  "pytest_wall_s": 156.55,
+  "selectors": 193,
+  "skips": [
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_public_api_valid_and_invalid_do_not_even_import_pybullet",
+      "duration_s": 0.00016870000399649143,
+      "reason": "Skipped: Requires isolated Python subprocess; global offline execution disallows child processes in this baseline."
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_P2_direct_provenance_and_actual_STEP_exports",
+      "duration_s": 0.00014779996126890182,
+      "reason": "Skipped: Requires additional historical P2 checkpoint fixture closure not included in initial allowlist; primitive fake CAD decisions are tested separately."
+    }
+  ],
+  "network_calls": 0,
+  "physical_simulations": 0,
+  "native_CAD_tests": 0,
+  "full_replays": 0,
+  "original_writes": 0,
+  "guard_events": [],
+  "earlier_attempts": [
+    {
+      "attempt": "01",
+      "outcome": "Reporter subprocess barrier and collection failure; no scientific code changed"
+    },
+    {
+      "attempt": "02",
+      "outcome": "Missing test import and platform metadata child blocked"
+    },
+    {
+      "attempt": "03",
+      "outcome": "323 passed,34 failed,83 setup errors,2 skipped,3 subtests; all117 failures/errors caused by one missing literal-fixture document"
+    }
+  ],
+  "dependency_additions": 8,
+  "new_numeric_tests": "Pure wrappers for main-only FK/IK diagnostics; numeric assertion tolerance does not change evaluator gates",
+  "limitations": [
+    "Offline/fake PASS does not certify physical cycles, hardware or continuous collision checking.",
+    "Two intentionally unexecuted tests require child-process or historical-checkpoint qualification.",
+    "Packaging/wheel/clean-environment portability deferred."
+  ]
+}

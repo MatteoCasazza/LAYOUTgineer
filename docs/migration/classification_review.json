@@ -1,0 +1,28 @@
+{
+  "overrides": [
+    {
+      "path": "src/thesis/experiments/fixed_reach_layout_v1.py",
+      "evidence": [
+        {
+          "line": 72,
+          "classification": "Python matrix multiplication, not personal contact information"
+        }
+      ],
+      "disposition": "eligible_for_local_source_commit",
+      "source_bytes_changed": false
+    },
+    {
+      "path": "src/thesis/proposers/fanuc_rcp_context_v2.py",
+      "evidence": [
+        {
+          "line": 162,
+          "classification": "Python matrix multiplication, not personal contact information"
+        }
+      ],
+      "disposition": "eligible_for_local_source_commit",
+      "source_bytes_changed": false
+    }
+  ],
+  "initial_receipt_retained": true,
+  "remaining_local_only_paths": 114
+}

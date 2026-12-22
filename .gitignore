@@ -23,5 +23,3 @@ api_key.sh
 /.vscode/
 /outputs/
 # Explicit exclusion receipts remain under docs/migration/.
-/src/thesis/experiments/fixed_reach_layout_v1.py
-/src/thesis/proposers/fanuc_rcp_context_v2.py

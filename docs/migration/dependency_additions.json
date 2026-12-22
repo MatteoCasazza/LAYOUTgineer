@@ -1,0 +1,70 @@
+{
+  "added": [
+    {
+      "path": "scripts/case2/vlm_loop_prompt_v4.py",
+      "bytes": 5089,
+      "sha256": "0372866b89fe144801df80bb039204caad3233d8d08c554b1d224ea74a1d2056",
+      "reason": "Transitive import of selected offline tests; omitted from initial runtime-only closure",
+      "source_bytes_changed": false,
+      "execution": "not executed as a runner"
+    },
+    {
+      "path": "scripts/case2/world_campaign_20x4_GA_selection_artifacts_v2.py",
+      "bytes": 11980,
+      "sha256": "352c127e0845489919e8a213f5b1f5ee43258cc0d8447481df5f3e8b53196770",
+      "reason": "Transitive import of selected offline tests; omitted from initial runtime-only closure",
+      "source_bytes_changed": false,
+      "execution": "not executed as a runner"
+    },
+    {
+      "path": "scripts/case2/world_campaign_20x4_compact_artifacts_v1.py",
+      "bytes": 2109,
+      "sha256": "dfe403d57941e548486a466f0e1d4f03609dfa9b0b3b6cd528f0fa60854a81c9",
+      "reason": "Transitive import of selected offline tests; omitted from initial runtime-only closure",
+      "source_bytes_changed": false,
+      "execution": "not executed as a runner"
+    },
+    {
+      "path": "scripts/case2/world_campaign_20x4_compact_storage_v1.py",
+      "bytes": 10542,
+      "sha256": "5b4c0886d73cb5a6f982b5b4160fed04ae41d43ff44d11840e83d1f5de3a668a",
+      "reason": "Transitive import of selected offline tests; omitted from initial runtime-only closure",
+      "source_bytes_changed": false,
+      "execution": "not executed as a runner"
+    },
+    {
+      "path": "scripts/industrial_kitting/smoke/run_industrial_kitting_vlm_visual_api_smoke.py",
+      "bytes": 3914,
+      "sha256": "74ec2d465b358896689742a4d4902abe27ac2d0999729a1bc9a8f7c749db80eb",
+      "reason": "Transitive import of selected offline tests; omitted from initial runtime-only closure",
+      "source_bytes_changed": false,
+      "execution": "not executed as a runner"
+    },
+    {
+      "path": "src/thesis/experiments/case2_historical_fixtures.py",
+      "bytes": 3852,
+      "sha256": "25d4c987cb230f19467207f3567d8277e01565865922bbc206a39bb3b087638a",
+      "reason": "Transitive import of selected offline tests; omitted from initial runtime-only closure",
+      "source_bytes_changed": false,
+      "execution": "not executed as a runner"
+    },
+    {
+      "path": "src/thesis/experiments/wf20_compact_retention_v1.py",
+      "bytes": 10694,
+      "sha256": "0054e063cba490eba67fddd7691dab01f410a0376425794740b5f2118ae640d2",
+      "reason": "Transitive import of selected offline tests; omitted from initial runtime-only closure",
+      "source_bytes_changed": false,
+      "execution": "not executed as a runner"
+    },
+    {
+      "path": "docs/case2/evaluator_contract_v1.md",
+      "bytes": 38186,
+      "sha256": "0e6e0b0517fa17fcd3904affa0781c1cd1c619e92c11967009cb838460840a16",
+      "reason": "Historical literal nominal-candidate fixture read by test_case2_candidate_domain; all117 prior failures/errors traced to its absence",
+      "source_bytes_changed": false,
+      "execution": "data fixture only"
+    }
+  ],
+  "source": "Phase2 preservation inventory and test import graph",
+  "already_in_verified_software_backup": true
+}
