@@ -1,0 +1,2030 @@
+{
+  "environments": [
+    {
+      "name": "vlmgineer",
+      "packages": [
+        {
+          "manager": "conda",
+          "name": "bullet-cpp",
+          "version": "3.25",
+          "build": "hed136d8_5"
+        },
+        {
+          "manager": "conda",
+          "name": "bzip2",
+          "version": "1.0.8",
+          "build": "h2bbff1b_6"
+        },
+        {
+          "manager": "conda",
+          "name": "ca-certificates",
+          "version": "2026.4.22",
+          "build": "h4c7d964_0"
+        },
+        {
+          "manager": "conda",
+          "name": "libblas",
+          "version": "3.11.0",
+          "build": "6_hf2e6a31_mkl"
+        },
+        {
+          "manager": "conda",
+          "name": "libcblas",
+          "version": "3.11.0",
+          "build": "6_h2a3cdd5_mkl"
+        },
+        {
+          "manager": "conda",
+          "name": "libexpat",
+          "version": "2.7.5",
+          "build": "hd7fb8db_0"
+        },
+        {
+          "manager": "conda",
+          "name": "libffi",
+          "version": "3.4.8",
+          "build": "h2b21627_2"
+        },
+        {
+          "manager": "conda",
+          "name": "libhwloc",
+          "version": "2.12.2",
+          "build": "default_h4379cf1_1000"
+        },
+        {
+          "manager": "conda",
+          "name": "libiconv",
+          "version": "1.18",
+          "build": "hc1393d2_2"
+        },
+        {
+          "manager": "conda",
+          "name": "liblapack",
+          "version": "3.11.0",
+          "build": "6_hf9ab0e9_mkl"
+        },
+        {
+          "manager": "conda",
+          "name": "liblzma",
+          "version": "5.8.2",
+          "build": "hfd05255_0"
+        },
+        {
+          "manager": "conda",
+          "name": "libwinpthread",
+          "version": "12.0.0.r4.gg4f2fc60ca",
+          "build": "h57928b3_10"
+        },
+        {
+          "manager": "conda",
+          "name": "libxml2-16",
+          "version": "2.15.2",
+          "build": "h692994f_0"
+        },
+        {
+          "manager": "conda",
+          "name": "libxml2",
+          "version": "2.15.2",
+          "build": "h5d26750_0"
+        },
+        {
+          "manager": "conda",
+          "name": "libzlib",
+          "version": "1.3.1",
+          "build": "h1c6eee0_1"
+        },
+        {
+          "manager": "conda",
+          "name": "llvm-openmp",
+          "version": "22.1.4",
+          "build": "h4fa8253_0"
+        },
+        {
+          "manager": "conda",
+          "name": "mkl",
+          "version": "2025.3.1",
+          "build": "hac47afa_12"
+        },
+        {
+          "manager": "conda",
+          "name": "numpy",
+          "version": "2.2.6",
+          "build": "py310h4987827_0"
+        },
+        {
+          "manager": "conda",
+          "name": "onemkl-license",
+          "version": "2025.3.1",
+          "build": "h57928b3_12"
+        },
+        {
+          "manager": "conda",
+          "name": "openssl",
+          "version": "3.6.2",
+          "build": "hf411b9b_0"
+        },
+        {
+          "manager": "conda",
+          "name": "packaging",
+          "version": "26.0",
+          "build": "py310haa95532_0"
+        },
+        {
+          "manager": "conda",
+          "name": "pip",
+          "version": "26.0.1",
+          "build": "pyhc872135_1"
+        },
+        {
+          "manager": "conda",
+          "name": "pybullet",
+          "version": "3.25",
+          "build": "py310h9d10cbf_5"
+        },
+        {
+          "manager": "conda",
+          "name": "python",
+          "version": "3.10.20",
+          "build": "h1044e36_0"
+        },
+        {
+          "manager": "conda",
+          "name": "python_abi",
+          "version": "3.10",
+          "build": "2_cp310"
+        },
+        {
+          "manager": "conda",
+          "name": "setuptools",
+          "version": "82.0.1",
+          "build": "py310haa95532_0"
+        },
+        {
+          "manager": "conda",
+          "name": "sqlite",
+          "version": "3.51.2",
+          "build": "hee5a0db_0"
+        },
+        {
+          "manager": "conda",
+          "name": "tbb",
+          "version": "2022.3.0",
+          "build": "h3155e25_2"
+        },
+        {
+          "manager": "conda",
+          "name": "tk",
+          "version": "8.6.15",
+          "build": "hf199647_0"
+        },
+        {
+          "manager": "conda",
+          "name": "tzdata",
+          "version": "2026a",
+          "build": "he532380_0"
+        },
+        {
+          "manager": "conda",
+          "name": "ucrt",
+          "version": "10.0.22621.0",
+          "build": "haa95532_0"
+        },
+        {
+          "manager": "conda",
+          "name": "vc",
+          "version": "14.3",
+          "build": "h2df5915_10"
+        },
+        {
+          "manager": "conda",
+          "name": "vc14_runtime",
+          "version": "14.44.35208",
+          "build": "h4927774_10"
+        },
+        {
+          "manager": "conda",
+          "name": "vs2015_runtime",
+          "version": "14.44.35208",
+          "build": "ha6b5a95_10"
+        },
+        {
+          "manager": "conda",
+          "name": "wheel",
+          "version": "0.46.3",
+          "build": "py310haa95532_0"
+        },
+        {
+          "manager": "conda",
+          "name": "xz",
+          "version": "5.8.2",
+          "build": "h53af0af_0"
+        },
+        {
+          "manager": "conda",
+          "name": "zlib",
+          "version": "1.3.1",
+          "build": "h1c6eee0_1"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "annotated-types",
+          "version": "0.7.0"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "anyio",
+          "version": "4.13.0"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "certifi",
+          "version": "2026.4.22"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "cffi",
+          "version": "2.0.0"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "charset-normalizer",
+          "version": "3.4.7"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "click",
+          "version": "8.3.3"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "colorama",
+          "version": "0.4.6"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "contourpy",
+          "version": "1.3.2"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "cryptography",
+          "version": "47.0.0"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "cycler",
+          "version": "0.12.1"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "distro",
+          "version": "1.9.0"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "exceptiongroup",
+          "version": "1.3.1"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "fonttools",
+          "version": "4.62.1"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "google-auth",
+          "version": "2.50.0"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "google-genai",
+          "version": "1.74.0"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "h11",
+          "version": "0.16.0"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "httpcore",
+          "version": "1.0.9"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "httpx",
+          "version": "0.28.1"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "idna",
+          "version": "3.13"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "iniconfig",
+          "version": "2.3.0"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "kiwisolver",
+          "version": "1.5.0"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "matplotlib",
+          "version": "3.10.9"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "numpy",
+          "version": "2.2.6"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "numpydantic",
+          "version": "1.8.1"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "opencv-python",
+          "version": "4.13.0.92"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "packaging",
+          "version": "26.0"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "pillow",
+          "version": "12.2.0"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "pip",
+          "version": "26.0.1"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "pluggy",
+          "version": "1.6.0"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "pyasn1",
+          "version": "0.6.3"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "pyasn1_modules",
+          "version": "0.4.2"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "pybullet",
+          "version": "3.2.5"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "pycparser",
+          "version": "3.0"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "pydantic",
+          "version": "2.13.3"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "pydantic_core",
+          "version": "2.46.3"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "Pygments",
+          "version": "2.21.0"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "pyparsing",
+          "version": "3.3.2"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "pytest",
+          "version": "9.1.1"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "python-dateutil",
+          "version": "2.9.0.post0"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "PyYAML",
+          "version": "6.0.3"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "requests",
+          "version": "2.33.1"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "scipy",
+          "version": "1.15.3"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "six",
+          "version": "1.17.0"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "sniffio",
+          "version": "1.3.1"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "tenacity",
+          "version": "9.1.4"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "tomli",
+          "version": "2.4.1"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "typing_extensions",
+          "version": "4.15.0"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "typing-inspection",
+          "version": "0.4.2"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "urllib3",
+          "version": "2.6.3"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "vlmgineer",
+          "version": "0.1.0"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "websockets",
+          "version": "16.0"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "wheel",
+          "version": "0.46.3"
+        }
+      ],
+      "runtime_tested": false
+    },
+    {
+      "name": "thesis-cad",
+      "packages": [
+        {
+          "manager": "conda",
+          "name": "aiohappyeyeballs",
+          "version": "2.7.1",
+          "build": "pyhd8ed1ab_0"
+        },
+        {
+          "manager": "conda",
+          "name": "aiohttp",
+          "version": "3.14.3",
+          "build": "py311ha56572f_0"
+        },
+        {
+          "manager": "conda",
+          "name": "aiosignal",
+          "version": "1.4.0",
+          "build": "pyhd8ed1ab_0"
+        },
+        {
+          "manager": "conda",
+          "name": "ampl-asl",
+          "version": "1.0.0",
+          "build": "he0c23c2_2"
+        },
+        {
+          "manager": "conda",
+          "name": "aom",
+          "version": "3.14.1",
+          "build": "pl5321h06fc181_2"
+        },
+        {
+          "manager": "conda",
+          "name": "asttokens",
+          "version": "3.0.2",
+          "build": "pyhd8ed1ab_0"
+        },
+        {
+          "manager": "conda",
+          "name": "attrs",
+          "version": "26.1.0",
+          "build": "pyhcf101f3_0"
+        },
+        {
+          "manager": "conda",
+          "name": "blosc",
+          "version": "1.21.6",
+          "build": "hfd34d9b_1"
+        },
+        {
+          "manager": "conda",
+          "name": "brotli",
+          "version": "1.2.0",
+          "build": "hc8c2fe1_4"
+        },
+        {
+          "manager": "conda",
+          "name": "brotli-bin",
+          "version": "1.2.0",
+          "build": "hd477307_4"
+        },
+        {
+          "manager": "conda",
+          "name": "bzip2",
+          "version": "1.0.8",
+          "build": "h0ad9c76_10"
+        },
+        {
+          "manager": "conda",
+          "name": "ca-certificates",
+          "version": "2026.7.22",
+          "build": "h4c7d964_0"
+        },
+        {
+          "manager": "conda",
+          "name": "cadquery",
+          "version": "2.8.0",
+          "build": "pyh5ded981_0"
+        },
+        {
+          "manager": "conda",
+          "name": "cairo",
+          "version": "1.18.6",
+          "build": "h477c42c_0"
+        },
+        {
+          "manager": "conda",
+          "name": "casadi",
+          "version": "3.7.2",
+          "build": "py311hb161739_4"
+        },
+        {
+          "manager": "conda",
+          "name": "cli11",
+          "version": "2.7.2",
+          "build": "h5112557_1"
+        },
+        {
+          "manager": "conda",
+          "name": "colorama",
+          "version": "0.4.6",
+          "build": "pyhd8ed1ab_1"
+        },
+        {
+          "manager": "conda",
+          "name": "contourpy",
+          "version": "1.3.3",
+          "build": "py311h275cad7_4"
+        },
+        {
+          "manager": "conda",
+          "name": "cycler",
+          "version": "0.12.1",
+          "build": "pyhcf101f3_2"
+        },
+        {
+          "manager": "conda",
+          "name": "double-conversion",
+          "version": "3.4.0",
+          "build": "hac47afa_0"
+        },
+        {
+          "manager": "conda",
+          "name": "eigen",
+          "version": "5.0.1",
+          "build": "h5112557_3"
+        },
+        {
+          "manager": "conda",
+          "name": "eigen-abi",
+          "version": "5.0.1.100",
+          "build": "hc11354d_3"
+        },
+        {
+          "manager": "conda",
+          "name": "executing",
+          "version": "2.2.1",
+          "build": "pyhd8ed1ab_0"
+        },
+        {
+          "manager": "conda",
+          "name": "expat",
+          "version": "2.8.4",
+          "build": "hac47afa_0"
+        },
+        {
+          "manager": "conda",
+          "name": "ezdxf",
+          "version": "1.4.2",
+          "build": "py311h05ac4f6_1"
+        },
+        {
+          "manager": "conda",
+          "name": "ffmpeg",
+          "version": "8.1.2",
+          "build": "gpl_hfba0be1_908"
+        },
+        {
+          "manager": "conda",
+          "name": "fmt",
+          "version": "12.1.0",
+          "build": "h1ced75a_1"
+        },
+        {
+          "manager": "conda",
+          "name": "font-ttf-dejavu-sans-mono",
+          "version": "2.37",
+          "build": "hab24e00_0"
+        },
+        {
+          "manager": "conda",
+          "name": "font-ttf-inconsolata",
+          "version": "3.000",
+          "build": "h77eed37_0"
+        },
+        {
+          "manager": "conda",
+          "name": "font-ttf-source-code-pro",
+          "version": "2.038",
+          "build": "h77eed37_0"
+        },
+        {
+          "manager": "conda",
+          "name": "font-ttf-ubuntu",
+          "version": "0.83",
+          "build": "h77eed37_3"
+        },
+        {
+          "manager": "conda",
+          "name": "fontconfig",
+          "version": "2.18.3",
+          "build": "hd47e2ca_1"
+        },
+        {
+          "manager": "conda",
+          "name": "fonts-conda-ecosystem",
+          "version": "1",
+          "build": "0"
+        },
+        {
+          "manager": "conda",
+          "name": "fonts-conda-forge",
+          "version": "1",
+          "build": "hc364b38_1"
+        },
+        {
+          "manager": "conda",
+          "name": "fonttools",
+          "version": "4.65.0",
+          "build": "py311h3f79411_0"
+        },
+        {
+          "manager": "conda",
+          "name": "freeglut",
+          "version": "3.2.2",
+          "build": "hac47afa_4"
+        },
+        {
+          "manager": "conda",
+          "name": "freeimage",
+          "version": "3.18.0",
+          "build": "h81f0cfa_25"
+        },
+        {
+          "manager": "conda",
+          "name": "freetype",
+          "version": "2.14.3",
+          "build": "h57928b3_2"
+        },
+        {
+          "manager": "conda",
+          "name": "fribidi",
+          "version": "1.0.17",
+          "build": "hfd05255_0"
+        },
+        {
+          "manager": "conda",
+          "name": "frozenlist",
+          "version": "1.8.0",
+          "build": "py311hdf60d3a_0"
+        },
+        {
+          "manager": "conda",
+          "name": "gdk-pixbuf",
+          "version": "2.44.8",
+          "build": "h1f5b9c4_2"
+        },
+        {
+          "manager": "conda",
+          "name": "gl2ps",
+          "version": "1.4.2",
+          "build": "h26c196c_2"
+        },
+        {
+          "manager": "conda",
+          "name": "glew",
+          "version": "2.3.0",
+          "build": "hdfd1c44_0"
+        },
+        {
+          "manager": "conda",
+          "name": "glslang",
+          "version": "16.6.0",
+          "build": "h8fa7867_0"
+        },
+        {
+          "manager": "conda",
+          "name": "graphite2",
+          "version": "1.3.15",
+          "build": "h5112557_1"
+        },
+        {
+          "manager": "conda",
+          "name": "hdf4",
+          "version": "4.2.15",
+          "build": "h5557f11_7"
+        },
+        {
+          "manager": "conda",
+          "name": "hdf5",
+          "version": "1.14.6",
+          "build": "nompi_hae35d4c_110"
+        },
+        {
+          "manager": "conda",
+          "name": "icu",
+          "version": "78.3",
+          "build": "h5112557_2"
+        },
+        {
+          "manager": "conda",
+          "name": "idna",
+          "version": "3.20",
+          "build": "pyh5ded981_0"
+        },
+        {
+          "manager": "conda",
+          "name": "imath",
+          "version": "3.2.2",
+          "build": "h1608b31_0"
+        },
+        {
+          "manager": "conda",
+          "name": "ipopt",
+          "version": "3.14.19",
+          "build": "he5a0f77_2"
+        },
+        {
+          "manager": "conda",
+          "name": "ipython",
+          "version": "9.17.1",
+          "build": "pyhe2676ad_0"
+        },
+        {
+          "manager": "conda",
+          "name": "ipython_pygments_lexers",
+          "version": "1.1.1",
+          "build": "pyhd8ed1ab_0"
+        },
+        {
+          "manager": "conda",
+          "name": "jasper",
+          "version": "4.2.9",
+          "build": "h1339676_2"
+        },
+        {
+          "manager": "conda",
+          "name": "jedi",
+          "version": "0.20.0",
+          "build": "pyhcf101f3_0"
+        },
+        {
+          "manager": "conda",
+          "name": "jsoncpp",
+          "version": "1.9.6",
+          "build": "hda1637e_1"
+        },
+        {
+          "manager": "conda",
+          "name": "jxrlib",
+          "version": "1.1",
+          "build": "hcfcfb64_3"
+        },
+        {
+          "manager": "conda",
+          "name": "kiwisolver",
+          "version": "1.5.1",
+          "build": "py311h275cad7_3"
+        },
+        {
+          "manager": "conda",
+          "name": "krb5",
+          "version": "1.22.2",
+          "build": "h719d79b_2"
+        },
+        {
+          "manager": "conda",
+          "name": "lame",
+          "version": "4.0",
+          "build": "h0c5f640_1"
+        },
+        {
+          "manager": "conda",
+          "name": "lcms2",
+          "version": "2.19.1",
+          "build": "hf2c6c5f_3"
+        },
+        {
+          "manager": "conda",
+          "name": "lerc",
+          "version": "4.2.0",
+          "build": "hd936e49_0"
+        },
+        {
+          "manager": "conda",
+          "name": "libaec",
+          "version": "1.1.5",
+          "build": "haf901d7_0"
+        },
+        {
+          "manager": "conda",
+          "name": "libblas",
+          "version": "3.11.0",
+          "build": "11_h8455456_mkl"
+        },
+        {
+          "manager": "conda",
+          "name": "libboost",
+          "version": "1.90.0",
+          "build": "h9dfe17d_3"
+        },
+        {
+          "manager": "conda",
+          "name": "libboost-devel",
+          "version": "1.90.0",
+          "build": "h1c1089f_3"
+        },
+        {
+          "manager": "conda",
+          "name": "libboost-headers",
+          "version": "1.90.0",
+          "build": "h7428d3b_3"
+        },
+        {
+          "manager": "conda",
+          "name": "libbrotlicommon",
+          "version": "1.2.0",
+          "build": "hf02afa3_4"
+        },
+        {
+          "manager": "conda",
+          "name": "libbrotlidec",
+          "version": "1.2.0",
+          "build": "h84f9c24_4"
+        },
+        {
+          "manager": "conda",
+          "name": "libbrotlienc",
+          "version": "1.2.0",
+          "build": "he2a975b_4"
+        },
+        {
+          "manager": "conda",
+          "name": "libcblas",
+          "version": "3.11.0",
+          "build": "11_h2a3cdd5_mkl"
+        },
+        {
+          "manager": "conda",
+          "name": "libcurl",
+          "version": "8.22.0",
+          "build": "hdb0ef4a_0"
+        },
+        {
+          "manager": "conda",
+          "name": "libdav1d",
+          "version": "1.5.4",
+          "build": "h11686cb_4"
+        },
+        {
+          "manager": "conda",
+          "name": "libdav1d7",
+          "version": "1.5.4",
+          "build": "h6a83c73_4"
+        },
+        {
+          "manager": "conda",
+          "name": "libdeflate",
+          "version": "1.25",
+          "build": "h1a1d4e4_1"
+        },
+        {
+          "manager": "conda",
+          "name": "libexpat",
+          "version": "2.8.4",
+          "build": "hac47afa_0"
+        },
+        {
+          "manager": "conda",
+          "name": "libffi",
+          "version": "3.7.0",
+          "build": "h3d046cb_1"
+        },
+        {
+          "manager": "conda",
+          "name": "libfreetype",
+          "version": "2.14.3",
+          "build": "h57928b3_2"
+        },
+        {
+          "manager": "conda",
+          "name": "libfreetype6",
+          "version": "2.14.3",
+          "build": "hdbac1cb_2"
+        },
+        {
+          "manager": "conda",
+          "name": "libglib",
+          "version": "2.90.0",
+          "build": "ha564072_0"
+        },
+        {
+          "manager": "conda",
+          "name": "libharfbuzz",
+          "version": "14.5.0",
+          "build": "h03b5201_0"
+        },
+        {
+          "manager": "conda",
+          "name": "libhwloc",
+          "version": "2.13.0",
+          "build": "default_h049141e_1000"
+        },
+        {
+          "manager": "conda",
+          "name": "libhwy",
+          "version": "1.4.0",
+          "build": "h2419aca_1"
+        },
+        {
+          "manager": "conda",
+          "name": "libiconv",
+          "version": "1.18",
+          "build": "hc1393d2_3"
+        },
+        {
+          "manager": "conda",
+          "name": "libintl",
+          "version": "0.22.5",
+          "build": "h5728263_4"
+        },
+        {
+          "manager": "conda",
+          "name": "libjpeg-turbo",
+          "version": "3.2.0",
+          "build": "hfd05255_1"
+        },
+        {
+          "manager": "conda",
+          "name": "libjxl",
+          "version": "0.12.0",
+          "build": "h932607e_2"
+        },
+        {
+          "manager": "conda",
+          "name": "liblapack",
+          "version": "3.11.0",
+          "build": "11_hf9ab0e9_mkl"
+        },
+        {
+          "manager": "conda",
+          "name": "liblzma",
+          "version": "5.8.3",
+          "build": "hfd05255_1"
+        },
+        {
+          "manager": "conda",
+          "name": "liblzma-devel",
+          "version": "5.8.3",
+          "build": "hfd05255_1"
+        },
+        {
+          "manager": "conda",
+          "name": "libnetcdf",
+          "version": "4.10.0",
+          "build": "nompi_he1c4404_205"
+        },
+        {
+          "manager": "conda",
+          "name": "libogg",
+          "version": "1.3.5",
+          "build": "h2466b09_1"
+        },
+        {
+          "manager": "conda",
+          "name": "libopus",
+          "version": "1.6.1",
+          "build": "h6a83c73_1"
+        },
+        {
+          "manager": "conda",
+          "name": "libosqp",
+          "version": "1.0.0",
+          "build": "np2py312h325a191_2"
+        },
+        {
+          "manager": "conda",
+          "name": "libpng",
+          "version": "1.6.58",
+          "build": "hdc8cecf_1"
+        },
+        {
+          "manager": "conda",
+          "name": "libpsl",
+          "version": "0.23.1",
+          "build": "h9b16d47_1"
+        },
+        {
+          "manager": "conda",
+          "name": "libpython",
+          "version": "3.11.16",
+          "build": "hcc31f7b_2_cpython"
+        },
+        {
+          "manager": "conda",
+          "name": "libqdldl",
+          "version": "0.1.8",
+          "build": "he0c23c2_1"
+        },
+        {
+          "manager": "conda",
+          "name": "libraqm",
+          "version": "0.11.0",
+          "build": "h50d6d30_0"
+        },
+        {
+          "manager": "conda",
+          "name": "libraw",
+          "version": "0.22.2",
+          "build": "h345c428_0"
+        },
+        {
+          "manager": "conda",
+          "name": "librsvg",
+          "version": "2.62.3",
+          "build": "h5506a08_2"
+        },
+        {
+          "manager": "conda",
+          "name": "libsqlite",
+          "version": "3.53.4",
+          "build": "hf5d6505_1"
+        },
+        {
+          "manager": "conda",
+          "name": "libssh2",
+          "version": "1.11.1",
+          "build": "h734d217_1"
+        },
+        {
+          "manager": "conda",
+          "name": "libtheora",
+          "version": "1.1.1",
+          "build": "hc70643c_1006"
+        },
+        {
+          "manager": "conda",
+          "name": "libtiff",
+          "version": "4.7.2",
+          "build": "h8f73337_1"
+        },
+        {
+          "manager": "conda",
+          "name": "libusb",
+          "version": "1.0.29",
+          "build": "h1839187_0"
+        },
+        {
+          "manager": "conda",
+          "name": "libvorbis",
+          "version": "1.3.7",
+          "build": "h5112557_2"
+        },
+        {
+          "manager": "conda",
+          "name": "libvulkan-loader",
+          "version": "1.4.357.0",
+          "build": "h477610d_2"
+        },
+        {
+          "manager": "conda",
+          "name": "libwebp-base",
+          "version": "1.6.0",
+          "build": "h4d5522a_1"
+        },
+        {
+          "manager": "conda",
+          "name": "libwinpthread",
+          "version": "12.0.0.r4.gg4f2fc60ca",
+          "build": "h57928b3_10"
+        },
+        {
+          "manager": "conda",
+          "name": "libxml2-16",
+          "version": "2.15.4",
+          "build": "h3cfd58e_0"
+        },
+        {
+          "manager": "conda",
+          "name": "libxml2",
+          "version": "2.15.4",
+          "build": "he095d88_0"
+        },
+        {
+          "manager": "conda",
+          "name": "libzip",
+          "version": "1.11.4",
+          "build": "h0ac0a2c_0"
+        },
+        {
+          "manager": "conda",
+          "name": "libzlib",
+          "version": "1.3.2",
+          "build": "hfd05255_3"
+        },
+        {
+          "manager": "conda",
+          "name": "llvm-openmp",
+          "version": "23.1.2",
+          "build": "h49e36cd_0"
+        },
+        {
+          "manager": "conda",
+          "name": "llvmlite",
+          "version": "0.49.0",
+          "build": "py311h6456a58_4"
+        },
+        {
+          "manager": "conda",
+          "name": "lz4-c",
+          "version": "1.10.0",
+          "build": "h6a83c73_2"
+        },
+        {
+          "manager": "conda",
+          "name": "matplotlib-base",
+          "version": "3.11.2",
+          "build": "py311h1c8f1aa_1"
+        },
+        {
+          "manager": "conda",
+          "name": "matplotlib-inline",
+          "version": "0.2.2",
+          "build": "pyhd8ed1ab_0"
+        },
+        {
+          "manager": "conda",
+          "name": "mkl",
+          "version": "2026.1.0",
+          "build": "hac47afa_235"
+        },
+        {
+          "manager": "conda",
+          "name": "more-itertools",
+          "version": "11.1.0",
+          "build": "pyhcf101f3_0"
+        },
+        {
+          "manager": "conda",
+          "name": "mpg123",
+          "version": "1.33.7",
+          "build": "ha58212f_1"
+        },
+        {
+          "manager": "conda",
+          "name": "msgpack-python",
+          "version": "1.2.2",
+          "build": "py311h275cad7_2"
+        },
+        {
+          "manager": "conda",
+          "name": "multidict",
+          "version": "6.7.1",
+          "build": "py311h3f79411_0"
+        },
+        {
+          "manager": "conda",
+          "name": "multimethod",
+          "version": "1.12",
+          "build": "pyhd8ed1ab_1"
+        },
+        {
+          "manager": "conda",
+          "name": "mumps-seq",
+          "version": "5.8.2",
+          "build": "flang_h3fd9f6e_3"
+        },
+        {
+          "manager": "conda",
+          "name": "munkres",
+          "version": "1.1.4",
+          "build": "pyhd8ed1ab_1"
+        },
+        {
+          "manager": "conda",
+          "name": "nlohmann_json",
+          "version": "3.12.0",
+          "build": "h5112557_2"
+        },
+        {
+          "manager": "conda",
+          "name": "nlopt",
+          "version": "2.11.0",
+          "build": "np2py311h46e8ea1_2"
+        },
+        {
+          "manager": "conda",
+          "name": "numba",
+          "version": "0.67.0",
+          "build": "py311h5dfdfe8_1"
+        },
+        {
+          "manager": "conda",
+          "name": "numpy",
+          "version": "2.4.6",
+          "build": "py311h65cb7f3_0"
+        },
+        {
+          "manager": "conda",
+          "name": "occt",
+          "version": "7.9.3",
+          "build": "all_hf10db9b_203"
+        },
+        {
+          "manager": "conda",
+          "name": "ocp",
+          "version": "7.9.3.1",
+          "build": "py311hd30ca1a_4"
+        },
+        {
+          "manager": "conda",
+          "name": "openexr",
+          "version": "3.4.15",
+          "build": "hea798b2_0"
+        },
+        {
+          "manager": "conda",
+          "name": "openh264",
+          "version": "2.6.0",
+          "build": "h1eab103_2"
+        },
+        {
+          "manager": "conda",
+          "name": "openjpeg",
+          "version": "2.5.4",
+          "build": "h90fa87c_2"
+        },
+        {
+          "manager": "conda",
+          "name": "openjph",
+          "version": "0.31.0",
+          "build": "hf13a347_0"
+        },
+        {
+          "manager": "conda",
+          "name": "openssl",
+          "version": "3.6.4",
+          "build": "hf411b9b_0"
+        },
+        {
+          "manager": "conda",
+          "name": "packaging",
+          "version": "26.3",
+          "build": "pyhc364b38_0"
+        },
+        {
+          "manager": "conda",
+          "name": "pango",
+          "version": "1.58.2",
+          "build": "h13911b6_1"
+        },
+        {
+          "manager": "conda",
+          "name": "parso",
+          "version": "0.8.7",
+          "build": "pyhcf101f3_0"
+        },
+        {
+          "manager": "conda",
+          "name": "path",
+          "version": "17.1.1",
+          "build": "pyhd8ed1ab_0"
+        },
+        {
+          "manager": "conda",
+          "name": "pcre2",
+          "version": "10.47",
+          "build": "h8466c1e_1"
+        },
+        {
+          "manager": "conda",
+          "name": "pillow",
+          "version": "12.3.0",
+          "build": "py311h36f029a_4"
+        },
+        {
+          "manager": "conda",
+          "name": "pixman",
+          "version": "0.46.4",
+          "build": "h5112557_3"
+        },
+        {
+          "manager": "conda",
+          "name": "proj",
+          "version": "9.8.1",
+          "build": "hd30e2cd_1"
+        },
+        {
+          "manager": "conda",
+          "name": "prompt-toolkit",
+          "version": "3.0.53",
+          "build": "pyha770c72_0"
+        },
+        {
+          "manager": "conda",
+          "name": "propcache",
+          "version": "0.5.2",
+          "build": "py311h3f79411_0"
+        },
+        {
+          "manager": "conda",
+          "name": "psutil",
+          "version": "7.2.2",
+          "build": "py311hf893f09_3"
+        },
+        {
+          "manager": "conda",
+          "name": "pugixml",
+          "version": "1.15",
+          "build": "h372dad0_0"
+        },
+        {
+          "manager": "conda",
+          "name": "pure_eval",
+          "version": "0.2.4",
+          "build": "pyhd8ed1ab_0"
+        },
+        {
+          "manager": "conda",
+          "name": "pybind11-abi",
+          "version": "11",
+          "build": "hc364b38_1"
+        },
+        {
+          "manager": "conda",
+          "name": "pygments",
+          "version": "2.21.0",
+          "build": "pyhcf101f3_0"
+        },
+        {
+          "manager": "conda",
+          "name": "pyparsing",
+          "version": "3.3.3",
+          "build": "pyh5ded981_0"
+        },
+        {
+          "manager": "conda",
+          "name": "python",
+          "version": "3.11.16",
+          "build": "hb12b558_2_cpython"
+        },
+        {
+          "manager": "conda",
+          "name": "python-dateutil",
+          "version": "2.9.0.post0",
+          "build": "pyhe01879c_2"
+        },
+        {
+          "manager": "conda",
+          "name": "python_abi",
+          "version": "3.11",
+          "build": "9_cp311"
+        },
+        {
+          "manager": "conda",
+          "name": "pyyaml",
+          "version": "6.0.3",
+          "build": "py311h3f79411_1"
+        },
+        {
+          "manager": "conda",
+          "name": "qhull",
+          "version": "2020.2",
+          "build": "hc790b64_5"
+        },
+        {
+          "manager": "conda",
+          "name": "qt6-main",
+          "version": "6.11.2",
+          "build": "pl5321hfcac499_0"
+        },
+        {
+          "manager": "conda",
+          "name": "rapidjson",
+          "version": "1.1.0.post20250205",
+          "build": "h5112557_0"
+        },
+        {
+          "manager": "conda",
+          "name": "runtype",
+          "version": "0.5.3",
+          "build": "pyhd8ed1ab_0"
+        },
+        {
+          "manager": "conda",
+          "name": "scipy",
+          "version": "1.17.1",
+          "build": "py311h9c22a71_1"
+        },
+        {
+          "manager": "conda",
+          "name": "sdl2",
+          "version": "2.32.56",
+          "build": "h5112557_0"
+        },
+        {
+          "manager": "conda",
+          "name": "sdl3",
+          "version": "3.4.16",
+          "build": "h5112557_0"
+        },
+        {
+          "manager": "conda",
+          "name": "shaderc",
+          "version": "2026.3",
+          "build": "hef10606_1"
+        },
+        {
+          "manager": "conda",
+          "name": "six",
+          "version": "1.17.0",
+          "build": "pyhe01879c_1"
+        },
+        {
+          "manager": "conda",
+          "name": "snappy",
+          "version": "1.2.2",
+          "build": "h7fa0ca8_2"
+        },
+        {
+          "manager": "conda",
+          "name": "spirv-tools",
+          "version": "2026.3",
+          "build": "h49e36cd_1"
+        },
+        {
+          "manager": "conda",
+          "name": "sqlite",
+          "version": "3.53.4",
+          "build": "hdb435a2_1"
+        },
+        {
+          "manager": "conda",
+          "name": "stack_data",
+          "version": "0.6.3",
+          "build": "pyhd8ed1ab_1"
+        },
+        {
+          "manager": "conda",
+          "name": "svt-av1",
+          "version": "4.2.0",
+          "build": "hac47afa_1"
+        },
+        {
+          "manager": "conda",
+          "name": "tbb",
+          "version": "2023.1.0",
+          "build": "hdcfe883_0"
+        },
+        {
+          "manager": "conda",
+          "name": "tbb-devel",
+          "version": "2023.1.0",
+          "build": "h7c1ad13_0"
+        },
+        {
+          "manager": "conda",
+          "name": "tinyxml2",
+          "version": "11.0.0",
+          "build": "h5112557_1"
+        },
+        {
+          "manager": "conda",
+          "name": "tk",
+          "version": "8.6.13",
+          "build": "h967ab96_4"
+        },
+        {
+          "manager": "conda",
+          "name": "traitlets",
+          "version": "5.16.1",
+          "build": "pyhcf101f3_0"
+        },
+        {
+          "manager": "conda",
+          "name": "trame",
+          "version": "4.0.0",
+          "build": "pyhd8ed1ab_0"
+        },
+        {
+          "manager": "conda",
+          "name": "trame-client",
+          "version": "4.1.2",
+          "build": "pyhd8ed1ab_0"
+        },
+        {
+          "manager": "conda",
+          "name": "trame-common",
+          "version": "1.2.7",
+          "build": "pyhd8ed1ab_0"
+        },
+        {
+          "manager": "conda",
+          "name": "trame-components",
+          "version": "2.5.0",
+          "build": "pyhd8ed1ab_0"
+        },
+        {
+          "manager": "conda",
+          "name": "trame-server",
+          "version": "4.0.0",
+          "build": "pyhd8ed1ab_0"
+        },
+        {
+          "manager": "conda",
+          "name": "trame-vtk",
+          "version": "2.11.17",
+          "build": "pyh22d6f38_0"
+        },
+        {
+          "manager": "conda",
+          "name": "trame-vuetify",
+          "version": "3.2.6",
+          "build": "pyhd8ed1ab_0"
+        },
+        {
+          "manager": "conda",
+          "name": "typing_extensions",
+          "version": "4.16.0",
+          "build": "pyhcf101f3_0"
+        },
+        {
+          "manager": "conda",
+          "name": "tzdata",
+          "version": "2026c",
+          "build": "h151e31d_0"
+        },
+        {
+          "manager": "conda",
+          "name": "ucrt",
+          "version": "10.0.26100.0",
+          "build": "h57928b3_0"
+        },
+        {
+          "manager": "conda",
+          "name": "unicodedata2",
+          "version": "18.0.0",
+          "build": "py311h3485c13_0"
+        },
+        {
+          "manager": "conda",
+          "name": "utfcpp",
+          "version": "4.09",
+          "build": "h57928b3_0"
+        },
+        {
+          "manager": "conda",
+          "name": "vc",
+          "version": "14.5",
+          "build": "ha367084_41"
+        },
+        {
+          "manager": "conda",
+          "name": "vc14_runtime",
+          "version": "14.51.36247",
+          "build": "habf1de7_41"
+        },
+        {
+          "manager": "conda",
+          "name": "vcomp14",
+          "version": "14.51.36247",
+          "build": "habf1de7_41"
+        },
+        {
+          "manager": "conda",
+          "name": "viskores",
+          "version": "1.1.1",
+          "build": "cpu_h4b717ef_1"
+        },
+        {
+          "manager": "conda",
+          "name": "vtk",
+          "version": "9.6.1",
+          "build": "py311hcd2b73d_4"
+        },
+        {
+          "manager": "conda",
+          "name": "vtk-base",
+          "version": "9.6.1",
+          "build": "py311h62f29b8_4"
+        },
+        {
+          "manager": "conda",
+          "name": "vtk-io-ffmpeg",
+          "version": "9.6.1",
+          "build": "py311h89eb2db_4"
+        },
+        {
+          "manager": "conda",
+          "name": "wcwidth",
+          "version": "0.8.5",
+          "build": "pyh5ded981_0"
+        },
+        {
+          "manager": "conda",
+          "name": "wslink",
+          "version": "2.5.7",
+          "build": "pyhd8ed1ab_0"
+        },
+        {
+          "manager": "conda",
+          "name": "x264",
+          "version": "1!164.3095",
+          "build": "hfd05255_3"
+        },
+        {
+          "manager": "conda",
+          "name": "x265",
+          "version": "3.5",
+          "build": "h3ee6617_4"
+        },
+        {
+          "manager": "conda",
+          "name": "yaml",
+          "version": "0.2.5",
+          "build": "h6a83c73_3"
+        },
+        {
+          "manager": "conda",
+          "name": "yarl",
+          "version": "1.24.5",
+          "build": "py311h3f79411_0"
+        },
+        {
+          "manager": "conda",
+          "name": "zfp",
+          "version": "1.0.1",
+          "build": "h2f0f97f_6"
+        },
+        {
+          "manager": "conda",
+          "name": "zlib",
+          "version": "1.3.2",
+          "build": "hfd05255_3"
+        },
+        {
+          "manager": "conda",
+          "name": "zlib-ng",
+          "version": "2.3.3",
+          "build": "h0261ad2_1"
+        },
+        {
+          "manager": "conda",
+          "name": "zstd",
+          "version": "1.5.7",
+          "build": "h534d264_7"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "aiohappyeyeballs",
+          "version": "2.7.1"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "aiohttp",
+          "version": "3.14.3"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "aiosignal",
+          "version": "1.4.0"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "asttokens",
+          "version": "3.0.2"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "attrs",
+          "version": "26.1.0"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "cadquery",
+          "version": "2.8.0"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "casadi",
+          "version": "3.7.2"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "colorama",
+          "version": "0.4.6"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "contourpy",
+          "version": "1.3.3"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "cycler",
+          "version": "0.12.1"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "executing",
+          "version": "2.2.1"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "ezdxf",
+          "version": "1.4.2"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "fonttools",
+          "version": "4.65.0"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "frozenlist",
+          "version": "1.8.0"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "idna",
+          "version": "3.20"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "ipython",
+          "version": "9.17.1"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "ipython_pygments_lexers",
+          "version": "1.1.1"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "jedi",
+          "version": "0.20.0"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "kiwisolver",
+          "version": "1.5.1"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "llvmlite",
+          "version": "0.49.0"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "matplotlib",
+          "version": "3.11.2"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "matplotlib-inline",
+          "version": "0.2.2"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "more-itertools",
+          "version": "11.1.0"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "msgpack",
+          "version": "1.2.2"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "multidict",
+          "version": "6.7.1"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "multimethod",
+          "version": "1.12"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "nlopt",
+          "version": "2.11.0"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "numba",
+          "version": "0.67.0"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "numpy",
+          "version": "2.4.6"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "packaging",
+          "version": "26.3"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "parso",
+          "version": "0.8.7"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "path",
+          "version": "17.1.1"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "pillow",
+          "version": "12.3.0"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "prompt_toolkit",
+          "version": "3.0.53"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "propcache",
+          "version": "0.5.2"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "psutil",
+          "version": "7.2.2"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "pure_eval",
+          "version": "0.2.4"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "Pygments",
+          "version": "2.21.0"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "pyparsing",
+          "version": "3.3.3"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "python-dateutil",
+          "version": "2.9.0.post0"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "PyYAML",
+          "version": "6.0.3"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "runtype",
+          "version": "0.5.3"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "scipy",
+          "version": "1.17.1"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "six",
+          "version": "1.17.0"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "stack_data",
+          "version": "0.6.3"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "traitlets",
+          "version": "5.16.1"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "trame",
+          "version": "4.0.0"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "trame-client",
+          "version": "4.1.2"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "trame-common",
+          "version": "1.2.7"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "trame-components",
+          "version": "2.5.0"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "trame-server",
+          "version": "4.0.0"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "trame-vtk",
+          "version": "2.11.17"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "trame-vuetify",
+          "version": "3.2.6"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "typing_extensions",
+          "version": "4.16.0"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "unicodedata2",
+          "version": "18.0.0"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "vtk",
+          "version": "9.6.1"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "wcwidth",
+          "version": "0.8.5"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "wslink",
+          "version": "2.5.7"
+        },
+        {
+          "manager": "distribution_metadata",
+          "name": "yarl",
+          "version": "1.24.5"
+        }
+      ],
+      "runtime_tested": false
+    }
+  ],
+  "note": "Observed package metadata; not solver lock, no package execution or credentials"
+}

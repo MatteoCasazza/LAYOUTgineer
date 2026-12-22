@@ -1,0 +1,19 @@
+# LAYOUTgineer
+
+Private local research framework bootstrap for Industrial Kitting and Dual-Robot Assembly.
+
+This checkout preserves the original `src/thesis` namespace, relative paths and source bytes. Modularization and the final `layoutgineer` namespace have not started. The completed thesis is the scientific reference; discrepancies must be recorded before any methodological change.
+
+## Status
+
+- Source-checkout execution only; no clean-install/wheel portability claim.
+- Original evaluation formulas, collision policies, planning budgets and scientific results unchanged.
+- No VLM calls, campaigns, V5 recovery, expensive simulation or full replay authorized by this bootstrap.
+- Assets under `assets/` and `src/thesis/models/`, and historical fixture/model inputs under `results/`, are local-only pending rights/privacy qualification and are intentionally ignored by Git. A clone alone is not executable without them. See the import register and asset registry.
+- External Fanuc originals remain outside the repository. CAD uses a separately qualified environment.
+
+## Offline baseline
+
+The selected offline tests use an explicit nodeid allowlist and an isolation guard. See `docs/migration/` for results, skips and provenance. A fake backend validates contracts, not physical feasibility. Do not execute the entire legacy test suite or historical runner defaults.
+
+No remote is configured. No project-wide software or asset license is inferred; review is pending.

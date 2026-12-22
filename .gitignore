@@ -1,0 +1,25 @@
+# Source checkout bootstrap; no unreviewed data or binary assets in commits.
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.env
+.env.*
+API_KEY.sh
+api_key.sh
+*.pem
+*.key
+*.p12
+*.pfx
+/private/
+/results/
+/logs/
+/artifacts/
+/archive/
+/assets/
+/src/thesis/models/
+/.vscode/
+/outputs/
+# Explicit exclusion receipts remain under docs/migration/.

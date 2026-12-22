@@ -1,0 +1,22 @@
+{
+  "confirmed_imports": [
+    "numpy",
+    "scipy",
+    "pybullet",
+    "Pillow",
+    "google-genai",
+    "pydantic"
+  ],
+  "test_dependencies": [
+    "pytest"
+  ],
+  "separate_native_environment": [
+    "cadquery",
+    "OpenCascade dependencies"
+  ],
+  "python_observed": "3.10.20",
+  "cad_python_observed": "3.11.16",
+  "environment_yaml_is_historical": true,
+  "installation_or_build_performed": false,
+  "packaging": "deferred_until_resource_closure_is_portable"
+}

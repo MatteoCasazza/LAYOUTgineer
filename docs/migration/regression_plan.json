@@ -1,0 +1,774 @@
+{
+  "tests": [
+    {
+      "id": "O01",
+      "tier": "offline",
+      "area": "geometry_domain",
+      "files": [
+        {
+          "path": "tests/test_industrial_kitting_domain.py",
+          "exists": true,
+          "test_nodes": [
+            "TestIndustrialKittingDomain::test_valid_candidate_is_in_domain",
+            "TestIndustrialKittingDomain::test_positive_pi_yaw_is_outside_domain",
+            "TestIndustrialKittingDomain::test_negative_pi_yaw_is_inside_yaw_domain",
+            "TestIndustrialKittingDomain::test_station_outside_table_is_invalid",
+            "TestIndustrialKittingDomain::test_station_station_overlap_is_invalid",
+            "TestIndustrialKittingDomain::test_robot_station_overlap_is_invalid",
+            "TestIndustrialKittingDomain::test_rotated_tray_inside_table_is_valid"
+          ],
+          "main_diagnostic": false
+        },
+        {
+          "path": "tests/test_case2_candidate_domain.py",
+          "exists": true,
+          "test_nodes": [
+            "test_nominal_document_has_complete_geometric_domain",
+            "test_canonical_immutable_json_roundtrip_and_no_aliases",
+            "test_p6_fanuc_is_allowed_proposal_not_physical_pass",
+            "test_document_outside_table_example",
+            "test_document_precedence_example",
+            "test_exact_resources_missing_and_extra",
+            "test_exact_allocation_task_presence",
+            "test_missing_and_duplicate_scheduled_task",
+            "test_duplicate_inside_batch",
+            "test_robot_occupied_twice",
+            "test_predecessor_in_same_batch_is_invalid",
+            "test_batch_size_and_empty_schedule",
+            "test_nonfinite_coordinates_are_stable_serializable_rejections",
+            "test_coordinates_require_numbers",
+            "test_yaw_outside_half_open_domain",
+            "test_negative_pi_is_allowed_without_wrap",
+            "test_p6_rejects_unregistered_grasp_robot_combination",
+            "test_rotated_footprint_not_only_center",
+            "test_known_footprints_overlap",
+            "test_base_footprints_come_from_existing_mounting_models",
+            "test_dimensions_are_existing_scene_and_p6_config",
+            "test_strict_json",
+            "test_invalid_candidate_never_loads_geometry",
+            "test_input_configuration_error_is_not_domain_rejection",
+            "test_literal_bridge_does_not_execute_impure_config",
+            "test_public_api_valid_and_invalid_do_not_even_import_pybullet",
+            "test_unsupported_structure_and_identifiers",
+            "test_unknown_task_in_batches",
+            "test_extra_root_pose_and_allocation_keys_rejected",
+            "test_known_footprint_exact_boundary_and_strict_overlap",
+            "test_partial_result_and_failure_order_repeat_exactly",
+            "test_missing_source_footprint_is_configuration_error"
+          ],
+          "main_diagnostic": false
+        }
+      ],
+      "acceptance": "Containment, rotated footprints, overlap, finite types, half-open yaw. Select pure tests; preserve exact rejection categories.",
+      "executed": false
+    },
+    {
+      "id": "O02",
+      "tier": "offline",
+      "area": "geometry_roundoff",
+      "files": [
+        {
+          "path": "tests/test_case2_geometry_roundoff_feedback.py",
+          "exists": true,
+          "test_nodes": [
+            "test_exact_decimal_source_construction_is_contact_and_historical_result_immutable",
+            "test_oriented_separation_contact_and_real_small_overlap",
+            "test_roundoff_rule_scales_without_fixed_metric_allowance",
+            "test_first_stop_from_actual_compacts_and_corruption_is_not_ignored",
+            "test_fake_best_null_feedback_precise_stops_and_resume"
+          ],
+          "main_diagnostic": false
+        }
+      ],
+      "acceptance": "Boundary vs actual overlap; preserve Case2 ULP guard. File mixes pure tests and historical fixtures: select nodeids.",
+      "executed": false
+    },
+    {
+      "id": "O03",
+      "tier": "offline_numeric",
+      "area": "kinematics",
+      "files": [
+        {
+          "path": "tests/test_ur5e_analytic_ik.py",
+          "exists": true,
+          "test_nodes": [],
+          "main_diagnostic": true
+        },
+        {
+          "path": "tests/test_ur5e_custom_fk.py",
+          "exists": true,
+          "test_nodes": [],
+          "main_diagnostic": true
+        },
+        {
+          "path": "tests/test_joint_angle_representations.py",
+          "exists": true,
+          "test_nodes": [],
+          "main_diagnostic": true
+        }
+      ],
+      "acceptance": "These files primarily expose main() diagnostics, not pytest tests. Add future asserting wrappers; FK/IK residuals, limits and equivalent representations.",
+      "executed": false
+    },
+    {
+      "id": "O04",
+      "tier": "offline",
+      "area": "decoder",
+      "files": [
+        {
+          "path": "tests/test_fixed_reach_layout_v1.py",
+          "exists": true,
+          "test_nodes": [
+            "test_curved_disk_area_and_hole_not_polygonal_approximation",
+            "test_disconnected_components_all_available",
+            "test_empty_no_snap_resampling_or_yaw_change",
+            "test_fixed_reference_and_deterministic_four_methods",
+            "test_original_gate_checks_all_seven_and_integrity",
+            "test_disk_reduction_matches_matrix_for_yaws_and_boundaries",
+            "test_parser_21_dimensions_22_orders_all_values",
+            "test_numeric_cap_preserves_raw_partial_and_failure",
+            "test_fake_batches_invalid_missing_duplicates_and_parity",
+            "test_diagnostic_order_is_lexicographic_never_J",
+            "test_GA_no_J_selection_and_crossover_explicitly_versioned",
+            "test_prompt_Base_RCP_only_fixed_block_no_source_nominal_examples",
+            "test_curved_numeric_cap_keeps_partial_cells_and_does_not_retry"
+          ],
+          "main_diagnostic": false
+        },
+        {
+          "path": "tests/test_offline_world_inverse_v1.py",
+          "exists": true,
+          "test_nodes": [
+            "test_area_inverse_disconnected_roundtrip",
+            "test_no_snap_outside_or_halfopen_boundary",
+            "test_four_categories_and_measured_collateral",
+            "test_metrics_wrap_and_missing",
+            "test_real_decoder_inverse_own_layout_and_local_target",
+            "test_targets_outside_domain_and_hashes_before_decode",
+            "test_preregistered_tolerances_and_finite_inverse_caps",
+            "test_frozen_cohort_exact_targets_and_own_order",
+            "test_original_decoder_files_still_pinned",
+            "test_completed_result_bindings_and_measured_errors"
+          ],
+          "main_diagnostic": false
+        },
+        {
+          "path": "tests/test_world_normalized_v2.py",
+          "exists": true,
+          "test_nodes": [
+            "test_new_RCP_text_only_strings_change_and_common_prompt_parity",
+            "test_installed_SDK_serializes_gene_bounds_and_count6",
+            "test_each_historical_RCP_negative_selector_remains_invalid",
+            "test_unchanged_local_halfopen_no_clamp_or_conversion",
+            "test_schema_bounds_only_genes_and_same_contract_in_refinement",
+            "test_valid_fake_batch_decodes_six_then_stops_no_physics",
+            "test_HTTP_errors_terminal_with_only503_retry",
+            "test_negative_or_one_response_records_gene_audits_without_decode",
+            "test_crash_resume_preserves_response_encoding_and_journal",
+            "test_uncertain_send_and_encoding_never_repeated",
+            "test_uncertain_decoder_stops_without_second_call",
+            "test_partial_or_nonSTOP_never_decodes",
+            "test_hash_corruption_is_detected_before_resume",
+            "test_corrupted_raw_response_rejected_before_recovery",
+            "test_no_new_campaign_prepared_and_gene_audits_cover_all_values",
+            "test_both_schema_modes_serialize_with_actual_SDK",
+            "test_nonfinite_genes_are_still_rejected_without_conversion",
+            "test_unknown_invocation_halts_without_any_API"
+          ],
+          "main_diagnostic": false
+        }
+      ],
+      "acceptance": "21 finite half-open genes, catalog 22, no repair/resampling, inverse roundtrip, gates and unresolved categories; pc5 reference files required.",
+      "executed": false
+    },
+    {
+      "id": "O05",
+      "tier": "offline",
+      "area": "candidate_generation",
+      "files": [
+        {
+          "path": "tests/test_random_search.py",
+          "exists": true,
+          "test_nodes": [
+            "TestRandomSearch::test_budget_controls_number_of_evaluations",
+            "TestRandomSearch::test_same_seed_is_deterministic",
+            "TestRandomSearch::test_best_objective_is_minimum",
+            "TestRandomSearch::test_infeasible_candidates_cannot_be_best",
+            "TestRandomSearch::test_callback_receives_every_evaluation",
+            "TestRandomSearch::test_non_positive_budget_is_rejected"
+          ],
+          "main_diagnostic": false
+        },
+        {
+          "path": "tests/test_genetic_search.py",
+          "exists": true,
+          "test_nodes": [
+            "TestGeneticSearch::test_budget_is_exact",
+            "TestGeneticSearch::test_same_seed_is_deterministic",
+            "TestGeneticSearch::test_best_objective_is_global_minimum",
+            "TestGeneticSearch::test_infeasible_population_has_no_best",
+            "TestGeneticSearch::test_variation_is_used_after_initial_population",
+            "TestGeneticSearch::test_callback_receives_every_evaluation",
+            "TestGeneticSearch::test_population_cannot_exceed_budget"
+          ],
+          "main_diagnostic": false
+        },
+        {
+          "path": "tests/test_vlm_search.py",
+          "exists": true,
+          "test_nodes": [
+            "TestVLMSearch::test_budget_is_exact",
+            "TestVLMSearch::test_global_best_is_reported",
+            "TestVLMSearch::test_only_previous_generation_feasible_parents_are_used",
+            "TestVLMSearch::test_failed_candidates_are_not_parents",
+            "TestVLMSearch::test_callback_receives_every_evaluation",
+            "TestVLMSearch::test_invalid_budget_is_rejected"
+          ],
+          "main_diagnostic": false
+        },
+        {
+          "path": "tests/test_ga_industrial_case2_v1.py",
+          "exists": true,
+          "test_nodes": [
+            "test_literal_selection_and_crossover",
+            "test_zero_feasible_fallback_is_literal_case1_rng",
+            "test_only_terminal_finite_complete_is_selectable",
+            "test_identical_resources_skip_alpha_draws",
+            "test_all_crossovers_precede_mutation_and_yaw_is_circular",
+            "test_additive_clamping_half_open_edges_and_draw_order",
+            "test_reference_case1_operator_order_on_normalized_resources",
+            "test_20x4_no_duplicates_finalize_export_and_no_history",
+            "test_transaction_recovery_middle_generation_exact_same_rng",
+            "test_partial_generation_resume_without_reseed",
+            "test_uncertain_dispatch_never_retried_and_explicit_censor",
+            "test_storage_pause_before_reservation_and_resumption",
+            "test_nonadmitted_slots_consume_budget_without_native_entry",
+            "test_technical_root_forbids_native_worker",
+            "test_final_PASS_invalidated_by_resealed_record_change",
+            "test_original_root_not_needed_even_as_directory",
+            "test_nesting_in_historical_campaign_refused",
+            "test_case1_real_run_proposals_reconstruct_without_evaluation",
+            "test_real_scientific_contract_roundtrip_and_no_WF20_dependency",
+            "test_journal_intent_recovers_exactly_once",
+            "test_inflight_storage_pause_cannot_be_silently_retried",
+            "test_scientific_noncomplete_categories_never_collapsed",
+            "test_actual_scientific_materialization_retention_recovery_without_physics",
+            "test_actual_FAST_retention_verification_of_synthetic_physical_reports",
+            "test_wrong_root_rejected_without_creating_even_lock",
+            "test_real_idle_worker_boots_and_exits_without_dispatch",
+            "test_incremental_capacity_exact_boundary_and_advisory_projection",
+            "test_default_policy_runs_when_projection_does_not_fit",
+            "test_default_policy_low_space_consumes_no_slot_or_rng",
+            "test_pre_dispatch_pause_resumes_identical_transaction",
+            "test_production_reserve_cannot_be_lowered",
+            "test_native_reserve_and_scientific_budgets_unchanged"
+          ],
+          "main_diagnostic": false
+        }
+      ],
+      "acceptance": "Exact RNG/candidate sequence on fixtures; previous generation feedback; tournament vs uniform selection; invalid proposals consume budget.",
+      "executed": false
+    },
+    {
+      "id": "O06",
+      "tier": "offline",
+      "area": "objective",
+      "files": [
+        {
+          "path": "tests/test_industrial_kitting_objective.py",
+          "exists": true,
+          "test_nodes": [
+            "TestIndustrialKittingObjective::test_reference_min_normalizes_to_zero",
+            "TestIndustrialKittingObjective::test_reference_max_normalizes_to_one",
+            "TestIndustrialKittingObjective::test_normalization_is_not_clamped",
+            "TestIndustrialKittingObjective::test_weighted_objective",
+            "TestIndustrialKittingObjective::test_objective_can_be_negative",
+            "TestIndustrialKittingObjective::test_objective_can_exceed_one",
+            "TestIndustrialKittingObjective::test_infeasible_candidate_has_no_objective",
+            "TestIndustrialKittingObjective::test_degenerate_reference_range_is_rejected"
+          ],
+          "main_diagnostic": false
+        },
+        {
+          "path": "tests/test_case2_timing_profile.py",
+          "exists": true,
+          "test_nodes": [
+            "test_invalid_parameters_are_incomplete_before_DIRECT",
+            "test_absent_parameters_are_incomplete",
+            "test_one_shared_profile_and_fingerprint_no_method_overrides",
+            "test_all_dwells_hold_joints_and_shift_only_clock",
+            "test_invalid_dwells_are_incomplete",
+            "test_DIRECT_profiled_P3_full_task_and_stationary_waits",
+            "test_unreadable_or_malformed_profile_is_incomplete",
+            "test_runtime_piece_drift_during_wait_is_unresolved"
+          ],
+          "main_diagnostic": false
+        },
+        {
+          "path": "tests/test_handoff_home_v1.py",
+          "exists": true,
+          "test_nodes": [
+            "test_two_handoffs_and_existing_parking_preserved",
+            "test_all_22_orders_same_rule_for_every_method",
+            "test_already_HOME_checks_both_robots_without_search_or_motion",
+            "test_parking_cannot_change_other_robot_pieces_or_inventory",
+            "test_fake_complete_cycle_replays_in_one_scene_and_accounts_parking",
+            "test_resume_skips_completed_tasks_and_handoff",
+            "test_budget_stop_during_handoff_keeps_last_completed_boundary",
+            "test_reference_paths_forbidden_before_scene",
+            "test_handoff_time_guard_preserves_inventory_and_does_not_refill_budget"
+          ],
+          "main_diagnostic": false
+        }
+      ],
+      "acceptance": "Case1 unclamped min-max incl negative J; Case2 ratio objective and null incomplete. Timing test file mixes DIRECT tests: whitelist pure nodes.",
+      "executed": false
+    },
+    {
+      "id": "O07",
+      "tier": "offline_fake",
+      "area": "collision_policy",
+      "files": [
+        {
+          "path": "tests/test_case2_part_pair_cad.py",
+          "exists": true,
+          "test_nodes": [
+            "test_general_pair_valid_zero_and_positive",
+            "test_both_boolean_orders_mandatory",
+            "test_only_named_ambiguous_pairs_are_cleared_not_measured_tool_or_other_robot",
+            "test_exact_cache_keys_both_ids_and_both_world_poses",
+            "test_error_keeps_unresolved_reason_and_is_cached",
+            "test_elapsed_cad_exhaustion_stays_unresolved_with_budget_reason",
+            "test_no_query_for_measured_only_released_or_bad_carried_transform",
+            "test_unknown_static_or_anonymous_failure_never_cleared",
+            "test_P2_direct_provenance_and_actual_STEP_exports"
+          ],
+          "main_diagnostic": false
+        },
+        {
+          "path": "tests/test_case2_exact_goal_release.py",
+          "exists": true,
+          "test_nodes": [
+            "test_nominal_release_exact_goal_open_tool_and_separate_carried_witness",
+            "test_positive_collision_before_event_never_releases",
+            "test_positive_volume_at_goal_is_fail_for_every_named_pair",
+            "test_cad_error_or_indeterminate_at_goal_remains_unresolved",
+            "test_endpoint_robot_tool_passive_and_joint_gate_remains_blocking",
+            "test_fk_failure_blocks_event",
+            "test_post_release_robot_collision_is_not_overridden_by_zero_cad",
+            "test_policy_general_for_other_parts_without_p3_pair_exemptions",
+            "test_nonrelease_waypoint_uses_original_carried_collision_checks",
+            "test_exact_cad_cache_separates_goal_and_transport_and_pair",
+            "test_false_boolean_validity_cannot_clear_goal",
+            "test_saved_recorded_edge_passes_only_after_explicit_release"
+          ],
+          "main_diagnostic": false
+        },
+        {
+          "path": "tests/test_case2_joint_detour.py",
+          "exists": true,
+          "test_nodes": [
+            "test_direct_collides_but_deterministic_intermediate_route_passes",
+            "test_direct_pass_skips_search_and_carried_pose_is_preserved",
+            "test_detour_preserves_piece_phase_tool_and_initial_contact_scope",
+            "test_exhaustion_has_no_physical_impossibility_status",
+            "test_wall_cap_checked_after_operation_and_retains_witness",
+            "test_detours_do_not_grant_contact_at_intermediate_vertices",
+            "test_invalid_budgets"
+          ],
+          "main_diagnostic": false
+        }
+      ],
+      "acceptance": "Zero vs any positive CAD volume, unresolved, exact release, intermediate permissions; fake checker never validates real geometry.",
+      "executed": false
+    },
+    {
+      "id": "O08",
+      "tier": "offline_fake",
+      "area": "complete_cycle",
+      "files": [
+        {
+          "path": "tests/test_case2_cycle_v2.py",
+          "exists": true,
+          "test_nodes": [
+            "test_complete_cycle_persists_both_robots_and_commits_before_final_HOME",
+            "test_failed_release_or_retreat_never_commits_inventory",
+            "test_final_HOME_failure_keeps_installed_inventory_but_no_makespan",
+            "test_candidate_samples_shared_with_search_replay_and_tool_holds",
+            "test_parallel_batches_are_not_silently_serialized",
+            "test_v1_default_is_unchanged_and_v2_is_explicit",
+            "test_wall_budget_uses_one_global_clock_and_finite_task_scopes",
+            "test_backend_cannot_silently_change_persistent_state",
+            "test_real_planner_adapter_uses_actual_wait_pose_and_no_HOME_reset"
+          ],
+          "main_diagnostic": false
+        },
+        {
+          "path": "tests/test_case2_task_frontier.py",
+          "exists": true,
+          "test_nodes": [
+            "test_dead_end_after_grasp_backtracks_to_retained_parent_and_commits_once_after_retreat",
+            "test_repeatability_with_different_fake_clock_and_logging_speeds",
+            "test_global_budget_is_shared_and_failure_keeps_owner_inventory_uncommitted",
+            "test_watchdog_is_timeout_incomplete_and_not_work_exhausted",
+            "test_failed_release_is_not_propagated_and_never_commits",
+            "test_checkpoint_written_only_after_complete_task_and_general_evaluator_stops_at_commit",
+            "test_previous_policy_default_unchanged",
+            "test_phase_work_and_wall_are_not_reset_by_visiting_other_phases",
+            "test_free_search_plan_with_colliding_replay_never_creates_frontier_state"
+          ],
+          "main_diagnostic": false
+        },
+        {
+          "path": "tests/test_handoff_home_v1.py",
+          "exists": true,
+          "test_nodes": [
+            "test_two_handoffs_and_existing_parking_preserved",
+            "test_all_22_orders_same_rule_for_every_method",
+            "test_already_HOME_checks_both_robots_without_search_or_motion",
+            "test_parking_cannot_change_other_robot_pieces_or_inventory",
+            "test_fake_complete_cycle_replays_in_one_scene_and_accounts_parking",
+            "test_resume_skips_completed_tasks_and_handoff",
+            "test_budget_stop_during_handoff_keeps_last_completed_boundary",
+            "test_reference_paths_forbidden_before_scene",
+            "test_handoff_time_guard_preserves_inventory_and_does_not_refill_budget"
+          ],
+          "main_diagnostic": false
+        }
+      ],
+      "acceptance": "Seven commits, passive robot preserved, handoff motions, HOME endpoints, final selected replay, no fresh IK in replay, fake authority flagged.",
+      "executed": false
+    },
+    {
+      "id": "O09",
+      "tier": "offline_fake",
+      "area": "persistence",
+      "files": [
+        {
+          "path": "tests/test_random_resume.py",
+          "exists": true,
+          "test_nodes": [
+            "test_exact_random_resume",
+            "test_state_mismatch_before_evaluator",
+            "test_complete_state_does_not_evaluate",
+            "test_experiment_api_forwards_checkpoint_and_resume",
+            "test_runner_pending_resume_and_cumulative_time",
+            "test_runner_mismatch_rejected_before_api",
+            "test_resume_forbidden_options",
+            "test_legacy_and_explicit_seed_rejected",
+            "test_record_order_rejected"
+          ],
+          "main_diagnostic": false
+        },
+        {
+          "path": "tests/test_vlm_resume.py",
+          "exists": true,
+          "test_nodes": [
+            "test_exact_resume_matches_ordinary_search",
+            "test_evaluator_interruption_uses_saved_batch_without_new_proposal",
+            "test_provider_failure_retries_same_proposal_only_on_resume",
+            "test_legacy_rcp_fixture_migration_read_only",
+            "test_legacy_ambiguous_or_incomplete_rejected",
+            "test_legacy_config_mismatch_rejected",
+            "test_rcp_mismatch_rejected",
+            "test_invalid_state_rejected_before_proposal_or_evaluation",
+            "test_runner_resume_pending_lineage_and_complete_noop",
+            "test_experiment_complete_needs_no_client_or_problem",
+            "test_runner_incompatible_cli_does_not_write_or_run",
+            "test_corrupt_pending_state_rejected",
+            "test_legacy_continuation_with_fake_preserves_records_and_metadata_gap",
+            "test_pending_commit_failure_never_starts_evaluation",
+            "test_runner_provider_failure_preserves_previous_batch",
+            "test_resume_finalization_after_last_checkpoint_needs_no_client",
+            "test_experiment_mismatch_before_client_or_problem"
+          ],
+          "main_diagnostic": false
+        },
+        {
+          "path": "tests/test_case2_checkpoint_v2.py",
+          "exists": true,
+          "test_nodes": [
+            "test_migration_lossless_and_one_time_only",
+            "test_resume_hashes_evidence_without_JSON_decoding_history",
+            "test_cost_update_never_rewrites_immutable_operations",
+            "test_interruption_before_manifest_replace_preserves_previous_boundary",
+            "test_interrupted_blob_publication_does_not_publish_a_partial_operation",
+            "test_corruption_or_missing_evidence_is_rejected_before_scene",
+            "test_round_trip_resume_skips_completed_actions_and_extended_report_is_explicit",
+            "test_native_v2_capture_and_interrupted_resume",
+            "test_migration_cannot_change_seed_or_domain",
+            "test_failed_fsync_during_manifest_write_keeps_old_checkpoint"
+          ],
+          "main_diagnostic": false
+        },
+        {
+          "path": "tests/test_case2_cycle_portfolio_resume.py",
+          "exists": true,
+          "test_nodes": [
+            "test_resume_skips_completed_tasks_and_parking_and_preserves_makespan",
+            "test_resume_after_final_parking_dispatches_no_completed_operation",
+            "test_incompatible_or_corrupt_resume_rejected_before_scene",
+            "test_changed_candidate_and_overwrite_rejected",
+            "test_atomic_write_failure_keeps_previous_checkpoint",
+            "test_edge_only_general_diagnostic_never_starts_grasp",
+            "test_policy_does_not_enable_reference_or_case1_options",
+            "test_general_task_fallback_covers_second_branch_and_restores_cad_budget_view"
+          ],
+          "main_diagnostic": false
+        }
+      ],
+      "acceptance": "Fault injection before/after blob/manifest, corruption, RNG/cursors, no duplicate sealed work, identity mismatch rejected.",
+      "executed": false
+    },
+    {
+      "id": "O10",
+      "tier": "offline_fake",
+      "area": "API_transport",
+      "files": [
+        {
+          "path": "tests/test_gemini_structured_generator.py",
+          "exists": true,
+          "test_nodes": [
+            "TestGeminiStructuredGenerator::test_uses_requested_model_prompt_schema_and_seed",
+            "TestGeminiStructuredGenerator::test_parsed_pydantic_response_is_converted_to_dict",
+            "TestGeminiStructuredGenerator::test_text_json_is_used_as_fallback",
+            "TestGeminiStructuredGenerator::test_empty_response_is_rejected",
+            "TestGeminiStructuredGenerator::test_invalid_attempt_count_is_rejected",
+            "TestGeminiStructuredGenerator::test_negative_retry_delay_is_rejected",
+            "TestGeminiStructuredGenerator::test_safe_telemetry_immediate_success_retry_and_final_failure",
+            "TestGeminiStructuredGenerator::test_telemetry_resets_between_calls_and_parse_failure_is_failure",
+            "TestGeminiStructuredGenerator::test_disabled_telemetry_does_not_read_clock",
+            "TestGeminiStructuredGenerator::test_nonretryable_error_does_not_sleep",
+            "TestGeminiStructuredGenerator::test_interrupted_backoff_does_not_count_an_unstarted_retry"
+          ],
+          "main_diagnostic": false
+        },
+        {
+          "path": "tests/test_gemini_telemetry_integration.py",
+          "exists": true,
+          "test_nodes": [
+            "test_cli_failed_partial_resume_final_and_old_config",
+            "test_ordinary_optimization_and_generator_output_unchanged",
+            "test_visual_smoke_failure_prints_only_safe_telemetry"
+          ],
+          "main_diagnostic": false
+        },
+        {
+          "path": "tests/test_world_campaign_20x4_API_v1.py",
+          "exists": true,
+          "test_nodes": [
+            "test_prepare_fresh_320_and_protocol",
+            "test_503_then_success_same_payload_and_backoff",
+            "test_six503_pause_block_other_methods_resume_success",
+            "test_three_sessions_cap_keeps_pending_no_calls",
+            "test_400_504_stop_distinct_no_retry",
+            "test_uncertain_send_no_retry",
+            "test_crash_after_response_never_resends",
+            "test_cooperative_900s_no_new_send_and_inflight_can_exceed",
+            "test_received_invalid_is_consumed_never_regenerated",
+            "test_sdk_transport_no_hidden_retry",
+            "test_hash_tamper_caught",
+            "test_schema_validation_error_stops_with_distinct_reason",
+            "test_third_session_response_recovered_despite_session_cap",
+            "test_client_setup_error_has_no_send_or_auto_retry"
+          ],
+          "main_diagnostic": false
+        },
+        {
+          "path": "tests/test_case2_vlm_benchmark_503_20261110_v3.py",
+          "exists": true,
+          "test_nodes": [
+            "test_two_imported_attempts_are_distinct_counted_and_byte_identical",
+            "test_scientific_settings_prompt_schema_and_request_unchanged",
+            "test_third_attempt_waits_60_then_success_no_budget_reset",
+            "test_imported_two_plus_three_503_exhaust_five_never_six",
+            "test_fresh_RCP_has_30_60_120_240_same_policy",
+            "test_other_HTTP_never_retried",
+            "test_timeout_after_intent_no_further_retry",
+            "test_invalid_200_not_retried",
+            "test_restart_after_durable_boundary_never_duplicates",
+            "test_restart_interrupted_backoff_repeats_full_wait_without_HTTP_reservation",
+            "test_wall_clock_jump_cannot_shorten_monotonic_wait",
+            "test_cancellation_during_wait_spends_no_HTTP",
+            "test_uncertain_physical_call_never_repeated",
+            "test_missing_import_evidence_stops_migration",
+            "test_hash_and_ancestry_tampering_detected",
+            "test_backoff_proof_shortened_to_zero_rejected",
+            "test_only_one_child_and_parents_stay_byte_identical",
+            "test_execution_order_unchanged",
+            "test_200_HTTP_accounting_cap_with_transport_only_fixtures",
+            "test_cli_gates_and_no_real_sleep_or_clock_override"
+          ],
+          "main_diagnostic": false
+        }
+      ],
+      "acceptance": "Injected fake clients; retries/accounting exact to each protocol. Enforce provider/subprocess barriers; no live services.",
+      "executed": false
+    },
+    {
+      "id": "S01",
+      "tier": "simulation",
+      "area": "scene_collision",
+      "files": [
+        {
+          "path": "tests/test_industrial_kitting_pybullet.py",
+          "exists": true,
+          "test_nodes": [
+            "TestIndustrialKittingPyBullet::test_complete_scene_loads",
+            "TestIndustrialKittingPyBullet::test_scene_contains_nine_bodies",
+            "TestIndustrialKittingPyBullet::test_station_position_matches_resolved_scene",
+            "TestIndustrialKittingPyBullet::test_components_are_cylinders",
+            "TestIndustrialKittingPyBullet::test_robot_base_matches_candidate"
+          ],
+          "main_diagnostic": false
+        },
+        {
+          "path": "tests/test_industrial_kitting_collision_sync.py",
+          "exists": true,
+          "test_nodes": [
+            "test_only_local_detection_is_skipped",
+            "test_all_four_industrial_call_sites_opt_in",
+            "test_industrial_segment_forwards_flag_after_synchronizing_setters"
+          ],
+          "main_diagnostic": false
+        },
+        {
+          "path": "tests/test_case2_endpoint_ik.py",
+          "exists": true,
+          "test_nodes": [
+            "test_all_48_targets_per_layout_reference_v2_and_preserve_nominal",
+            "test_seed_search_deterministic_and_inside_limits",
+            "test_pose_residual_and_explicit_acceptance_thresholds",
+            "test_endpoint_part_state_and_installed_predecessors",
+            "test_all_branches_considered_and_four_distinct_states",
+            "test_smoke_direct_mapping_fk_limits_and_cleanup",
+            "test_stage_two_never_runs_after_failed_smoke",
+            "test_contact_compaction_keeps_exact_minimum_and_count",
+            "test_intentional_contact_only_on_expected_tool_links"
+          ],
+          "main_diagnostic": false
+        }
+      ],
+      "acceptance": "Fresh DIRECT scenes, model mappings, collision witnesses, sources unchanged; endpoints do not certify paths. Endpoint test file mixes mocks and native tests.",
+      "executed": false
+    },
+    {
+      "id": "S02",
+      "tier": "simulation",
+      "area": "case1_complete_cycle",
+      "files": [
+        {
+          "path": "tests/test_industrial_kitting_sequence_validator.py",
+          "exists": true,
+          "test_nodes": [
+            "TestIndustrialKittingSequenceValidator::test_waypoint_uses_complete_6d_transform",
+            "TestIndustrialKittingSequenceValidator::test_invalid_waypoint_transform_is_rejected",
+            "TestIndustrialKittingSequenceValidator::test_all_twenty_seven_6d_waypoints_have_analytical_ik",
+            "TestIndustrialKittingSequenceValidator::test_all_6d_waypoints_have_collision_free_endpoint_branch",
+            "TestIndustrialKittingSequenceValidator::test_industrial_tasks_can_be_adapted_to_exact_dp",
+            "TestIndustrialKittingSequenceValidator::test_industrial_canonical_pose_is_exact_goal_pose",
+            "TestIndustrialKittingSequenceValidator::test_nominal_candidate_completes_full_three_component_sequence",
+            "TestIndustrialKittingSequenceValidator::test_full_sequence_ends_with_exact_component_goal_poses"
+          ],
+          "main_diagnostic": false
+        }
+      ],
+      "acceptance": "Whitelist nominal full sequence and exact goal tests; compare scene state, feasibility, T/A/J and selected paths with baseline.",
+      "executed": false
+    },
+    {
+      "id": "S03",
+      "tier": "simulation_expensive",
+      "area": "CAD_native",
+      "files": [
+        {
+          "path": "scripts/case2/diagnostics/case2_part_pair_cad_worker.py",
+          "exists": true,
+          "test_nodes": [],
+          "main_diagnostic": true
+        }
+      ],
+      "acceptance": "New bounded fixtures in thesis-cad; forward/reverse booleans, valid STEP, units and terminal contact. No writes to historical diagnostics outputs.",
+      "executed": false
+    },
+    {
+      "id": "R01",
+      "tier": "data_only",
+      "area": "known_results",
+      "files": [
+        {
+          "path": "results/industrial_kitting/final_v1_random_seed7_budget100.json",
+          "exists": true
+        },
+        {
+          "path": "results/industrial_kitting/final_v1_ga_seed7_budget100.json",
+          "exists": true
+        },
+        {
+          "path": "results/industrial_kitting/final_v1_vlm_baseline_seed7_budget100.json",
+          "exists": true
+        },
+        {
+          "path": "results/industrial_kitting/final_v1_vlm_rcp_seed7_budget100.json",
+          "exists": true
+        },
+        {
+          "path": "artifacts/wf20_fast_final_320_v1_20261108/slots_scientific.csv",
+          "exists": true
+        },
+        {
+          "path": "artifacts/case2_gik1_final_v1/slots_scientific.csv",
+          "exists": true
+        }
+      ],
+      "acceptance": "Re-read stored scores/formulas and package hashes. No simulation, no independent experimental replication.",
+      "executed": false
+    },
+    {
+      "id": "R02",
+      "tier": "simulation_replay_expensive",
+      "area": "known_case2_replay",
+      "files": [
+        {
+          "path": "src/thesis/benchmarks/handoff_replay_v1.py",
+          "exists": true,
+          "test_nodes": [],
+          "main_diagnostic": false
+        }
+      ],
+      "acceptance": "Select only a checkpoint whose entire object closure exists and passes hashes; replay own recorded paths with no candidates/IK. WF20 best replay blocked if pruned objects unavailable.",
+      "executed": false
+    },
+    {
+      "id": "R03",
+      "tier": "simulation_expensive",
+      "area": "fresh_case2_complete_cycle",
+      "files": [
+        {
+          "path": "src/thesis/benchmarks/handoff_evaluator_v1.py",
+          "exists": true,
+          "test_nodes": [],
+          "main_diagnostic": false
+        }
+      ],
+      "acceptance": "At most one preregistered reference candidate, planning seed7 and explicit original work/edge/task/candidate budgets. New output only; no V5 or historical resume. Wall censoring distinct from semantic regression.",
+      "executed": false
+    },
+    {
+      "id": "A01",
+      "tier": "live_API_optional",
+      "area": "provider_interoperability",
+      "files": [
+        {
+          "path": "src/thesis/llm/gemini_structured_generator.py",
+          "exists": true,
+          "test_nodes": [],
+          "main_diagnostic": false
+        }
+      ],
+      "acceptance": "Not required for numerical migration equivalence. Separate approval specifying provider/model, sends, token/cost cap and output. Responses cannot be expected byte-identical.",
+      "executed": false
+    }
+  ],
+  "policy": "No execution in Phase2; select nodeids after fixture/side-effect closure review; no pytest whole-tree invocation"
+}
