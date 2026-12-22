@@ -1,0 +1,39 @@
+{
+  "schema": "case2_cycle_candidate_v2",
+  "layout": {
+    "UR5e_base": {"x": -0.33351275001880626, "y": -0.48867875501291363, "yaw": 0.96007},
+    "Fanuc_base": {"x": 0.35, "y": 0.5, "yaw": -2.181522},
+    "source_P1": {"x": -0.4, "y": -0.09, "yaw": 0.0},
+    "source_P2": {"x": -0.22, "y": -0.22, "yaw": 0.0},
+    "source_P3": {"x": -0.03, "y": -0.22, "yaw": 0.0},
+    "source_P4": {"x": 0.17, "y": -0.22, "yaw": 0.0},
+    "source_P5": {"x": 0.39, "y": -0.18, "yaw": 0.0},
+    "source_P6": {"x": 0.4, "y": 0.015, "yaw": 0.0},
+    "source_P7": {"x": -0.4, "y": 0.18, "yaw": 0.0},
+    "assembly_fixture": {"x": 0.0, "y": 0.16, "yaw": 0.0}
+  },
+  "allocation": {
+    "P1": {"robot": "Fanuc", "grasp_variant": "nominal"},
+    "P2": {"robot": "Fanuc", "grasp_variant": "nominal"},
+    "P3": {"robot": "UR5e", "grasp_variant": "nominal"},
+    "P4": {"robot": "Fanuc", "grasp_variant": "nominal"},
+    "P5": {"robot": "Fanuc", "grasp_variant": "nominal"},
+    "P6": {"robot": "UR5e", "grasp_variant": "nominal"},
+    "P7": {"robot": "Fanuc", "grasp_variant": "nominal"}
+  },
+  "schedule": {
+    "mode": "sequential_actions_v2",
+    "actions": [
+      {"id": "P1", "kind": "task", "task": "P1", "after": []},
+      {"id": "P2", "kind": "task", "task": "P2", "after": ["P1"]},
+      {"id": "P4", "kind": "task", "task": "P4", "after": ["P2"]},
+      {"id": "P3", "kind": "task", "task": "P3", "after": ["P4"]},
+      {"id": "P5", "kind": "task", "task": "P5", "after": ["P3"]},
+      {"id": "park_Fanuc_after_P5", "kind": "parking", "robot": "Fanuc", "target": "HOME", "after": ["P5"]},
+      {"id": "P6", "kind": "task", "task": "P6", "after": ["park_Fanuc_after_P5"]},
+      {"id": "park_UR5e_after_P6", "kind": "parking", "robot": "UR5e", "target": "HOME", "after": ["P6"]},
+      {"id": "P7", "kind": "task", "task": "P7", "after": ["park_UR5e_after_P6"]},
+      {"id": "park_Fanuc_after_P7", "kind": "parking", "robot": "Fanuc", "target": "HOME", "after": ["P7"]}
+    ]
+  }
+}

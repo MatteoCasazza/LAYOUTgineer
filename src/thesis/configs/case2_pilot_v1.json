@@ -1,0 +1,10 @@
+{
+  "schema": "case2_pilot_v1_config", "count": 10, "generation_seed": 7,
+  "planning_seed": 7, "variant": "case2_cycle_v2", "policy": "TaskFrontierPolicy_v2",
+  "edge_wall_s": 120, "task_wall_s": 600, "candidate_wall_s": 1800,
+  "layout_variables": "x,y,yaw of both bases, seven sources and fixture",
+  "sampling": "independent uniform table XY and yaw [-pi,pi); uniform augmented-DAG linearization; reject nothing before counting",
+  "allocation": "nominal_fixed", "parallelism": false, "checkpoint_format": "v2",
+  "report_mode": "compact", "objective": {"kind": "exploratory", "M0_s": 88.982300522, "A0_m2": 1.286034758, "weights": [0.5,0.5], "clamping": false},
+  "default_execute": false
+}

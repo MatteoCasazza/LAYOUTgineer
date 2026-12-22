@@ -1,0 +1,9 @@
+# Preserve original CAD source bytes and vendor header whitespace.
+assets/industrial_kitting/cad/source/*.stp -text whitespace=-blank-at-eol
+# Preserve generated CAD, patch context and compact snapshot fingerprints.
+assets/case2/electronic_control_box/v2_1/**/*.step -text whitespace=-blank-at-eol
+assets/case2/electronic_control_box/v2_1/*.step -text whitespace=-blank-at-eol
+*.diff -text whitespace=-blank-at-eol
+scripts/case2/audit_pilot_v2_detailed_offline.py -text whitespace=cr-at-eol
+artifacts/case2_compact_save_20261031/** -text whitespace=cr-at-eol
+artifacts/case2_compact_save_20261031/validated_source_bytes/*.txt binary

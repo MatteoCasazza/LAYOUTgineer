@@ -1,0 +1,42 @@
+{
+  "schema": "case2_pilot_v2_proposal",
+  "status": "proposal_only_not_executable",
+  "execute": false,
+  "generation_seed": 7,
+  "planning_seed": 7,
+  "representation": "30 normalized genes in canonical RESOURCES order + legal serial order index",
+  "decoder": "case2_containment_rejection_v2",
+  "domain": "existing_case2_domain_unmodified",
+  "raw_proposal_cap": 1000,
+  "geometry_valid_target": 10,
+  "physical_dispatch_cap": 10,
+  "selection": "first ten domain_pass in indexed raw stream; preregister all before any physics; stop before physics if target not reached",
+  "rejected_proposals": "preserve full raw genes, decoded layout, hash, failure details, lineage, costs; consume raw budget",
+  "repair": "disabled",
+  "replacement_after_physical_outcome": false,
+  "allocation": "nominal_fixed",
+  "parking": "explicit_nominal_precedences",
+  "parallelism": false,
+  "physical_validator": {
+    "variant": "case2_cycle_v2",
+    "policy": "TaskFrontierPolicy_v2",
+    "edge_wall_s": 120,
+    "task_wall_s": 600,
+    "candidate_wall_s": 1800,
+    "checkpoint": "v2",
+    "report": "compact",
+    "release": "existing_exact_goal_policy"
+  },
+  "objective": {
+    "complete_only": true,
+    "weights": [
+      0.5,
+      0.5
+    ],
+    "M0_s": 88.982300522,
+    "A0_m2": 1.286034758,
+    "clamping": false
+  },
+  "infrastructure_error": "consume dispatch and reserve budget, stop and preserve resumable state; never implicitly repeat",
+  "implementation_gap": "Physical runner integration and GA/VLM adapters not implemented; this file cannot launch a pilot"
+}

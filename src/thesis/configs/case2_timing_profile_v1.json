@@ -1,0 +1,32 @@
+{
+  "schema": "case2_timing_profile_v1",
+  "version": 1,
+  "scope": "all_case2_experimental_methods",
+  "timing_basis": "simulation_assumptions",
+  "tool_effect": "step_at_event_start_then_stationary_dwell",
+  "joint_motion": {
+    "UR5e": {
+      "velocity_rad_s": 1.05,
+      "acceleration_rad_s2": 1.4
+    },
+    "Fanuc": {
+      "velocity_rad_s": 1.05,
+      "acceleration_rad_s2": 1.4
+    }
+  },
+  "tool_durations_s": {
+    "HandE_close": 0.5,
+    "HandE_open": 0.5,
+    "vacuum_on": 0.25,
+    "vacuum_off": 0.25
+  },
+  "max_dwell_sample_dt_s": 0.1,
+  "provenance": {
+    "UR5e_motion": "Existing WaypointMotionValidator DEFAULT_MOVEJ_VELOCITY_RAD_S=1.05 and DEFAULT_MOVEJ_ACCELERATION_RAD_S2=1.4; kinematic simulation convention, not measured hardware.",
+    "Fanuc_motion": "Explicit v1 simulation assumption: same joint caps as UR5e for reproducible shared comparisons; no calibrated Fanuc timing found; unused when Fanuc waits at HOME.",
+    "HandE_durations": "Explicit v1 simulation assumptions, 0.5 s each. Existing cycle_time_model_metadata excludes gripper actuation. URDF finger velocity 0.15 m/s is a limit, not a commanded stroke duration.",
+    "vacuum_durations": "Explicit v1 simulation assumptions, 0.25 s each. Tool proxy and task frames provide on/off state, no measured pressure or switching time.",
+    "dwell_sampling": "Explicit v1 diagnostic resolution 0.1 s; not controller frequency. All methods use this same profile.",
+    "tool_effect": "Retain existing instantaneous geometric tool state/release event, then wait stationary for command completion; does not model swept fingers, pressure dynamics or hardware latency."
+  }
+}

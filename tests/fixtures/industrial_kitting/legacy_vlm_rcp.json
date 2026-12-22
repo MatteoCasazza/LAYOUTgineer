@@ -1,0 +1,1980 @@
+{
+  "benchmark": "industrial_kitting",
+  "protocol": {
+    "name": "final_v1",
+    "budget": 100,
+    "methods": {
+      "random": {},
+      "ga": {
+        "population_size": 10,
+        "tournament_size": 3,
+        "mutation_probability": 0.3,
+        "mutation_fraction": 0.1
+      },
+      "vlm": {
+        "mode": "baseline",
+        "model": "gemini-3.1-flash-lite",
+        "temperature": 0.8,
+        "batch_size": 6,
+        "top_k": 2,
+        "max_failed": 3,
+        "api_max_attempts": 5,
+        "api_retry_seconds": 15.0
+      }
+    }
+  },
+  "method": "vlm",
+  "experiment_variant": "vlm_rcp",
+  "seed": 7,
+  "budget": 100,
+  "effective_optimizer_config": {
+    "mode": "rcp",
+    "model": "gemini-3.1-flash-lite",
+    "temperature": 0.8,
+    "batch_size": 6,
+    "top_k": 2,
+    "max_failed": 3,
+    "api_max_attempts": 5,
+    "api_retry_seconds": 15.0
+  },
+  "optimizer_config": {
+    "mode": "rcp",
+    "model": "gemini-3.1-flash-lite",
+    "temperature": 0.8,
+    "batch_size": 6,
+    "top_k": 2,
+    "max_failed": 3,
+    "api_max_attempts": 5,
+    "api_retry_seconds": 15.0
+  },
+  "output_path": "synthetic_legacy_rcp.json",
+  "robot_capability_profile": {
+    "version": "industrial_kitting_rcp_v1",
+    "sha256": "069d544a043d284124773d314d26d6ff52d2a5518ffd04b7394215ed8b196553"
+  },
+  "elapsed_wall_time_s": 1.0,
+  "status": "failed",
+  "completed_evaluations": 48,
+  "records": [
+    {
+      "evaluation_index": 1,
+      "generation": 0,
+      "candidate": {
+        "robot": {
+          "x": -0.3,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_A": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_B": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_C": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "tray": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "candidate_metadata": {
+        "candidate_name": "synthetic_1"
+      },
+      "evaluation": {
+        "objective": -0.3,
+        "motion_feasible": true
+      },
+      "objective": -0.3,
+      "best_objective_so_far": -0.3
+    },
+    {
+      "evaluation_index": 2,
+      "generation": 0,
+      "candidate": {
+        "robot": {
+          "x": -0.301,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_A": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_B": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_C": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "tray": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "candidate_metadata": {
+        "candidate_name": "synthetic_2"
+      },
+      "evaluation": {
+        "objective": -0.301,
+        "motion_feasible": true
+      },
+      "objective": -0.301,
+      "best_objective_so_far": -0.301
+    },
+    {
+      "evaluation_index": 3,
+      "generation": 0,
+      "candidate": {
+        "robot": {
+          "x": -0.302,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_A": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_B": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_C": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "tray": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "candidate_metadata": {
+        "candidate_name": "synthetic_3"
+      },
+      "evaluation": {
+        "objective": -0.302,
+        "motion_feasible": true
+      },
+      "objective": -0.302,
+      "best_objective_so_far": -0.302
+    },
+    {
+      "evaluation_index": 4,
+      "generation": 0,
+      "candidate": {
+        "robot": {
+          "x": -0.303,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_A": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_B": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_C": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "tray": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "candidate_metadata": {
+        "candidate_name": "synthetic_4"
+      },
+      "evaluation": {
+        "objective": -0.303,
+        "motion_feasible": true
+      },
+      "objective": -0.303,
+      "best_objective_so_far": -0.303
+    },
+    {
+      "evaluation_index": 5,
+      "generation": 0,
+      "candidate": {
+        "robot": {
+          "x": -0.304,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_A": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_B": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_C": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "tray": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "candidate_metadata": {
+        "candidate_name": "synthetic_5"
+      },
+      "evaluation": {
+        "objective": -0.304,
+        "motion_feasible": true
+      },
+      "objective": -0.304,
+      "best_objective_so_far": -0.304
+    },
+    {
+      "evaluation_index": 6,
+      "generation": 0,
+      "candidate": {
+        "robot": {
+          "x": -0.305,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_A": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_B": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_C": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "tray": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "candidate_metadata": {
+        "candidate_name": "synthetic_6"
+      },
+      "evaluation": {
+        "objective": -0.305,
+        "motion_feasible": true
+      },
+      "objective": -0.305,
+      "best_objective_so_far": -0.305
+    },
+    {
+      "evaluation_index": 7,
+      "generation": 1,
+      "candidate": {
+        "robot": {
+          "x": -0.306,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_A": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_B": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_C": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "tray": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "candidate_metadata": {
+        "candidate_name": "synthetic_7"
+      },
+      "evaluation": {
+        "objective": -0.306,
+        "motion_feasible": true
+      },
+      "objective": -0.306,
+      "best_objective_so_far": -0.306
+    },
+    {
+      "evaluation_index": 8,
+      "generation": 1,
+      "candidate": {
+        "robot": {
+          "x": -0.307,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_A": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_B": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_C": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "tray": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "candidate_metadata": {
+        "candidate_name": "synthetic_8"
+      },
+      "evaluation": {
+        "objective": -0.307,
+        "motion_feasible": true
+      },
+      "objective": -0.307,
+      "best_objective_so_far": -0.307
+    },
+    {
+      "evaluation_index": 9,
+      "generation": 1,
+      "candidate": {
+        "robot": {
+          "x": -0.308,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_A": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_B": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_C": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "tray": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "candidate_metadata": {
+        "candidate_name": "synthetic_9"
+      },
+      "evaluation": {
+        "objective": -0.308,
+        "motion_feasible": true
+      },
+      "objective": -0.308,
+      "best_objective_so_far": -0.308
+    },
+    {
+      "evaluation_index": 10,
+      "generation": 1,
+      "candidate": {
+        "robot": {
+          "x": -0.309,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_A": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_B": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_C": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "tray": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "candidate_metadata": {
+        "candidate_name": "synthetic_10"
+      },
+      "evaluation": {
+        "objective": -0.309,
+        "motion_feasible": true
+      },
+      "objective": -0.309,
+      "best_objective_so_far": -0.309
+    },
+    {
+      "evaluation_index": 11,
+      "generation": 1,
+      "candidate": {
+        "robot": {
+          "x": -0.31,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_A": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_B": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_C": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "tray": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "candidate_metadata": {
+        "candidate_name": "synthetic_11"
+      },
+      "evaluation": {
+        "objective": -0.31,
+        "motion_feasible": true
+      },
+      "objective": -0.31,
+      "best_objective_so_far": -0.31
+    },
+    {
+      "evaluation_index": 12,
+      "generation": 1,
+      "candidate": {
+        "robot": {
+          "x": -0.311,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_A": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_B": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_C": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "tray": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "candidate_metadata": {
+        "candidate_name": "synthetic_12"
+      },
+      "evaluation": {
+        "objective": -0.311,
+        "motion_feasible": true
+      },
+      "objective": -0.311,
+      "best_objective_so_far": -0.311
+    },
+    {
+      "evaluation_index": 13,
+      "generation": 2,
+      "candidate": {
+        "robot": {
+          "x": -0.312,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_A": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_B": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_C": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "tray": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "candidate_metadata": {
+        "candidate_name": "synthetic_13"
+      },
+      "evaluation": {
+        "objective": -0.312,
+        "motion_feasible": true
+      },
+      "objective": -0.312,
+      "best_objective_so_far": -0.312
+    },
+    {
+      "evaluation_index": 14,
+      "generation": 2,
+      "candidate": {
+        "robot": {
+          "x": -0.313,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_A": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_B": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_C": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "tray": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "candidate_metadata": {
+        "candidate_name": "synthetic_14"
+      },
+      "evaluation": {
+        "objective": -0.313,
+        "motion_feasible": true
+      },
+      "objective": -0.313,
+      "best_objective_so_far": -0.313
+    },
+    {
+      "evaluation_index": 15,
+      "generation": 2,
+      "candidate": {
+        "robot": {
+          "x": -0.314,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_A": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_B": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_C": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "tray": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "candidate_metadata": {
+        "candidate_name": "synthetic_15"
+      },
+      "evaluation": {
+        "objective": -0.314,
+        "motion_feasible": true
+      },
+      "objective": -0.314,
+      "best_objective_so_far": -0.314
+    },
+    {
+      "evaluation_index": 16,
+      "generation": 2,
+      "candidate": {
+        "robot": {
+          "x": -0.315,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_A": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_B": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_C": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "tray": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "candidate_metadata": {
+        "candidate_name": "synthetic_16"
+      },
+      "evaluation": {
+        "objective": -0.315,
+        "motion_feasible": true
+      },
+      "objective": -0.315,
+      "best_objective_so_far": -0.315
+    },
+    {
+      "evaluation_index": 17,
+      "generation": 2,
+      "candidate": {
+        "robot": {
+          "x": -0.316,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_A": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_B": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_C": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "tray": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "candidate_metadata": {
+        "candidate_name": "synthetic_17"
+      },
+      "evaluation": {
+        "objective": -0.316,
+        "motion_feasible": true
+      },
+      "objective": -0.316,
+      "best_objective_so_far": -0.316
+    },
+    {
+      "evaluation_index": 18,
+      "generation": 2,
+      "candidate": {
+        "robot": {
+          "x": -0.317,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_A": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_B": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_C": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "tray": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "candidate_metadata": {
+        "candidate_name": "synthetic_18"
+      },
+      "evaluation": {
+        "objective": -0.317,
+        "motion_feasible": true
+      },
+      "objective": -0.317,
+      "best_objective_so_far": -0.317
+    },
+    {
+      "evaluation_index": 19,
+      "generation": 3,
+      "candidate": {
+        "robot": {
+          "x": -0.318,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_A": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_B": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_C": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "tray": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "candidate_metadata": {
+        "candidate_name": "synthetic_19"
+      },
+      "evaluation": {
+        "objective": -0.318,
+        "motion_feasible": true
+      },
+      "objective": -0.318,
+      "best_objective_so_far": -0.318
+    },
+    {
+      "evaluation_index": 20,
+      "generation": 3,
+      "candidate": {
+        "robot": {
+          "x": -0.319,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_A": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_B": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_C": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "tray": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "candidate_metadata": {
+        "candidate_name": "synthetic_20"
+      },
+      "evaluation": {
+        "objective": -0.319,
+        "motion_feasible": true
+      },
+      "objective": -0.319,
+      "best_objective_so_far": -0.319
+    },
+    {
+      "evaluation_index": 21,
+      "generation": 3,
+      "candidate": {
+        "robot": {
+          "x": -0.32,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_A": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_B": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_C": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "tray": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "candidate_metadata": {
+        "candidate_name": "synthetic_21"
+      },
+      "evaluation": {
+        "objective": -0.32,
+        "motion_feasible": true
+      },
+      "objective": -0.32,
+      "best_objective_so_far": -0.32
+    },
+    {
+      "evaluation_index": 22,
+      "generation": 3,
+      "candidate": {
+        "robot": {
+          "x": -0.321,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_A": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_B": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_C": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "tray": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "candidate_metadata": {
+        "candidate_name": "synthetic_22"
+      },
+      "evaluation": {
+        "objective": -0.321,
+        "motion_feasible": true
+      },
+      "objective": -0.321,
+      "best_objective_so_far": -0.321
+    },
+    {
+      "evaluation_index": 23,
+      "generation": 3,
+      "candidate": {
+        "robot": {
+          "x": -0.322,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_A": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_B": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_C": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "tray": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "candidate_metadata": {
+        "candidate_name": "synthetic_23"
+      },
+      "evaluation": {
+        "objective": -0.322,
+        "motion_feasible": true
+      },
+      "objective": -0.322,
+      "best_objective_so_far": -0.322
+    },
+    {
+      "evaluation_index": 24,
+      "generation": 3,
+      "candidate": {
+        "robot": {
+          "x": -0.323,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_A": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_B": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_C": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "tray": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "candidate_metadata": {
+        "candidate_name": "synthetic_24"
+      },
+      "evaluation": {
+        "objective": -0.323,
+        "motion_feasible": true
+      },
+      "objective": -0.323,
+      "best_objective_so_far": -0.323
+    },
+    {
+      "evaluation_index": 25,
+      "generation": 4,
+      "candidate": {
+        "robot": {
+          "x": -0.324,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_A": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_B": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_C": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "tray": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "candidate_metadata": {
+        "candidate_name": "synthetic_25"
+      },
+      "evaluation": {
+        "objective": -0.324,
+        "motion_feasible": true
+      },
+      "objective": -0.324,
+      "best_objective_so_far": -0.324
+    },
+    {
+      "evaluation_index": 26,
+      "generation": 4,
+      "candidate": {
+        "robot": {
+          "x": -0.325,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_A": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_B": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_C": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "tray": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "candidate_metadata": {
+        "candidate_name": "synthetic_26"
+      },
+      "evaluation": {
+        "objective": -0.325,
+        "motion_feasible": true
+      },
+      "objective": -0.325,
+      "best_objective_so_far": -0.325
+    },
+    {
+      "evaluation_index": 27,
+      "generation": 4,
+      "candidate": {
+        "robot": {
+          "x": -0.326,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_A": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_B": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_C": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "tray": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "candidate_metadata": {
+        "candidate_name": "synthetic_27"
+      },
+      "evaluation": {
+        "objective": -0.326,
+        "motion_feasible": true
+      },
+      "objective": -0.326,
+      "best_objective_so_far": -0.326
+    },
+    {
+      "evaluation_index": 28,
+      "generation": 4,
+      "candidate": {
+        "robot": {
+          "x": -0.327,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_A": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_B": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_C": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "tray": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "candidate_metadata": {
+        "candidate_name": "synthetic_28"
+      },
+      "evaluation": {
+        "objective": -0.327,
+        "motion_feasible": true
+      },
+      "objective": -0.327,
+      "best_objective_so_far": -0.327
+    },
+    {
+      "evaluation_index": 29,
+      "generation": 4,
+      "candidate": {
+        "robot": {
+          "x": -0.328,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_A": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_B": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_C": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "tray": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "candidate_metadata": {
+        "candidate_name": "synthetic_29"
+      },
+      "evaluation": {
+        "objective": -0.328,
+        "motion_feasible": true
+      },
+      "objective": -0.328,
+      "best_objective_so_far": -0.328
+    },
+    {
+      "evaluation_index": 30,
+      "generation": 4,
+      "candidate": {
+        "robot": {
+          "x": -0.329,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_A": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_B": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_C": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "tray": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "candidate_metadata": {
+        "candidate_name": "synthetic_30"
+      },
+      "evaluation": {
+        "objective": -0.329,
+        "motion_feasible": true
+      },
+      "objective": -0.329,
+      "best_objective_so_far": -0.329
+    },
+    {
+      "evaluation_index": 31,
+      "generation": 5,
+      "candidate": {
+        "robot": {
+          "x": -0.32999999999999996,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_A": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_B": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_C": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "tray": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "candidate_metadata": {
+        "candidate_name": "synthetic_31"
+      },
+      "evaluation": {
+        "objective": -0.32999999999999996,
+        "motion_feasible": true
+      },
+      "objective": -0.32999999999999996,
+      "best_objective_so_far": -0.32999999999999996
+    },
+    {
+      "evaluation_index": 32,
+      "generation": 5,
+      "candidate": {
+        "robot": {
+          "x": -0.33099999999999996,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_A": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_B": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_C": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "tray": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "candidate_metadata": {
+        "candidate_name": "synthetic_32"
+      },
+      "evaluation": {
+        "objective": -0.33099999999999996,
+        "motion_feasible": true
+      },
+      "objective": -0.33099999999999996,
+      "best_objective_so_far": -0.33099999999999996
+    },
+    {
+      "evaluation_index": 33,
+      "generation": 5,
+      "candidate": {
+        "robot": {
+          "x": -0.33199999999999996,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_A": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_B": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_C": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "tray": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "candidate_metadata": {
+        "candidate_name": "synthetic_33"
+      },
+      "evaluation": {
+        "objective": -0.33199999999999996,
+        "motion_feasible": true
+      },
+      "objective": -0.33199999999999996,
+      "best_objective_so_far": -0.33199999999999996
+    },
+    {
+      "evaluation_index": 34,
+      "generation": 5,
+      "candidate": {
+        "robot": {
+          "x": -0.33299999999999996,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_A": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_B": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_C": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "tray": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "candidate_metadata": {
+        "candidate_name": "synthetic_34"
+      },
+      "evaluation": {
+        "objective": -0.33299999999999996,
+        "motion_feasible": true
+      },
+      "objective": -0.33299999999999996,
+      "best_objective_so_far": -0.33299999999999996
+    },
+    {
+      "evaluation_index": 35,
+      "generation": 5,
+      "candidate": {
+        "robot": {
+          "x": -0.33399999999999996,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_A": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_B": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_C": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "tray": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "candidate_metadata": {
+        "candidate_name": "synthetic_35"
+      },
+      "evaluation": {
+        "objective": -0.33399999999999996,
+        "motion_feasible": true
+      },
+      "objective": -0.33399999999999996,
+      "best_objective_so_far": -0.33399999999999996
+    },
+    {
+      "evaluation_index": 36,
+      "generation": 5,
+      "candidate": {
+        "robot": {
+          "x": -0.33499999999999996,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_A": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_B": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_C": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "tray": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "candidate_metadata": {
+        "candidate_name": "synthetic_36"
+      },
+      "evaluation": {
+        "objective": -0.33499999999999996,
+        "motion_feasible": true
+      },
+      "objective": -0.33499999999999996,
+      "best_objective_so_far": -0.33499999999999996
+    },
+    {
+      "evaluation_index": 37,
+      "generation": 6,
+      "candidate": {
+        "robot": {
+          "x": -0.33599999999999997,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_A": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_B": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_C": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "tray": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "candidate_metadata": {
+        "candidate_name": "synthetic_37"
+      },
+      "evaluation": {
+        "objective": -0.33599999999999997,
+        "motion_feasible": true
+      },
+      "objective": -0.33599999999999997,
+      "best_objective_so_far": -0.33599999999999997
+    },
+    {
+      "evaluation_index": 38,
+      "generation": 6,
+      "candidate": {
+        "robot": {
+          "x": -0.33699999999999997,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_A": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_B": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_C": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "tray": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "candidate_metadata": {
+        "candidate_name": "synthetic_38"
+      },
+      "evaluation": {
+        "objective": -0.33699999999999997,
+        "motion_feasible": true
+      },
+      "objective": -0.33699999999999997,
+      "best_objective_so_far": -0.33699999999999997
+    },
+    {
+      "evaluation_index": 39,
+      "generation": 6,
+      "candidate": {
+        "robot": {
+          "x": -0.33799999999999997,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_A": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_B": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_C": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "tray": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "candidate_metadata": {
+        "candidate_name": "synthetic_39"
+      },
+      "evaluation": {
+        "objective": -0.33799999999999997,
+        "motion_feasible": true
+      },
+      "objective": -0.33799999999999997,
+      "best_objective_so_far": -0.33799999999999997
+    },
+    {
+      "evaluation_index": 40,
+      "generation": 6,
+      "candidate": {
+        "robot": {
+          "x": -0.33899999999999997,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_A": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_B": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_C": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "tray": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "candidate_metadata": {
+        "candidate_name": "synthetic_40"
+      },
+      "evaluation": {
+        "objective": -0.33899999999999997,
+        "motion_feasible": true
+      },
+      "objective": -0.33899999999999997,
+      "best_objective_so_far": -0.33899999999999997
+    },
+    {
+      "evaluation_index": 41,
+      "generation": 6,
+      "candidate": {
+        "robot": {
+          "x": -0.33999999999999997,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_A": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_B": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_C": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "tray": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "candidate_metadata": {
+        "candidate_name": "synthetic_41"
+      },
+      "evaluation": {
+        "objective": -0.33999999999999997,
+        "motion_feasible": true
+      },
+      "objective": -0.33999999999999997,
+      "best_objective_so_far": -0.33999999999999997
+    },
+    {
+      "evaluation_index": 42,
+      "generation": 6,
+      "candidate": {
+        "robot": {
+          "x": -0.34099999999999997,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_A": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_B": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_C": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "tray": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "candidate_metadata": {
+        "candidate_name": "synthetic_42"
+      },
+      "evaluation": {
+        "objective": -0.34099999999999997,
+        "motion_feasible": true
+      },
+      "objective": -0.34099999999999997,
+      "best_objective_so_far": -0.34099999999999997
+    },
+    {
+      "evaluation_index": 43,
+      "generation": 7,
+      "candidate": {
+        "robot": {
+          "x": -0.34199999999999997,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_A": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_B": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_C": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "tray": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "candidate_metadata": {
+        "candidate_name": "synthetic_43"
+      },
+      "evaluation": {
+        "objective": -0.34199999999999997,
+        "motion_feasible": true
+      },
+      "objective": -0.34199999999999997,
+      "best_objective_so_far": -0.34199999999999997
+    },
+    {
+      "evaluation_index": 44,
+      "generation": 7,
+      "candidate": {
+        "robot": {
+          "x": -0.34299999999999997,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_A": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_B": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_C": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "tray": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "candidate_metadata": {
+        "candidate_name": "synthetic_44"
+      },
+      "evaluation": {
+        "objective": -0.34299999999999997,
+        "motion_feasible": true
+      },
+      "objective": -0.34299999999999997,
+      "best_objective_so_far": -0.34299999999999997
+    },
+    {
+      "evaluation_index": 45,
+      "generation": 7,
+      "candidate": {
+        "robot": {
+          "x": -0.344,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_A": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_B": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_C": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "tray": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "candidate_metadata": {
+        "candidate_name": "synthetic_45"
+      },
+      "evaluation": {
+        "objective": -0.344,
+        "motion_feasible": true
+      },
+      "objective": -0.344,
+      "best_objective_so_far": -0.344
+    },
+    {
+      "evaluation_index": 46,
+      "generation": 7,
+      "candidate": {
+        "robot": {
+          "x": -0.345,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_A": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_B": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_C": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "tray": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "candidate_metadata": {
+        "candidate_name": "synthetic_46"
+      },
+      "evaluation": {
+        "objective": -0.345,
+        "motion_feasible": true
+      },
+      "objective": -0.345,
+      "best_objective_so_far": -0.345
+    },
+    {
+      "evaluation_index": 47,
+      "generation": 7,
+      "candidate": {
+        "robot": {
+          "x": -0.346,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_A": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_B": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_C": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "tray": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "candidate_metadata": {
+        "candidate_name": "synthetic_47"
+      },
+      "evaluation": {
+        "objective": -0.346,
+        "motion_feasible": true
+      },
+      "objective": -0.346,
+      "best_objective_so_far": -0.346
+    },
+    {
+      "evaluation_index": 48,
+      "generation": 7,
+      "candidate": {
+        "robot": {
+          "x": -0.347,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_A": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_B": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "station_C": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        },
+        "tray": {
+          "x": 0.0,
+          "y": 0.0,
+          "yaw": 0.0
+        }
+      },
+      "candidate_metadata": {
+        "candidate_name": "synthetic_48"
+      },
+      "evaluation": {
+        "objective": -0.347,
+        "motion_feasible": true
+      },
+      "objective": -0.347,
+      "best_objective_so_far": -0.347
+    }
+  ]
+}
