@@ -1,0 +1,1553 @@
+{
+  "scope": "cb01614 AST direct imports; local script modules and standard library filtered. Dynamic names require separate audit locators.",
+  "imports": [
+    {
+      "module": "OCP",
+      "distribution": "cadquery-ocp",
+      "installed_version": null,
+      "classification": "separate environment or unresolved optional import",
+      "locators": [
+        {
+          "path": "scripts/case2/diagnostics/analyze_case2_p4_terminal_sample.py",
+          "line": 65
+        },
+        {
+          "path": "scripts/case2/diagnostics/analyze_case2_p4_terminal_sample.py",
+          "line": 66
+        },
+        {
+          "path": "scripts/case2/diagnostics/analyze_case2_p5_PLACE.py",
+          "line": 41
+        },
+        {
+          "path": "scripts/case2/diagnostics/analyze_case2_p5_PLACE.py",
+          "line": 42
+        },
+        {
+          "path": "scripts/case2/diagnostics/analyze_case2_p7_terminal_witness.py",
+          "line": 37
+        },
+        {
+          "path": "scripts/case2/diagnostics/analyze_case2_p7_terminal_witness.py",
+          "line": 38
+        },
+        {
+          "path": "scripts/case2/diagnostics/analyze_case2_p7_terminal_witness.py",
+          "line": 89
+        },
+        {
+          "path": "scripts/case2/diagnostics/analyze_case2_p7_terminal_witness.py",
+          "line": 90
+        },
+        {
+          "path": "scripts/case2/diagnostics/audit_case2_p3_p0_cad_segment.py",
+          "line": 215
+        },
+        {
+          "path": "scripts/case2/diagnostics/audit_case2_p3_p0_cad_segment.py",
+          "line": 223
+        },
+        {
+          "path": "scripts/case2/diagnostics/audit_case2_p3_p0_cad_segment.py",
+          "line": 260
+        },
+        {
+          "path": "scripts/case2/diagnostics/audit_case2_p3_p1_p2_alpha1.py",
+          "line": 30
+        },
+        {
+          "path": "scripts/case2/diagnostics/audit_case2_p3_p2_sensitivity.py",
+          "line": 51
+        },
+        {
+          "path": "scripts/case2/diagnostics/audit_case2_p3_p2_sensitivity.py",
+          "line": 52
+        },
+        {
+          "path": "scripts/case2/diagnostics/audit_case2_p3_p2_sensitivity.py",
+          "line": 62
+        },
+        {
+          "path": "scripts/case2/diagnostics/audit_case2_p3_p2_sensitivity.py",
+          "line": 68
+        },
+        {
+          "path": "scripts/case2/diagnostics/audit_case2_p3_p2_sensitivity.py",
+          "line": 82
+        },
+        {
+          "path": "scripts/case2/diagnostics/audit_case2_p3_p2_sensitivity.py",
+          "line": 118
+        },
+        {
+          "path": "scripts/case2/diagnostics/audit_case2_p3_p2_sensitivity.py",
+          "line": 148
+        }
+      ]
+    },
+    {
+      "module": "PIL",
+      "distribution": "pillow",
+      "installed_version": "12.2.0",
+      "classification": "installed runtime metadata",
+      "locators": [
+        {
+          "path": "scripts/case2/diagnostics/check_case2_task_frames.py",
+          "line": 8
+        },
+        {
+          "path": "scripts/case2/diagnostics/preview_case2_dual_robot_cell.py",
+          "line": 9
+        },
+        {
+          "path": "src/thesis/benchmarks/case2_static_pybullet.py",
+          "line": 9
+        },
+        {
+          "path": "src/thesis/experiments/industrial_kitting_multimodal.py",
+          "line": 6
+        },
+        {
+          "path": "src/thesis/experiments/industrial_kitting_visual_input.py",
+          "line": 142
+        },
+        {
+          "path": "src/thesis/visualization/case2_initial_scene_v1.py",
+          "line": 11
+        },
+        {
+          "path": "src/thesis/visualization/industrial_kitting_pybullet_clean_renderer.py",
+          "line": 9
+        },
+        {
+          "path": "src/thesis/visualization/industrial_kitting_pybullet_composite_renderer.py",
+          "line": 9
+        },
+        {
+          "path": "src/thesis/visualization/industrial_kitting_pybullet_renderer.py",
+          "line": 17
+        },
+        {
+          "path": "src/thesis/visualization/industrial_kitting_pybullet_renderer.py",
+          "line": 18
+        },
+        {
+          "path": "src/thesis/visualization/industrial_kitting_scene_renderer.py",
+          "line": 13
+        },
+        {
+          "path": "src/thesis/visualization/industrial_kitting_scene_renderer.py",
+          "line": 19
+        },
+        {
+          "path": "tests/test_case2_vlm_three_proposals.py",
+          "line": 35
+        }
+      ]
+    },
+    {
+      "module": "cadquery",
+      "distribution": "cadquery",
+      "installed_version": null,
+      "classification": "separate environment or unresolved optional import",
+      "locators": [
+        {
+          "path": "scripts/case2/diagnostics/analyze_case2_p4_terminal_sample.py",
+          "line": 64
+        },
+        {
+          "path": "scripts/case2/diagnostics/analyze_case2_p5_PLACE.py",
+          "line": 40
+        },
+        {
+          "path": "scripts/case2/diagnostics/analyze_case2_p7_terminal_witness.py",
+          "line": 36
+        },
+        {
+          "path": "scripts/case2/diagnostics/audit_case2_p3_p0_cad_segment.py",
+          "line": 213
+        },
+        {
+          "path": "scripts/case2/diagnostics/audit_case2_p3_p0_cad_segment.py",
+          "line": 222
+        },
+        {
+          "path": "scripts/case2/diagnostics/audit_case2_p3_p0_cad_segment.py",
+          "line": 259
+        },
+        {
+          "path": "scripts/case2/diagnostics/audit_case2_p3_p1_p2_alpha1.py",
+          "line": 29
+        },
+        {
+          "path": "scripts/case2/diagnostics/audit_case2_p3_p2_sensitivity.py",
+          "line": 81
+        },
+        {
+          "path": "scripts/case2/diagnostics/audit_case2_p3_p2_sensitivity.py",
+          "line": 119
+        },
+        {
+          "path": "scripts/case2/diagnostics/audit_case2_p3_p2_sensitivity.py",
+          "line": 147
+        },
+        {
+          "path": "scripts/case2/diagnostics/case2_p1_p0_cad_fallback.py",
+          "line": 117
+        },
+        {
+          "path": "scripts/case2/diagnostics/case2_p3_p0_cad_fallback.py",
+          "line": 221
+        },
+        {
+          "path": "scripts/case2/diagnostics/case2_part_pair_cad_worker.py",
+          "line": 40
+        },
+        {
+          "path": "src/thesis/benchmarks/case2_vacuum_diameter_audit.py",
+          "line": 78
+        }
+      ]
+    },
+    {
+      "module": "google",
+      "distribution": "google-genai",
+      "installed_version": "1.74.0",
+      "classification": "installed runtime metadata",
+      "locators": [
+        {
+          "path": "scripts/case2/diagnose_api_availability_AB_v1.py",
+          "line": 87
+        },
+        {
+          "path": "scripts/case2/diagnose_api_availability_AB_v1.py",
+          "line": 100
+        },
+        {
+          "path": "scripts/case2/diagnose_api_availability_AB_v1.py",
+          "line": 152
+        },
+        {
+          "path": "scripts/case2/diagnose_api_availability_AB_v1.py",
+          "line": 153
+        },
+        {
+          "path": "scripts/case2/diagnose_final2_A_only_v1.py",
+          "line": 108
+        },
+        {
+          "path": "scripts/case2/diagnose_final2_A_only_v1.py",
+          "line": 121
+        },
+        {
+          "path": "scripts/case2/diagnose_final2_A_only_v1.py",
+          "line": 122
+        },
+        {
+          "path": "scripts/case2/diagnose_reduced_batch_six_v1.py",
+          "line": 91
+        },
+        {
+          "path": "scripts/case2/diagnose_reduced_batch_six_v1.py",
+          "line": 162
+        },
+        {
+          "path": "scripts/case2/diagnose_reduced_batch_six_v1.py",
+          "line": 163
+        },
+        {
+          "path": "scripts/case2/fixed_sources_five_v1.py",
+          "line": 104
+        },
+        {
+          "path": "scripts/case2/fixed_sources_five_v1.py",
+          "line": 105
+        },
+        {
+          "path": "scripts/case2/main_free_five_v1.py",
+          "line": 84
+        },
+        {
+          "path": "scripts/case2/main_free_five_v1.py",
+          "line": 85
+        },
+        {
+          "path": "scripts/case2/offline_world_inverse_v1.py",
+          "line": 15
+        },
+        {
+          "path": "scripts/case2/rcp_v3_timeout180_v1.py",
+          "line": 28
+        },
+        {
+          "path": "scripts/case2/rcp_v3_timeout180_v1.py",
+          "line": 147
+        },
+        {
+          "path": "scripts/case2/rcp_v3_timeout180_v1.py",
+          "line": 148
+        },
+        {
+          "path": "scripts/case2/smoke_rcp_card_v4_batch6.py",
+          "line": 179
+        },
+        {
+          "path": "scripts/case2/smoke_rcp_card_v4_batch6.py",
+          "line": 180
+        },
+        {
+          "path": "scripts/case2/vlm_loop_v1.py",
+          "line": 119
+        },
+        {
+          "path": "scripts/case2/vlm_single_proposal_v2.py",
+          "line": 102
+        },
+        {
+          "path": "scripts/case2/vlm_three_proposals_v1.py",
+          "line": 119
+        },
+        {
+          "path": "scripts/case2/wf20_extra_API_session_transport_v1.py",
+          "line": 99
+        },
+        {
+          "path": "scripts/case2/wf20_extra_API_session_transport_v1.py",
+          "line": 100
+        },
+        {
+          "path": "scripts/case2/wg1_base_retry_v1.py",
+          "line": 68
+        },
+        {
+          "path": "scripts/case2/world_campaign_20x4_core_v1.py",
+          "line": 72
+        },
+        {
+          "path": "scripts/case2/world_campaign_20x4_core_v1.py",
+          "line": 188
+        },
+        {
+          "path": "scripts/case2/world_campaign_20x4_core_v1.py",
+          "line": 189
+        },
+        {
+          "path": "scripts/case2/world_campaign_20x4_v1.py",
+          "line": 166
+        },
+        {
+          "path": "scripts/case2/world_campaign_20x4_v1.py",
+          "line": 167
+        },
+        {
+          "path": "scripts/case2/world_campaign_ten_v1.py",
+          "line": 70
+        },
+        {
+          "path": "scripts/case2/world_campaign_ten_v1.py",
+          "line": 165
+        },
+        {
+          "path": "scripts/case2/world_campaign_ten_v1.py",
+          "line": 166
+        },
+        {
+          "path": "scripts/case2/world_target_base_cap_v2.py",
+          "line": 8
+        },
+        {
+          "path": "scripts/case2/world_target_base_cap_v2.py",
+          "line": 111
+        },
+        {
+          "path": "scripts/case2/world_target_base_cap_v2.py",
+          "line": 124
+        },
+        {
+          "path": "scripts/case2/world_target_base_cap_v2.py",
+          "line": 143
+        },
+        {
+          "path": "scripts/case2/world_target_base_cap_v2.py",
+          "line": 144
+        },
+        {
+          "path": "scripts/case2/world_target_groups_RCP_smoke_v3.py",
+          "line": 129
+        },
+        {
+          "path": "scripts/case2/world_target_groups_RCP_smoke_v3.py",
+          "line": 150
+        },
+        {
+          "path": "scripts/case2/world_target_groups_RCP_smoke_v3.py",
+          "line": 151
+        },
+        {
+          "path": "scripts/case2/world_target_groups_RCP_smoke_v3.py",
+          "line": 280
+        },
+        {
+          "path": "scripts/case2/world_target_groups_smoke_v3.py",
+          "line": 34
+        },
+        {
+          "path": "scripts/case2/world_target_groups_smoke_v3.py",
+          "line": 55
+        },
+        {
+          "path": "scripts/case2/world_target_groups_smoke_v3.py",
+          "line": 56
+        },
+        {
+          "path": "scripts/case2/world_target_groups_smoke_v3.py",
+          "line": 169
+        },
+        {
+          "path": "src/thesis/llm/gemini_structured_generator.py",
+          "line": 4
+        },
+        {
+          "path": "src/thesis/llm/gemini_structured_generator.py",
+          "line": 5
+        },
+        {
+          "path": "tests/test_case2_geometry_roundoff_feedback.py",
+          "line": 20
+        },
+        {
+          "path": "tests/test_case2_vlm_three_proposals.py",
+          "line": 18
+        },
+        {
+          "path": "tests/test_case2_vlm_three_proposals.py",
+          "line": 130
+        },
+        {
+          "path": "tests/test_case2_vlm_three_proposals.py",
+          "line": 140
+        },
+        {
+          "path": "tests/test_fixed_reach_layout_v1.py",
+          "line": 13
+        },
+        {
+          "path": "tests/test_ga_industrial_case2_v1.py",
+          "line": 36
+        },
+        {
+          "path": "tests/test_gemini_structured_generator.py",
+          "line": 272
+        },
+        {
+          "path": "tests/test_gemini_structured_generator.py",
+          "line": 346
+        },
+        {
+          "path": "tests/test_gemini_structured_generator.py",
+          "line": 361
+        },
+        {
+          "path": "tests/test_gemini_telemetry_integration.py",
+          "line": 10
+        },
+        {
+          "path": "tests/test_offline_world_inverse_v1.py",
+          "line": 9
+        },
+        {
+          "path": "tests/test_vlm_resume.py",
+          "line": 125
+        },
+        {
+          "path": "tests/test_vlm_resume.py",
+          "line": 366
+        },
+        {
+          "path": "tests/test_wf20_compact_storage_v1.py",
+          "line": 131
+        },
+        {
+          "path": "tests/test_wf20_compact_storage_v1.py",
+          "line": 152
+        },
+        {
+          "path": "tests/test_wf20_maintenance_optimized_v1.py",
+          "line": 15
+        },
+        {
+          "path": "tests/test_world_campaign_20x4_API_v1.py",
+          "line": 12
+        },
+        {
+          "path": "tests/test_world_campaign_20x4_API_v1.py",
+          "line": 22
+        },
+        {
+          "path": "tests/test_world_campaign_20x4_API_v1.py",
+          "line": 30
+        },
+        {
+          "path": "tests/test_world_campaign_20x4_API_v1.py",
+          "line": 125
+        },
+        {
+          "path": "tests/test_world_campaign_20x4_API_v1.py",
+          "line": 159
+        },
+        {
+          "path": "tests/test_world_campaign_ten_v1.py",
+          "line": 7
+        },
+        {
+          "path": "tests/test_world_campaign_ten_v1.py",
+          "line": 12
+        },
+        {
+          "path": "tests/test_world_campaign_ten_v1.py",
+          "line": 21
+        },
+        {
+          "path": "tests/test_world_campaign_ten_v1.py",
+          "line": 252
+        },
+        {
+          "path": "tests/test_world_normalized_v2.py",
+          "line": 7
+        },
+        {
+          "path": "tests/test_world_normalized_v2.py",
+          "line": 12
+        },
+        {
+          "path": "tests/test_world_normalized_v2.py",
+          "line": 20
+        },
+        {
+          "path": "tests/test_world_target_groups_v3.py",
+          "line": 8
+        },
+        {
+          "path": "tests/test_world_target_groups_v3.py",
+          "line": 13
+        },
+        {
+          "path": "tests/test_world_target_groups_v3.py",
+          "line": 183
+        },
+        {
+          "path": "tests/test_world_target_smoke_v1.py",
+          "line": 9
+        },
+        {
+          "path": "tests/test_world_target_smoke_v1.py",
+          "line": 17
+        },
+        {
+          "path": "tools/offline_baseline_guard.py",
+          "line": 39
+        }
+      ]
+    },
+    {
+      "module": "httpx",
+      "distribution": "httpx",
+      "installed_version": "0.28.1",
+      "classification": "installed runtime metadata",
+      "locators": [
+        {
+          "path": "scripts/case2/audit_rcp_v2_raw_refinement_v1.py",
+          "line": 25
+        },
+        {
+          "path": "scripts/case2/diagnose_api_availability_AB_v1.py",
+          "line": 154
+        },
+        {
+          "path": "scripts/case2/diagnose_final2_A_only_v1.py",
+          "line": 120
+        },
+        {
+          "path": "scripts/case2/diagnose_reduced_batch_six_v1.py",
+          "line": 161
+        },
+        {
+          "path": "scripts/case2/world_campaign_20x4_core_v1.py",
+          "line": 71
+        },
+        {
+          "path": "scripts/case2/world_campaign_ten_v1.py",
+          "line": 69
+        },
+        {
+          "path": "scripts/case2/world_target_base_cap_v2.py",
+          "line": 123
+        },
+        {
+          "path": "scripts/case2/world_target_groups_RCP_smoke_v3.py",
+          "line": 128
+        },
+        {
+          "path": "scripts/case2/world_target_groups_smoke_v3.py",
+          "line": 33
+        },
+        {
+          "path": "tests/test_world_campaign_20x4_API_v1.py",
+          "line": 124
+        },
+        {
+          "path": "tests/test_world_campaign_ten_v1.py",
+          "line": 251
+        },
+        {
+          "path": "tests/test_world_target_groups_v3.py",
+          "line": 3
+        }
+      ]
+    },
+    {
+      "module": "matplotlib",
+      "distribution": "matplotlib",
+      "installed_version": "3.10.9",
+      "classification": "installed runtime metadata",
+      "locators": [
+        {
+          "path": "scripts/case2/world_campaign_20x4_GA_selection_artifacts_v2.py",
+          "line": 107
+        },
+        {
+          "path": "scripts/case2/world_campaign_20x4_GA_selection_artifacts_v2.py",
+          "line": 109
+        },
+        {
+          "path": "src/thesis/visualization/industrial_kitting_scene_renderer.py",
+          "line": 11
+        },
+        {
+          "path": "src/thesis/visualization/industrial_kitting_scene_renderer.py",
+          "line": 14
+        },
+        {
+          "path": "src/thesis/visualization/industrial_kitting_scene_renderer.py",
+          "line": 15
+        },
+        {
+          "path": "src/thesis/visualization/industrial_kitting_scene_renderer.py",
+          "line": 16
+        },
+        {
+          "path": "src/thesis/visualization/industrial_kitting_scene_renderer.py",
+          "line": 17
+        },
+        {
+          "path": "src/thesis/visualization/industrial_kitting_scene_renderer.py",
+          "line": 18
+        }
+      ]
+    },
+    {
+      "module": "numpy",
+      "distribution": "numpy",
+      "installed_version": "2.2.6",
+      "classification": "installed runtime metadata",
+      "locators": [
+        {
+          "path": "scripts/case2/base_pose_audit_v1.py",
+          "line": 5
+        },
+        {
+          "path": "scripts/case2/diagnostics/analyze_case2_p4_terminal_sample.py",
+          "line": 14
+        },
+        {
+          "path": "scripts/case2/diagnostics/analyze_case2_p5_PLACE.py",
+          "line": 4
+        },
+        {
+          "path": "scripts/case2/diagnostics/analyze_case2_p7_terminal_witness.py",
+          "line": 4
+        },
+        {
+          "path": "scripts/case2/diagnostics/audit_case2_domain_only_sample.py",
+          "line": 49
+        },
+        {
+          "path": "scripts/case2/diagnostics/audit_case2_p3_p0_cad_segment.py",
+          "line": 14
+        },
+        {
+          "path": "scripts/case2/diagnostics/audit_case2_p3_p1_p2_alpha1.py",
+          "line": 7
+        },
+        {
+          "path": "scripts/case2/diagnostics/audit_case2_p3_p2_sensitivity.py",
+          "line": 9
+        },
+        {
+          "path": "scripts/case2/diagnostics/case2_exact_goal_release.py",
+          "line": 11
+        },
+        {
+          "path": "scripts/case2/diagnostics/case2_p1_p0_cad_fallback.py",
+          "line": 11
+        },
+        {
+          "path": "scripts/case2/diagnostics/case2_p3_p0_cad_fallback.py",
+          "line": 16
+        },
+        {
+          "path": "scripts/case2/diagnostics/case2_part_pair_cad_worker.py",
+          "line": 9
+        },
+        {
+          "path": "scripts/case2/diagnostics/check_case2_base_translation_candidate.py",
+          "line": 9
+        },
+        {
+          "path": "scripts/case2/diagnostics/check_case2_changed_source_fresh_planning.py",
+          "line": 12
+        },
+        {
+          "path": "scripts/case2/diagnostics/check_case2_joint_detour.py",
+          "line": 13
+        },
+        {
+          "path": "scripts/case2/diagnostics/check_case2_nominal_assembly_state.py",
+          "line": 11
+        },
+        {
+          "path": "scripts/case2/diagnostics/check_case2_p1_p2_transition.py",
+          "line": 14
+        },
+        {
+          "path": "scripts/case2/diagnostics/check_case2_p1_place_cad.py",
+          "line": 13
+        },
+        {
+          "path": "scripts/case2/diagnostics/check_case2_p1_release_contact.py",
+          "line": 14
+        },
+        {
+          "path": "scripts/case2/diagnostics/check_case2_p2_release_retreat_next.py",
+          "line": 14
+        },
+        {
+          "path": "scripts/case2/diagnostics/check_case2_p3_after_P4.py",
+          "line": 15
+        },
+        {
+          "path": "scripts/case2/diagnostics/check_case2_sampled_joint_path.py",
+          "line": 22
+        },
+        {
+          "path": "scripts/case2/diagnostics/check_case2_task_frames.py",
+          "line": 7
+        },
+        {
+          "path": "scripts/case2/diagnostics/compare_case2_p6_direct_wait_pose.py",
+          "line": 11
+        },
+        {
+          "path": "scripts/case2/diagnostics/diagnose_case2_p1_place_axis.py",
+          "line": 14
+        },
+        {
+          "path": "scripts/case2/diagnostics/diagnose_case2_p6_opposite.py",
+          "line": 5
+        },
+        {
+          "path": "scripts/case2/diagnostics/preview_case2_dual_robot_cell.py",
+          "line": 8
+        },
+        {
+          "path": "scripts/case2/diagnostics/replay_case2_verified_cycle.py",
+          "line": 6
+        },
+        {
+          "path": "scripts/case2/diagnostics/resume_case2_p4_exact_release.py",
+          "line": 14
+        },
+        {
+          "path": "scripts/case2/diagnostics/resume_case2_p5_refined_PLACE.py",
+          "line": 11
+        },
+        {
+          "path": "scripts/case2/n5_system_control_v1.py",
+          "line": 81
+        },
+        {
+          "path": "scripts/case2/n5_system_control_v1.py",
+          "line": 160
+        },
+        {
+          "path": "scripts/case2/smoke_rcp_v2_P1_ik_v1.py",
+          "line": 97
+        },
+        {
+          "path": "src/thesis/benchmarks/case2_base_footprints.py",
+          "line": 12
+        },
+        {
+          "path": "src/thesis/benchmarks/case2_capability_frames_v1.py",
+          "line": 8
+        },
+        {
+          "path": "src/thesis/benchmarks/case2_cross_tool_candidates.py",
+          "line": 9
+        },
+        {
+          "path": "src/thesis/benchmarks/case2_cycle_general_pybullet.py",
+          "line": 5
+        },
+        {
+          "path": "src/thesis/benchmarks/case2_cycle_v2_pybullet.py",
+          "line": 12
+        },
+        {
+          "path": "src/thesis/benchmarks/case2_endpoint_ik.py",
+          "line": 11
+        },
+        {
+          "path": "src/thesis/benchmarks/case2_fanuc_mount_contact.py",
+          "line": 10
+        },
+        {
+          "path": "src/thesis/benchmarks/case2_fanuc_proxy_conservativeness.py",
+          "line": 10
+        },
+        {
+          "path": "src/thesis/benchmarks/case2_fanuc_proxy_pybullet.py",
+          "line": 11
+        },
+        {
+          "path": "src/thesis/benchmarks/case2_grasp_interfaces.py",
+          "line": 9
+        },
+        {
+          "path": "src/thesis/benchmarks/case2_joint_detour.py",
+          "line": 7
+        },
+        {
+          "path": "src/thesis/benchmarks/case2_oriented_fixture_separation.py",
+          "line": 5
+        },
+        {
+          "path": "src/thesis/benchmarks/case2_p3_timed_trace.py",
+          "line": 112
+        },
+        {
+          "path": "src/thesis/benchmarks/case2_p3_timed_trace.py",
+          "line": 129
+        },
+        {
+          "path": "src/thesis/benchmarks/case2_p6_source_fixture.py",
+          "line": 7
+        },
+        {
+          "path": "src/thesis/benchmarks/case2_part_pair_cad.py",
+          "line": 16
+        },
+        {
+          "path": "src/thesis/benchmarks/case2_place_refinement.py",
+          "line": 2
+        },
+        {
+          "path": "src/thesis/benchmarks/case2_reachability_preflight_v1.py",
+          "line": 12
+        },
+        {
+          "path": "src/thesis/benchmarks/case2_sampled_joint_path.py",
+          "line": 6
+        },
+        {
+          "path": "src/thesis/benchmarks/case2_static_pybullet.py",
+          "line": 8
+        },
+        {
+          "path": "src/thesis/benchmarks/case2_static_scene.py",
+          "line": 5
+        },
+        {
+          "path": "src/thesis/benchmarks/case2_target_release_contact.py",
+          "line": 9
+        },
+        {
+          "path": "src/thesis/benchmarks/case2_task_continuation.py",
+          "line": 11
+        },
+        {
+          "path": "src/thesis/benchmarks/case2_task_frames.py",
+          "line": 6
+        },
+        {
+          "path": "src/thesis/benchmarks/case2_timed_batch_pybullet.py",
+          "line": 40
+        },
+        {
+          "path": "src/thesis/benchmarks/case2_timed_batch_pybullet.py",
+          "line": 71
+        },
+        {
+          "path": "src/thesis/benchmarks/case2_timed_batch_pybullet.py",
+          "line": 95
+        },
+        {
+          "path": "src/thesis/benchmarks/case2_vacuum_v2_source_audit.py",
+          "line": 5
+        },
+        {
+          "path": "src/thesis/benchmarks/industrial_kitting_components.py",
+          "line": 8
+        },
+        {
+          "path": "src/thesis/benchmarks/industrial_kitting_layout.py",
+          "line": 1
+        },
+        {
+          "path": "src/thesis/benchmarks/industrial_kitting_metrics.py",
+          "line": 1
+        },
+        {
+          "path": "src/thesis/benchmarks/industrial_kitting_pybullet.py",
+          "line": 4
+        },
+        {
+          "path": "src/thesis/benchmarks/industrial_kitting_waypoints.py",
+          "line": 1
+        },
+        {
+          "path": "src/thesis/benchmarks/seven_pregrasp_preflight_v3.py",
+          "line": 10
+        },
+        {
+          "path": "src/thesis/benchmarks/ur5e_preflight_v2.py",
+          "line": 6
+        },
+        {
+          "path": "src/thesis/evaluator/industrial_kitting_sequence_validator.py",
+          "line": 1
+        },
+        {
+          "path": "src/thesis/evaluator/waypoint_motion_validator.py",
+          "line": 2
+        },
+        {
+          "path": "src/thesis/experiments/fixed_reach_layout_v1.py",
+          "line": 4
+        },
+        {
+          "path": "src/thesis/kinematics/ur5e_analytic_ik.py",
+          "line": 4
+        },
+        {
+          "path": "src/thesis/kinematics/ur5e_kinematics.py",
+          "line": 3
+        },
+        {
+          "path": "src/thesis/proposers/case2_rcp_v1.py",
+          "line": 8
+        },
+        {
+          "path": "src/thesis/proposers/fanuc_rcp_context_v2.py",
+          "line": 6
+        },
+        {
+          "path": "src/thesis/proposers/industrial_kitting_rcp.py",
+          "line": 8
+        },
+        {
+          "path": "src/thesis/visualization/case2_initial_scene_v1.py",
+          "line": 9
+        },
+        {
+          "path": "src/thesis/visualization/industrial_kitting_pybullet_clean_renderer.py",
+          "line": 8
+        },
+        {
+          "path": "src/thesis/visualization/industrial_kitting_pybullet_composite_renderer.py",
+          "line": 8
+        },
+        {
+          "path": "src/thesis/visualization/industrial_kitting_pybullet_renderer.py",
+          "line": 16
+        },
+        {
+          "path": "src/thesis/visualization/industrial_kitting_scene_renderer.py",
+          "line": 12
+        },
+        {
+          "path": "tests/migration/test_offline_numeric_reference.py",
+          "line": 3
+        },
+        {
+          "path": "tests/test_case2_endpoint_ik.py",
+          "line": 5
+        },
+        {
+          "path": "tests/test_case2_exact_goal_release.py",
+          "line": 8
+        },
+        {
+          "path": "tests/test_case2_joint_detour.py",
+          "line": 5
+        },
+        {
+          "path": "tests/test_case2_part_pair_cad.py",
+          "line": 5
+        },
+        {
+          "path": "tests/test_case2_pilot_v1.py",
+          "line": 4
+        },
+        {
+          "path": "tests/test_case2_sampled_joint_path.py",
+          "line": 4
+        },
+        {
+          "path": "tests/test_industrial_kitting_sequence_validator.py",
+          "line": 3
+        },
+        {
+          "path": "tests/test_ur5e_custom_fk.py",
+          "line": 1
+        }
+      ]
+    },
+    {
+      "module": "pybullet",
+      "distribution": "pybullet",
+      "installed_version": "3.2.5",
+      "classification": "installed runtime metadata",
+      "locators": [
+        {
+          "path": "scripts/case2/base_pose_audit_v1.py",
+          "line": 22
+        },
+        {
+          "path": "scripts/case2/diagnostics/analyze_case2_p5_PLACE.py",
+          "line": 149
+        },
+        {
+          "path": "scripts/case2/diagnostics/check_case2_base_translation_candidate.py",
+          "line": 10
+        },
+        {
+          "path": "scripts/case2/diagnostics/check_case2_changed_source_fresh_planning.py",
+          "line": 13
+        },
+        {
+          "path": "scripts/case2/diagnostics/check_case2_nominal_assembly_state.py",
+          "line": 12
+        },
+        {
+          "path": "scripts/case2/diagnostics/check_case2_p1_p2_transition.py",
+          "line": 15
+        },
+        {
+          "path": "scripts/case2/diagnostics/check_case2_p1_place_cad.py",
+          "line": 105
+        },
+        {
+          "path": "scripts/case2/diagnostics/check_case2_p1_release_contact.py",
+          "line": 15
+        },
+        {
+          "path": "scripts/case2/diagnostics/check_case2_p2_release_retreat_next.py",
+          "line": 15
+        },
+        {
+          "path": "scripts/case2/diagnostics/check_case2_sampled_joint_path.py",
+          "line": 12
+        },
+        {
+          "path": "scripts/case2/diagnostics/check_case2_task_frames.py",
+          "line": 9
+        },
+        {
+          "path": "scripts/case2/diagnostics/check_fanuc_vacuum_proxy.py",
+          "line": 22
+        },
+        {
+          "path": "scripts/case2/diagnostics/diagnose_case2_p1_place_axis.py",
+          "line": 15
+        },
+        {
+          "path": "scripts/case2/diagnostics/diagnose_case2_p6_opposite.py",
+          "line": 11
+        },
+        {
+          "path": "scripts/case2/diagnostics/preview_case2_dual_robot_cell.py",
+          "line": 10
+        },
+        {
+          "path": "scripts/case2/diagnostics/resume_case2_p5_refined_PLACE.py",
+          "line": 90
+        },
+        {
+          "path": "scripts/case2/diagnostics/run_case2_P1_grasp_frontier.py",
+          "line": 71
+        },
+        {
+          "path": "scripts/case2/diagnostics/run_case2_general_portfolio_P1_complete.py",
+          "line": 137
+        },
+        {
+          "path": "scripts/case2/diagnostics/run_case2_general_portfolio_p1.py",
+          "line": 67
+        },
+        {
+          "path": "scripts/case2/diagnostics/run_case2_nominal_cold_start.py",
+          "line": 205
+        },
+        {
+          "path": "scripts/case2/diagnostics/run_case2_p1_branch_portfolio.py",
+          "line": 73
+        },
+        {
+          "path": "scripts/case2/diagnostics/run_case2_task_frontier_P1.py",
+          "line": 75
+        },
+        {
+          "path": "scripts/case2/offline_world_inverse_v1.py",
+          "line": 16
+        },
+        {
+          "path": "scripts/case2/smoke_rcp_v2_P1_ik_v1.py",
+          "line": 98
+        },
+        {
+          "path": "scripts/case2/smoke_world_normalized_v2.py",
+          "line": 18
+        },
+        {
+          "path": "scripts/case2/wf20_fast_scientific_v1.py",
+          "line": 28
+        },
+        {
+          "path": "src/thesis/benchmarks/case2_cross_tool_candidates.py",
+          "line": 10
+        },
+        {
+          "path": "src/thesis/benchmarks/case2_cycle_general_pybullet.py",
+          "line": 6
+        },
+        {
+          "path": "src/thesis/benchmarks/case2_cycle_v2_pybullet.py",
+          "line": 13
+        },
+        {
+          "path": "src/thesis/benchmarks/case2_endpoint_ik.py",
+          "line": 12
+        },
+        {
+          "path": "src/thesis/benchmarks/case2_fanuc_mount_contact.py",
+          "line": 11
+        },
+        {
+          "path": "src/thesis/benchmarks/case2_fanuc_proxy_pybullet.py",
+          "line": 12
+        },
+        {
+          "path": "src/thesis/benchmarks/case2_grasp_interfaces.py",
+          "line": 10
+        },
+        {
+          "path": "src/thesis/benchmarks/case2_p6_source_fixture.py",
+          "line": 8
+        },
+        {
+          "path": "src/thesis/benchmarks/case2_pybullet_batch_validator.py",
+          "line": 324
+        },
+        {
+          "path": "src/thesis/benchmarks/case2_sampled_joint_path.py",
+          "line": 7
+        },
+        {
+          "path": "src/thesis/benchmarks/case2_static_pybullet.py",
+          "line": 10
+        },
+        {
+          "path": "src/thesis/benchmarks/case2_task_continuation.py",
+          "line": 116
+        },
+        {
+          "path": "src/thesis/benchmarks/case2_timed_batch_pybullet.py",
+          "line": 41
+        },
+        {
+          "path": "src/thesis/benchmarks/case2_timed_batch_pybullet.py",
+          "line": 77
+        },
+        {
+          "path": "src/thesis/benchmarks/case2_vacuum_v2_source_audit.py",
+          "line": 6
+        },
+        {
+          "path": "src/thesis/benchmarks/industrial_kitting_pybullet.py",
+          "line": 5
+        },
+        {
+          "path": "src/thesis/evaluator/industrial_kitting_sequence_validator.py",
+          "line": 14
+        },
+        {
+          "path": "src/thesis/evaluator/multi_pick_place_sequence_validator.py",
+          "line": 2
+        },
+        {
+          "path": "src/thesis/evaluator/waypoint_motion_validator.py",
+          "line": 3
+        },
+        {
+          "path": "src/thesis/visualization/case2_initial_scene_v1.py",
+          "line": 10
+        },
+        {
+          "path": "src/thesis/visualization/industrial_kitting_pybullet_clean_renderer.py",
+          "line": 10
+        },
+        {
+          "path": "src/thesis/visualization/industrial_kitting_pybullet_composite_renderer.py",
+          "line": 10
+        },
+        {
+          "path": "src/thesis/visualization/industrial_kitting_pybullet_renderer.py",
+          "line": 19
+        },
+        {
+          "path": "tests/test_case2_checkpoint_v2.py",
+          "line": 13
+        },
+        {
+          "path": "tests/test_case2_endpoint_ik.py",
+          "line": 6
+        },
+        {
+          "path": "tests/test_case2_geometry_roundoff_feedback.py",
+          "line": 19
+        },
+        {
+          "path": "tests/test_case2_pilot_v1.py",
+          "line": 21
+        },
+        {
+          "path": "tests/test_case2_task_frontier.py",
+          "line": 26
+        },
+        {
+          "path": "tests/test_case2_vlm_three_proposals.py",
+          "line": 16
+        },
+        {
+          "path": "tests/test_case2_work_portfolio.py",
+          "line": 21
+        },
+        {
+          "path": "tests/test_fixed_reach_layout_v1.py",
+          "line": 12
+        },
+        {
+          "path": "tests/test_industrial_kitting_pybullet.py",
+          "line": 3
+        },
+        {
+          "path": "tests/test_industrial_kitting_sequence_validator.py",
+          "line": 9
+        },
+        {
+          "path": "tests/test_joint_angle_representations.py",
+          "line": 1
+        },
+        {
+          "path": "tests/test_offline_world_inverse_v1.py",
+          "line": 10
+        },
+        {
+          "path": "tests/test_ur5e_custom_fk.py",
+          "line": 2
+        },
+        {
+          "path": "tests/test_world_campaign_ten_v1.py",
+          "line": 13
+        },
+        {
+          "path": "tests/test_world_campaign_ten_v1.py",
+          "line": 22
+        },
+        {
+          "path": "tests/test_world_target_groups_v3.py",
+          "line": 14
+        },
+        {
+          "path": "tests/test_world_target_smoke_v1.py",
+          "line": 18
+        },
+        {
+          "path": "tools/offline_baseline_guard.py",
+          "line": 36
+        }
+      ]
+    },
+    {
+      "module": "pybullet_data",
+      "distribution": "pybullet",
+      "installed_version": "3.2.5",
+      "classification": "installed runtime metadata",
+      "locators": [
+        {
+          "path": "src/thesis/evaluator/waypoint_motion_validator.py",
+          "line": 4
+        }
+      ]
+    },
+    {
+      "module": "pydantic",
+      "distribution": "pydantic",
+      "installed_version": "2.13.3",
+      "classification": "installed runtime metadata",
+      "locators": [
+        {
+          "path": "src/thesis/proposers/industrial_kitting_vlm_proposer.py",
+          "line": 4
+        },
+        {
+          "path": "tests/test_gemini_structured_generator.py",
+          "line": 5
+        },
+        {
+          "path": "tests/test_world_campaign_20x4_API_v1.py",
+          "line": 139
+        }
+      ]
+    },
+    {
+      "module": "pytest",
+      "distribution": "pytest",
+      "installed_version": "9.1.1",
+      "classification": "installed runtime metadata",
+      "locators": [
+        {
+          "path": "tests/migration/test_offline_numeric_reference.py",
+          "line": 4
+        },
+        {
+          "path": "tests/test_case2_candidate_domain.py",
+          "line": 11
+        },
+        {
+          "path": "tests/test_case2_checkpoint_v2.py",
+          "line": 6
+        },
+        {
+          "path": "tests/test_case2_cycle_actions.py",
+          "line": 6
+        },
+        {
+          "path": "tests/test_case2_cycle_portfolio_resume.py",
+          "line": 7
+        },
+        {
+          "path": "tests/test_case2_cycle_v2.py",
+          "line": 5
+        },
+        {
+          "path": "tests/test_case2_endpoint_ik.py",
+          "line": 7
+        },
+        {
+          "path": "tests/test_case2_exact_goal_release.py",
+          "line": 9
+        },
+        {
+          "path": "tests/test_case2_geometry_roundoff_feedback.py",
+          "line": 5
+        },
+        {
+          "path": "tests/test_case2_joint_detour.py",
+          "line": 6
+        },
+        {
+          "path": "tests/test_case2_part_pair_cad.py",
+          "line": 6
+        },
+        {
+          "path": "tests/test_case2_pilot_v1.py",
+          "line": 5
+        },
+        {
+          "path": "tests/test_case2_sampled_joint_path.py",
+          "line": 5
+        },
+        {
+          "path": "tests/test_case2_single_task_adapter.py",
+          "line": 8
+        },
+        {
+          "path": "tests/test_case2_task_frontier.py",
+          "line": 6
+        },
+        {
+          "path": "tests/test_case2_timing_profile.py",
+          "line": 7
+        },
+        {
+          "path": "tests/test_case2_vlm_benchmark_20261110_v1.py",
+          "line": 14
+        },
+        {
+          "path": "tests/test_case2_vlm_benchmark_503_20261110_v2.py",
+          "line": 12
+        },
+        {
+          "path": "tests/test_case2_vlm_benchmark_503_20261110_v3.py",
+          "line": 11
+        },
+        {
+          "path": "tests/test_case2_vlm_three_proposals.py",
+          "line": 5
+        },
+        {
+          "path": "tests/test_case2_work_portfolio.py",
+          "line": 5
+        },
+        {
+          "path": "tests/test_fixed_reach_layout_v1.py",
+          "line": 4
+        },
+        {
+          "path": "tests/test_ga_industrial_case2_v1.py",
+          "line": 10
+        },
+        {
+          "path": "tests/test_gemini_telemetry_integration.py",
+          "line": 9
+        },
+        {
+          "path": "tests/test_handoff_home_v1.py",
+          "line": 6
+        },
+        {
+          "path": "tests/test_industrial_kitting_collision_sync.py",
+          "line": 7
+        },
+        {
+          "path": "tests/test_industrial_kitting_runner.py",
+          "line": 6
+        },
+        {
+          "path": "tests/test_offline_world_inverse_v1.py",
+          "line": 3
+        },
+        {
+          "path": "tests/test_random_resume.py",
+          "line": 4
+        },
+        {
+          "path": "tests/test_vlm_resume.py",
+          "line": 7
+        },
+        {
+          "path": "tests/test_wf20_compact_projection_v2.py",
+          "line": 4
+        },
+        {
+          "path": "tests/test_wf20_compact_storage_v1.py",
+          "line": 5
+        },
+        {
+          "path": "tests/test_wf20_maintenance_optimized_v1.py",
+          "line": 5
+        },
+        {
+          "path": "tests/test_world_campaign_20x4_API_v1.py",
+          "line": 4
+        },
+        {
+          "path": "tests/test_world_campaign_ten_v1.py",
+          "line": 3
+        },
+        {
+          "path": "tests/test_world_normalized_v2.py",
+          "line": 3
+        },
+        {
+          "path": "tests/test_world_target_groups_v3.py",
+          "line": 3
+        },
+        {
+          "path": "tests/test_world_target_smoke_v1.py",
+          "line": 3
+        },
+        {
+          "path": "tools/offline_baseline_guard.py",
+          "line": 43
+        }
+      ]
+    },
+    {
+      "module": "scipy",
+      "distribution": "scipy",
+      "installed_version": "1.15.3",
+      "classification": "installed runtime metadata",
+      "locators": [
+        {
+          "path": "scripts/case2/diagnostics/analyze_case2_p4_terminal_sample.py",
+          "line": 171
+        },
+        {
+          "path": "scripts/case2/diagnostics/analyze_case2_p5_PLACE.py",
+          "line": 147
+        },
+        {
+          "path": "scripts/case2/diagnostics/analyze_case2_p5_PLACE.py",
+          "line": 148
+        },
+        {
+          "path": "scripts/case2/diagnostics/audit_case2_p3_p2_sensitivity.py",
+          "line": 21
+        },
+        {
+          "path": "scripts/case2/diagnostics/audit_case2_p3_p2_sensitivity.py",
+          "line": 39
+        },
+        {
+          "path": "scripts/case2/diagnostics/case2_exact_goal_release.py",
+          "line": 163
+        },
+        {
+          "path": "scripts/case2/diagnostics/diagnose_case2_p6_opposite.py",
+          "line": 6
+        },
+        {
+          "path": "scripts/case2/diagnostics/diagnose_case2_p6_opposite.py",
+          "line": 7
+        },
+        {
+          "path": "scripts/case2/diagnostics/diagnose_case2_p6_opposite.py",
+          "line": 8
+        },
+        {
+          "path": "scripts/case2/diagnostics/resume_case2_p5_refined_PLACE.py",
+          "line": 12
+        },
+        {
+          "path": "scripts/case2/diagnostics/resume_case2_p5_refined_PLACE.py",
+          "line": 13
+        },
+        {
+          "path": "src/thesis/benchmarks/case2_place_refinement.py",
+          "line": 3
+        },
+        {
+          "path": "src/thesis/benchmarks/case2_place_refinement.py",
+          "line": 4
+        },
+        {
+          "path": "src/thesis/experiments/reach_region_transport_v1.py",
+          "line": 5
+        }
+      ]
+    }
+  ]
+}

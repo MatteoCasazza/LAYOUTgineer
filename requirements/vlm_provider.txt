@@ -1,0 +1,4 @@
+# Observed compatibility pins; see docs/portability/environment_specification.json.
+google-genai==1.74.0
+httpx==0.28.1
+requests==2.33.1

@@ -1,0 +1,4 @@
+# Observed compatibility pins; see docs/portability/environment_specification.json.
+numpy==2.2.6
+scipy==1.15.3
+pydantic==2.13.3

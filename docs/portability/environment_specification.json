@@ -1,0 +1,178 @@
+{
+  "schema": 1,
+  "baseline": "cb01614",
+  "python": "3.10.20",
+  "platform": "Windows x86_64; other platforms not qualified",
+  "groups": {
+    "core": [
+      {
+        "distribution": "numpy",
+        "version": "2.2.6",
+        "qualification": "observed installed metadata",
+        "phase3a_environment_versions": {
+          "vlmgineer": [
+            "2.2.6"
+          ],
+          "thesis-cad": [
+            "2.4.6"
+          ]
+        }
+      },
+      {
+        "distribution": "scipy",
+        "version": "1.15.3",
+        "qualification": "observed installed metadata",
+        "phase3a_environment_versions": {
+          "vlmgineer": [
+            "1.15.3"
+          ],
+          "thesis-cad": [
+            "1.17.1"
+          ]
+        }
+      },
+      {
+        "distribution": "pydantic",
+        "version": "2.13.3",
+        "qualification": "observed installed metadata",
+        "phase3a_environment_versions": {
+          "vlmgineer": [
+            "2.13.3"
+          ],
+          "thesis-cad": []
+        }
+      }
+    ],
+    "simulation": [
+      {
+        "distribution": "pybullet",
+        "version": "3.2.5",
+        "qualification": "observed installed metadata",
+        "phase3a_environment_versions": {
+          "vlmgineer": [
+            "3.2.5",
+            "3.25"
+          ],
+          "thesis-cad": []
+        }
+      }
+    ],
+    "vlm_provider": [
+      {
+        "distribution": "google-genai",
+        "version": "1.74.0",
+        "qualification": "observed installed metadata",
+        "phase3a_environment_versions": {
+          "vlmgineer": [
+            "1.74.0"
+          ],
+          "thesis-cad": []
+        }
+      },
+      {
+        "distribution": "httpx",
+        "version": "0.28.1",
+        "qualification": "observed installed metadata",
+        "phase3a_environment_versions": {
+          "vlmgineer": [
+            "0.28.1"
+          ],
+          "thesis-cad": []
+        }
+      },
+      {
+        "distribution": "requests",
+        "version": "2.33.1",
+        "qualification": "observed installed metadata",
+        "phase3a_environment_versions": {
+          "vlmgineer": [
+            "2.33.1"
+          ],
+          "thesis-cad": []
+        }
+      }
+    ],
+    "cad": [
+      {
+        "distribution": "cadquery",
+        "version": "2.8.0",
+        "qualification": "Phase3A separate CAD environment metadata only",
+        "phase3a_environment_versions": {
+          "vlmgineer": [],
+          "thesis-cad": [
+            "2.8.0"
+          ]
+        }
+      },
+      {
+        "distribution": "cadquery-ocp",
+        "version": null,
+        "qualification": "Phase3A separate CAD environment metadata only",
+        "phase3a_environment_versions": {
+          "vlmgineer": [],
+          "thesis-cad": []
+        }
+      }
+    ],
+    "development_testing": [
+      {
+        "distribution": "pytest",
+        "version": "9.1.1",
+        "qualification": "observed installed metadata",
+        "phase3a_environment_versions": {
+          "vlmgineer": [
+            "9.1.1"
+          ],
+          "thesis-cad": []
+        }
+      }
+    ],
+    "visualization": [
+      {
+        "distribution": "pillow",
+        "version": "12.2.0",
+        "qualification": "observed installed metadata",
+        "phase3a_environment_versions": {
+          "vlmgineer": [
+            "12.2.0"
+          ],
+          "thesis-cad": [
+            "12.3.0"
+          ]
+        }
+      },
+      {
+        "distribution": "matplotlib",
+        "version": "3.10.9",
+        "qualification": "observed installed metadata",
+        "phase3a_environment_versions": {
+          "vlmgineer": [
+            "3.10.9"
+          ],
+          "thesis-cad": [
+            "3.11.2"
+          ]
+        }
+      },
+      {
+        "distribution": "opencv-python",
+        "version": "4.13.0.92",
+        "qualification": "observed installed metadata",
+        "phase3a_environment_versions": {
+          "vlmgineer": [
+            "4.13.0.92"
+          ],
+          "thesis-cad": []
+        }
+      }
+    ]
+  },
+  "historical_environment_yaml": "Preserved unmodified; differs from the actually qualified Windows runtime. Not used as a current lock.",
+  "limitations": [
+    "Exact distribution pins are compatibility constraints, not a fully portable native solver lock.",
+    "No install, upgrade, environment modification or clean solver recreation performed.",
+    "CAD metadata only; no native CAD execution.",
+    "Provider distributions listed, no live API compatibility check."
+  ],
+  "runtime_distribution_count": 53
+}

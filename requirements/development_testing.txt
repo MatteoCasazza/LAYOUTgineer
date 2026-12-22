@@ -1,0 +1,2 @@
+# Observed compatibility pins; see docs/portability/environment_specification.json.
+pytest==9.1.1

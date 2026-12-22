@@ -61,3 +61,25 @@ Fanuc inputs. Its case groups conservatively include optional assets and prior
 experimental inputs; a group validation is an inventory check, not a proof of
 complete execution closure for every archived runner. Missing historical results
 are never reconstructed. The definitive thesis remains the scientific reference.
+
+## Explicit bindings
+
+`thesis.portable.robot_config(existing_config, resources=manager)` returns a copy
+and resource receipts; all non-path fields remain identical. It validates all
+embedded mesh paths against registered reference bytes. URDF sibling structure
+is mandatory even when robot roots are relocated.
+
+`fanuc_inputs(resources=manager)` returns verified URDF/visual receipts.
+`cycle_session(candidate, ledger, resources=manager)` and
+`single_task_validator(resources=manager, **options)` feed those paths into
+existing explicit constructor arguments. `cad_worker(expected_input_sha256=...,
+resources=manager)` supplies the configured interpreter to the existing worker.
+These functions construct objects only; they do not execute or qualify physics.
+The existing strict worker input-hash check remains intact.
+
+Remaining integration limits are deliberate and explicit: the historical scene,
+RCP, fingerprint and nested CAD paths still use checkout assets/old direct
+configuration. Arbitrary external benchmark/CAD roots are resolved and validated
+by ResourceManager but are not automatically honored by those legacy consumers.
+The resource bindings are NOT a fully portable campaign launcher. Qualifying and
+routing those consumers is a separate regression-gated Phase 4B task.
