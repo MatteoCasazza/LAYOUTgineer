@@ -163,7 +163,7 @@ class GeneralCycleSession(PyBulletCycleSession):
     def __init__(self, candidate, ledger, report):
         super().__init__(candidate, ledger)
         self.report, self.actual_task, self.probes = report, None, {}
-        worker_api = _private('_general_cycle_cad_inputs', ROOT/'scripts/case2/diagnostics/case2_part_pair_cad_worker.py')
+        worker_api = _private('_general_cycle_cad_inputs', ROOT/'src/thesis/simulation/case2/cad_worker.py')
         _, hashes = worker_api.cad_inputs()
         self.worker = PartPairCADWorker(expected_input_sha256=hashes)
         self.resolver = PartPairCADResolver(self.worker, ledger)

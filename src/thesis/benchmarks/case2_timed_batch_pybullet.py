@@ -193,9 +193,9 @@ def open_case2_timed_direct_scene(request, *, source_urdf=None, source_zip=None,
         if not single_task_scope(single):
             raise ValueError('inconsistent_task_layout_or_inventory')
     from thesis.benchmarks import case2_endpoint_ik
-    helper = _private('_timed_home', ROOT / 'scripts/case2/diagnostics/preview_case2_dual_robot_cell.py')
+    helper = _private('_timed_home', ROOT / 'src/thesis/simulation/case2/home.py')
     api = _private('_timed_queries', case2_endpoint_ik.__file__)
-    release = _private('_timed_release', ROOT / 'scripts/case2/diagnostics/case2_exact_goal_release.py')
+    release = _private('_timed_release', ROOT / 'src/thesis/simulation/case2/release.py')
     scene = api.build_case2_static_scene('v2')
     for name, pose in request['layout'].items():
         if not name.endswith('_base'):

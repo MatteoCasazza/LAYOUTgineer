@@ -9,7 +9,7 @@ import numpy as np
 from thesis.benchmarks.case2_static_scene import ROOT, CAD_ROOT, build_case2_static_scene
 from thesis.benchmarks.case2_task_frames import resolve_task_frames, SPEC_PATH, SPEC_V2_PATH
 
-BASE_HELPER = ROOT / "scripts/case2/diagnostics/preview_case2_dual_robot_cell.py"
+BASE_HELPER = ROOT / "src/thesis/simulation/case2/home.py"
 P6 = ROOT / "src/thesis/benchmarks/case2_p6_source_fixture.py"
 
 def sha(path):
@@ -20,6 +20,7 @@ def inputs():
              CAD_ROOT / "design_manifest.json", CAD_ROOT / "validation_report.json",
              ROOT / "src/thesis/benchmarks/case2_static_scene.py",
              ROOT / "src/thesis/benchmarks/case2_task_frames.py"]
+    paths += list((ROOT/"src/thesis/simulation").rglob("*.py"))
     return {p.relative_to(ROOT).as_posix(): sha(p) for p in paths}
 
 def base_z():

@@ -19,6 +19,8 @@ ROOT = Path(__file__).resolve().parents[3]
 def identity(candidate, domain, profile, seed, policy, ledger, backend):
     files = [*Path(__file__).parent.glob('case2*.py'),
              ROOT/'src/thesis/evaluator/waypoint_motion_validator.py']
+    files += list((ROOT/"src/thesis/simulation").rglob("*.py"))
+    files += [ROOT/"src/thesis/proposers/rcp_resources.py"]
     if backend is None:
         files += [Path.home()/'Downloads/fanuc_crx_10ia_l.urdf', Path.home()/'Downloads/visual.zip']
         files += list((ROOT/'scripts/case2/diagnostics').glob('*.py'))

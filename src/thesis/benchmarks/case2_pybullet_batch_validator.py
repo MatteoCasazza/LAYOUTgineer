@@ -41,10 +41,8 @@ class BudgetExhausted(RuntimeError):
 
 
 def _private(name, path):
-    spec = importlib.util.spec_from_file_location(name, path)
-    module = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(module)
-    return module
+    from thesis.simulation.loading import load_private
+    return load_private(name, path)
 
 
 def _response(request, status, evidence):
@@ -119,8 +117,8 @@ class PyBulletSingleTaskBatchValidator:
             if not isinstance(detour_budget, DetourBudget):
                 raise TypeError('detour_budget must be DetourBudget or None')
         self.detour_budget = detour_budget
-        self.source_urdf = Path(source_urdf) if source_urdf else Path.home() / 'Downloads/fanuc_crx_10ia_l.urdf'
-        self.source_zip = Path(source_zip) if source_zip else Path.home() / 'Downloads/visual.zip'
+        from thesis.simulation.resources import fanuc_sources
+        self.source_urdf, self.source_zip = fanuc_sources(source_urdf, source_zip)
         self.progress = (lambda msg: print(msg, flush=True)) if progress is print else progress
         self.requests = []
 
@@ -205,10 +203,10 @@ class PyBulletSingleTaskBatchValidator:
             from thesis.benchmarks import case2_endpoint_ik, case2_sampled_joint_path
             from thesis.benchmarks.case2_fanuc_proxy_pybullet import temporary_derivative, digest
             from thesis.benchmarks.case2_static_pybullet import direct_connection, load_case2_static_scene
-            helper = _private('_single_home', ROOT / 'scripts/case2/diagnostics/preview_case2_dual_robot_cell.py')
+            helper = _private('_single_home', ROOT / 'src/thesis/simulation/case2/home.py')
             api = _private('_single_ik', case2_endpoint_ik.__file__)
             sampler = _private('_single_sampler', case2_sampled_joint_path.__file__)
-            release = _private('_single_release', ROOT / 'scripts/case2/diagnostics/case2_exact_goal_release.py')
+            release = _private('_single_release', ROOT / 'src/thesis/simulation/case2/release.py')
             scene = api.build_case2_static_scene('v2')
             # Other resource relocation is deliberately outside this adapter's scope.
             for name, pose in request['layout'].items():
@@ -236,7 +234,7 @@ class PyBulletSingleTaskBatchValidator:
             evidence['versions']['active_tool'] = task['tool']
             evidence['installed_parts'] = list(request['installed_before_batch'])
             if task['part'] == 'P3':
-                cad_module = _private('_single_cad', ROOT / 'scripts/case2/diagnostics/case2_p3_p0_cad_fallback.py')
+                cad_module = _private('_single_cad', ROOT / 'src/thesis/simulation/case2/p3_fallback.py')
                 worker = cad_module.CADWorker()
                 original_verify = worker.verify_pair
                 def verify_pair(*args):

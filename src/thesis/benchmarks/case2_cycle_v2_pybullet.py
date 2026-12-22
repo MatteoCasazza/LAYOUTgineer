@@ -20,8 +20,8 @@ from thesis.benchmarks.case2_candidate import ROBOTS
 class PyBulletCycleSession:
     def __init__(self, candidate, ledger, *, source_urdf=None, source_zip=None):
         self.candidate, self.ledger = copy.deepcopy(candidate), ledger
-        self.source_urdf = Path(source_urdf or Path.home()/'Downloads/fanuc_crx_10ia_l.urdf')
-        self.source_zip = Path(source_zip or Path.home()/'Downloads/visual.zip')
+        from thesis.simulation.resources import fanuc_sources
+        self.source_urdf, self.source_zip = fanuc_sources(source_urdf, source_zip)
         self.stack = ExitStack()
         self.nominal_lip_contact = None
         self.cad_workers = []
@@ -34,7 +34,7 @@ class PyBulletCycleSession:
         from thesis.benchmarks.case2_static_pybullet import direct_connection, load_case2_static_scene
         try:
             self.api = _private('_cycle_v2_ik', case2_endpoint_ik.__file__)
-            helper = _private('_cycle_v2_home', ROOT/'scripts/case2/diagnostics/preview_case2_dual_robot_cell.py')
+            helper = _private('_cycle_v2_home', ROOT/'src/thesis/simulation/case2/home.py')
             original = helper.base_poses
             nominal = original('opposite')
             poses = tuple(((self.candidate['layout'][r+'_base']['x'], self.candidate['layout'][r+'_base']['y'], nominal[i][0][2]),
@@ -64,16 +64,11 @@ class PyBulletCycleSession:
             self.homes = {r: list(self.robots[r]['home_joints_rad']) for r in ROBOTS}
             self.goals = copy.deepcopy(self.scene['goal_transforms'])
             self.limits = {r: self.api.joint_limits(self.robots[r]) for r in ROBOTS}
-            self.release = _private('_cycle_v2_release', ROOT/'scripts/case2/diagnostics/case2_exact_goal_release.py')
+            self.release = _private('_cycle_v2_release', ROOT/'src/thesis/simulation/case2/release.py')
             # Existing audited rule, isolated from production/v1 globals.
-            directory = str(ROOT/'scripts/case2/diagnostics')
-            sys.path.insert(0, directory)
-            try:
-                self.lip = _private('_cycle_v2_lip', Path(directory)/'check_case2_p1_release_contact.py')
-                self.p1_cad_module = _private('_cycle_v2_P1_CAD', Path(directory)/'case2_p1_p0_cad_fallback.py')
-                self.p3_cad_module = _private('_cycle_v2_P3_CAD', Path(directory)/'case2_p3_p0_cad_fallback.py')
-            finally:
-                sys.path.remove(directory)
+            self.lip = _private('_cycle_v2_lip', ROOT/'src/thesis/simulation/case2/release_contact.py')
+            self.p1_cad_module = _private('_cycle_v2_P1_CAD', ROOT/'src/thesis/simulation/case2/p1_fallback.py')
+            self.p3_cad_module = _private('_cycle_v2_P3_CAD', ROOT/'src/thesis/simulation/case2/p3_fallback.py')
             return self
         except Exception:
             self.stack.close()

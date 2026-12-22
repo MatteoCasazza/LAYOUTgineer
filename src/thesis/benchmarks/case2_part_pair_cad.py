@@ -138,7 +138,8 @@ class PartPairCADResolver:
 class PartPairCADWorker:
     """Deadline-bounded subprocess; CAD stays in the existing thesis-cad env."""
     def __init__(self, *, expected_input_sha256, python=None):
-        self.python = Path(python or Path.home()/'miniconda3/envs/thesis-cad/python.exe')
+        from thesis.simulation.resources import cad_python
+        self.python = cad_python(python)
         self.expected = dict(expected_input_sha256)
         self.process = None
         self.metadata = None
@@ -151,10 +152,11 @@ class PartPairCADWorker:
             try:
                 if self.process is None:
                     env = dict(os.environ)
+                    env['PYTHONPATH'] = str(ROOT/'src')
                     base = self.python.parent
                     env['PATH'] = os.pathsep.join(map(str, (base, base/'Library/bin', base/'Scripts'))) + os.pathsep + env['PATH']
                     self.process = subprocess.Popen([str(self.python), '-B', '-u', str(
-                        ROOT/'scripts/case2/diagnostics/case2_part_pair_cad_worker.py')],
+                        ROOT/'src/thesis/simulation/case2/cad_worker.py')],
                         stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.PIPE,
                         text=True, env=env, cwd=ROOT, creationflags=getattr(subprocess, 'CREATE_NO_WINDOW', 0))
                     self.metadata = json.loads(self.process.stdout.readline())

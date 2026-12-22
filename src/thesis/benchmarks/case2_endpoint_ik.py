@@ -43,7 +43,8 @@ SEARCH = {"position_tolerance_m":1e-4,"orientation_tolerance_rad":1e-3,
 
 @lru_cache(maxsize=1)
 def home_helpers():
-    return SimpleNamespace(**runpy.run_path(str(ROOT/"scripts/case2/diagnostics/preview_case2_dual_robot_cell.py")))
+    from thesis.simulation.loading import load_private
+    return load_private("_endpoint_home", ROOT/"src/thesis/simulation/case2/home.py")
 
 
 def pose_error(actual, target):
