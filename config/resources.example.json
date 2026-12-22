@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "roots": {
+    "external": "../external",
+    "outputs": "../outputs"
+  },
+  "files": {},
+  "cad_python": "/absolute/path/to/qualified/cad/python"
+}

@@ -23,3 +23,7 @@ api_key.sh
 /.vscode/
 /outputs/
 # Explicit exclusion receipts remain under docs/migration/.
+
+# Machine-local resource locations and unqualified third-party assets.
+/config/resources.local.json
+/external/

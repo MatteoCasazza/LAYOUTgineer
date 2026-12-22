@@ -1,0 +1,63 @@
+# Resource management (Phase 4A)
+
+The Python namespace is still `thesis`. Use `thesis.resources.ResourceManager` for
+new resource-aware entry points. This boundary does not monkey-patch historical
+loaders, rewrite source constants, retarget checkpoint pins or edit asset bytes.
+
+## Configure a checkout
+
+1. Activate the qualified Python environment (see `environment_specification.json`).
+2. Add the absolute checkout `src` directory to PYTHONPATH, or let the offline
+   runner configure its child process. Installation as a wheel is not qualified.
+3. Keep licensed local resources outside Git. Their relative paths and reference
+   SHA-256 values are in `config/resources.manifest.json`; distribution rights are
+   in `docs/migration/asset_license_registry.json` and remain unresolved.
+4. Copy `config/resources.example.json` to ignored `config/resources.local.json`.
+   Set `LAYOUTGINEER_RESOURCE_CONFIG` to that file's **absolute** path. No local
+   configuration is discovered silently. JSON paths are relative to that JSON
+   file. Set `files` to map logical manifest IDs to explicitly chosen file paths.
+5. For the preserved Fanuc originals, set `LAYOUTGINEER_FANUC_URDF` and
+   `LAYOUTGINEER_FANUC_VISUAL_ZIP` to absolute file paths, or configure the external
+   root with the `fanuc/` subtree. No Downloads directory is searched.
+6. If needed, set `LAYOUTGINEER_CAD_PYTHON` to an explicitly qualified interpreter.
+   Existence checks do not certify its Python/packages or execute a CAD worker.
+
+Run `python -B -m thesis.resources --group case1` or `--group case2`. This performs
+only file/hash checks. A nonzero exit means missing/corrupt resources or invalid
+configuration, never a scientifically infeasible layout. No downloads, provider
+clients, simulations or automatic repairs are performed.
+
+## Resolution contract
+
+Roots: `config`, `robots`, `meshes`, `cad`, `benchmark`, `inputs`, `outputs`,
+`fixtures`, `external`, `source`. Defaults are anchored to the checkout; config
+means `src/thesis/configs`, while the resource manifest itself lives in `config/`.
+Explicit constructor roots override `LAYOUTGINEER_<CATEGORY>_ROOT`, which override
+JSON roots, which override checkout defaults. Explicit/env roots must be absolute.
+`LAYOUTGINEER_ROOT` optionally overrides the checkout root. A file-specific env
+variable overrides a JSON `files` entry, which overrides the category location.
+
+`resource(id)` verifies exact reference bytes and returns a receipt containing
+logical ID, location, hash and provenance. `resolve(category, relative)` is for
+unregistered paths and explicitly **does not** assert reference integrity.
+Traversal and root escapes are rejected. Reading/resolving does not create paths.
+`create_output(name)` explicitly creates a fresh directory, refusing an existing
+one. Callers must still respect experiment output protocols and writer locks.
+
+The independent `meshes` root is available to future loaders; current URDFs embed
+relative mesh references and must retain their sibling directory structure. Do
+not assume that setting the meshes root rewrites a URDF or changes Bullet lookup.
+
+## Historical compatibility and current boundaries
+
+Historical evaluator, proposer, robot config, diagnostic helpers, manifests and
+checkpoint loaders remain byte-identical to cb01614. Their direct entry points
+retain old defaults, source hashes and path-keyed provenance. They do **not**
+automatically consume new environment variables. Resource-aware bindings are
+explicit new entry points; do not resume a historical campaign with them.
+
+The manifest covers imported resource identities and two preserved external
+Fanuc inputs. Its case groups conservatively include optional assets and prior
+experimental inputs; a group validation is an inventory check, not a proof of
+complete execution closure for every archived runner. Missing historical results
+are never reconstructed. The definitive thesis remains the scientific reference.
