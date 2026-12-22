@@ -20,9 +20,11 @@ def identity(candidate, domain, profile, seed, policy, ledger, backend):
     files = [*Path(__file__).parent.glob('case2*.py'),
              ROOT/'src/thesis/evaluator/waypoint_motion_validator.py']
     files += list((ROOT/"src/thesis/simulation").rglob("*.py"))
-    files += [ROOT/"src/thesis/proposers/rcp_resources.py"]
+    files += [ROOT/"src/thesis/proposers/rcp_resources.py",
+              ROOT/"src/thesis/benchmarks/industrial_kitting_pybullet.py"]
     if backend is None:
-        files += [Path.home()/'Downloads/fanuc_crx_10ia_l.urdf', Path.home()/'Downloads/visual.zip']
+        from thesis.simulation.resources import fanuc_sources
+        files += list(fanuc_sources())
         files += list((ROOT/'scripts/case2/diagnostics').glob('*.py'))
         for directory in ('task_frames', 'fanuc_proxy'):
             files += list((ROOT/'assets/case2'/directory).rglob('*.json'))

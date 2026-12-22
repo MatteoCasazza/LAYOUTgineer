@@ -216,8 +216,8 @@ def open_case2_timed_direct_scene(request, *, source_urdf=None, source_zip=None,
             raise ValueError('unsupported_task_robot_variant')
         selected.append(matches[0])
     tool_path = ROOT / json.loads((ROOT / 'assets/case2/task_frames/fanuc_lateral_candidates_v2.json').read_text())['tool_config']
-    sources = helper.resolve_fanuc_inputs(source_urdf or Path.home() / 'Downloads/fanuc_crx_10ia_l.urdf',
-                                          source_zip or Path.home() / 'Downloads/visual.zip')
+    from thesis.simulation.resources import fanuc_sources
+    sources = helper.resolve_fanuc_inputs(*fanuc_sources(source_urdf, source_zip))
     from thesis.benchmarks.case2_fanuc_proxy_pybullet import temporary_derivative
     from thesis.benchmarks.case2_static_pybullet import direct_connection, load_case2_static_scene
     with ExitStack() as stack:

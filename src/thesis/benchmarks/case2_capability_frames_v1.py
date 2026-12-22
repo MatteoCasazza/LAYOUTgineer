@@ -21,6 +21,7 @@ def inputs():
              ROOT / "src/thesis/benchmarks/case2_static_scene.py",
              ROOT / "src/thesis/benchmarks/case2_task_frames.py"]
     paths += list((ROOT/"src/thesis/simulation").rglob("*.py"))
+    paths += [ROOT/"src/thesis/benchmarks/industrial_kitting_pybullet.py"]
     return {p.relative_to(ROOT).as_posix(): sha(p) for p in paths}
 
 def base_z():

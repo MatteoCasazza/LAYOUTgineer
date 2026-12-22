@@ -19,6 +19,7 @@ def code_hashes():
   ROOT/'src/thesis/evaluator/waypoint_motion_validator.py']
  files+=list((ROOT/'src/thesis/benchmarks').glob('case2*.py'))
  files+=list((ROOT/'src/thesis/simulation').rglob('*.py'))
+ files.append(ROOT/'src/thesis/benchmarks/industrial_kitting_pybullet.py')
  files+=list((ROOT/'scripts/case2/diagnostics').glob('*.py'))
  for directory in ('task_frames','fanuc_proxy'):files+=list((ROOT/'assets/case2'/directory).rglob('*.json'))
  from thesis.proposers.rcp_resources import selected_contract, PORTABLE, context

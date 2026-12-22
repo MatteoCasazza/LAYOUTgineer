@@ -5,7 +5,7 @@ import numpy as np
 import pybullet as p
 from thesis.benchmarks.case2_static_scene import build_case2_static_scene
 from thesis.benchmarks.case2_static_pybullet import direct_connection, load_case2_static_scene
-from thesis.benchmarks.industrial_kitting_pybullet import load_robot
+from thesis.simulation.case2.robot_loading import load_robot
 from thesis.benchmarks.case2_fanuc_proxy_pybullet import temporary_derivative, self_collision_report, read_configs, digest
 from thesis.configs.case2_fanuc_vacuum_config import robot_config
 from thesis.configs.robot_config import UR5E_HANDE_KITTING_CONFIG

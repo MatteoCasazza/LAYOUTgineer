@@ -5,7 +5,7 @@ lives outside the shared base JSON; removing this block returns exact base bytes
 """
 import json
 from thesis.experiments import case2_vlm_prompt_v4 as legacy
-from thesis.proposers.case2_rcp_v1 import build_profile
+from thesis.proposers.rcp_resources import build_profile
 selector=legacy.selector
 VERSION="case2_vlm_batch_refinement_rcp_block_v2"
 PROMPT_VERSION="case2_prompt_v4_rcp_block_only_v2"

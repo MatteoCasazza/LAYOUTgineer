@@ -88,3 +88,28 @@ def test_simulation_resource_boundaries_validate_external_bytes():
     assert urdf==manager.resource('fanuc/fanuc_crx_10ia_l.urdf').path
     assert archive==manager.resource('fanuc/visual.zip').path
     assert home.resolve_fanuc_inputs(urdf,archive)==(urdf,archive)
+
+
+
+def test_robot_loader_changes_only_location_with_same_byte_model(tmp_path,monkeypatch):
+    from thesis.simulation.case2 import robot_loading
+    from thesis.benchmarks import industrial_kitting_pybullet as original
+    captured=[]
+    fake=SimpleNamespace(URDF_USE_SELF_COLLISION_EXCLUDE_PARENT=7,
+        loadURDF=lambda path,**kw:captured.append((path,kw)) or 42)
+    monkeypatch.setattr(original,'p',fake)
+    monkeypatch.chdir(tmp_path)
+    robot={'model':'UR5e_HandE','world_transform':np.eye(4).tolist()}
+    assert original.load_robot(robot)==42
+    assert robot_loading.load_robot(robot)==42
+    assert captured[0][1]==captured[1][1]
+    assert not Path(captured[0][0]).is_absolute()
+    assert Path(captured[1][0]).is_absolute()
+    expected=ResourceManager().resource('src/thesis/models/robots/ur5e_hande/urdf/ur5e_hande_kitting.urdf')
+    assert Path(captured[1][0])==expected.path
+
+
+def test_VLM_RCP_block_uses_explicit_context_without_calling_provider():
+    from thesis.experiments import case2_vlm_rcp_block_v2 as block
+    from thesis.proposers.rcp_resources import build_profile
+    assert block.build_profile is build_profile
