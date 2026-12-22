@@ -1,0 +1,11 @@
+{
+  "base_clone_head": "692081869341e79ffa6798f3c546078bd6f860e4",
+  "qualified_active_head": "8adc2c9a2e65d5b8bcea4dfe24090e0f6ea03967",
+  "overlay": [
+    {
+      "path": "tools/offline_baseline_guard.py",
+      "sha256": "901714aacd0ac7f2439230dbaa300a75f7c552c7b960054d75fa5d9fb1c69821"
+    }
+  ],
+  "scope": "Verified infrastructure-only overlay; all scientific imported sources stay unchanged. No source fallback permitted during tests."
+}

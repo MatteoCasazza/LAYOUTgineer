@@ -32,3 +32,5 @@ SHA-256 references are in `config/resources.manifest.json`. Local-only robot/CAD
 assets and experimental inputs are not included in Git. Configure them explicitly;
 new resource-aware entry points never search a sibling thesis or Downloads.
 Historical direct callers retain their documented legacy defaults and pins.
+
+Phase 4A outcomes and limits: [technical report](docs/portability/PHASE4A_REPORT.md).

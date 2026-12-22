@@ -1,0 +1,3126 @@
+{
+  "exit_status": 0,
+  "tests": [
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_base_footprints_come_from_existing_mounting_models",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00396040000487119,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_batch_size_and_empty_schedule[batches0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0005147999618202448,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_batch_size_and_empty_schedule[batches1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00046659994404762983,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_batch_size_and_empty_schedule[batches2]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00044510001316666603,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_canonical_immutable_json_roundtrip_and_no_aliases",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0015178000321611762,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_coordinates_require_numbers[True]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00026549992617219687,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_coordinates_require_numbers[False]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0004336999263614416,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_coordinates_require_numbers[0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00031219993252307177,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_coordinates_require_numbers[None]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00045849999878555536,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_coordinates_require_numbers[value4]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00025809998624026775,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_coordinates_require_numbers[value5]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002466000150889158,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_dimensions_are_existing_scene_and_p6_config",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.05905070004519075,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_document_outside_table_example",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.003777200006879866,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_document_precedence_example",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.003928699996322393,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_duplicate_inside_batch",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0004935000324621797,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_exact_allocation_task_presence[P1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0003397000255063176,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_exact_allocation_task_presence[P2]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00032460002694278955,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_exact_allocation_task_presence[P3]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0003146999515593052,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_exact_allocation_task_presence[P4]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00030770001467317343,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_exact_allocation_task_presence[P5]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002994999522343278,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_exact_allocation_task_presence[P6]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0004058999475091696,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_exact_allocation_task_presence[P7]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00040760007686913013,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_exact_resources_missing_and_extra[UR5e_base]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.000219999928958714,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_exact_resources_missing_and_extra[Fanuc_base]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00041909993160516024,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_exact_resources_missing_and_extra[source_P1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002598999999463558,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_exact_resources_missing_and_extra[source_P2]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0003104000352323055,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_exact_resources_missing_and_extra[source_P3]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002465000143274665,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_exact_resources_missing_and_extra[source_P4]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00024049996864050627,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_exact_resources_missing_and_extra[source_P5]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00024030008353292942,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_exact_resources_missing_and_extra[source_P6]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002509000478312373,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_exact_resources_missing_and_extra[source_P7]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00028769997879862785,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_exact_resources_missing_and_extra[assembly_fixture]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002618000144138932,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_extra_root_pose_and_allocation_keys_rejected",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0011608999921008945,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_input_configuration_error_is_not_domain_rejection",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00053759990260005,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_invalid_candidate_never_loads_geometry",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0004922000225633383,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_known_footprint_exact_boundary_and_strict_overlap",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00724199996329844,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_known_footprints_overlap",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0036415999056771398,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_literal_bridge_does_not_execute_impure_config",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0006356000667437911,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_missing_and_duplicate_scheduled_task",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00044049997813999653,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_missing_source_footprint_is_configuration_error",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00044169998727738857,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_negative_pi_is_allowed_without_wrap",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0036454000510275364,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_nominal_document_has_complete_geometric_domain",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.003921400057151914,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_nonfinite_coordinates_are_stable_serializable_rejections[nan-x]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002984999446198344,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_nonfinite_coordinates_are_stable_serializable_rejections[nan-y]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0003372000064700842,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_nonfinite_coordinates_are_stable_serializable_rejections[nan-yaw]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00029559992253780365,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_nonfinite_coordinates_are_stable_serializable_rejections[inf-x]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0003085000207647681,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_nonfinite_coordinates_are_stable_serializable_rejections[inf-y]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00036429997999221087,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_nonfinite_coordinates_are_stable_serializable_rejections[inf-yaw]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002669000532478094,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_nonfinite_coordinates_are_stable_serializable_rejections[-inf-x]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00028140004724264145,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_nonfinite_coordinates_are_stable_serializable_rejections[-inf-y]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00026519992388784885,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_nonfinite_coordinates_are_stable_serializable_rejections[-inf-yaw]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002628999063745141,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_nonfinite_coordinates_are_stable_serializable_rejections[10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000-x]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002392000751569867,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_nonfinite_coordinates_are_stable_serializable_rejections[10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000-y]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00023790006525814533,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_nonfinite_coordinates_are_stable_serializable_rejections[10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000-yaw]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00025699997786432505,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_p6_fanuc_is_allowed_proposal_not_physical_pass",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0037221999373286963,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_p6_rejects_unregistered_grasp_robot_combination[assignment0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0036991999950259924,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_p6_rejects_unregistered_grasp_robot_combination[assignment1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00356630003079772,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_partial_result_and_failure_order_repeat_exactly",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.014381599961780012,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_predecessor_in_same_batch_is_invalid",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.003542299964465201,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_public_api_valid_and_invalid_do_not_even_import_pybullet",
+      "phase": "setup",
+      "outcome": "skipped",
+      "duration_s": 0.00023100001271814108,
+      "reason": "Skipped: Requires isolated Python subprocess; global offline execution disallows child processes in this baseline."
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_robot_occupied_twice",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0005551999201998115,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_rotated_footprint_not_only_center",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0068122000666335225,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_strict_json[{}-object_keys_mismatch]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002410999732092023,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_strict_json[{-invalid_json]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00024859991390258074,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_strict_json[{\"schema\":1,\"schema\":2}-duplicate_json_key]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00019599997904151678,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_strict_json[NaN-non_finite_json_number]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00022130005527287722,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_unknown_task_in_batches[P0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00029009999707341194,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_unknown_task_in_batches[P8]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0003136000595986843,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_unknown_task_in_batches[12]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.000358999939635396,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_unknown_task_in_batches[None]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0003157999599352479,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_unsupported_structure_and_identifiers[path0-unknown-unsupported_candidate_schema]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002327000256627798,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_unsupported_structure_and_identifiers[path1-arbitrary_times-unsupported_schedule_mode]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0003360999980941415,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_unsupported_structure_and_identifiers[path2-arbitrary_parking-unsupported_waiting_state]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00037080002948641777,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_unsupported_structure_and_identifiers[path3-OtherRobot-unknown_robot]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0003266000421717763,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_unsupported_structure_and_identifiers[path4-12-expected_string]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0003234000178053975,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_yaw_outside_half_open_domain[3.141592653589793]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00042669998947530985,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_yaw_outside_half_open_domain[-4.141592653589793]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0004885001108050346,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_yaw_outside_half_open_domain[4.141592653589793]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0004412999842315912,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_checkpoint_v2.py::test_corruption_or_missing_evidence_is_rejected_before_scene[missing]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.18291179998777807,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_checkpoint_v2.py::test_corruption_or_missing_evidence_is_rejected_before_scene[bytes]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.1607854999601841,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_checkpoint_v2.py::test_corruption_or_missing_evidence_is_rejected_before_scene[manifest]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.16683370003011078,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_checkpoint_v2.py::test_corruption_or_missing_evidence_is_rejected_before_scene[identity]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.009841699968092144,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_checkpoint_v2.py::test_cost_update_never_rewrites_immutable_operations",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0368049000389874,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_checkpoint_v2.py::test_failed_fsync_during_manifest_write_keeps_old_checkpoint",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.043789500021375716,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_checkpoint_v2.py::test_interrupted_blob_publication_does_not_publish_a_partial_operation",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.02305680001154542,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_checkpoint_v2.py::test_interruption_before_manifest_replace_preserves_previous_boundary",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.03710980003233999,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_checkpoint_v2.py::test_migration_cannot_change_seed_or_domain",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.041775799938477576,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_checkpoint_v2.py::test_migration_lossless_and_one_time_only",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.04461879993323237,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_checkpoint_v2.py::test_native_v2_capture_and_interrupted_resume",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 1.5923928999109194,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_checkpoint_v2.py::test_resume_hashes_evidence_without_JSON_decoding_history",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.01567799993790686,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_checkpoint_v2.py::test_round_trip_resume_skips_completed_actions_and_extended_report_is_explicit",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 2.0981511999852955,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_cycle_portfolio_resume.py::test_atomic_write_failure_keeps_previous_checkpoint",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00951790006365627,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_cycle_portfolio_resume.py::test_changed_candidate_and_overwrite_rejected",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.8088256000773981,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_cycle_portfolio_resume.py::test_edge_only_general_diagnostic_never_starts_grasp",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.12534040003083646,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_cycle_portfolio_resume.py::test_general_task_fallback_covers_second_branch_and_restores_cad_budget_view",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 1.1747280000708997,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_cycle_portfolio_resume.py::test_incompatible_or_corrupt_resume_rejected_before_scene[hash]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.5724204999860376,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_cycle_portfolio_resume.py::test_incompatible_or_corrupt_resume_rejected_before_scene[seed]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.6719345999881625,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_cycle_portfolio_resume.py::test_incompatible_or_corrupt_resume_rejected_before_scene[policy]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.5754262000555173,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_cycle_portfolio_resume.py::test_incompatible_or_corrupt_resume_rejected_before_scene[inventory]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.6870357000734657,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_cycle_portfolio_resume.py::test_incompatible_or_corrupt_resume_rejected_before_scene[budget]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.6188520999858156,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_cycle_portfolio_resume.py::test_incompatible_or_corrupt_resume_rejected_before_scene[runtime]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.6582859000191092,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_cycle_portfolio_resume.py::test_policy_does_not_enable_reference_or_case1_options",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0020172999938949943,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_cycle_portfolio_resume.py::test_resume_after_final_parking_dispatches_no_completed_operation",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 7.8460229999618605,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_cycle_portfolio_resume.py::test_resume_skips_completed_tasks_and_parking_and_preserves_makespan[stop_at0-1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 8.428470400045626,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_cycle_portfolio_resume.py::test_resume_skips_completed_tasks_and_parking_and_preserves_makespan[stop_at1-5]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 8.86010599997826,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_cycle_portfolio_resume.py::test_resume_skips_completed_tasks_and_parking_and_preserves_makespan[stop_at2-6]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 8.850295000011101,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_cycle_v2.py::test_backend_cannot_silently_change_persistent_state[passive_HOME_reset]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0032669000793248415,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_cycle_v2.py::test_backend_cannot_silently_change_persistent_state[installed_piece_moved]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0028871999820694327,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_cycle_v2.py::test_backend_cannot_silently_change_persistent_state[early_inventory]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.002812199993059039,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_cycle_v2.py::test_candidate_samples_shared_with_search_replay_and_tool_holds",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.17224070010706782,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_cycle_v2.py::test_complete_cycle_persists_both_robots_and_commits_before_final_HOME",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 1.18836889998056,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_cycle_v2.py::test_failed_release_or_retreat_never_commits_inventory[failure0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.23515510000288486,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_cycle_v2.py::test_failed_release_or_retreat_never_commits_inventory[failure1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.30925780010875314,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_cycle_v2.py::test_final_HOME_failure_keeps_installed_inventory_but_no_makespan",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 1.0328840999864042,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_cycle_v2.py::test_parallel_batches_are_not_silently_serialized",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0897298000054434,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_cycle_v2.py::test_real_planner_adapter_uses_actual_wait_pose_and_no_HOME_reset",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.008251899969764054,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_cycle_v2.py::test_v1_default_is_unchanged_and_v2_is_explicit",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00026750005781650543,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_cycle_v2.py::test_wall_budget_uses_one_global_clock_and_finite_task_scopes",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0004889999981969595,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_exact_goal_release.py::test_fk_failure_blocks_event",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0015745999990031123,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_exact_goal_release.py::test_nominal_release_exact_goal_open_tool_and_separate_carried_witness",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0014670999953523278,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_exact_goal_release.py::test_positive_collision_before_event_never_releases",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.000519599998369813,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[0.01-False-0.0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0003040999872609973,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[0.01-False-0.17]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00029289990197867155,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[0.01-False--0.65]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00027840002439916134,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[0.01-False-1.5707963267948966]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00028789998032152653,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[0.01-False-3.141592653589793]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002894999925047159,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[1e-10-False-0.0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00029450003057718277,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[1e-10-False-0.17]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00030019995756447315,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[1e-10-False--0.65]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00038600002881139517,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[1e-10-False-1.5707963267948966]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0003239000216126442,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[1e-10-False-3.141592653589793]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00029360002372413874,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[0.0-False-0.0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0003602000651881099,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[0.0-False-0.17]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0005531999049708247,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[0.0-False--0.65]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002736999886110425,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[0.0-False-1.5707963267948966]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002783999079838395,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[0.0-False-3.141592653589793]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00025569996796548367,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[-1e-13-True-0.0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0004755000118166208,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[-1e-13-True-0.17]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00042810000013560057,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[-1e-13-True--0.65]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00040110002737492323,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[-1e-13-True-1.5707963267948966]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00036180007737129927,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[-1e-13-True-3.141592653589793]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00031679996754974127,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[-1e-10-True-0.0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0003282000543549657,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[-1e-10-True-0.17]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0008328000549226999,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[-1e-10-True--0.65]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00034849997609853745,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[-1e-10-True-1.5707963267948966]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0003237000200897455,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[-1e-10-True-3.141592653589793]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0003228000132367015,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[-0.025-True-0.0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00037949997931718826,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[-0.025-True-0.17]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00031859998125582933,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[-0.025-True--0.65]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0004023999208584428,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[-0.025-True-1.5707963267948966]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0003369000041857362,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[-0.025-True-3.141592653589793]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00031699996907263994,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_roundoff_rule_scales_without_fixed_metric_allowance[0.01]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00029340002220124006,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_roundoff_rule_scales_without_fixed_metric_allowance[1.0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0003111000405624509,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_roundoff_rule_scales_without_fixed_metric_allowance[100.0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002970000496134162,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_joint_detour.py::test_detour_preserves_piece_phase_tool_and_initial_contact_scope[grasp-retreat_pick-carried]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.017578499973751605,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_joint_detour.py::test_detour_preserves_piece_phase_tool_and_initial_contact_scope[place-retreat_place-released]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.08642260008491576,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_joint_detour.py::test_detours_do_not_grant_contact_at_intermediate_vertices",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.008623900008387864,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_joint_detour.py::test_direct_collides_but_deterministic_intermediate_route_passes",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.016461699968203902,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_joint_detour.py::test_direct_pass_skips_search_and_carried_pose_is_preserved",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0016018000897020102,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_joint_detour.py::test_exhaustion_has_no_physical_impossibility_status[max_collision_checks-1-max_collision_checks]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0006742000114172697,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_joint_detour.py::test_exhaustion_has_no_physical_impossibility_status[max_nodes-1-max_nodes]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00043210003059357405,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_joint_detour.py::test_exhaustion_has_no_physical_impossibility_status[max_proposals-1-max_proposals]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0005725000519305468,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_joint_detour.py::test_invalid_budgets[kwargs0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0001976999919861555,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_joint_detour.py::test_invalid_budgets[kwargs1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0001938999630510807,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_joint_detour.py::test_invalid_budgets[kwargs2]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00015710003208369017,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_joint_detour.py::test_invalid_budgets[kwargs3]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00015129998791962862,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_joint_detour.py::test_invalid_budgets[kwargs4]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00014380004722625017,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_joint_detour.py::test_invalid_budgets[kwargs5]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0001732000382617116,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_joint_detour.py::test_invalid_budgets[kwargs6]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00015239999629557133,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_joint_detour.py::test_wall_cap_checked_after_operation_and_retains_witness",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00034010002855211496,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_P2_direct_provenance_and_actual_STEP_exports",
+      "phase": "setup",
+      "outcome": "skipped",
+      "duration_s": 0.0001772999530658126,
+      "reason": "Skipped: Requires additional historical P2 checkpoint fixture closure not included in initial allowlist; primitive fake CAD decisions are tested separately."
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_both_boolean_orders_mandatory[missing]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0006633999291807413,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_both_boolean_orders_mandatory[not_done]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009252999443560839,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_both_boolean_orders_mandatory[invalid]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0006067000795155764,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_both_boolean_orders_mandatory[bool]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0007428999524563551,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_both_boolean_orders_mandatory[negative]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.000593000091612339,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_both_boolean_orders_mandatory[nan]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0005227000219747424,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_both_boolean_orders_mandatory[disagree]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.000519299996085465,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_both_boolean_orders_mandatory[aggregate]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0005241000326350331,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_elapsed_cad_exhaustion_stays_unresolved_with_budget_reason",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0004768000217154622,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_error_keeps_unresolved_reason_and_is_cached[error0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.000673700007610023,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_error_keeps_unresolved_reason_and_is_cached[error1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0007119000656530261,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_exact_cache_keys_both_ids_and_both_world_poses",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0017063000705093145,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_general_pair_valid_zero_and_positive[0.0-clear-P1-P0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0007816000143066049,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_general_pair_valid_zero_and_positive[0.0-clear-P3-P1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0007038000039756298,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_general_pair_valid_zero_and_positive[0.0-clear-P3-P2]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0012762000551447272,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_general_pair_valid_zero_and_positive[0.0-clear-P2-P0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0007538000354543328,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_general_pair_valid_zero_and_positive[0.0-clear-P2-P1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0006828000769019127,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_general_pair_valid_zero_and_positive[1e-30-collision-P1-P0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0006943000480532646,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_general_pair_valid_zero_and_positive[1e-30-collision-P3-P1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0006806000601500273,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_general_pair_valid_zero_and_positive[1e-30-collision-P3-P2]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009953000117093325,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_general_pair_valid_zero_and_positive[1e-30-collision-P2-P0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0007188000017777085,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_general_pair_valid_zero_and_positive[1e-30-collision-P2-P1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0006792000494897366,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_no_query_for_measured_only_released_or_bad_carried_transform",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0003829000052064657,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_only_named_ambiguous_pairs_are_cleared_not_measured_tool_or_other_robot",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0007765000918880105,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_unknown_static_or_anonymous_failure_never_cleared",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0006463999161496758,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_task_frontier.py::test_checkpoint_written_only_after_complete_task_and_general_evaluator_stops_at_commit[False]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 1.3910731999203563,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_task_frontier.py::test_checkpoint_written_only_after_complete_task_and_general_evaluator_stops_at_commit[True]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.48084359988570213,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_task_frontier.py::test_dead_end_after_grasp_backtracks_to_retained_parent_and_commits_once_after_retreat",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.26306059991475195,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_task_frontier.py::test_failed_release_is_not_propagated_and_never_commits",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.33823660004418343,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_task_frontier.py::test_free_search_plan_with_colliding_replay_never_creates_frontier_state",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.04317419999279082,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_task_frontier.py::test_global_budget_is_shared_and_failure_keeps_owner_inventory_uncommitted",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.07039689994417131,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_task_frontier.py::test_phase_work_and_wall_are_not_reset_by_visiting_other_phases",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.002933099982328713,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_task_frontier.py::test_previous_policy_default_unchanged",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002742999931797385,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_task_frontier.py::test_repeatability_with_different_fake_clock_and_logging_speeds",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.6678177000721917,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_task_frontier.py::test_watchdog_is_timeout_incomplete_and_not_work_exhausted",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.01575059990864247,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_absent_parameters_are_incomplete[path0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.001027700025588274,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_absent_parameters_are_incomplete[path1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009655000176280737,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_absent_parameters_are_incomplete[path2]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009646000107750297,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_absent_parameters_are_incomplete[path3]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009087000507861376,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_absent_parameters_are_incomplete[path4]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00182819995097816,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_absent_parameters_are_incomplete[path5]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0010019000619649887,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_absent_parameters_are_incomplete[path6]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009202000219374895,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_absent_parameters_are_incomplete[path7]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009034998947754502,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_absent_parameters_are_incomplete[path8]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0008868000004440546,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[None-path0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.000967899919487536,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[None-path1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.000952300033532083,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[None-path2]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009805000154301524,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[None-path3]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0013036999152973294,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[None-path4]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009503000183030963,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[None-path5]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009142999770119786,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[None-path6]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009138999739661813,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[None-path7]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009180000051856041,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[None-path8]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009206000249832869,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[0-path0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009302999824285507,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[0-path1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009329000022262335,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[0-path2]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0011239000596106052,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[0-path3]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0017010000301524997,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[0-path4]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0010940000647678971,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[0-path5]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.000977099989540875,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[0-path6]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.000942799961194396,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[0-path7]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009298999793827534,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[0-path8]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009079999290406704,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[-1-path0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0018351000035181642,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[-1-path1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0011468000011518598,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[-1-path2]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009886999614536762,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[-1-path3]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009274999611079693,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[-1-path4]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009495000122115016,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[-1-path5]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009290999732911587,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[-1-path6]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009357000235468149,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[-1-path7]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0010157000506296754,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[-1-path8]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.000992799992673099,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[True-path0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009094999404624104,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[True-path1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.000941599952057004,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[True-path2]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009607999818399549,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[True-path3]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009245999390259385,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[True-path4]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009519000304862857,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[True-path5]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009732000762596726,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[True-path6]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009280000813305378,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[True-path7]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0010324999457225204,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[True-path8]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009442999726161361,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[fast-path0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0008980999700725079,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[fast-path1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009208000265061855,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[fast-path2]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009182000067085028,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[fast-path3]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009373999200761318,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[fast-path4]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.001311899977736175,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[fast-path5]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0012164999498054385,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[fast-path6]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0010913999285548925,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[fast-path7]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009317999938502908,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[fast-path8]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009530000388622284,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[nan-path0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0008545999880880117,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[nan-path1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0008718000026419759,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[nan-path2]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.000865899957716465,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[nan-path3]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0008860999951139092,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[nan-path4]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009800000116229057,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[nan-path5]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0008679999737069011,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[nan-path6]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009198000188916922,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[nan-path7]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009210000280290842,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[nan-path8]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009227000409737229,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[inf-path0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009077999275177717,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[inf-path1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009814000222831964,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[inf-path2]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.000912400078959763,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[inf-path3]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009637000039219856,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[inf-path4]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0008468999294564128,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[inf-path5]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.000888700014911592,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[inf-path6]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.000963800004683435,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[inf-path7]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0008668999653309584,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[inf-path8]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0008720000041648746,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_one_shared_profile_and_fingerprint_no_method_overrides",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0007733000675216317,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_unreadable_or_malformed_profile_is_incomplete",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0012692000018432736,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_fixed_reach_layout_v1.py::test_GA_no_J_selection_and_crossover_explicitly_versioned",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.1820754000218585,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_fixed_reach_layout_v1.py::test_curved_disk_area_and_hole_not_polygonal_approximation",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.08471359999384731,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_fixed_reach_layout_v1.py::test_curved_numeric_cap_keeps_partial_cells_and_does_not_retry",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.20311339991167188,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_fixed_reach_layout_v1.py::test_diagnostic_order_is_lexicographic_never_J",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0005626000929623842,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_fixed_reach_layout_v1.py::test_disconnected_components_all_available",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.019127800012938678,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_fixed_reach_layout_v1.py::test_disk_reduction_matches_matrix_for_yaws_and_boundaries",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 5.008458900032565,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_fixed_reach_layout_v1.py::test_empty_no_snap_resampling_or_yaw_change",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0006985999643802643,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_fixed_reach_layout_v1.py::test_fake_batches_invalid_missing_duplicates_and_parity",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.001347400015220046,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_fixed_reach_layout_v1.py::test_fixed_reference_and_deterministic_four_methods",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 6.71494239999447,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_fixed_reach_layout_v1.py::test_numeric_cap_preserves_raw_partial_and_failure",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.019716799957677722,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_fixed_reach_layout_v1.py::test_original_gate_checks_all_seven_and_integrity",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 1.9253809000365436,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_fixed_reach_layout_v1.py::test_parser_21_dimensions_22_orders_all_values",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.002213899977505207,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_fixed_reach_layout_v1.py::test_prompt_Base_RCP_only_fixed_block_no_source_nominal_examples",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.2746544999536127,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_ga_industrial_case2_v1.py::test_literal_selection_and_crossover[0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.011421100003644824,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_ga_industrial_case2_v1.py::test_literal_selection_and_crossover[1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.010333899990655482,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_ga_industrial_case2_v1.py::test_literal_selection_and_crossover[2]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.010675900033675134,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_ga_industrial_case2_v1.py::test_literal_selection_and_crossover[3]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.011736599961295724,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_ga_industrial_case2_v1.py::test_literal_selection_and_crossover[4]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.016188499983400106,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_ga_industrial_case2_v1.py::test_zero_feasible_fallback_is_literal_case1_rng",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.008633999968878925,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_gemini_structured_generator.py::TestGeminiStructuredGenerator::test_disabled_telemetry_does_not_read_clock",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0003939999733120203,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_gemini_structured_generator.py::TestGeminiStructuredGenerator::test_empty_response_is_rejected",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002429999876767397,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_gemini_structured_generator.py::TestGeminiStructuredGenerator::test_interrupted_backoff_does_not_count_an_unstarted_retry",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00024359999224543571,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_gemini_structured_generator.py::TestGeminiStructuredGenerator::test_invalid_attempt_count_is_rejected",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00017410004511475563,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_gemini_structured_generator.py::TestGeminiStructuredGenerator::test_negative_retry_delay_is_rejected",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00016739999409765005,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_gemini_structured_generator.py::TestGeminiStructuredGenerator::test_nonretryable_error_does_not_sleep",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002391999587416649,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_gemini_structured_generator.py::TestGeminiStructuredGenerator::test_parsed_pydantic_response_is_converted_to_dict",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00025180005468428135,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_gemini_structured_generator.py::TestGeminiStructuredGenerator::test_safe_telemetry_immediate_success_retry_and_final_failure",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_gemini_structured_generator.py::TestGeminiStructuredGenerator::test_safe_telemetry_immediate_success_retry_and_final_failure",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_gemini_structured_generator.py::TestGeminiStructuredGenerator::test_safe_telemetry_immediate_success_retry_and_final_failure",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_gemini_structured_generator.py::TestGeminiStructuredGenerator::test_safe_telemetry_immediate_success_retry_and_final_failure",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0017241000896319747,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_gemini_structured_generator.py::TestGeminiStructuredGenerator::test_telemetry_resets_between_calls_and_parse_failure_is_failure",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0003621000796556473,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_gemini_structured_generator.py::TestGeminiStructuredGenerator::test_text_json_is_used_as_fallback",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002410999732092023,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_gemini_structured_generator.py::TestGeminiStructuredGenerator::test_uses_requested_model_prompt_schema_and_seed",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00021869991905987263,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_gemini_telemetry_integration.py::test_cli_failed_partial_resume_final_and_old_config[baseline]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 1.0898665999993682,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_gemini_telemetry_integration.py::test_cli_failed_partial_resume_final_and_old_config[rcp]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 1.1597316999686882,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_gemini_telemetry_integration.py::test_ordinary_optimization_and_generator_output_unchanged",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00106669997330755,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_gemini_telemetry_integration.py::test_visual_smoke_failure_prints_only_safe_telemetry",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.002580600092187524,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_genetic_search.py::TestGeneticSearch::test_best_objective_is_global_minimum",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00033819989766925573,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_genetic_search.py::TestGeneticSearch::test_budget_is_exact",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002770000137388706,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_genetic_search.py::TestGeneticSearch::test_callback_receives_every_evaluation",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002601000014692545,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_genetic_search.py::TestGeneticSearch::test_infeasible_population_has_no_best",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002587999915704131,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_genetic_search.py::TestGeneticSearch::test_population_cannot_exceed_budget",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0001708000199869275,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_genetic_search.py::TestGeneticSearch::test_same_seed_is_deterministic",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009443999733775854,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_genetic_search.py::TestGeneticSearch::test_variation_is_used_after_initial_population",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0004018000327050686,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_handoff_home_v1.py::test_all_22_orders_same_rule_for_every_method",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 6.542970199952833,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_handoff_home_v1.py::test_already_HOME_checks_both_robots_without_search_or_motion",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0008611000375822186,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_handoff_home_v1.py::test_budget_stop_during_handoff_keeps_last_completed_boundary",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.8879897999577224,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_handoff_home_v1.py::test_fake_complete_cycle_replays_in_one_scene_and_accounts_parking",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 5.196825199993327,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_handoff_home_v1.py::test_handoff_time_guard_preserves_inventory_and_does_not_refill_budget",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0007423000643029809,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_handoff_home_v1.py::test_parking_cannot_change_other_robot_pieces_or_inventory[passive]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00045679998584091663,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_handoff_home_v1.py::test_parking_cannot_change_other_robot_pieces_or_inventory[inventory]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00033680000342428684,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_handoff_home_v1.py::test_parking_cannot_change_other_robot_pieces_or_inventory[part]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00033579999580979347,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_handoff_home_v1.py::test_reference_paths_forbidden_before_scene",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0019128000130876899,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_handoff_home_v1.py::test_resume_skips_completed_tasks_and_handoff",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 5.324545399984345,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_handoff_home_v1.py::test_two_handoffs_and_existing_parking_preserved",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.069480299949646,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_industrial_kitting_domain.py::TestIndustrialKittingDomain::test_negative_pi_yaw_is_inside_yaw_domain",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002669999375939369,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_industrial_kitting_domain.py::TestIndustrialKittingDomain::test_positive_pi_yaw_is_outside_domain",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0004960000514984131,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_industrial_kitting_domain.py::TestIndustrialKittingDomain::test_robot_station_overlap_is_invalid",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00047179998364299536,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_industrial_kitting_domain.py::TestIndustrialKittingDomain::test_rotated_tray_inside_table_is_valid",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00044460000935941935,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_industrial_kitting_domain.py::TestIndustrialKittingDomain::test_station_outside_table_is_invalid",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0005169999785721302,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_industrial_kitting_domain.py::TestIndustrialKittingDomain::test_station_station_overlap_is_invalid",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0004910000134259462,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_industrial_kitting_domain.py::TestIndustrialKittingDomain::test_valid_candidate_is_in_domain",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0004319000290706754,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_industrial_kitting_objective.py::TestIndustrialKittingObjective::test_degenerate_reference_range_is_rejected",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002753000007942319,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_industrial_kitting_objective.py::TestIndustrialKittingObjective::test_infeasible_candidate_has_no_objective",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002370999427512288,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_industrial_kitting_objective.py::TestIndustrialKittingObjective::test_normalization_is_not_clamped",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002476000227034092,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_industrial_kitting_objective.py::TestIndustrialKittingObjective::test_objective_can_be_negative",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00024910003412514925,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_industrial_kitting_objective.py::TestIndustrialKittingObjective::test_objective_can_exceed_one",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00024019996635615826,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_industrial_kitting_objective.py::TestIndustrialKittingObjective::test_reference_max_normalizes_to_one",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00022219994571059942,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_industrial_kitting_objective.py::TestIndustrialKittingObjective::test_reference_min_normalizes_to_zero",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00024339999072253704,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_industrial_kitting_objective.py::TestIndustrialKittingObjective::test_weighted_objective",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002397999633103609,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_resume.py::test_complete_state_does_not_evaluate",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.012418300029821694,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_resume.py::test_exact_random_resume[sampled]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.08963770000264049,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_resume.py::test_exact_random_resume[evaluating]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.06624359998386353,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_resume.py::test_exact_random_resume[completed]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.05740520008839667,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_resume.py::test_experiment_api_forwards_checkpoint_and_resume",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.016320799943059683,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_resume.py::test_legacy_and_explicit_seed_rejected",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.017019800026901066,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_resume.py::test_record_order_rejected",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.009605299914255738,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_resume.py::test_resume_forbidden_options[extra0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.002008599927648902,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_resume.py::test_resume_forbidden_options[extra1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0015515999402850866,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_resume.py::test_resume_forbidden_options[extra2]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0015153000131249428,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_resume.py::test_runner_mismatch_rejected_before_api[seed-8]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.01431080000475049,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_resume.py::test_runner_mismatch_rejected_before_api[budget-99]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.01598959998227656,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_resume.py::test_runner_mismatch_rejected_before_api[effective_optimizer_config-value2]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.01570180000271648,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_resume.py::test_runner_mismatch_rejected_before_api[status-failed]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.014753099996596575,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_resume.py::test_runner_mismatch_rejected_before_api[method-vlm]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.015381300006993115,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_resume.py::test_runner_mismatch_rejected_before_api[experiment_variant-ga]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.01449159998446703,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_resume.py::test_runner_mismatch_rejected_before_api[completed_evaluations-1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.014387700008228421,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_resume.py::test_runner_mismatch_rejected_before_api[protocol-value7]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.015029800008051097,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_resume.py::test_runner_pending_resume_and_cumulative_time",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 4.185224900022149,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_resume.py::test_state_mismatch_before_evaluator[version-99]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0005012999754399061,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_resume.py::test_state_mismatch_before_evaluator[method-ga]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00039469997864216566,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_resume.py::test_state_mismatch_before_evaluator[seed-8]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00035710004158318043,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_resume.py::test_state_mismatch_before_evaluator[budget-13]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0003488999791443348,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_resume.py::test_state_mismatch_before_evaluator[effective_config-value4]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0003378000110387802,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_resume.py::test_state_mismatch_before_evaluator[python-value5]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0003454000689089298,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_resume.py::test_state_mismatch_before_evaluator[completed_evaluations-1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.000344799947924912,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_resume.py::test_state_mismatch_before_evaluator[operation-complete]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00034989998675882816,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_search.py::TestRandomSearch::test_best_objective_is_minimum",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.02162400004453957,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_search.py::TestRandomSearch::test_budget_controls_number_of_evaluations",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.009435799904167652,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_search.py::TestRandomSearch::test_callback_receives_every_evaluation",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.007897499948740005,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_search.py::TestRandomSearch::test_infeasible_candidates_cannot_be_best",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00741389999166131,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_search.py::TestRandomSearch::test_non_positive_budget_is_rejected",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00017730006948113441,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_search.py::TestRandomSearch::test_same_seed_is_deterministic",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.01888320001307875,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_corrupt_pending_state_rejected[cursor]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.001752300071530044,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_corrupt_pending_state_rejected[candidate]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0016494999872520566,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_corrupt_pending_state_rejected[history]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0015991999534890056,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_corrupt_pending_state_rejected[operation]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.001521000056527555,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_corrupt_pending_state_rejected[context]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0015287999995052814,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_corrupt_pending_state_rejected[generation]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0028461999027058482,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_evaluator_interruption_uses_saved_batch_without_new_proposal",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00708510004915297,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_exact_resume_matches_ordinary_search[batch_boundary]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.007021900033578277,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_exact_resume_matches_ordinary_search[batch_received]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.004809799953363836,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_exact_resume_matches_ordinary_search[mid_batch]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0069142000284045935,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_exact_resume_matches_ordinary_search[last_record]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.011835500015877187,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_exact_resume_matches_ordinary_search[complete]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.012768599903210998,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_experiment_complete_needs_no_client_or_problem",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0015345000429078937,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_experiment_mismatch_before_client_or_problem[mode-rcp]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0036737999180331826,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_experiment_mismatch_before_client_or_problem[model-other]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0003195999888703227,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_experiment_mismatch_before_client_or_problem[temperature-0.1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00030750001315027475,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_experiment_mismatch_before_client_or_problem[batch_size-4]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.000319099985063076,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_experiment_mismatch_before_client_or_problem[top_k-5]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00032760004978626966,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_experiment_mismatch_before_client_or_problem[max_failed-0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0003144999500364065,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_invalid_state_rejected_before_proposal_or_evaluation[seed-99]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002093999646604061,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_invalid_state_rejected_before_proposal_or_evaluation[budget-99]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00020999996922910213,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_invalid_state_rejected_before_proposal_or_evaluation[method-random]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002063000574707985,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_invalid_state_rejected_before_proposal_or_evaluation[version-2]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00020760006736963987,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_invalid_state_rejected_before_proposal_or_evaluation[next_generation-1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002231999533250928,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_invalid_state_rejected_before_proposal_or_evaluation[operation-complete]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.000255799968726933,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_invalid_state_rejected_before_proposal_or_evaluation[completed_evaluations-1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002410999732092023,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_legacy_ambiguous_or_incomplete_rejected[incomplete]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.006368499947711825,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_legacy_ambiguous_or_incomplete_rejected[generation]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.010057699983008206,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_legacy_ambiguous_or_incomplete_rejected[order]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.009432599996216595,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_legacy_ambiguous_or_incomplete_rejected[ambiguous]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00648199999704957,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_legacy_ambiguous_or_incomplete_rejected[empty]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0031994000310078263,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_legacy_config_mismatch_rejected[mode-baseline]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.004050899995490909,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_legacy_config_mismatch_rejected[model-different]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.003842800040729344,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_legacy_config_mismatch_rejected[temperature-0.5]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.004585100105032325,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_legacy_config_mismatch_rejected[batch_size-5]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.004210799932479858,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_legacy_config_mismatch_rejected[top_k-3]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.004289900069124997,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_legacy_config_mismatch_rejected[max_failed-1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.005132499965839088,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_legacy_config_mismatch_rejected[api_max_attempts-99]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.004933999967761338,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_legacy_config_mismatch_rejected[api_retry_seconds-0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.004504700074903667,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_legacy_continuation_with_fake_preserves_records_and_metadata_gap",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.05005590000655502,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_legacy_rcp_fixture_migration_read_only",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.01849930000025779,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_pending_commit_failure_never_starts_evaluation",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.024651699932292104,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_provider_failure_retries_same_proposal_only_on_resume",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0069176999386399984,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_rcp_mismatch_rejected[version-wrong]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.006677699973806739,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_rcp_mismatch_rejected[sha256-0000000000000000000000000000000000000000000000000000000000000000]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0062185999704524875,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_resume_finalization_after_last_checkpoint_needs_no_client",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 6.122904499992728,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_runner_incompatible_cli_does_not_write_or_run[extra0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.031685999943874776,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_runner_incompatible_cli_does_not_write_or_run[extra1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.03845850005745888,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_runner_incompatible_cli_does_not_write_or_run[extra2]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.03494809998665005,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_runner_provider_failure_preserves_previous_batch",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 6.151115200016648,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_runner_resume_pending_lineage_and_complete_noop[baseline]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 5.978756899945438,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_runner_resume_pending_lineage_and_complete_noop[rcp]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 6.748736000037752,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_search.py::TestVLMSearch::test_budget_is_exact",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0005578999407589436,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_search.py::TestVLMSearch::test_callback_receives_every_evaluation",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0004770000232383609,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_search.py::TestVLMSearch::test_failed_candidates_are_not_parents",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00046410004142671824,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_search.py::TestVLMSearch::test_global_best_is_reported",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0004637999227270484,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_search.py::TestVLMSearch::test_invalid_budget_is_rejected",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0003103999188169837,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_search.py::TestVLMSearch::test_only_previous_generation_feasible_parents_are_used",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0004966000560671091,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_offline_numeric_reference.py::test_known_reference_fk_ik_roundtrip[joints0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0012101000174880028,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_offline_numeric_reference.py::test_known_reference_fk_ik_roundtrip[joints1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009433000814169645,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_offline_numeric_reference.py::test_known_reference_fk_ik_roundtrip[joints2]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009137999732047319,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_offline_numeric_reference.py::test_equivalent_representations_obey_exact_inclusive_limits",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002543999580666423,
+      "reason": null
+    }
+  ],
+  "guard_events": [],
+  "network_allowed": false,
+  "physics_allowed": false,
+  "subprocess_allowed": false,
+  "code_modified_for_pass": false,
+  "removed_forbidden_import_paths": 1
+}

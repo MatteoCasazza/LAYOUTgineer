@@ -1,0 +1,333 @@
+{
+  "exit_status": 0,
+  "tests": [
+    {
+      "nodeid": "tests/migration/test_resources.py::test_defaults_independent_of_cwd",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.01332689996343106,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_resources.py::test_relative_config_roots_are_anchored_to_config_not_cwd",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.01000069989822805,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_resources.py::test_root_precedence",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.025462299934588373,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_resources.py::test_path_traversal_and_cross_platform_absolute_paths_rejected[../escape]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.006424900027923286,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_resources.py::test_path_traversal_and_cross_platform_absolute_paths_rejected[/absolute]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.005386000033468008,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_resources.py::test_path_traversal_and_cross_platform_absolute_paths_rejected[C:/absolute]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.006009500008076429,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_resources.py::test_path_traversal_and_cross_platform_absolute_paths_rejected[C:relative]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.006775700021535158,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_resources.py::test_path_traversal_and_cross_platform_absolute_paths_rejected[a/../../escape]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.005538500030525029,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_resources.py::test_path_traversal_and_cross_platform_absolute_paths_rejected[\\\\server\\\\share]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.005566800013184547,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_resources.py::test_path_traversal_and_cross_platform_absolute_paths_rejected[]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0057737999595701694,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_resources.py::test_missing_resource_never_uses_historical_sibling_or_downloads",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.010261900024488568,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_resources.py::test_corruption_rejected_even_at_explicit_location",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.012111700023524463,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_resources.py::test_config_file_override_and_environment_priority",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.019212800078094006,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_resources.py::test_config_failures_are_explicit[cfg0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.004282700014300644,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_resources.py::test_config_failures_are_explicit[cfg1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0034820999717339873,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_resources.py::test_config_failures_are_explicit[cfg2]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0037616000045090914,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_resources.py::test_config_failures_are_explicit[cfg3]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.010437000077217817,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_resources.py::test_config_failures_are_explicit[cfg4]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.003953700070269406,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_resources.py::test_config_failures_are_explicit[cfg5]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0031397000420838594,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_resources.py::test_manifest_missing_duplicate_or_malformed",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.017136800102889538,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_resources.py::test_implicit_cwd_paths_rejected[kwargs0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00031999999191612005,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_resources.py::test_implicit_cwd_paths_rejected[kwargs1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0029311999678611755,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_resources.py::test_implicit_cwd_paths_rejected[kwargs2]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.002459599985741079,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_resources.py::test_outputs_never_overwrite_and_resolution_does_not_create",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.009859299985691905,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_resources.py::test_unknown_id_group_and_category_fail_closed",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.007456999970600009,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_resources.py::test_cad_interpreter_requires_explicit_existing_path",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.01694220001809299,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_resources.py::test_cli_validation_exit_status",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.014775500050745904,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_resources.py::test_ill_typed_configuration_is_a_resource_error[cfg0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.004460599971935153,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_resources.py::test_ill_typed_configuration_is_a_resource_error[cfg1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.008445699932053685,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_resources.py::test_ill_typed_configuration_is_a_resource_error[cfg2]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.008654300007037818,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_resources.py::test_malformed_manifest_metadata_is_rejected[groups-None]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.009469500044360757,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_resources.py::test_malformed_manifest_metadata_is_rejected[sha256-3]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.007468800060451031,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_resources.py::test_malformed_manifest_metadata_is_rejected[relative_path-3]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.006924799992702901,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_resources.py::test_malformed_manifest_metadata_is_rejected[provenance-None]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.009470000048168004,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_portable_bindings.py::test_robot_binding_preserves_every_non_path_field_and_exact_meshes",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.09646180004347116,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_portable_bindings.py::test_relocated_robot_tree_uses_identical_bytes",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.534634199924767,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_portable_bindings.py::test_corrupt_real_mesh_blocks_binding",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.3947681999998167,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_portable_bindings.py::test_cycle_binding_passes_candidate_ledger_and_exact_sources",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00022130005527287722,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_portable_bindings.py::test_single_task_binding_passes_budget_without_changes",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00022849999368190765,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_portable_bindings.py::test_cad_binding_preserves_expected_input_map_and_does_not_start_worker",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00020050001330673695,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_portability_runner.py::test_selectors_are_absolute_and_recorded_parameters_preserved",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.000672499998472631,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_portability_runner.py::test_invalid_selector_fails_before_launch[../escape.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0006192000582814217,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_portability_runner.py::test_invalid_selector_fails_before_launch[tests/missing.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0005843000253662467,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_portability_runner.py::test_invalid_selector_fails_before_launch[/outside/test.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0006672999588772655,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_portability_runner.py::test_forbidden_root_cannot_contain_checkout",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.004857599968090653,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_portability_runner.py::test_argument_file_preserves_every_explicit_selector_in_order",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.005031300010159612,
+      "reason": null
+    }
+  ],
+  "guard_events": [],
+  "network_allowed": false,
+  "physics_allowed": false,
+  "subprocess_allowed": false,
+  "code_modified_for_pass": false,
+  "removed_forbidden_import_paths": 1
+}

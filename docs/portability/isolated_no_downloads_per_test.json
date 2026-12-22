@@ -1,0 +1,3174 @@
+{
+  "exit_status": 1,
+  "tests": [
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_base_footprints_come_from_existing_mounting_models",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.004040700034238398,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_batch_size_and_empty_schedule[batches0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0006982999620959163,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_batch_size_and_empty_schedule[batches1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0006532999686896801,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_batch_size_and_empty_schedule[batches2]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00039329996798187494,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_canonical_immutable_json_roundtrip_and_no_aliases",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.001151900039985776,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_coordinates_require_numbers[True]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00048779998905956745,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_coordinates_require_numbers[False]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00020070001482963562,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_coordinates_require_numbers[0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00020380003843456507,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_coordinates_require_numbers[None]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00018660002388060093,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_coordinates_require_numbers[value4]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00018789991736412048,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_coordinates_require_numbers[value5]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00021730002481490374,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_dimensions_are_existing_scene_and_p6_config",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.05160110001452267,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_document_outside_table_example",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0023141000419855118,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_document_precedence_example",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0038604000583291054,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_duplicate_inside_batch",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0005877999356016517,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_exact_allocation_task_presence[P1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00032380002085119486,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_exact_allocation_task_presence[P2]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0004282000008970499,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_exact_allocation_task_presence[P3]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002229000674560666,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_exact_allocation_task_presence[P4]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00023279991000890732,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_exact_allocation_task_presence[P5]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00022110005374997854,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_exact_allocation_task_presence[P6]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00030060007702559233,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_exact_allocation_task_presence[P7]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002258999738842249,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_exact_resources_missing_and_extra[UR5e_base]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00017630006186664104,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_exact_resources_missing_and_extra[Fanuc_base]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0003331999760121107,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_exact_resources_missing_and_extra[source_P1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0003491999814286828,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_exact_resources_missing_and_extra[source_P2]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00022629997693002224,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_exact_resources_missing_and_extra[source_P3]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00020739994943141937,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_exact_resources_missing_and_extra[source_P4]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00019869999960064888,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_exact_resources_missing_and_extra[source_P5]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00019809999503195286,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_exact_resources_missing_and_extra[source_P6]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00019799999427050352,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_exact_resources_missing_and_extra[source_P7]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00020999996922910213,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_exact_resources_missing_and_extra[assembly_fixture]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00019669998437166214,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_extra_root_pose_and_allocation_keys_rejected",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.000893699936568737,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_input_configuration_error_is_not_domain_rejection",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00042639998719096184,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_invalid_candidate_never_loads_geometry",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0005262999329715967,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_known_footprint_exact_boundary_and_strict_overlap",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.005860300036147237,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_known_footprints_overlap",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0032584998989477754,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_literal_bridge_does_not_execute_impure_config",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002984000602737069,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_missing_and_duplicate_scheduled_task",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.000391000066883862,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_missing_source_footprint_is_configuration_error",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00042509997729212046,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_negative_pi_is_allowed_without_wrap",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0038237000117078424,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_nominal_document_has_complete_geometric_domain",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.003260500030592084,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_nonfinite_coordinates_are_stable_serializable_rejections[nan-x]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00023230002261698246,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_nonfinite_coordinates_are_stable_serializable_rejections[nan-y]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002258999738842249,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_nonfinite_coordinates_are_stable_serializable_rejections[nan-yaw]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00021989992819726467,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_nonfinite_coordinates_are_stable_serializable_rejections[inf-x]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002031000331044197,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_nonfinite_coordinates_are_stable_serializable_rejections[inf-y]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0001938999630510807,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_nonfinite_coordinates_are_stable_serializable_rejections[inf-yaw]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002120999852195382,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_nonfinite_coordinates_are_stable_serializable_rejections[-inf-x]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0003021999727934599,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_nonfinite_coordinates_are_stable_serializable_rejections[-inf-y]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002356999320909381,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_nonfinite_coordinates_are_stable_serializable_rejections[-inf-yaw]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002036000369116664,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_nonfinite_coordinates_are_stable_serializable_rejections[10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000-x]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00019740010611712933,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_nonfinite_coordinates_are_stable_serializable_rejections[10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000-y]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00019459996838122606,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_nonfinite_coordinates_are_stable_serializable_rejections[10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000-yaw]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002234000712633133,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_p6_fanuc_is_allowed_proposal_not_physical_pass",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0031433000694960356,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_p6_rejects_unregistered_grasp_robot_combination[assignment0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.003985099960118532,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_p6_rejects_unregistered_grasp_robot_combination[assignment1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0036494999658316374,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_partial_result_and_failure_order_repeat_exactly",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.013852400006726384,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_predecessor_in_same_batch_is_invalid",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.003658300032839179,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_public_api_valid_and_invalid_do_not_even_import_pybullet",
+      "phase": "setup",
+      "outcome": "skipped",
+      "duration_s": 0.0003834000090137124,
+      "reason": "Skipped: Requires isolated Python subprocess; global offline execution disallows child processes in this baseline."
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_robot_occupied_twice",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009686999255791306,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_rotated_footprint_not_only_center",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00441960000898689,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_strict_json[{}-object_keys_mismatch]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002992999507114291,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_strict_json[{-invalid_json]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00028959999326616526,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_strict_json[{\"schema\":1,\"schema\":2}-duplicate_json_key]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00023959996178746223,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_strict_json[NaN-non_finite_json_number]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0003394000232219696,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_unknown_task_in_batches[P0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00034989998675882816,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_unknown_task_in_batches[P8]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00027980003505945206,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_unknown_task_in_batches[12]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00027680001221597195,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_unknown_task_in_batches[None]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00027520000003278255,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_unsupported_structure_and_identifiers[path0-unknown-unsupported_candidate_schema]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00019249995239078999,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_unsupported_structure_and_identifiers[path1-arbitrary_times-unsupported_schedule_mode]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002905000001192093,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_unsupported_structure_and_identifiers[path2-arbitrary_parking-unsupported_waiting_state]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002481000265106559,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_unsupported_structure_and_identifiers[path3-OtherRobot-unknown_robot]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00023989996407181025,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_unsupported_structure_and_identifiers[path4-12-expected_string]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002408000873401761,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_yaw_outside_half_open_domain[3.141592653589793]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0003665999975055456,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_yaw_outside_half_open_domain[-4.141592653589793]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0003435000544413924,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_candidate_domain.py::test_yaw_outside_half_open_domain[4.141592653589793]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0003344999859109521,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_checkpoint_v2.py::test_corruption_or_missing_evidence_is_rejected_before_scene[missing]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.16285470000002533,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_checkpoint_v2.py::test_corruption_or_missing_evidence_is_rejected_before_scene[bytes]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.10737510002218187,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_checkpoint_v2.py::test_corruption_or_missing_evidence_is_rejected_before_scene[manifest]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.12565479998011142,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_checkpoint_v2.py::test_corruption_or_missing_evidence_is_rejected_before_scene[identity]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.009283400024287403,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_checkpoint_v2.py::test_cost_update_never_rewrites_immutable_operations",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.030736299930140376,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_checkpoint_v2.py::test_failed_fsync_during_manifest_write_keeps_old_checkpoint",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.02428159990813583,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_checkpoint_v2.py::test_interrupted_blob_publication_does_not_publish_a_partial_operation",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.026354999979957938,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_checkpoint_v2.py::test_interruption_before_manifest_replace_preserves_previous_boundary",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.026852099923416972,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_checkpoint_v2.py::test_migration_cannot_change_seed_or_domain",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.04117720003705472,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_checkpoint_v2.py::test_migration_lossless_and_one_time_only",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.05199529998935759,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_checkpoint_v2.py::test_native_v2_capture_and_interrupted_resume",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 1.5234753999393433,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_checkpoint_v2.py::test_resume_hashes_evidence_without_JSON_decoding_history",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.015455899992957711,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_checkpoint_v2.py::test_round_trip_resume_skips_completed_actions_and_extended_report_is_explicit",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 2.004605900030583,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_cycle_portfolio_resume.py::test_atomic_write_failure_keeps_previous_checkpoint",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.009239800041541457,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_cycle_portfolio_resume.py::test_changed_candidate_and_overwrite_rejected",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.6163260999601334,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_cycle_portfolio_resume.py::test_edge_only_general_diagnostic_never_starts_grasp",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.10130660003051162,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_cycle_portfolio_resume.py::test_general_task_fallback_covers_second_branch_and_restores_cad_budget_view",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 1.110533499973826,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_cycle_portfolio_resume.py::test_incompatible_or_corrupt_resume_rejected_before_scene[hash]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.5095582000212744,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_cycle_portfolio_resume.py::test_incompatible_or_corrupt_resume_rejected_before_scene[seed]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.5844207999762148,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_cycle_portfolio_resume.py::test_incompatible_or_corrupt_resume_rejected_before_scene[policy]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.5349671000149101,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_cycle_portfolio_resume.py::test_incompatible_or_corrupt_resume_rejected_before_scene[inventory]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.5520875999936834,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_cycle_portfolio_resume.py::test_incompatible_or_corrupt_resume_rejected_before_scene[budget]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.5130585000151768,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_cycle_portfolio_resume.py::test_incompatible_or_corrupt_resume_rejected_before_scene[runtime]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.5140112000517547,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_cycle_portfolio_resume.py::test_policy_does_not_enable_reference_or_case1_options",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0015887001063674688,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_cycle_portfolio_resume.py::test_resume_after_final_parking_dispatches_no_completed_operation",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 7.288075800053775,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_cycle_portfolio_resume.py::test_resume_skips_completed_tasks_and_parking_and_preserves_makespan[stop_at0-1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 7.836003999924287,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_cycle_portfolio_resume.py::test_resume_skips_completed_tasks_and_parking_and_preserves_makespan[stop_at1-5]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 8.305302200024016,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_cycle_portfolio_resume.py::test_resume_skips_completed_tasks_and_parking_and_preserves_makespan[stop_at2-6]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 8.323277199990116,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_cycle_v2.py::test_backend_cannot_silently_change_persistent_state[passive_HOME_reset]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.002369199995882809,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_cycle_v2.py::test_backend_cannot_silently_change_persistent_state[installed_piece_moved]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0021087999921292067,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_cycle_v2.py::test_backend_cannot_silently_change_persistent_state[early_inventory]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0021093999966979027,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_cycle_v2.py::test_candidate_samples_shared_with_search_replay_and_tool_holds",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.1290295000653714,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_cycle_v2.py::test_complete_cycle_persists_both_robots_and_commits_before_final_HOME",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 1.0666547999717295,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_cycle_v2.py::test_failed_release_or_retreat_never_commits_inventory[failure0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.20720119995530695,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_cycle_v2.py::test_failed_release_or_retreat_never_commits_inventory[failure1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.2666287999600172,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_cycle_v2.py::test_final_HOME_failure_keeps_installed_inventory_but_no_makespan",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.9420887000160292,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_cycle_v2.py::test_parallel_batches_are_not_silently_serialized",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.07784219994209707,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_cycle_v2.py::test_real_planner_adapter_uses_actual_wait_pose_and_no_HOME_reset",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.007946699974127114,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_cycle_v2.py::test_v1_default_is_unchanged_and_v2_is_explicit",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00022380007430911064,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_cycle_v2.py::test_wall_budget_uses_one_global_clock_and_finite_task_scopes",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0003746000584214926,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_exact_goal_release.py::test_fk_failure_blocks_event",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0012487999629229307,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_exact_goal_release.py::test_nominal_release_exact_goal_open_tool_and_separate_carried_witness",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0015319999074563384,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_exact_goal_release.py::test_positive_collision_before_event_never_releases",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0004341999301686883,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[0.01-False-0.0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002896999940276146,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[0.01-False-0.17]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002484000287950039,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[0.01-False--0.65]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00019679998513311148,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[0.01-False-1.5707963267948966]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0003087000222876668,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[0.01-False-3.141592653589793]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00024149997625499964,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[1e-10-False-0.0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00023210002109408379,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[1e-10-False-0.17]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00022579997312277555,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[1e-10-False--0.65]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0003228000132367015,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[1e-10-False-1.5707963267948966]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00023040000814944506,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[1e-10-False-3.141592653589793]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002343999221920967,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[0.0-False-0.0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0003456000704318285,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[0.0-False-0.17]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00023090001195669174,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[0.0-False--0.65]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00023070001043379307,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[0.0-False-1.5707963267948966]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002253999700769782,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[0.0-False-3.141592653589793]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00023250002413988113,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[-1e-13-True-0.0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.000251100049354136,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[-1e-13-True-0.17]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00025400007143616676,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[-1e-13-True--0.65]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00026840006466954947,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[-1e-13-True-1.5707963267948966]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00025560008361935616,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[-1e-13-True-3.141592653589793]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00024969992227852345,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[-1e-10-True-0.0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.000251100049354136,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[-1e-10-True-0.17]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00025319994892925024,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[-1e-10-True--0.65]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002828999422490597,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[-1e-10-True-1.5707963267948966]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002272999845445156,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[-1e-10-True-3.141592653589793]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00021039997227489948,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[-0.025-True-0.0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00022179994266480207,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[-0.025-True-0.17]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00030420010443776846,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[-0.025-True--0.65]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002120001008734107,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[-0.025-True-1.5707963267948966]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00021460000425577164,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap[-0.025-True-3.141592653589793]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00021870003547519445,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_roundoff_rule_scales_without_fixed_metric_allowance[0.01]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00020499993115663528,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_roundoff_rule_scales_without_fixed_metric_allowance[1.0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002668000524863601,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_geometry_roundoff_feedback.py::test_roundoff_rule_scales_without_fixed_metric_allowance[100.0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00022419996093958616,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_joint_detour.py::test_detour_preserves_piece_phase_tool_and_initial_contact_scope[grasp-retreat_pick-carried]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.016661699977703393,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_joint_detour.py::test_detour_preserves_piece_phase_tool_and_initial_contact_scope[place-retreat_place-released]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.08106910006608814,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_joint_detour.py::test_detours_do_not_grant_contact_at_intermediate_vertices",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.009316700045019388,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_joint_detour.py::test_direct_collides_but_deterministic_intermediate_route_passes",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.017945499974302948,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_joint_detour.py::test_direct_pass_skips_search_and_carried_pose_is_preserved",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0012843000004068017,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_joint_detour.py::test_exhaustion_has_no_physical_impossibility_status[max_collision_checks-1-max_collision_checks]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0006561999907717109,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_joint_detour.py::test_exhaustion_has_no_physical_impossibility_status[max_nodes-1-max_nodes]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0006779999239370227,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_joint_detour.py::test_exhaustion_has_no_physical_impossibility_status[max_proposals-1-max_proposals]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.000569300027564168,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_joint_detour.py::test_invalid_budgets[kwargs0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00016930000856518745,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_joint_detour.py::test_invalid_budgets[kwargs1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00016870000399649143,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_joint_detour.py::test_invalid_budgets[kwargs2]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00015790003817528486,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_joint_detour.py::test_invalid_budgets[kwargs3]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00016309996135532856,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_joint_detour.py::test_invalid_budgets[kwargs4]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00022430007811635733,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_joint_detour.py::test_invalid_budgets[kwargs5]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0001631000777706504,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_joint_detour.py::test_invalid_budgets[kwargs6]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00018900004215538502,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_joint_detour.py::test_wall_cap_checked_after_operation_and_retains_witness",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0004482000367715955,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_P2_direct_provenance_and_actual_STEP_exports",
+      "phase": "setup",
+      "outcome": "skipped",
+      "duration_s": 0.0001596000511199236,
+      "reason": "Skipped: Requires additional historical P2 checkpoint fixture closure not included in initial allowlist; primitive fake CAD decisions are tested separately."
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_both_boolean_orders_mandatory[missing]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.000610699993558228,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_both_boolean_orders_mandatory[not_done]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0008037000661715865,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_both_boolean_orders_mandatory[invalid]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0005462999688461423,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_both_boolean_orders_mandatory[bool]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0005133000668138266,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_both_boolean_orders_mandatory[negative]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0005352000007405877,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_both_boolean_orders_mandatory[nan]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0005148999625816941,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_both_boolean_orders_mandatory[disagree]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0005408999277278781,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_both_boolean_orders_mandatory[aggregate]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0005744000663980842,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_elapsed_cad_exhaustion_stays_unresolved_with_budget_reason",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0004694999661296606,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_error_keeps_unresolved_reason_and_is_cached[error0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0008710999973118305,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_error_keeps_unresolved_reason_and_is_cached[error1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0006800999399274588,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_exact_cache_keys_both_ids_and_both_world_poses",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0016728999326005578,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_general_pair_valid_zero_and_positive[0.0-clear-P1-P0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009094999404624104,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_general_pair_valid_zero_and_positive[0.0-clear-P3-P1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0007600999670103192,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_general_pair_valid_zero_and_positive[0.0-clear-P3-P2]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0006804999429732561,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_general_pair_valid_zero_and_positive[0.0-clear-P2-P0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0007508000126108527,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_general_pair_valid_zero_and_positive[0.0-clear-P2-P1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0006615000311285257,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_general_pair_valid_zero_and_positive[1e-30-collision-P1-P0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0012642999645322561,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_general_pair_valid_zero_and_positive[1e-30-collision-P3-P1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009037000127136707,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_general_pair_valid_zero_and_positive[1e-30-collision-P3-P2]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0008755000308156013,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_general_pair_valid_zero_and_positive[1e-30-collision-P2-P0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009204000234603882,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_general_pair_valid_zero_and_positive[1e-30-collision-P2-P1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.000806800089776516,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_no_query_for_measured_only_released_or_bad_carried_transform",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0005248000379651785,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_only_named_ambiguous_pairs_are_cleared_not_measured_tool_or_other_robot",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00090230000205338,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_part_pair_cad.py::test_unknown_static_or_anonymous_failure_never_cleared",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0007350998930633068,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_task_frontier.py::test_checkpoint_written_only_after_complete_task_and_general_evaluator_stops_at_commit[False]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 1.5257139999885112,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_task_frontier.py::test_checkpoint_written_only_after_complete_task_and_general_evaluator_stops_at_commit[True]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.4607720000203699,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_task_frontier.py::test_dead_end_after_grasp_backtracks_to_retained_parent_and_commits_once_after_retreat",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.2667808999540284,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_task_frontier.py::test_failed_release_is_not_propagated_and_never_commits",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.3281256998889148,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_task_frontier.py::test_free_search_plan_with_colliding_replay_never_creates_frontier_state",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.026279999990947545,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_task_frontier.py::test_global_budget_is_shared_and_failure_keeps_owner_inventory_uncommitted",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0526395000051707,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_task_frontier.py::test_phase_work_and_wall_are_not_reset_by_visiting_other_phases",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.002093199989758432,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_task_frontier.py::test_previous_policy_default_unchanged",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00019019993487745523,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_task_frontier.py::test_repeatability_with_different_fake_clock_and_logging_speeds",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.6587900000158697,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_task_frontier.py::test_watchdog_is_timeout_incomplete_and_not_work_exhausted",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0163643000414595,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_absent_parameters_are_incomplete[path0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00138819997664541,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_absent_parameters_are_incomplete[path1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0012668000999838114,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_absent_parameters_are_incomplete[path2]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009724999545142055,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_absent_parameters_are_incomplete[path3]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0010100000072270632,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_absent_parameters_are_incomplete[path4]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009270999580621719,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_absent_parameters_are_incomplete[path5]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0010015999432653189,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_absent_parameters_are_incomplete[path6]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0008978999685496092,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_absent_parameters_are_incomplete[path7]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0008605000330135226,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_absent_parameters_are_incomplete[path8]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009163999930024147,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[None-path0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0012735000345855951,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[None-path1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0011607999913394451,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[None-path2]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009584999643266201,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[None-path3]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.000946100102737546,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[None-path4]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009349000174552202,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[None-path5]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009225000394508243,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[None-path6]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0008796999463811517,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[None-path7]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0008723000064492226,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[None-path8]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0008544999873265624,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[0-path0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0008591000223532319,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[0-path1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0010049000848084688,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[0-path2]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009311999892815948,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[0-path3]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0008906000293791294,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[0-path4]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0008683999767526984,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[0-path5]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0008802999509498477,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[0-path6]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0008731000125408173,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[0-path7]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0008659000741317868,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[0-path8]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.000906399916857481,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[-1-path0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0010241999989375472,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[-1-path1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009135999716818333,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[-1-path2]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009336000075563788,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[-1-path3]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0011033000191673636,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[-1-path4]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0010405000066384673,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[-1-path5]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009956000139936805,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[-1-path6]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009402000578120351,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[-1-path7]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.000989600084722042,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[-1-path8]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009451999794691801,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[True-path0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0008897000225260854,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[True-path1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0008700999896973372,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[True-path2]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0008923999266698956,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[True-path3]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009096000576391816,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[True-path4]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0008854999905452132,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[True-path5]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009718000655993819,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[True-path6]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0008753999136388302,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[True-path7]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.000866499962285161,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[True-path8]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0010914000449702144,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[fast-path0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009134999709203839,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[fast-path1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.000905799912288785,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[fast-path2]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0008976999670267105,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[fast-path3]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0008690999820828438,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[fast-path4]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.000880399951711297,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[fast-path5]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0008976999670267105,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[fast-path6]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0008620000444352627,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[fast-path7]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0010417000157758594,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[fast-path8]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0011347000254318118,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[nan-path0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0008493999484926462,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[nan-path1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0007689000340178609,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[nan-path2]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0007776999846100807,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[nan-path3]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0007286000763997436,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[nan-path4]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0007545000407844782,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[nan-path5]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0007502000080421567,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[nan-path6]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0007533000316470861,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[nan-path7]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0007473001023754478,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[nan-path8]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0011891999747604132,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[inf-path0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009576000738888979,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[inf-path1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0012774000642821193,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[inf-path2]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009160999907180667,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[inf-path3]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0008371999720111489,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[inf-path4]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0008288000244647264,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[inf-path5]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0007721999427303672,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[inf-path6]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0007433999562636018,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[inf-path7]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0011300999904051423,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT[inf-path8]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0008167000487446785,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_one_shared_profile_and_fingerprint_no_method_overrides",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0007560000522062182,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_case2_timing_profile.py::test_unreadable_or_malformed_profile_is_incomplete",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0011929000029340386,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_fixed_reach_layout_v1.py::test_GA_no_J_selection_and_crossover_explicitly_versioned",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.11418759997468442,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_fixed_reach_layout_v1.py::test_curved_disk_area_and_hole_not_polygonal_approximation",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.05927960004191846,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_fixed_reach_layout_v1.py::test_curved_numeric_cap_keeps_partial_cells_and_does_not_retry",
+      "phase": "call",
+      "outcome": "failed",
+      "duration_s": 0.20931110007222742,
+      "reason": "monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000001B61B7056F0>\n\n    def test_curved_numeric_cap_keeps_partial_cells_and_does_not_retry(monkeypatch):\n        q=raw()\n        monkeypatch.setitem(c.CAPS,\"pieces\",0)\n>       r=p.decode(q)\n\n<REPO_ROOT>\\tests\\test_fixed_reach_layout_v1.py:137: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\n<REPO_ROOT>\\src\\thesis\\experiments\\fixed_reach_layout_v1.py:124: in decode\n    outer,inner,proof=reach_disks(task,yaw,layout)\n<REPO_ROOT>\\src\\thesis\\experiments\\fixed_reach_layout_v1.py:72: in reach_disks\n    m,_=old.reach.description();tail=T@np.linalg.inv(np.array(m[\"T_L6_TCP\"]))\n<REPO_ROOT>\\src\\thesis\\benchmarks\\seven_pregrasp_preflight_v3.py:35: in description\n    m,pins=_description()\n<REPO_ROOT>\\src\\thesis\\benchmarks\\seven_pregrasp_preflight_v3.py:23: in _description\n    m=fan.model();pins={}\n<REPO_ROOT>\\src\\thesis\\proposers\\fanuc_rcp_context_v2.py:18: in model\n    profile = build_profile()\n<REPO_ROOT>\\src\\thesis\\proposers\\case2_rcp_v1.py:58: in build_profile\n    fan = robot_description(FANUC,\"tool_site\",\"tool_site\")\n<REPO_ROOT>\\src\\thesis\\proposers\\case2_rcp_v1.py:25: in robot_description\n    joints = ET.parse(path).getroot().findall(\"joint\")\n<USER_HOME>\\miniconda3\\envs\\vlmgineer\\lib\\xml\\etree\\ElementTree.py:1222: in parse\n    tree.parse(source, parser)\n<USER_HOME>\\miniconda3\\envs\\vlmgineer\\lib\\xml\\etree\\ElementTree.py:569: in parse\n    source = open(source, \"rb\")\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\n\nevent = 'open'\nargs = ('<USER_HOME>\\\\Downloads\\\\fanuc_crx_10ia_l.urdf', 'r', 32896)\n\n    def audit(event,args):\n     writing=False;targets=[]\n     if event in ('os.listdir','os.scandir') and forbidden_path(path(args[0])):\n      events.append(dict(kind='original_fallback_guard',event=event));raise PermissionError('Listing forbidden source tree is prohibited')\n     if event=='open':\n      p,mode,flags=args\n      candidate=path(p)\n      if forbidden_path(candidate):\n>      events.append(dict(kind='original_fallback_guard',event=event));raise PermissionError('Reading original thesis from migrated baseline is prohibited; qualify/copy the dependency explicitly')\nE      PermissionError: Reading original thesis from migrated baseline is prohibited; qualify/copy the dependency explicitly\n\n<REPO_ROOT>\\tools\\offline_baseline_guard.py:35: PermissionError"
+    },
+    {
+      "nodeid": "tests/test_fixed_reach_layout_v1.py::test_diagnostic_order_is_lexicographic_never_J",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0006153000285848975,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_fixed_reach_layout_v1.py::test_disconnected_components_all_available",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.024067600024864078,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_fixed_reach_layout_v1.py::test_disk_reduction_matches_matrix_for_yaws_and_boundaries",
+      "phase": "call",
+      "outcome": "failed",
+      "duration_s": 0.013888799934647977,
+      "reason": "def test_disk_reduction_matches_matrix_for_yaws_and_boundaries():\n        rng=random.Random(19)\n        for task in p.old.reach.TASKS:\n            candidate=p.old.pilot.nominal()\n            for _ in range(10):\n>               yaw=rng.uniform(-math.pi,math.pi);outer,inner,_=p.reach_disks(task,yaw,candidate[\"layout\"])\n\n<REPO_ROOT>\\tests\\test_fixed_reach_layout_v1.py:60: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\n<REPO_ROOT>\\src\\thesis\\experiments\\fixed_reach_layout_v1.py:72: in reach_disks\n    m,_=old.reach.description();tail=T@np.linalg.inv(np.array(m[\"T_L6_TCP\"]))\n<REPO_ROOT>\\src\\thesis\\benchmarks\\seven_pregrasp_preflight_v3.py:35: in description\n    m,pins=_description()\n<REPO_ROOT>\\src\\thesis\\benchmarks\\seven_pregrasp_preflight_v3.py:23: in _description\n    m=fan.model();pins={}\n<REPO_ROOT>\\src\\thesis\\proposers\\fanuc_rcp_context_v2.py:18: in model\n    profile = build_profile()\n<REPO_ROOT>\\src\\thesis\\proposers\\case2_rcp_v1.py:58: in build_profile\n    fan = robot_description(FANUC,\"tool_site\",\"tool_site\")\n<REPO_ROOT>\\src\\thesis\\proposers\\case2_rcp_v1.py:25: in robot_description\n    joints = ET.parse(path).getroot().findall(\"joint\")\n<USER_HOME>\\miniconda3\\envs\\vlmgineer\\lib\\xml\\etree\\ElementTree.py:1222: in parse\n    tree.parse(source, parser)\n<USER_HOME>\\miniconda3\\envs\\vlmgineer\\lib\\xml\\etree\\ElementTree.py:569: in parse\n    source = open(source, \"rb\")\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\n\nevent = 'open'\nargs = ('<USER_HOME>\\\\Downloads\\\\fanuc_crx_10ia_l.urdf', 'r', 32896)\n\n    def audit(event,args):\n     writing=False;targets=[]\n     if event in ('os.listdir','os.scandir') and forbidden_path(path(args[0])):\n      events.append(dict(kind='original_fallback_guard',event=event));raise PermissionError('Listing forbidden source tree is prohibited')\n     if event=='open':\n      p,mode,flags=args\n      candidate=path(p)\n      if forbidden_path(candidate):\n>      events.append(dict(kind='original_fallback_guard',event=event));raise PermissionError('Reading original thesis from migrated baseline is prohibited; qualify/copy the dependency explicitly')\nE      PermissionError: Reading original thesis from migrated baseline is prohibited; qualify/copy the dependency explicitly\n\n<REPO_ROOT>\\tools\\offline_baseline_guard.py:35: PermissionError"
+    },
+    {
+      "nodeid": "tests/test_fixed_reach_layout_v1.py::test_empty_no_snap_resampling_or_yaw_change",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0005076999077573419,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_fixed_reach_layout_v1.py::test_fake_batches_invalid_missing_duplicates_and_parity",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0010103000095114112,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_fixed_reach_layout_v1.py::test_fixed_reference_and_deterministic_four_methods",
+      "phase": "call",
+      "outcome": "failed",
+      "duration_s": 0.10557240003254265,
+      "reason": "def test_fixed_reference_and_deterministic_four_methods():\n>       rows=[p.decode(raw(),m,\"same\") for m in p.METHODS]\n\n<REPO_ROOT>\\tests\\test_fixed_reach_layout_v1.py:40: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\n<REPO_ROOT>\\tests\\test_fixed_reach_layout_v1.py:40: in <listcomp>\n    rows=[p.decode(raw(),m,\"same\") for m in p.METHODS]\n<REPO_ROOT>\\src\\thesis\\experiments\\fixed_reach_layout_v1.py:124: in decode\n    outer,inner,proof=reach_disks(task,yaw,layout)\n<REPO_ROOT>\\src\\thesis\\experiments\\fixed_reach_layout_v1.py:72: in reach_disks\n    m,_=old.reach.description();tail=T@np.linalg.inv(np.array(m[\"T_L6_TCP\"]))\n<REPO_ROOT>\\src\\thesis\\benchmarks\\seven_pregrasp_preflight_v3.py:35: in description\n    m,pins=_description()\n<REPO_ROOT>\\src\\thesis\\benchmarks\\seven_pregrasp_preflight_v3.py:23: in _description\n    m=fan.model();pins={}\n<REPO_ROOT>\\src\\thesis\\proposers\\fanuc_rcp_context_v2.py:18: in model\n    profile = build_profile()\n<REPO_ROOT>\\src\\thesis\\proposers\\case2_rcp_v1.py:58: in build_profile\n    fan = robot_description(FANUC,\"tool_site\",\"tool_site\")\n<REPO_ROOT>\\src\\thesis\\proposers\\case2_rcp_v1.py:25: in robot_description\n    joints = ET.parse(path).getroot().findall(\"joint\")\n<USER_HOME>\\miniconda3\\envs\\vlmgineer\\lib\\xml\\etree\\ElementTree.py:1222: in parse\n    tree.parse(source, parser)\n<USER_HOME>\\miniconda3\\envs\\vlmgineer\\lib\\xml\\etree\\ElementTree.py:569: in parse\n    source = open(source, \"rb\")\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\n\nevent = 'open'\nargs = ('<USER_HOME>\\\\Downloads\\\\fanuc_crx_10ia_l.urdf', 'r', 32896)\n\n    def audit(event,args):\n     writing=False;targets=[]\n     if event in ('os.listdir','os.scandir') and forbidden_path(path(args[0])):\n      events.append(dict(kind='original_fallback_guard',event=event));raise PermissionError('Listing forbidden source tree is prohibited')\n     if event=='open':\n      p,mode,flags=args\n      candidate=path(p)\n      if forbidden_path(candidate):\n>      events.append(dict(kind='original_fallback_guard',event=event));raise PermissionError('Reading original thesis from migrated baseline is prohibited; qualify/copy the dependency explicitly')\nE      PermissionError: Reading original thesis from migrated baseline is prohibited; qualify/copy the dependency explicitly\n\n<REPO_ROOT>\\tools\\offline_baseline_guard.py:35: PermissionError"
+    },
+    {
+      "nodeid": "tests/test_fixed_reach_layout_v1.py::test_numeric_cap_preserves_raw_partial_and_failure",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.015907400054857135,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_fixed_reach_layout_v1.py::test_original_gate_checks_all_seven_and_integrity",
+      "phase": "call",
+      "outcome": "failed",
+      "duration_s": 0.10457780002616346,
+      "reason": "def test_original_gate_checks_all_seven_and_integrity():\n>       r=p.decode(raw());cert=r[\"preflight\"]\n\n<REPO_ROOT>\\tests\\test_fixed_reach_layout_v1.py:49: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\n<REPO_ROOT>\\src\\thesis\\experiments\\fixed_reach_layout_v1.py:124: in decode\n    outer,inner,proof=reach_disks(task,yaw,layout)\n<REPO_ROOT>\\src\\thesis\\experiments\\fixed_reach_layout_v1.py:72: in reach_disks\n    m,_=old.reach.description();tail=T@np.linalg.inv(np.array(m[\"T_L6_TCP\"]))\n<REPO_ROOT>\\src\\thesis\\benchmarks\\seven_pregrasp_preflight_v3.py:35: in description\n    m,pins=_description()\n<REPO_ROOT>\\src\\thesis\\benchmarks\\seven_pregrasp_preflight_v3.py:23: in _description\n    m=fan.model();pins={}\n<REPO_ROOT>\\src\\thesis\\proposers\\fanuc_rcp_context_v2.py:18: in model\n    profile = build_profile()\n<REPO_ROOT>\\src\\thesis\\proposers\\case2_rcp_v1.py:58: in build_profile\n    fan = robot_description(FANUC,\"tool_site\",\"tool_site\")\n<REPO_ROOT>\\src\\thesis\\proposers\\case2_rcp_v1.py:25: in robot_description\n    joints = ET.parse(path).getroot().findall(\"joint\")\n<USER_HOME>\\miniconda3\\envs\\vlmgineer\\lib\\xml\\etree\\ElementTree.py:1222: in parse\n    tree.parse(source, parser)\n<USER_HOME>\\miniconda3\\envs\\vlmgineer\\lib\\xml\\etree\\ElementTree.py:569: in parse\n    source = open(source, \"rb\")\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\n\nevent = 'open'\nargs = ('<USER_HOME>\\\\Downloads\\\\fanuc_crx_10ia_l.urdf', 'r', 32896)\n\n    def audit(event,args):\n     writing=False;targets=[]\n     if event in ('os.listdir','os.scandir') and forbidden_path(path(args[0])):\n      events.append(dict(kind='original_fallback_guard',event=event));raise PermissionError('Listing forbidden source tree is prohibited')\n     if event=='open':\n      p,mode,flags=args\n      candidate=path(p)\n      if forbidden_path(candidate):\n>      events.append(dict(kind='original_fallback_guard',event=event));raise PermissionError('Reading original thesis from migrated baseline is prohibited; qualify/copy the dependency explicitly')\nE      PermissionError: Reading original thesis from migrated baseline is prohibited; qualify/copy the dependency explicitly\n\n<REPO_ROOT>\\tools\\offline_baseline_guard.py:35: PermissionError"
+    },
+    {
+      "nodeid": "tests/test_fixed_reach_layout_v1.py::test_parser_21_dimensions_22_orders_all_values",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0027510999934747815,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_fixed_reach_layout_v1.py::test_prompt_Base_RCP_only_fixed_block_no_source_nominal_examples",
+      "phase": "call",
+      "outcome": "failed",
+      "duration_s": 0.1613014000467956,
+      "reason": "def test_prompt_Base_RCP_only_fixed_block_no_source_nominal_examples():\n>       base=p.prompt(\"base\");rcp=p.prompt(\"rcp\")\n\n<REPO_ROOT>\\tests\\test_fixed_reach_layout_v1.py:123: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\n<REPO_ROOT>\\src\\thesis\\experiments\\fixed_reach_layout_v1.py:241: in prompt\n    text+=START+json.dumps(old.reach.fan.model()[\"profile\"],sort_keys=True,separators=(\",\",\":\"))+END\n<REPO_ROOT>\\src\\thesis\\proposers\\fanuc_rcp_context_v2.py:18: in model\n    profile = build_profile()\n<REPO_ROOT>\\src\\thesis\\proposers\\case2_rcp_v1.py:58: in build_profile\n    fan = robot_description(FANUC,\"tool_site\",\"tool_site\")\n<REPO_ROOT>\\src\\thesis\\proposers\\case2_rcp_v1.py:25: in robot_description\n    joints = ET.parse(path).getroot().findall(\"joint\")\n<USER_HOME>\\miniconda3\\envs\\vlmgineer\\lib\\xml\\etree\\ElementTree.py:1222: in parse\n    tree.parse(source, parser)\n<USER_HOME>\\miniconda3\\envs\\vlmgineer\\lib\\xml\\etree\\ElementTree.py:569: in parse\n    source = open(source, \"rb\")\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\n\nevent = 'open'\nargs = ('<USER_HOME>\\\\Downloads\\\\fanuc_crx_10ia_l.urdf', 'r', 32896)\n\n    def audit(event,args):\n     writing=False;targets=[]\n     if event in ('os.listdir','os.scandir') and forbidden_path(path(args[0])):\n      events.append(dict(kind='original_fallback_guard',event=event));raise PermissionError('Listing forbidden source tree is prohibited')\n     if event=='open':\n      p,mode,flags=args\n      candidate=path(p)\n      if forbidden_path(candidate):\n>      events.append(dict(kind='original_fallback_guard',event=event));raise PermissionError('Reading original thesis from migrated baseline is prohibited; qualify/copy the dependency explicitly')\nE      PermissionError: Reading original thesis from migrated baseline is prohibited; qualify/copy the dependency explicitly\n\n<REPO_ROOT>\\tools\\offline_baseline_guard.py:35: PermissionError"
+    },
+    {
+      "nodeid": "tests/test_ga_industrial_case2_v1.py::test_literal_selection_and_crossover[0]",
+      "phase": "setup",
+      "outcome": "failed",
+      "duration_s": 1.1590416999533772,
+      "reason": "monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000001B61BC148B0>\n\n    @pytest.fixture(autouse=True)\n    def no_api_or_physics(monkeypatch):\n        # Import the reused library once; then make accidental external entry fatal.\n>       f = runner.legacy()\n\n<REPO_ROOT>\\tests\\test_ga_industrial_case2_v1.py:33: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\n<REPO_ROOT>\\scripts\\case2\\ga_industrial_fast_v1.py:45: in legacy\n    import wf20_fast_scientific_v1 as module\n<REPO_ROOT>\\scripts\\case2\\wf20_fast_scientific_v1.py:11: in <module>\n    import wf20_post_native_fault_v1 as post\n<REPO_ROOT>\\scripts\\case2\\wf20_post_native_fault_v1.py:11: in <module>\n    import recover_wf20_native_crash_v1 as native\n<REPO_ROOT>\\scripts\\case2\\recover_wf20_native_crash_v1.py:13: in <module>\n    import recover_wf20_API_exhaustion_v1 as base\n<REPO_ROOT>\\scripts\\case2\\recover_wf20_API_exhaustion_v1.py:6: in <module>\n    import recover_wf20_operator_interrupt_v1 as prior\n<REPO_ROOT>\\scripts\\case2\\recover_wf20_operator_interrupt_v1.py:6: in <module>\n    import world_campaign_20x4_compact_storage_v2 as campaign\n<REPO_ROOT>\\scripts\\case2\\world_campaign_20x4_compact_storage_v2.py:6: in <module>\n    import world_campaign_20x4_GA_selection_v2 as previous\n<REPO_ROOT>\\scripts\\case2\\world_campaign_20x4_GA_selection_v2.py:11: in <module>\n    import world_campaign_20x4_v1 as previous\n<REPO_ROOT>\\scripts\\case2\\world_campaign_20x4_v1.py:7: in <module>\n    import world_campaign_20x4_review_v1 as previous\n<REPO_ROOT>\\scripts\\case2\\world_campaign_20x4_review_v1.py:7: in <module>\n    import world_campaign_20x4_core_v1 as old\n<REPO_ROOT>\\scripts\\case2\\world_campaign_20x4_core_v1.py:6: in <module>\n    import evaluate_world_groups_twelve_v1 as physical\n<REPO_ROOT>\\scripts\\case2\\evaluate_world_groups_twelve_v1.py:7: in <module>\n    import world_target_groups_RCP_smoke_v3 as source\n<REPO_ROOT>\\scripts\\case2\\world_target_groups_RCP_smoke_v3.py:8: in <module>\n    import world_target_base_cap_v2 as transport\n<REPO_ROOT>\\scripts\\case2\\world_target_base_cap_v2.py:10: in <module>\n    import world_target_smoke_v1 as previous\n<REPO_ROOT>\\scripts\\case2\\world_target_smoke_v1.py:7: in <module>\n    import world_ga_smoke_v1 as prior\n<REPO_ROOT>\\scripts\\case2\\world_ga_smoke_v1.py:8: in <module>\n    import vlm_self_incumbent_v2 as previous\n<REPO_ROOT>\\scripts\\case2\\vlm_self_incumbent_v2.py:13: in <module>\n    VERSION=model.VERSION;METHODS=model.METHODS;BASE_PATHS=tuple(old.hashes())\n<REPO_ROOT>\\scripts\\case2\\fixed_sources_five_v1.py:28: in hashes\n    result=legacy_hashes()\n<REPO_ROOT>\\scripts\\case2\\iteration_cost_pilot_v1.py:25: in code_hashes\n    result=_original_hashes()\n<REPO_ROOT>\\scripts\\case2\\final_campaign_v3.py:52: in code_hashes\n    values=base.code_hashes()\n<REPO_ROOT>\\scripts\\case2\\final_campaign_v1.py:29: in code_hashes\n    values = _original_hashes()\n<REPO_ROOT>\\scripts\\case2\\vlm_loop_v1.py:25: in code_hashes\n    values=v2.code_hashes()\n<REPO_ROOT>\\scripts\\case2\\vlm_single_proposal_v2.py:22: in code_hashes\n    hashes=pilot.code_hashes()\n<REPO_ROOT>\\scripts\\case2\\pilot_v1.py:27: in code_hashes\n    return {str(p.relative_to(ROOT)) if p.is_relative_to(ROOT) else str(p):store.file_sha(p) for p in files}\n<REPO_ROOT>\\scripts\\case2\\pilot_v1.py:27: in <dictcomp>\n    return {str(p.relative_to(ROOT)) if p.is_relative_to(ROOT) else str(p):store.file_sha(p) for p in files}\n<REPO_ROOT>\\src\\thesis\\benchmarks\\case2_cycle_checkpoint_v2.py:29: in file_sha\n    with Path(path).open('rb') as stream:\n<USER_HOME>\\miniconda3\\envs\\vlmgineer\\lib\\pathlib.py:1119: in open\n    return self._accessor.open(self, mode, buffering, encoding, errors,\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\n\nevent = 'open'\nargs = ('<USER_HOME>\\\\Downloads\\\\fanuc_crx_10ia_l.urdf', 'r', 32896)\n\n    def audit(event,args):\n     writing=False;targets=[]\n     if event in ('os.listdir','os.scandir') and forbidden_path(path(args[0])):\n      events.append(dict(kind='original_fallback_guard',event=event));raise PermissionError('Listing forbidden source tree is prohibited')\n     if event=='open':\n      p,mode,flags=args\n      candidate=path(p)\n      if forbidden_path(candidate):\n>      events.append(dict(kind='original_fallback_guard',event=event));raise PermissionError('Reading original thesis from migrated baseline is prohibited; qualify/copy the dependency explicitly')\nE      PermissionError: Reading original thesis from migrated baseline is prohibited; qualify/copy the dependency explicitly\n\n<REPO_ROOT>\\tools\\offline_baseline_guard.py:35: PermissionError"
+    },
+    {
+      "nodeid": "tests/test_ga_industrial_case2_v1.py::test_literal_selection_and_crossover[1]",
+      "phase": "setup",
+      "outcome": "failed",
+      "duration_s": 0.21170280000660568,
+      "reason": "monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000001B61E8437F0>\n\n    @pytest.fixture(autouse=True)\n    def no_api_or_physics(monkeypatch):\n        # Import the reused library once; then make accidental external entry fatal.\n>       f = runner.legacy()\n\n<REPO_ROOT>\\tests\\test_ga_industrial_case2_v1.py:33: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\n<REPO_ROOT>\\scripts\\case2\\ga_industrial_fast_v1.py:45: in legacy\n    import wf20_fast_scientific_v1 as module\n<REPO_ROOT>\\scripts\\case2\\wf20_fast_scientific_v1.py:11: in <module>\n    import wf20_post_native_fault_v1 as post\n<REPO_ROOT>\\scripts\\case2\\wf20_post_native_fault_v1.py:11: in <module>\n    import recover_wf20_native_crash_v1 as native\n<REPO_ROOT>\\scripts\\case2\\recover_wf20_native_crash_v1.py:13: in <module>\n    import recover_wf20_API_exhaustion_v1 as base\n<REPO_ROOT>\\scripts\\case2\\recover_wf20_API_exhaustion_v1.py:6: in <module>\n    import recover_wf20_operator_interrupt_v1 as prior\n<REPO_ROOT>\\scripts\\case2\\recover_wf20_operator_interrupt_v1.py:6: in <module>\n    import world_campaign_20x4_compact_storage_v2 as campaign\n<REPO_ROOT>\\scripts\\case2\\world_campaign_20x4_compact_storage_v2.py:6: in <module>\n    import world_campaign_20x4_GA_selection_v2 as previous\n<REPO_ROOT>\\scripts\\case2\\world_campaign_20x4_GA_selection_v2.py:11: in <module>\n    import world_campaign_20x4_v1 as previous\n<REPO_ROOT>\\scripts\\case2\\world_campaign_20x4_v1.py:7: in <module>\n    import world_campaign_20x4_review_v1 as previous\n<REPO_ROOT>\\scripts\\case2\\world_campaign_20x4_review_v1.py:7: in <module>\n    import world_campaign_20x4_core_v1 as old\n<REPO_ROOT>\\scripts\\case2\\world_campaign_20x4_core_v1.py:6: in <module>\n    import evaluate_world_groups_twelve_v1 as physical\n<REPO_ROOT>\\scripts\\case2\\evaluate_world_groups_twelve_v1.py:7: in <module>\n    import world_target_groups_RCP_smoke_v3 as source\n<REPO_ROOT>\\scripts\\case2\\world_target_groups_RCP_smoke_v3.py:8: in <module>\n    import world_target_base_cap_v2 as transport\n<REPO_ROOT>\\scripts\\case2\\world_target_base_cap_v2.py:10: in <module>\n    import world_target_smoke_v1 as previous\n<REPO_ROOT>\\scripts\\case2\\world_target_smoke_v1.py:7: in <module>\n    import world_ga_smoke_v1 as prior\n<REPO_ROOT>\\scripts\\case2\\world_ga_smoke_v1.py:8: in <module>\n    import vlm_self_incumbent_v2 as previous\n<REPO_ROOT>\\scripts\\case2\\vlm_self_incumbent_v2.py:13: in <module>\n    VERSION=model.VERSION;METHODS=model.METHODS;BASE_PATHS=tuple(old.hashes())\n<REPO_ROOT>\\scripts\\case2\\fixed_sources_five_v1.py:28: in hashes\n    result=legacy_hashes()\n<REPO_ROOT>\\scripts\\case2\\iteration_cost_pilot_v1.py:25: in code_hashes\n    result=_original_hashes()\n<REPO_ROOT>\\scripts\\case2\\final_campaign_v3.py:52: in code_hashes\n    values=base.code_hashes()\n<REPO_ROOT>\\scripts\\case2\\final_campaign_v1.py:29: in code_hashes\n    values = _original_hashes()\n<REPO_ROOT>\\scripts\\case2\\vlm_loop_v1.py:25: in code_hashes\n    values=v2.code_hashes()\n<REPO_ROOT>\\scripts\\case2\\vlm_single_proposal_v2.py:22: in code_hashes\n    hashes=pilot.code_hashes()\n<REPO_ROOT>\\scripts\\case2\\pilot_v1.py:27: in code_hashes\n    return {str(p.relative_to(ROOT)) if p.is_relative_to(ROOT) else str(p):store.file_sha(p) for p in files}\n<REPO_ROOT>\\scripts\\case2\\pilot_v1.py:27: in <dictcomp>\n    return {str(p.relative_to(ROOT)) if p.is_relative_to(ROOT) else str(p):store.file_sha(p) for p in files}\n<REPO_ROOT>\\src\\thesis\\benchmarks\\case2_cycle_checkpoint_v2.py:29: in file_sha\n    with Path(path).open('rb') as stream:\n<USER_HOME>\\miniconda3\\envs\\vlmgineer\\lib\\pathlib.py:1119: in open\n    return self._accessor.open(self, mode, buffering, encoding, errors,\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\n\nevent = 'open'\nargs = ('<USER_HOME>\\\\Downloads\\\\fanuc_crx_10ia_l.urdf', 'r', 32896)\n\n    def audit(event,args):\n     writing=False;targets=[]\n     if event in ('os.listdir','os.scandir') and forbidden_path(path(args[0])):\n      events.append(dict(kind='original_fallback_guard',event=event));raise PermissionError('Listing forbidden source tree is prohibited')\n     if event=='open':\n      p,mode,flags=args\n      candidate=path(p)\n      if forbidden_path(candidate):\n>      events.append(dict(kind='original_fallback_guard',event=event));raise PermissionError('Reading original thesis from migrated baseline is prohibited; qualify/copy the dependency explicitly')\nE      PermissionError: Reading original thesis from migrated baseline is prohibited; qualify/copy the dependency explicitly\n\n<REPO_ROOT>\\tools\\offline_baseline_guard.py:35: PermissionError"
+    },
+    {
+      "nodeid": "tests/test_ga_industrial_case2_v1.py::test_literal_selection_and_crossover[2]",
+      "phase": "setup",
+      "outcome": "failed",
+      "duration_s": 0.19889550004154444,
+      "reason": "monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000001B61EF51B40>\n\n    @pytest.fixture(autouse=True)\n    def no_api_or_physics(monkeypatch):\n        # Import the reused library once; then make accidental external entry fatal.\n>       f = runner.legacy()\n\n<REPO_ROOT>\\tests\\test_ga_industrial_case2_v1.py:33: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\n<REPO_ROOT>\\scripts\\case2\\ga_industrial_fast_v1.py:45: in legacy\n    import wf20_fast_scientific_v1 as module\n<REPO_ROOT>\\scripts\\case2\\wf20_fast_scientific_v1.py:11: in <module>\n    import wf20_post_native_fault_v1 as post\n<REPO_ROOT>\\scripts\\case2\\wf20_post_native_fault_v1.py:11: in <module>\n    import recover_wf20_native_crash_v1 as native\n<REPO_ROOT>\\scripts\\case2\\recover_wf20_native_crash_v1.py:13: in <module>\n    import recover_wf20_API_exhaustion_v1 as base\n<REPO_ROOT>\\scripts\\case2\\recover_wf20_API_exhaustion_v1.py:6: in <module>\n    import recover_wf20_operator_interrupt_v1 as prior\n<REPO_ROOT>\\scripts\\case2\\recover_wf20_operator_interrupt_v1.py:6: in <module>\n    import world_campaign_20x4_compact_storage_v2 as campaign\n<REPO_ROOT>\\scripts\\case2\\world_campaign_20x4_compact_storage_v2.py:6: in <module>\n    import world_campaign_20x4_GA_selection_v2 as previous\n<REPO_ROOT>\\scripts\\case2\\world_campaign_20x4_GA_selection_v2.py:11: in <module>\n    import world_campaign_20x4_v1 as previous\n<REPO_ROOT>\\scripts\\case2\\world_campaign_20x4_v1.py:7: in <module>\n    import world_campaign_20x4_review_v1 as previous\n<REPO_ROOT>\\scripts\\case2\\world_campaign_20x4_review_v1.py:7: in <module>\n    import world_campaign_20x4_core_v1 as old\n<REPO_ROOT>\\scripts\\case2\\world_campaign_20x4_core_v1.py:6: in <module>\n    import evaluate_world_groups_twelve_v1 as physical\n<REPO_ROOT>\\scripts\\case2\\evaluate_world_groups_twelve_v1.py:7: in <module>\n    import world_target_groups_RCP_smoke_v3 as source\n<REPO_ROOT>\\scripts\\case2\\world_target_groups_RCP_smoke_v3.py:8: in <module>\n    import world_target_base_cap_v2 as transport\n<REPO_ROOT>\\scripts\\case2\\world_target_base_cap_v2.py:10: in <module>\n    import world_target_smoke_v1 as previous\n<REPO_ROOT>\\scripts\\case2\\world_target_smoke_v1.py:7: in <module>\n    import world_ga_smoke_v1 as prior\n<REPO_ROOT>\\scripts\\case2\\world_ga_smoke_v1.py:8: in <module>\n    import vlm_self_incumbent_v2 as previous\n<REPO_ROOT>\\scripts\\case2\\vlm_self_incumbent_v2.py:13: in <module>\n    VERSION=model.VERSION;METHODS=model.METHODS;BASE_PATHS=tuple(old.hashes())\n<REPO_ROOT>\\scripts\\case2\\fixed_sources_five_v1.py:28: in hashes\n    result=legacy_hashes()\n<REPO_ROOT>\\scripts\\case2\\iteration_cost_pilot_v1.py:25: in code_hashes\n    result=_original_hashes()\n<REPO_ROOT>\\scripts\\case2\\final_campaign_v3.py:52: in code_hashes\n    values=base.code_hashes()\n<REPO_ROOT>\\scripts\\case2\\final_campaign_v1.py:29: in code_hashes\n    values = _original_hashes()\n<REPO_ROOT>\\scripts\\case2\\vlm_loop_v1.py:25: in code_hashes\n    values=v2.code_hashes()\n<REPO_ROOT>\\scripts\\case2\\vlm_single_proposal_v2.py:22: in code_hashes\n    hashes=pilot.code_hashes()\n<REPO_ROOT>\\scripts\\case2\\pilot_v1.py:27: in code_hashes\n    return {str(p.relative_to(ROOT)) if p.is_relative_to(ROOT) else str(p):store.file_sha(p) for p in files}\n<REPO_ROOT>\\scripts\\case2\\pilot_v1.py:27: in <dictcomp>\n    return {str(p.relative_to(ROOT)) if p.is_relative_to(ROOT) else str(p):store.file_sha(p) for p in files}\n<REPO_ROOT>\\src\\thesis\\benchmarks\\case2_cycle_checkpoint_v2.py:29: in file_sha\n    with Path(path).open('rb') as stream:\n<USER_HOME>\\miniconda3\\envs\\vlmgineer\\lib\\pathlib.py:1119: in open\n    return self._accessor.open(self, mode, buffering, encoding, errors,\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\n\nevent = 'open'\nargs = ('<USER_HOME>\\\\Downloads\\\\fanuc_crx_10ia_l.urdf', 'r', 32896)\n\n    def audit(event,args):\n     writing=False;targets=[]\n     if event in ('os.listdir','os.scandir') and forbidden_path(path(args[0])):\n      events.append(dict(kind='original_fallback_guard',event=event));raise PermissionError('Listing forbidden source tree is prohibited')\n     if event=='open':\n      p,mode,flags=args\n      candidate=path(p)\n      if forbidden_path(candidate):\n>      events.append(dict(kind='original_fallback_guard',event=event));raise PermissionError('Reading original thesis from migrated baseline is prohibited; qualify/copy the dependency explicitly')\nE      PermissionError: Reading original thesis from migrated baseline is prohibited; qualify/copy the dependency explicitly\n\n<REPO_ROOT>\\tools\\offline_baseline_guard.py:35: PermissionError"
+    },
+    {
+      "nodeid": "tests/test_ga_industrial_case2_v1.py::test_literal_selection_and_crossover[3]",
+      "phase": "setup",
+      "outcome": "failed",
+      "duration_s": 0.20449070003814995,
+      "reason": "monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000001B61F0EF2B0>\n\n    @pytest.fixture(autouse=True)\n    def no_api_or_physics(monkeypatch):\n        # Import the reused library once; then make accidental external entry fatal.\n>       f = runner.legacy()\n\n<REPO_ROOT>\\tests\\test_ga_industrial_case2_v1.py:33: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\n<REPO_ROOT>\\scripts\\case2\\ga_industrial_fast_v1.py:45: in legacy\n    import wf20_fast_scientific_v1 as module\n<REPO_ROOT>\\scripts\\case2\\wf20_fast_scientific_v1.py:11: in <module>\n    import wf20_post_native_fault_v1 as post\n<REPO_ROOT>\\scripts\\case2\\wf20_post_native_fault_v1.py:11: in <module>\n    import recover_wf20_native_crash_v1 as native\n<REPO_ROOT>\\scripts\\case2\\recover_wf20_native_crash_v1.py:13: in <module>\n    import recover_wf20_API_exhaustion_v1 as base\n<REPO_ROOT>\\scripts\\case2\\recover_wf20_API_exhaustion_v1.py:6: in <module>\n    import recover_wf20_operator_interrupt_v1 as prior\n<REPO_ROOT>\\scripts\\case2\\recover_wf20_operator_interrupt_v1.py:6: in <module>\n    import world_campaign_20x4_compact_storage_v2 as campaign\n<REPO_ROOT>\\scripts\\case2\\world_campaign_20x4_compact_storage_v2.py:6: in <module>\n    import world_campaign_20x4_GA_selection_v2 as previous\n<REPO_ROOT>\\scripts\\case2\\world_campaign_20x4_GA_selection_v2.py:11: in <module>\n    import world_campaign_20x4_v1 as previous\n<REPO_ROOT>\\scripts\\case2\\world_campaign_20x4_v1.py:7: in <module>\n    import world_campaign_20x4_review_v1 as previous\n<REPO_ROOT>\\scripts\\case2\\world_campaign_20x4_review_v1.py:7: in <module>\n    import world_campaign_20x4_core_v1 as old\n<REPO_ROOT>\\scripts\\case2\\world_campaign_20x4_core_v1.py:6: in <module>\n    import evaluate_world_groups_twelve_v1 as physical\n<REPO_ROOT>\\scripts\\case2\\evaluate_world_groups_twelve_v1.py:7: in <module>\n    import world_target_groups_RCP_smoke_v3 as source\n<REPO_ROOT>\\scripts\\case2\\world_target_groups_RCP_smoke_v3.py:8: in <module>\n    import world_target_base_cap_v2 as transport\n<REPO_ROOT>\\scripts\\case2\\world_target_base_cap_v2.py:10: in <module>\n    import world_target_smoke_v1 as previous\n<REPO_ROOT>\\scripts\\case2\\world_target_smoke_v1.py:7: in <module>\n    import world_ga_smoke_v1 as prior\n<REPO_ROOT>\\scripts\\case2\\world_ga_smoke_v1.py:8: in <module>\n    import vlm_self_incumbent_v2 as previous\n<REPO_ROOT>\\scripts\\case2\\vlm_self_incumbent_v2.py:13: in <module>\n    VERSION=model.VERSION;METHODS=model.METHODS;BASE_PATHS=tuple(old.hashes())\n<REPO_ROOT>\\scripts\\case2\\fixed_sources_five_v1.py:28: in hashes\n    result=legacy_hashes()\n<REPO_ROOT>\\scripts\\case2\\iteration_cost_pilot_v1.py:25: in code_hashes\n    result=_original_hashes()\n<REPO_ROOT>\\scripts\\case2\\final_campaign_v3.py:52: in code_hashes\n    values=base.code_hashes()\n<REPO_ROOT>\\scripts\\case2\\final_campaign_v1.py:29: in code_hashes\n    values = _original_hashes()\n<REPO_ROOT>\\scripts\\case2\\vlm_loop_v1.py:25: in code_hashes\n    values=v2.code_hashes()\n<REPO_ROOT>\\scripts\\case2\\vlm_single_proposal_v2.py:22: in code_hashes\n    hashes=pilot.code_hashes()\n<REPO_ROOT>\\scripts\\case2\\pilot_v1.py:27: in code_hashes\n    return {str(p.relative_to(ROOT)) if p.is_relative_to(ROOT) else str(p):store.file_sha(p) for p in files}\n<REPO_ROOT>\\scripts\\case2\\pilot_v1.py:27: in <dictcomp>\n    return {str(p.relative_to(ROOT)) if p.is_relative_to(ROOT) else str(p):store.file_sha(p) for p in files}\n<REPO_ROOT>\\src\\thesis\\benchmarks\\case2_cycle_checkpoint_v2.py:29: in file_sha\n    with Path(path).open('rb') as stream:\n<USER_HOME>\\miniconda3\\envs\\vlmgineer\\lib\\pathlib.py:1119: in open\n    return self._accessor.open(self, mode, buffering, encoding, errors,\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\n\nevent = 'open'\nargs = ('<USER_HOME>\\\\Downloads\\\\fanuc_crx_10ia_l.urdf', 'r', 32896)\n\n    def audit(event,args):\n     writing=False;targets=[]\n     if event in ('os.listdir','os.scandir') and forbidden_path(path(args[0])):\n      events.append(dict(kind='original_fallback_guard',event=event));raise PermissionError('Listing forbidden source tree is prohibited')\n     if event=='open':\n      p,mode,flags=args\n      candidate=path(p)\n      if forbidden_path(candidate):\n>      events.append(dict(kind='original_fallback_guard',event=event));raise PermissionError('Reading original thesis from migrated baseline is prohibited; qualify/copy the dependency explicitly')\nE      PermissionError: Reading original thesis from migrated baseline is prohibited; qualify/copy the dependency explicitly\n\n<REPO_ROOT>\\tools\\offline_baseline_guard.py:35: PermissionError"
+    },
+    {
+      "nodeid": "tests/test_ga_industrial_case2_v1.py::test_literal_selection_and_crossover[4]",
+      "phase": "setup",
+      "outcome": "failed",
+      "duration_s": 0.20776809996459633,
+      "reason": "monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000001B61E410C10>\n\n    @pytest.fixture(autouse=True)\n    def no_api_or_physics(monkeypatch):\n        # Import the reused library once; then make accidental external entry fatal.\n>       f = runner.legacy()\n\n<REPO_ROOT>\\tests\\test_ga_industrial_case2_v1.py:33: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\n<REPO_ROOT>\\scripts\\case2\\ga_industrial_fast_v1.py:45: in legacy\n    import wf20_fast_scientific_v1 as module\n<REPO_ROOT>\\scripts\\case2\\wf20_fast_scientific_v1.py:11: in <module>\n    import wf20_post_native_fault_v1 as post\n<REPO_ROOT>\\scripts\\case2\\wf20_post_native_fault_v1.py:11: in <module>\n    import recover_wf20_native_crash_v1 as native\n<REPO_ROOT>\\scripts\\case2\\recover_wf20_native_crash_v1.py:13: in <module>\n    import recover_wf20_API_exhaustion_v1 as base\n<REPO_ROOT>\\scripts\\case2\\recover_wf20_API_exhaustion_v1.py:6: in <module>\n    import recover_wf20_operator_interrupt_v1 as prior\n<REPO_ROOT>\\scripts\\case2\\recover_wf20_operator_interrupt_v1.py:6: in <module>\n    import world_campaign_20x4_compact_storage_v2 as campaign\n<REPO_ROOT>\\scripts\\case2\\world_campaign_20x4_compact_storage_v2.py:6: in <module>\n    import world_campaign_20x4_GA_selection_v2 as previous\n<REPO_ROOT>\\scripts\\case2\\world_campaign_20x4_GA_selection_v2.py:11: in <module>\n    import world_campaign_20x4_v1 as previous\n<REPO_ROOT>\\scripts\\case2\\world_campaign_20x4_v1.py:7: in <module>\n    import world_campaign_20x4_review_v1 as previous\n<REPO_ROOT>\\scripts\\case2\\world_campaign_20x4_review_v1.py:7: in <module>\n    import world_campaign_20x4_core_v1 as old\n<REPO_ROOT>\\scripts\\case2\\world_campaign_20x4_core_v1.py:6: in <module>\n    import evaluate_world_groups_twelve_v1 as physical\n<REPO_ROOT>\\scripts\\case2\\evaluate_world_groups_twelve_v1.py:7: in <module>\n    import world_target_groups_RCP_smoke_v3 as source\n<REPO_ROOT>\\scripts\\case2\\world_target_groups_RCP_smoke_v3.py:8: in <module>\n    import world_target_base_cap_v2 as transport\n<REPO_ROOT>\\scripts\\case2\\world_target_base_cap_v2.py:10: in <module>\n    import world_target_smoke_v1 as previous\n<REPO_ROOT>\\scripts\\case2\\world_target_smoke_v1.py:7: in <module>\n    import world_ga_smoke_v1 as prior\n<REPO_ROOT>\\scripts\\case2\\world_ga_smoke_v1.py:8: in <module>\n    import vlm_self_incumbent_v2 as previous\n<REPO_ROOT>\\scripts\\case2\\vlm_self_incumbent_v2.py:13: in <module>\n    VERSION=model.VERSION;METHODS=model.METHODS;BASE_PATHS=tuple(old.hashes())\n<REPO_ROOT>\\scripts\\case2\\fixed_sources_five_v1.py:28: in hashes\n    result=legacy_hashes()\n<REPO_ROOT>\\scripts\\case2\\iteration_cost_pilot_v1.py:25: in code_hashes\n    result=_original_hashes()\n<REPO_ROOT>\\scripts\\case2\\final_campaign_v3.py:52: in code_hashes\n    values=base.code_hashes()\n<REPO_ROOT>\\scripts\\case2\\final_campaign_v1.py:29: in code_hashes\n    values = _original_hashes()\n<REPO_ROOT>\\scripts\\case2\\vlm_loop_v1.py:25: in code_hashes\n    values=v2.code_hashes()\n<REPO_ROOT>\\scripts\\case2\\vlm_single_proposal_v2.py:22: in code_hashes\n    hashes=pilot.code_hashes()\n<REPO_ROOT>\\scripts\\case2\\pilot_v1.py:27: in code_hashes\n    return {str(p.relative_to(ROOT)) if p.is_relative_to(ROOT) else str(p):store.file_sha(p) for p in files}\n<REPO_ROOT>\\scripts\\case2\\pilot_v1.py:27: in <dictcomp>\n    return {str(p.relative_to(ROOT)) if p.is_relative_to(ROOT) else str(p):store.file_sha(p) for p in files}\n<REPO_ROOT>\\src\\thesis\\benchmarks\\case2_cycle_checkpoint_v2.py:29: in file_sha\n    with Path(path).open('rb') as stream:\n<USER_HOME>\\miniconda3\\envs\\vlmgineer\\lib\\pathlib.py:1119: in open\n    return self._accessor.open(self, mode, buffering, encoding, errors,\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\n\nevent = 'open'\nargs = ('<USER_HOME>\\\\Downloads\\\\fanuc_crx_10ia_l.urdf', 'r', 32896)\n\n    def audit(event,args):\n     writing=False;targets=[]\n     if event in ('os.listdir','os.scandir') and forbidden_path(path(args[0])):\n      events.append(dict(kind='original_fallback_guard',event=event));raise PermissionError('Listing forbidden source tree is prohibited')\n     if event=='open':\n      p,mode,flags=args\n      candidate=path(p)\n      if forbidden_path(candidate):\n>      events.append(dict(kind='original_fallback_guard',event=event));raise PermissionError('Reading original thesis from migrated baseline is prohibited; qualify/copy the dependency explicitly')\nE      PermissionError: Reading original thesis from migrated baseline is prohibited; qualify/copy the dependency explicitly\n\n<REPO_ROOT>\\tools\\offline_baseline_guard.py:35: PermissionError"
+    },
+    {
+      "nodeid": "tests/test_ga_industrial_case2_v1.py::test_zero_feasible_fallback_is_literal_case1_rng",
+      "phase": "setup",
+      "outcome": "failed",
+      "duration_s": 0.21315780002623796,
+      "reason": "monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000001B61F0B2440>\n\n    @pytest.fixture(autouse=True)\n    def no_api_or_physics(monkeypatch):\n        # Import the reused library once; then make accidental external entry fatal.\n>       f = runner.legacy()\n\n<REPO_ROOT>\\tests\\test_ga_industrial_case2_v1.py:33: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\n<REPO_ROOT>\\scripts\\case2\\ga_industrial_fast_v1.py:45: in legacy\n    import wf20_fast_scientific_v1 as module\n<REPO_ROOT>\\scripts\\case2\\wf20_fast_scientific_v1.py:11: in <module>\n    import wf20_post_native_fault_v1 as post\n<REPO_ROOT>\\scripts\\case2\\wf20_post_native_fault_v1.py:11: in <module>\n    import recover_wf20_native_crash_v1 as native\n<REPO_ROOT>\\scripts\\case2\\recover_wf20_native_crash_v1.py:13: in <module>\n    import recover_wf20_API_exhaustion_v1 as base\n<REPO_ROOT>\\scripts\\case2\\recover_wf20_API_exhaustion_v1.py:6: in <module>\n    import recover_wf20_operator_interrupt_v1 as prior\n<REPO_ROOT>\\scripts\\case2\\recover_wf20_operator_interrupt_v1.py:6: in <module>\n    import world_campaign_20x4_compact_storage_v2 as campaign\n<REPO_ROOT>\\scripts\\case2\\world_campaign_20x4_compact_storage_v2.py:6: in <module>\n    import world_campaign_20x4_GA_selection_v2 as previous\n<REPO_ROOT>\\scripts\\case2\\world_campaign_20x4_GA_selection_v2.py:11: in <module>\n    import world_campaign_20x4_v1 as previous\n<REPO_ROOT>\\scripts\\case2\\world_campaign_20x4_v1.py:7: in <module>\n    import world_campaign_20x4_review_v1 as previous\n<REPO_ROOT>\\scripts\\case2\\world_campaign_20x4_review_v1.py:7: in <module>\n    import world_campaign_20x4_core_v1 as old\n<REPO_ROOT>\\scripts\\case2\\world_campaign_20x4_core_v1.py:6: in <module>\n    import evaluate_world_groups_twelve_v1 as physical\n<REPO_ROOT>\\scripts\\case2\\evaluate_world_groups_twelve_v1.py:7: in <module>\n    import world_target_groups_RCP_smoke_v3 as source\n<REPO_ROOT>\\scripts\\case2\\world_target_groups_RCP_smoke_v3.py:8: in <module>\n    import world_target_base_cap_v2 as transport\n<REPO_ROOT>\\scripts\\case2\\world_target_base_cap_v2.py:10: in <module>\n    import world_target_smoke_v1 as previous\n<REPO_ROOT>\\scripts\\case2\\world_target_smoke_v1.py:7: in <module>\n    import world_ga_smoke_v1 as prior\n<REPO_ROOT>\\scripts\\case2\\world_ga_smoke_v1.py:8: in <module>\n    import vlm_self_incumbent_v2 as previous\n<REPO_ROOT>\\scripts\\case2\\vlm_self_incumbent_v2.py:13: in <module>\n    VERSION=model.VERSION;METHODS=model.METHODS;BASE_PATHS=tuple(old.hashes())\n<REPO_ROOT>\\scripts\\case2\\fixed_sources_five_v1.py:28: in hashes\n    result=legacy_hashes()\n<REPO_ROOT>\\scripts\\case2\\iteration_cost_pilot_v1.py:25: in code_hashes\n    result=_original_hashes()\n<REPO_ROOT>\\scripts\\case2\\final_campaign_v3.py:52: in code_hashes\n    values=base.code_hashes()\n<REPO_ROOT>\\scripts\\case2\\final_campaign_v1.py:29: in code_hashes\n    values = _original_hashes()\n<REPO_ROOT>\\scripts\\case2\\vlm_loop_v1.py:25: in code_hashes\n    values=v2.code_hashes()\n<REPO_ROOT>\\scripts\\case2\\vlm_single_proposal_v2.py:22: in code_hashes\n    hashes=pilot.code_hashes()\n<REPO_ROOT>\\scripts\\case2\\pilot_v1.py:27: in code_hashes\n    return {str(p.relative_to(ROOT)) if p.is_relative_to(ROOT) else str(p):store.file_sha(p) for p in files}\n<REPO_ROOT>\\scripts\\case2\\pilot_v1.py:27: in <dictcomp>\n    return {str(p.relative_to(ROOT)) if p.is_relative_to(ROOT) else str(p):store.file_sha(p) for p in files}\n<REPO_ROOT>\\src\\thesis\\benchmarks\\case2_cycle_checkpoint_v2.py:29: in file_sha\n    with Path(path).open('rb') as stream:\n<USER_HOME>\\miniconda3\\envs\\vlmgineer\\lib\\pathlib.py:1119: in open\n    return self._accessor.open(self, mode, buffering, encoding, errors,\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\n\nevent = 'open'\nargs = ('<USER_HOME>\\\\Downloads\\\\fanuc_crx_10ia_l.urdf', 'r', 32896)\n\n    def audit(event,args):\n     writing=False;targets=[]\n     if event in ('os.listdir','os.scandir') and forbidden_path(path(args[0])):\n      events.append(dict(kind='original_fallback_guard',event=event));raise PermissionError('Listing forbidden source tree is prohibited')\n     if event=='open':\n      p,mode,flags=args\n      candidate=path(p)\n      if forbidden_path(candidate):\n>      events.append(dict(kind='original_fallback_guard',event=event));raise PermissionError('Reading original thesis from migrated baseline is prohibited; qualify/copy the dependency explicitly')\nE      PermissionError: Reading original thesis from migrated baseline is prohibited; qualify/copy the dependency explicitly\n\n<REPO_ROOT>\\tools\\offline_baseline_guard.py:35: PermissionError"
+    },
+    {
+      "nodeid": "tests/test_gemini_structured_generator.py::TestGeminiStructuredGenerator::test_disabled_telemetry_does_not_read_clock",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00044000009074807167,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_gemini_structured_generator.py::TestGeminiStructuredGenerator::test_empty_response_is_rejected",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002354000462219119,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_gemini_structured_generator.py::TestGeminiStructuredGenerator::test_interrupted_backoff_does_not_count_an_unstarted_retry",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002914000069722533,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_gemini_structured_generator.py::TestGeminiStructuredGenerator::test_invalid_attempt_count_is_rejected",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00016490009147673845,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_gemini_structured_generator.py::TestGeminiStructuredGenerator::test_negative_retry_delay_is_rejected",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00016320007853209972,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_gemini_structured_generator.py::TestGeminiStructuredGenerator::test_nonretryable_error_does_not_sleep",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00026560004334896803,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_gemini_structured_generator.py::TestGeminiStructuredGenerator::test_parsed_pydantic_response_is_converted_to_dict",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00030770001467317343,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_gemini_structured_generator.py::TestGeminiStructuredGenerator::test_safe_telemetry_immediate_success_retry_and_final_failure",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_gemini_structured_generator.py::TestGeminiStructuredGenerator::test_safe_telemetry_immediate_success_retry_and_final_failure",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_gemini_structured_generator.py::TestGeminiStructuredGenerator::test_safe_telemetry_immediate_success_retry_and_final_failure",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_gemini_structured_generator.py::TestGeminiStructuredGenerator::test_safe_telemetry_immediate_success_retry_and_final_failure",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.002036200021393597,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_gemini_structured_generator.py::TestGeminiStructuredGenerator::test_telemetry_resets_between_calls_and_parse_failure_is_failure",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00032439990900456905,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_gemini_structured_generator.py::TestGeminiStructuredGenerator::test_text_json_is_used_as_fallback",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00034010002855211496,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_gemini_structured_generator.py::TestGeminiStructuredGenerator::test_uses_requested_model_prompt_schema_and_seed",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.000215300009585917,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_gemini_telemetry_integration.py::test_cli_failed_partial_resume_final_and_old_config[baseline]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 1.1210742999101058,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_gemini_telemetry_integration.py::test_cli_failed_partial_resume_final_and_old_config[rcp]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 1.354220399982296,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_gemini_telemetry_integration.py::test_ordinary_optimization_and_generator_output_unchanged",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.001448499970138073,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_gemini_telemetry_integration.py::test_visual_smoke_failure_prints_only_safe_telemetry",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.004338100086897612,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_genetic_search.py::TestGeneticSearch::test_best_objective_is_global_minimum",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00039469997864216566,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_genetic_search.py::TestGeneticSearch::test_budget_is_exact",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00028689997270703316,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_genetic_search.py::TestGeneticSearch::test_callback_receives_every_evaluation",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002468000166118145,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_genetic_search.py::TestGeneticSearch::test_infeasible_population_has_no_best",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00027899991255253553,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_genetic_search.py::TestGeneticSearch::test_population_cannot_exceed_budget",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0006984999636188149,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_genetic_search.py::TestGeneticSearch::test_same_seed_is_deterministic",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0003693000180646777,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_genetic_search.py::TestGeneticSearch::test_variation_is_used_after_initial_population",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00031750008929520845,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_handoff_home_v1.py::test_all_22_orders_same_rule_for_every_method",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 5.969898200011812,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_handoff_home_v1.py::test_already_HOME_checks_both_robots_without_search_or_motion",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0006975999567657709,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_handoff_home_v1.py::test_budget_stop_during_handoff_keeps_last_completed_boundary",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.825308799976483,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_handoff_home_v1.py::test_fake_complete_cycle_replays_in_one_scene_and_accounts_parking",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 5.1007728999247774,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_handoff_home_v1.py::test_handoff_time_guard_preserves_inventory_and_does_not_refill_budget",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0005993999075144529,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_handoff_home_v1.py::test_parking_cannot_change_other_robot_pieces_or_inventory[passive]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0003800999838858843,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_handoff_home_v1.py::test_parking_cannot_change_other_robot_pieces_or_inventory[inventory]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002758000046014786,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_handoff_home_v1.py::test_parking_cannot_change_other_robot_pieces_or_inventory[part]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002706000814214349,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_handoff_home_v1.py::test_reference_paths_forbidden_before_scene",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0017847999697551131,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_handoff_home_v1.py::test_resume_skips_completed_tasks_and_handoff",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 5.4709176000906155,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_handoff_home_v1.py::test_two_handoffs_and_existing_parking_preserved",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.056273299967870116,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_industrial_kitting_domain.py::TestIndustrialKittingDomain::test_negative_pi_yaw_is_inside_yaw_domain",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002136999974027276,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_industrial_kitting_domain.py::TestIndustrialKittingDomain::test_positive_pi_yaw_is_outside_domain",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.000382099999114871,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_industrial_kitting_domain.py::TestIndustrialKittingDomain::test_robot_station_overlap_is_invalid",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.000367900007404387,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_industrial_kitting_domain.py::TestIndustrialKittingDomain::test_rotated_tray_inside_table_is_valid",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00035619991831481457,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_industrial_kitting_domain.py::TestIndustrialKittingDomain::test_station_outside_table_is_invalid",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0004130000015720725,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_industrial_kitting_domain.py::TestIndustrialKittingDomain::test_station_station_overlap_is_invalid",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00036120007280260324,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_industrial_kitting_domain.py::TestIndustrialKittingDomain::test_valid_candidate_is_in_domain",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00035640003625303507,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_industrial_kitting_objective.py::TestIndustrialKittingObjective::test_degenerate_reference_range_is_rejected",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00021239998750388622,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_industrial_kitting_objective.py::TestIndustrialKittingObjective::test_infeasible_candidate_has_no_objective",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00018430000636726618,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_industrial_kitting_objective.py::TestIndustrialKittingObjective::test_normalization_is_not_clamped",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0001895999303087592,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_industrial_kitting_objective.py::TestIndustrialKittingObjective::test_objective_can_be_negative",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0001922999508678913,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_industrial_kitting_objective.py::TestIndustrialKittingObjective::test_objective_can_exceed_one",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00018830003682523966,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_industrial_kitting_objective.py::TestIndustrialKittingObjective::test_reference_max_normalizes_to_one",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00018159998580813408,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_industrial_kitting_objective.py::TestIndustrialKittingObjective::test_reference_min_normalizes_to_zero",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00018560001626610756,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_industrial_kitting_objective.py::TestIndustrialKittingObjective::test_weighted_objective",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00018729991279542446,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_resume.py::test_complete_state_does_not_evaluate",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.009595799958333373,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_resume.py::test_exact_random_resume[sampled]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.07316510006785393,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_resume.py::test_exact_random_resume[evaluating]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.07208559999708086,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_resume.py::test_exact_random_resume[completed]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.06915939995087683,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_resume.py::test_experiment_api_forwards_checkpoint_and_resume",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.016683300025761127,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_resume.py::test_legacy_and_explicit_seed_rejected",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.016164100030437112,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_resume.py::test_record_order_rejected",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00919040001463145,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_resume.py::test_resume_forbidden_options[extra0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00207290006801486,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_resume.py::test_resume_forbidden_options[extra1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0015176000306382775,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_resume.py::test_resume_forbidden_options[extra2]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0016279000556096435,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_resume.py::test_runner_mismatch_rejected_before_api[seed-8]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.01369010005146265,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_resume.py::test_runner_mismatch_rejected_before_api[budget-99]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.01479980000294745,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_resume.py::test_runner_mismatch_rejected_before_api[effective_optimizer_config-value2]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.014182400074787438,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_resume.py::test_runner_mismatch_rejected_before_api[status-failed]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.018660000059753656,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_resume.py::test_runner_mismatch_rejected_before_api[method-vlm]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.013764600036665797,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_resume.py::test_runner_mismatch_rejected_before_api[experiment_variant-ga]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.01396110001951456,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_resume.py::test_runner_mismatch_rejected_before_api[completed_evaluations-1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.013449600082822144,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_resume.py::test_runner_mismatch_rejected_before_api[protocol-value7]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.01378629996906966,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_resume.py::test_runner_pending_resume_and_cumulative_time",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 3.9861353000160307,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_resume.py::test_state_mismatch_before_evaluator[version-99]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00039299996569752693,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_resume.py::test_state_mismatch_before_evaluator[method-ga]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00034469994716346264,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_resume.py::test_state_mismatch_before_evaluator[seed-8]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00034119992051273584,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_resume.py::test_state_mismatch_before_evaluator[budget-13]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00042259995825588703,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_resume.py::test_state_mismatch_before_evaluator[effective_config-value4]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0003189999843016267,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_resume.py::test_state_mismatch_before_evaluator[python-value5]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0003074000123888254,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_resume.py::test_state_mismatch_before_evaluator[completed_evaluations-1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0003212000010535121,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_resume.py::test_state_mismatch_before_evaluator[operation-complete]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00031409994699060917,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_search.py::TestRandomSearch::test_best_objective_is_minimum",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.01953639998100698,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_search.py::TestRandomSearch::test_budget_controls_number_of_evaluations",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.009661999996751547,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_search.py::TestRandomSearch::test_callback_receives_every_evaluation",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.007682399940676987,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_search.py::TestRandomSearch::test_infeasible_candidates_cannot_be_best",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.007520899991504848,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_search.py::TestRandomSearch::test_non_positive_budget_is_rejected",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00017639994621276855,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_random_search.py::TestRandomSearch::test_same_seed_is_deterministic",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.022802499937824905,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_corrupt_pending_state_rejected[cursor]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0019636000506579876,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_corrupt_pending_state_rejected[candidate]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.001880900003015995,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_corrupt_pending_state_rejected[history]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0018628999823704362,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_corrupt_pending_state_rejected[operation]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.001823500031605363,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_corrupt_pending_state_rejected[context]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0018294999608770013,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_corrupt_pending_state_rejected[generation]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.001836199895478785,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_evaluator_interruption_uses_saved_batch_without_new_proposal",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0063047000439837575,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_exact_resume_matches_ordinary_search[batch_boundary]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.007753400015644729,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_exact_resume_matches_ordinary_search[batch_received]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.005752599914558232,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_exact_resume_matches_ordinary_search[mid_batch]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.006400099955499172,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_exact_resume_matches_ordinary_search[last_record]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.014405100024305284,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_exact_resume_matches_ordinary_search[complete]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.014908700017258525,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_experiment_complete_needs_no_client_or_problem",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0018297999631613493,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_experiment_mismatch_before_client_or_problem[mode-rcp]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0028263001004233956,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_experiment_mismatch_before_client_or_problem[model-other]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0003899000585079193,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_experiment_mismatch_before_client_or_problem[temperature-0.1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00037650007288903,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_experiment_mismatch_before_client_or_problem[batch_size-4]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00037610006984323263,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_experiment_mismatch_before_client_or_problem[top_k-5]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00036990002263337374,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_experiment_mismatch_before_client_or_problem[max_failed-0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00035440002102404833,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_invalid_state_rejected_before_proposal_or_evaluation[seed-99]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00023520004469901323,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_invalid_state_rejected_before_proposal_or_evaluation[budget-99]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00023570004850625992,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_invalid_state_rejected_before_proposal_or_evaluation[method-random]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00022659997921437025,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_invalid_state_rejected_before_proposal_or_evaluation[version-2]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00022899999748915434,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_invalid_state_rejected_before_proposal_or_evaluation[next_generation-1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00039050006307661533,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_invalid_state_rejected_before_proposal_or_evaluation[operation-complete]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00028659997042268515,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_invalid_state_rejected_before_proposal_or_evaluation[completed_evaluations-1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.000237800064496696,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_legacy_ambiguous_or_incomplete_rejected[incomplete]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.007422500057145953,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_legacy_ambiguous_or_incomplete_rejected[generation]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.011035899980925024,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_legacy_ambiguous_or_incomplete_rejected[order]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.010310400044545531,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_legacy_ambiguous_or_incomplete_rejected[ambiguous]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.006536700064316392,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_legacy_ambiguous_or_incomplete_rejected[empty]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0030944999307394028,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_legacy_config_mismatch_rejected[mode-baseline]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00424500007648021,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_legacy_config_mismatch_rejected[model-different]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.004248799988999963,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_legacy_config_mismatch_rejected[temperature-0.5]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00469219998922199,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_legacy_config_mismatch_rejected[batch_size-5]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.004301800043322146,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_legacy_config_mismatch_rejected[top_k-3]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.004236400010995567,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_legacy_config_mismatch_rejected[max_failed-1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00436040002387017,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_legacy_config_mismatch_rejected[api_max_attempts-99]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.004889399977400899,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_legacy_config_mismatch_rejected[api_retry_seconds-0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.004483600030653179,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_legacy_continuation_with_fake_preserves_records_and_metadata_gap",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.047962000011466444,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_legacy_rcp_fixture_migration_read_only",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0188477000920102,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_pending_commit_failure_never_starts_evaluation",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.02203140000347048,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_provider_failure_retries_same_proposal_only_on_resume",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.006746500032022595,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_rcp_mismatch_rejected[version-wrong]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00610730005428195,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_rcp_mismatch_rejected[sha256-0000000000000000000000000000000000000000000000000000000000000000]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.006402700091712177,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_resume_finalization_after_last_checkpoint_needs_no_client",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 5.840163000044413,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_runner_incompatible_cli_does_not_write_or_run[extra0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.020815999945625663,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_runner_incompatible_cli_does_not_write_or_run[extra1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.021812899969518185,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_runner_incompatible_cli_does_not_write_or_run[extra2]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.023823300027288496,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_runner_provider_failure_preserves_previous_batch",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 5.413364900043234,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_runner_resume_pending_lineage_and_complete_noop[baseline]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 5.416162299923599,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_resume.py::test_runner_resume_pending_lineage_and_complete_noop[rcp]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 5.979212100035511,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_search.py::TestVLMSearch::test_budget_is_exact",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00033480010461062193,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_search.py::TestVLMSearch::test_callback_receives_every_evaluation",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002861999673768878,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_search.py::TestVLMSearch::test_failed_candidates_are_not_parents",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002669000532478094,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_search.py::TestVLMSearch::test_global_best_is_reported",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00028920010663568974,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_search.py::TestVLMSearch::test_invalid_budget_is_rejected",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00021840003319084644,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_vlm_search.py::TestVLMSearch::test_only_previous_generation_feasible_parents_are_used",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002968000480905175,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_offline_numeric_reference.py::test_known_reference_fk_ik_roundtrip[joints0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0006615000311285257,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_offline_numeric_reference.py::test_known_reference_fk_ik_roundtrip[joints1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0006015000399202108,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_offline_numeric_reference.py::test_known_reference_fk_ik_roundtrip[joints2]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0005626999773085117,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_offline_numeric_reference.py::test_equivalent_representations_obey_exact_inclusive_limits",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00014919997192919254,
+      "reason": null
+    }
+  ],
+  "guard_events": [
+    {
+      "kind": "original_fallback_guard",
+      "event": "os.listdir"
+    },
+    {
+      "kind": "original_fallback_guard",
+      "event": "open"
+    },
+    {
+      "kind": "original_fallback_guard",
+      "event": "open"
+    },
+    {
+      "kind": "original_fallback_guard",
+      "event": "open"
+    },
+    {
+      "kind": "original_fallback_guard",
+      "event": "open"
+    },
+    {
+      "kind": "original_fallback_guard",
+      "event": "open"
+    },
+    {
+      "kind": "original_fallback_guard",
+      "event": "open"
+    },
+    {
+      "kind": "original_fallback_guard",
+      "event": "open"
+    },
+    {
+      "kind": "original_fallback_guard",
+      "event": "open"
+    },
+    {
+      "kind": "original_fallback_guard",
+      "event": "open"
+    },
+    {
+      "kind": "original_fallback_guard",
+      "event": "open"
+    },
+    {
+      "kind": "original_fallback_guard",
+      "event": "open"
+    }
+  ],
+  "network_allowed": false,
+  "physics_allowed": false,
+  "subprocess_allowed": false,
+  "code_modified_for_pass": false
+}

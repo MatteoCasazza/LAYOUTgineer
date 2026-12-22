@@ -1,0 +1,468 @@
+{
+  "baseline_revision": "cb01614",
+  "qualified_clone_head": "692081869341e79ffa6798f3c546078bd6f860e4",
+  "same_existing_interpreter": true,
+  "clone_local_resource_bytes": 114572269,
+  "resource_counts_before": {
+    "unavailable": 116,
+    "verified": 6
+  },
+  "resource_counts_after": {
+    "verified": 122
+  },
+  "runs": {
+    "active_before": {
+      "exit_status": 0,
+      "guard_events": [],
+      "junit_suites": [
+        {
+          "name": "pytest",
+          "errors": "0",
+          "failures": "0",
+          "skipped": "2",
+          "tests": "445",
+          "time": "162.306",
+          "timestamp": "2026-12-22T16:39:44.302524+01:00",
+          "hostname": "offline-local"
+        }
+      ],
+      "console_tail": []
+    },
+    "active_after_other_cwd": {
+      "exit_status": 0,
+      "guard_events": [
+        {
+          "kind": "original_fallback_guard",
+          "event": "os.listdir"
+        }
+      ],
+      "junit_suites": [
+        {
+          "name": "pytest",
+          "errors": "0",
+          "failures": "0",
+          "skipped": "2",
+          "tests": "445",
+          "time": "150.614",
+          "timestamp": "2026-12-22T16:49:25.479643+01:00",
+          "hostname": "offline-local"
+        }
+      ],
+      "console_tail": [
+        "440 passed, 2 skipped, 3 subtests passed in 150.62s (0:02:30)"
+      ]
+    },
+    "new_features_active": {
+      "exit_status": 0,
+      "guard_events": [
+        {
+          "kind": "original_fallback_guard",
+          "event": "os.listdir"
+        }
+      ],
+      "junit_suites": [
+        {
+          "name": "pytest",
+          "errors": "0",
+          "failures": "0",
+          "skipped": "0",
+          "tests": "46",
+          "time": "1.411",
+          "timestamp": "2026-12-22T16:56:17.879345+01:00",
+          "hostname": "offline-local"
+        }
+      ],
+      "console_tail": [
+        "46 passed in 1.41s"
+      ]
+    },
+    "isolated_no_downloads": {
+      "exit_status": 1,
+      "guard_events": [
+        {
+          "kind": "original_fallback_guard",
+          "event": "os.listdir"
+        },
+        {
+          "kind": "original_fallback_guard",
+          "event": "open"
+        },
+        {
+          "kind": "original_fallback_guard",
+          "event": "open"
+        },
+        {
+          "kind": "original_fallback_guard",
+          "event": "open"
+        },
+        {
+          "kind": "original_fallback_guard",
+          "event": "open"
+        },
+        {
+          "kind": "original_fallback_guard",
+          "event": "open"
+        },
+        {
+          "kind": "original_fallback_guard",
+          "event": "open"
+        },
+        {
+          "kind": "original_fallback_guard",
+          "event": "open"
+        },
+        {
+          "kind": "original_fallback_guard",
+          "event": "open"
+        },
+        {
+          "kind": "original_fallback_guard",
+          "event": "open"
+        },
+        {
+          "kind": "original_fallback_guard",
+          "event": "open"
+        },
+        {
+          "kind": "original_fallback_guard",
+          "event": "open"
+        }
+      ],
+      "junit_suites": [
+        {
+          "name": "pytest",
+          "errors": "6",
+          "failures": "5",
+          "skipped": "2",
+          "tests": "445",
+          "time": "142.323",
+          "timestamp": "2026-12-22T16:57:19.786162+01:00",
+          "hostname": "offline-local"
+        }
+      ],
+      "console_tail": [
+        "5 failed, 429 passed, 2 skipped, 6 errors, 3 subtests passed in 142.34s (0:02:22)"
+      ]
+    },
+    "new_features_isolated_no_downloads": {
+      "exit_status": 0,
+      "guard_events": [
+        {
+          "kind": "original_fallback_guard",
+          "event": "os.listdir"
+        }
+      ],
+      "junit_suites": [
+        {
+          "name": "pytest",
+          "errors": "0",
+          "failures": "0",
+          "skipped": "0",
+          "tests": "46",
+          "time": "1.573",
+          "timestamp": "2026-12-22T16:57:18.804958+01:00",
+          "hostname": "offline-local"
+        }
+      ],
+      "console_tail": [
+        "46 passed in 1.57s"
+      ]
+    }
+  },
+  "limitations": [
+    "Same Windows machine/runtime; no clean installation or native physics qualification.",
+    "Historical Downloads/RCP source-identity dependency remains explicit."
+  ],
+  "final_isolation": {
+    "baseline": {
+      "headline": "440 passed, 2 skipped, 3 subtests passed in 159.84s (0:02:39)",
+      "exit_status": 0,
+      "guard_events": [],
+      "removed_forbidden_import_paths": 1,
+      "receipt": {
+        "suite": "baseline",
+        "selectors": [
+          "tests/test_case2_candidate_domain.py::test_base_footprints_come_from_existing_mounting_models",
+          "tests/test_case2_candidate_domain.py::test_batch_size_and_empty_schedule",
+          "tests/test_case2_candidate_domain.py::test_canonical_immutable_json_roundtrip_and_no_aliases",
+          "tests/test_case2_candidate_domain.py::test_coordinates_require_numbers",
+          "tests/test_case2_candidate_domain.py::test_dimensions_are_existing_scene_and_p6_config",
+          "tests/test_case2_candidate_domain.py::test_document_outside_table_example",
+          "tests/test_case2_candidate_domain.py::test_document_precedence_example",
+          "tests/test_case2_candidate_domain.py::test_duplicate_inside_batch",
+          "tests/test_case2_candidate_domain.py::test_exact_allocation_task_presence",
+          "tests/test_case2_candidate_domain.py::test_exact_resources_missing_and_extra",
+          "tests/test_case2_candidate_domain.py::test_extra_root_pose_and_allocation_keys_rejected",
+          "tests/test_case2_candidate_domain.py::test_input_configuration_error_is_not_domain_rejection",
+          "tests/test_case2_candidate_domain.py::test_invalid_candidate_never_loads_geometry",
+          "tests/test_case2_candidate_domain.py::test_known_footprint_exact_boundary_and_strict_overlap",
+          "tests/test_case2_candidate_domain.py::test_known_footprints_overlap",
+          "tests/test_case2_candidate_domain.py::test_literal_bridge_does_not_execute_impure_config",
+          "tests/test_case2_candidate_domain.py::test_missing_and_duplicate_scheduled_task",
+          "tests/test_case2_candidate_domain.py::test_missing_source_footprint_is_configuration_error",
+          "tests/test_case2_candidate_domain.py::test_negative_pi_is_allowed_without_wrap",
+          "tests/test_case2_candidate_domain.py::test_nominal_document_has_complete_geometric_domain",
+          "tests/test_case2_candidate_domain.py::test_nonfinite_coordinates_are_stable_serializable_rejections",
+          "tests/test_case2_candidate_domain.py::test_p6_fanuc_is_allowed_proposal_not_physical_pass",
+          "tests/test_case2_candidate_domain.py::test_p6_rejects_unregistered_grasp_robot_combination",
+          "tests/test_case2_candidate_domain.py::test_partial_result_and_failure_order_repeat_exactly",
+          "tests/test_case2_candidate_domain.py::test_predecessor_in_same_batch_is_invalid",
+          "tests/test_case2_candidate_domain.py::test_public_api_valid_and_invalid_do_not_even_import_pybullet",
+          "tests/test_case2_candidate_domain.py::test_robot_occupied_twice",
+          "tests/test_case2_candidate_domain.py::test_rotated_footprint_not_only_center",
+          "tests/test_case2_candidate_domain.py::test_strict_json",
+          "tests/test_case2_candidate_domain.py::test_unknown_task_in_batches",
+          "tests/test_case2_candidate_domain.py::test_unsupported_structure_and_identifiers",
+          "tests/test_case2_candidate_domain.py::test_yaw_outside_half_open_domain",
+          "tests/test_case2_checkpoint_v2.py::test_corruption_or_missing_evidence_is_rejected_before_scene",
+          "tests/test_case2_checkpoint_v2.py::test_cost_update_never_rewrites_immutable_operations",
+          "tests/test_case2_checkpoint_v2.py::test_failed_fsync_during_manifest_write_keeps_old_checkpoint",
+          "tests/test_case2_checkpoint_v2.py::test_interrupted_blob_publication_does_not_publish_a_partial_operation",
+          "tests/test_case2_checkpoint_v2.py::test_interruption_before_manifest_replace_preserves_previous_boundary",
+          "tests/test_case2_checkpoint_v2.py::test_migration_cannot_change_seed_or_domain",
+          "tests/test_case2_checkpoint_v2.py::test_migration_lossless_and_one_time_only",
+          "tests/test_case2_checkpoint_v2.py::test_native_v2_capture_and_interrupted_resume",
+          "tests/test_case2_checkpoint_v2.py::test_resume_hashes_evidence_without_JSON_decoding_history",
+          "tests/test_case2_checkpoint_v2.py::test_round_trip_resume_skips_completed_actions_and_extended_report_is_explicit",
+          "tests/test_case2_cycle_portfolio_resume.py::test_atomic_write_failure_keeps_previous_checkpoint",
+          "tests/test_case2_cycle_portfolio_resume.py::test_changed_candidate_and_overwrite_rejected",
+          "tests/test_case2_cycle_portfolio_resume.py::test_edge_only_general_diagnostic_never_starts_grasp",
+          "tests/test_case2_cycle_portfolio_resume.py::test_general_task_fallback_covers_second_branch_and_restores_cad_budget_view",
+          "tests/test_case2_cycle_portfolio_resume.py::test_incompatible_or_corrupt_resume_rejected_before_scene",
+          "tests/test_case2_cycle_portfolio_resume.py::test_policy_does_not_enable_reference_or_case1_options",
+          "tests/test_case2_cycle_portfolio_resume.py::test_resume_after_final_parking_dispatches_no_completed_operation",
+          "tests/test_case2_cycle_portfolio_resume.py::test_resume_skips_completed_tasks_and_parking_and_preserves_makespan",
+          "tests/test_case2_cycle_v2.py::test_backend_cannot_silently_change_persistent_state",
+          "tests/test_case2_cycle_v2.py::test_candidate_samples_shared_with_search_replay_and_tool_holds",
+          "tests/test_case2_cycle_v2.py::test_complete_cycle_persists_both_robots_and_commits_before_final_HOME",
+          "tests/test_case2_cycle_v2.py::test_failed_release_or_retreat_never_commits_inventory",
+          "tests/test_case2_cycle_v2.py::test_final_HOME_failure_keeps_installed_inventory_but_no_makespan",
+          "tests/test_case2_cycle_v2.py::test_parallel_batches_are_not_silently_serialized",
+          "tests/test_case2_cycle_v2.py::test_real_planner_adapter_uses_actual_wait_pose_and_no_HOME_reset",
+          "tests/test_case2_cycle_v2.py::test_v1_default_is_unchanged_and_v2_is_explicit",
+          "tests/test_case2_cycle_v2.py::test_wall_budget_uses_one_global_clock_and_finite_task_scopes",
+          "tests/test_case2_exact_goal_release.py::test_fk_failure_blocks_event",
+          "tests/test_case2_exact_goal_release.py::test_nominal_release_exact_goal_open_tool_and_separate_carried_witness",
+          "tests/test_case2_exact_goal_release.py::test_positive_collision_before_event_never_releases",
+          "tests/test_case2_geometry_roundoff_feedback.py::test_oriented_separation_contact_and_real_small_overlap",
+          "tests/test_case2_geometry_roundoff_feedback.py::test_roundoff_rule_scales_without_fixed_metric_allowance",
+          "tests/test_case2_joint_detour.py::test_detour_preserves_piece_phase_tool_and_initial_contact_scope",
+          "tests/test_case2_joint_detour.py::test_detours_do_not_grant_contact_at_intermediate_vertices",
+          "tests/test_case2_joint_detour.py::test_direct_collides_but_deterministic_intermediate_route_passes",
+          "tests/test_case2_joint_detour.py::test_direct_pass_skips_search_and_carried_pose_is_preserved",
+          "tests/test_case2_joint_detour.py::test_exhaustion_has_no_physical_impossibility_status",
+          "tests/test_case2_joint_detour.py::test_invalid_budgets",
+          "tests/test_case2_joint_detour.py::test_wall_cap_checked_after_operation_and_retains_witness",
+          "tests/test_case2_part_pair_cad.py::test_P2_direct_provenance_and_actual_STEP_exports",
+          "tests/test_case2_part_pair_cad.py::test_both_boolean_orders_mandatory",
+          "tests/test_case2_part_pair_cad.py::test_elapsed_cad_exhaustion_stays_unresolved_with_budget_reason",
+          "tests/test_case2_part_pair_cad.py::test_error_keeps_unresolved_reason_and_is_cached",
+          "tests/test_case2_part_pair_cad.py::test_exact_cache_keys_both_ids_and_both_world_poses",
+          "tests/test_case2_part_pair_cad.py::test_general_pair_valid_zero_and_positive",
+          "tests/test_case2_part_pair_cad.py::test_no_query_for_measured_only_released_or_bad_carried_transform",
+          "tests/test_case2_part_pair_cad.py::test_only_named_ambiguous_pairs_are_cleared_not_measured_tool_or_other_robot",
+          "tests/test_case2_part_pair_cad.py::test_unknown_static_or_anonymous_failure_never_cleared",
+          "tests/test_case2_task_frontier.py::test_checkpoint_written_only_after_complete_task_and_general_evaluator_stops_at_commit",
+          "tests/test_case2_task_frontier.py::test_dead_end_after_grasp_backtracks_to_retained_parent_and_commits_once_after_retreat",
+          "tests/test_case2_task_frontier.py::test_failed_release_is_not_propagated_and_never_commits",
+          "tests/test_case2_task_frontier.py::test_free_search_plan_with_colliding_replay_never_creates_frontier_state",
+          "tests/test_case2_task_frontier.py::test_global_budget_is_shared_and_failure_keeps_owner_inventory_uncommitted",
+          "tests/test_case2_task_frontier.py::test_phase_work_and_wall_are_not_reset_by_visiting_other_phases",
+          "tests/test_case2_task_frontier.py::test_previous_policy_default_unchanged",
+          "tests/test_case2_task_frontier.py::test_repeatability_with_different_fake_clock_and_logging_speeds",
+          "tests/test_case2_task_frontier.py::test_watchdog_is_timeout_incomplete_and_not_work_exhausted",
+          "tests/test_case2_timing_profile.py::test_absent_parameters_are_incomplete",
+          "tests/test_case2_timing_profile.py::test_invalid_parameters_are_incomplete_before_DIRECT",
+          "tests/test_case2_timing_profile.py::test_one_shared_profile_and_fingerprint_no_method_overrides",
+          "tests/test_case2_timing_profile.py::test_unreadable_or_malformed_profile_is_incomplete",
+          "tests/test_fixed_reach_layout_v1.py::test_GA_no_J_selection_and_crossover_explicitly_versioned",
+          "tests/test_fixed_reach_layout_v1.py::test_curved_disk_area_and_hole_not_polygonal_approximation",
+          "tests/test_fixed_reach_layout_v1.py::test_curved_numeric_cap_keeps_partial_cells_and_does_not_retry",
+          "tests/test_fixed_reach_layout_v1.py::test_diagnostic_order_is_lexicographic_never_J",
+          "tests/test_fixed_reach_layout_v1.py::test_disconnected_components_all_available",
+          "tests/test_fixed_reach_layout_v1.py::test_disk_reduction_matches_matrix_for_yaws_and_boundaries",
+          "tests/test_fixed_reach_layout_v1.py::test_empty_no_snap_resampling_or_yaw_change",
+          "tests/test_fixed_reach_layout_v1.py::test_fake_batches_invalid_missing_duplicates_and_parity",
+          "tests/test_fixed_reach_layout_v1.py::test_fixed_reference_and_deterministic_four_methods",
+          "tests/test_fixed_reach_layout_v1.py::test_numeric_cap_preserves_raw_partial_and_failure",
+          "tests/test_fixed_reach_layout_v1.py::test_original_gate_checks_all_seven_and_integrity",
+          "tests/test_fixed_reach_layout_v1.py::test_parser_21_dimensions_22_orders_all_values",
+          "tests/test_fixed_reach_layout_v1.py::test_prompt_Base_RCP_only_fixed_block_no_source_nominal_examples",
+          "tests/test_ga_industrial_case2_v1.py::test_literal_selection_and_crossover",
+          "tests/test_ga_industrial_case2_v1.py::test_zero_feasible_fallback_is_literal_case1_rng",
+          "tests/test_gemini_structured_generator.py::TestGeminiStructuredGenerator::test_disabled_telemetry_does_not_read_clock",
+          "tests/test_gemini_structured_generator.py::TestGeminiStructuredGenerator::test_empty_response_is_rejected",
+          "tests/test_gemini_structured_generator.py::TestGeminiStructuredGenerator::test_interrupted_backoff_does_not_count_an_unstarted_retry",
+          "tests/test_gemini_structured_generator.py::TestGeminiStructuredGenerator::test_invalid_attempt_count_is_rejected",
+          "tests/test_gemini_structured_generator.py::TestGeminiStructuredGenerator::test_negative_retry_delay_is_rejected",
+          "tests/test_gemini_structured_generator.py::TestGeminiStructuredGenerator::test_nonretryable_error_does_not_sleep",
+          "tests/test_gemini_structured_generator.py::TestGeminiStructuredGenerator::test_parsed_pydantic_response_is_converted_to_dict",
+          "tests/test_gemini_structured_generator.py::TestGeminiStructuredGenerator::test_safe_telemetry_immediate_success_retry_and_final_failure",
+          "tests/test_gemini_structured_generator.py::TestGeminiStructuredGenerator::test_telemetry_resets_between_calls_and_parse_failure_is_failure",
+          "tests/test_gemini_structured_generator.py::TestGeminiStructuredGenerator::test_text_json_is_used_as_fallback",
+          "tests/test_gemini_structured_generator.py::TestGeminiStructuredGenerator::test_uses_requested_model_prompt_schema_and_seed",
+          "tests/test_gemini_telemetry_integration.py::test_cli_failed_partial_resume_final_and_old_config",
+          "tests/test_gemini_telemetry_integration.py::test_ordinary_optimization_and_generator_output_unchanged",
+          "tests/test_gemini_telemetry_integration.py::test_visual_smoke_failure_prints_only_safe_telemetry",
+          "tests/test_genetic_search.py::TestGeneticSearch::test_best_objective_is_global_minimum",
+          "tests/test_genetic_search.py::TestGeneticSearch::test_budget_is_exact",
+          "tests/test_genetic_search.py::TestGeneticSearch::test_callback_receives_every_evaluation",
+          "tests/test_genetic_search.py::TestGeneticSearch::test_infeasible_population_has_no_best",
+          "tests/test_genetic_search.py::TestGeneticSearch::test_population_cannot_exceed_budget",
+          "tests/test_genetic_search.py::TestGeneticSearch::test_same_seed_is_deterministic",
+          "tests/test_genetic_search.py::TestGeneticSearch::test_variation_is_used_after_initial_population",
+          "tests/test_handoff_home_v1.py::test_all_22_orders_same_rule_for_every_method",
+          "tests/test_handoff_home_v1.py::test_already_HOME_checks_both_robots_without_search_or_motion",
+          "tests/test_handoff_home_v1.py::test_budget_stop_during_handoff_keeps_last_completed_boundary",
+          "tests/test_handoff_home_v1.py::test_fake_complete_cycle_replays_in_one_scene_and_accounts_parking",
+          "tests/test_handoff_home_v1.py::test_handoff_time_guard_preserves_inventory_and_does_not_refill_budget",
+          "tests/test_handoff_home_v1.py::test_parking_cannot_change_other_robot_pieces_or_inventory",
+          "tests/test_handoff_home_v1.py::test_reference_paths_forbidden_before_scene",
+          "tests/test_handoff_home_v1.py::test_resume_skips_completed_tasks_and_handoff",
+          "tests/test_handoff_home_v1.py::test_two_handoffs_and_existing_parking_preserved",
+          "tests/test_industrial_kitting_domain.py::TestIndustrialKittingDomain::test_negative_pi_yaw_is_inside_yaw_domain",
+          "tests/test_industrial_kitting_domain.py::TestIndustrialKittingDomain::test_positive_pi_yaw_is_outside_domain",
+          "tests/test_industrial_kitting_domain.py::TestIndustrialKittingDomain::test_robot_station_overlap_is_invalid",
+          "tests/test_industrial_kitting_domain.py::TestIndustrialKittingDomain::test_rotated_tray_inside_table_is_valid",
+          "tests/test_industrial_kitting_domain.py::TestIndustrialKittingDomain::test_station_outside_table_is_invalid",
+          "tests/test_industrial_kitting_domain.py::TestIndustrialKittingDomain::test_station_station_overlap_is_invalid",
+          "tests/test_industrial_kitting_domain.py::TestIndustrialKittingDomain::test_valid_candidate_is_in_domain",
+          "tests/test_industrial_kitting_objective.py::TestIndustrialKittingObjective::test_degenerate_reference_range_is_rejected",
+          "tests/test_industrial_kitting_objective.py::TestIndustrialKittingObjective::test_infeasible_candidate_has_no_objective",
+          "tests/test_industrial_kitting_objective.py::TestIndustrialKittingObjective::test_normalization_is_not_clamped",
+          "tests/test_industrial_kitting_objective.py::TestIndustrialKittingObjective::test_objective_can_be_negative",
+          "tests/test_industrial_kitting_objective.py::TestIndustrialKittingObjective::test_objective_can_exceed_one",
+          "tests/test_industrial_kitting_objective.py::TestIndustrialKittingObjective::test_reference_max_normalizes_to_one",
+          "tests/test_industrial_kitting_objective.py::TestIndustrialKittingObjective::test_reference_min_normalizes_to_zero",
+          "tests/test_industrial_kitting_objective.py::TestIndustrialKittingObjective::test_weighted_objective",
+          "tests/test_random_resume.py::test_complete_state_does_not_evaluate",
+          "tests/test_random_resume.py::test_exact_random_resume",
+          "tests/test_random_resume.py::test_experiment_api_forwards_checkpoint_and_resume",
+          "tests/test_random_resume.py::test_legacy_and_explicit_seed_rejected",
+          "tests/test_random_resume.py::test_record_order_rejected",
+          "tests/test_random_resume.py::test_resume_forbidden_options",
+          "tests/test_random_resume.py::test_runner_mismatch_rejected_before_api",
+          "tests/test_random_resume.py::test_runner_pending_resume_and_cumulative_time",
+          "tests/test_random_resume.py::test_state_mismatch_before_evaluator",
+          "tests/test_random_search.py::TestRandomSearch::test_best_objective_is_minimum",
+          "tests/test_random_search.py::TestRandomSearch::test_budget_controls_number_of_evaluations",
+          "tests/test_random_search.py::TestRandomSearch::test_callback_receives_every_evaluation",
+          "tests/test_random_search.py::TestRandomSearch::test_infeasible_candidates_cannot_be_best",
+          "tests/test_random_search.py::TestRandomSearch::test_non_positive_budget_is_rejected",
+          "tests/test_random_search.py::TestRandomSearch::test_same_seed_is_deterministic",
+          "tests/test_vlm_resume.py::test_corrupt_pending_state_rejected",
+          "tests/test_vlm_resume.py::test_evaluator_interruption_uses_saved_batch_without_new_proposal",
+          "tests/test_vlm_resume.py::test_exact_resume_matches_ordinary_search",
+          "tests/test_vlm_resume.py::test_experiment_complete_needs_no_client_or_problem",
+          "tests/test_vlm_resume.py::test_experiment_mismatch_before_client_or_problem",
+          "tests/test_vlm_resume.py::test_invalid_state_rejected_before_proposal_or_evaluation",
+          "tests/test_vlm_resume.py::test_legacy_ambiguous_or_incomplete_rejected",
+          "tests/test_vlm_resume.py::test_legacy_config_mismatch_rejected",
+          "tests/test_vlm_resume.py::test_legacy_continuation_with_fake_preserves_records_and_metadata_gap",
+          "tests/test_vlm_resume.py::test_legacy_rcp_fixture_migration_read_only",
+          "tests/test_vlm_resume.py::test_pending_commit_failure_never_starts_evaluation",
+          "tests/test_vlm_resume.py::test_provider_failure_retries_same_proposal_only_on_resume",
+          "tests/test_vlm_resume.py::test_rcp_mismatch_rejected",
+          "tests/test_vlm_resume.py::test_resume_finalization_after_last_checkpoint_needs_no_client",
+          "tests/test_vlm_resume.py::test_runner_incompatible_cli_does_not_write_or_run",
+          "tests/test_vlm_resume.py::test_runner_provider_failure_preserves_previous_batch",
+          "tests/test_vlm_resume.py::test_runner_resume_pending_lineage_and_complete_noop",
+          "tests/test_vlm_search.py::TestVLMSearch::test_budget_is_exact",
+          "tests/test_vlm_search.py::TestVLMSearch::test_callback_receives_every_evaluation",
+          "tests/test_vlm_search.py::TestVLMSearch::test_failed_candidates_are_not_parents",
+          "tests/test_vlm_search.py::TestVLMSearch::test_global_best_is_reported",
+          "tests/test_vlm_search.py::TestVLMSearch::test_invalid_budget_is_rejected",
+          "tests/test_vlm_search.py::TestVLMSearch::test_only_previous_generation_feasible_parents_are_used",
+          "tests/migration/test_offline_numeric_reference.py::test_known_reference_fk_ik_roundtrip",
+          "tests/migration/test_offline_numeric_reference.py::test_equivalent_representations_obey_exact_inclusive_limits"
+        ],
+        "selector_count": 193,
+        "python": "3.10.20",
+        "working_directory": "C:\\Windows\\Temp",
+        "checkout": "<ISOLATED_ROOT>",
+        "forbidden_roots": [
+          "<HISTORICAL_ROOT>",
+          "<ACTIVE_ROOT>"
+        ],
+        "start": "2026-12-22T16:18:08.464704+00:00",
+        "environment_changed_globally": false,
+        "exit_code": 0,
+        "end": "2026-12-22T16:20:51.623047+00:00",
+        "wall_s": 163.158343
+      }
+    },
+    "new_features": {
+      "headline": "46 passed in 1.87s",
+      "exit_status": 0,
+      "guard_events": [],
+      "removed_forbidden_import_paths": 1,
+      "receipt": {
+        "suite": "resources",
+        "selectors": [
+          "tests/migration/test_resources.py",
+          "tests/migration/test_portable_bindings.py",
+          "tests/migration/test_portability_runner.py"
+        ],
+        "selector_count": 3,
+        "python": "3.10.20",
+        "working_directory": "C:\\Windows\\Temp",
+        "checkout": "<ISOLATED_ROOT>",
+        "forbidden_roots": [
+          "<HISTORICAL_ROOT>",
+          "<ACTIVE_ROOT>",
+          "<USER_HOME>\\Downloads"
+        ],
+        "start": "2026-12-22T16:18:21.253251+00:00",
+        "environment_changed_globally": false,
+        "exit_code": 0,
+        "end": "2026-12-22T16:18:26.479069+00:00",
+        "wall_s": 5.225818
+      }
+    },
+    "source_identity": {
+      "base_clone_head": "692081869341e79ffa6798f3c546078bd6f860e4",
+      "qualified_active_head": "8adc2c9a2e65d5b8bcea4dfe24090e0f6ea03967",
+      "overlay": [
+        {
+          "path": "tools/offline_baseline_guard.py",
+          "sha256": "901714aacd0ac7f2439230dbaa300a75f7c552c7b960054d75fa5d9fb1c69821"
+        }
+      ],
+      "scope": "Verified infrastructure-only overlay; all scientific imported sources stay unchanged. No source fallback permitted during tests."
+    },
+    "guard_negative_probe": {
+      "forbidden_roots_blocked": 3,
+      "events": [
+        {
+          "kind": "original_fallback_guard",
+          "event": "os.listdir"
+        },
+        {
+          "kind": "original_fallback_guard",
+          "event": "open"
+        },
+        {
+          "kind": "original_fallback_guard",
+          "event": "open"
+        },
+        {
+          "kind": "original_fallback_guard",
+          "event": "open"
+        },
+        {
+          "kind": "original_fallback_guard",
+          "event": "open"
+        }
+      ],
+      "actual_original_bytes_read": 0
+    },
+    "local_configuration": {
+      "configuration": "config/resources.local.json",
+      "ignored_by_git": true,
+      "resources_verified": 122,
+      "cad_interpreter_exists": true,
+      "cad_executed": false,
+      "global_environment_changed": false
+    }
+  }
+}
