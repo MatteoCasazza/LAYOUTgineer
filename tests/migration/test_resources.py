@@ -148,3 +148,23 @@ def test_cli_validation_exit_status(project, monkeypatch, capsys):
     assert json.loads(capsys.readouterr().out)["resources"][0]["status"] == "verified"
     (project / "assets/model.urdf").unlink()
     assert main(["--group", "case1"]) == 1
+
+
+@pytest.mark.parametrize("cfg", [{"roots": {"robots": 4}}, {"files": {"model": 4}}, {"cad_python": 4}])
+def test_ill_typed_configuration_is_a_resource_error(project, cfg):
+    path = project / "config/local.json"
+    path.write_text(json.dumps(cfg))
+    with pytest.raises(ResourceError):
+        r = manager(project, config_file=path)
+        if "cad_python" in cfg:
+            r.cad_interpreter()
+
+
+@pytest.mark.parametrize("key,value", [("groups", None), ("sha256", 3), ("relative_path", 3), ("provenance", None)])
+def test_malformed_manifest_metadata_is_rejected(project, key, value):
+    path = project / "config/resources.manifest.json"
+    data = json.loads(path.read_text())
+    data["resources"][0][key] = value
+    path.write_text(json.dumps(data))
+    with pytest.raises(ResourceError, match="manifest"):
+        manager(project)

@@ -105,13 +105,15 @@
         }
       },
       {
-        "distribution": "cadquery-ocp",
-        "version": null,
-        "qualification": "Phase3A separate CAD environment metadata only",
+        "distribution": null,
+        "version": "7.9.3.1",
+        "qualification": "Phase3A Conda/native package; not a pip distribution",
         "phase3a_environment_versions": {
-          "vlmgineer": [],
-          "thesis-cad": []
-        }
+          "thesis-cad": [
+            "7.9.3.1"
+          ]
+        },
+        "conda_package": "ocp"
       }
     ],
     "development_testing": [

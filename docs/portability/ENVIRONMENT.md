@@ -47,3 +47,12 @@ Use the CAD records preserved in `docs/migration/environment_metadata.json` and
 its grouped requirements in a separate interpreter. Solver recreation and binary
 portability require a later explicitly qualified environment. Do not infer API,
 CAD or physics equivalence from metadata or offline tests.
+
+Exact Conda package/build specifications are also recorded in
+`requirements/main-conda-spec.txt` and `requirements/cad-conda-spec.txt`, derived
+from preserved metadata. The CAD OCP package is **Conda `ocp` 7.9.3.1**, not a
+verified `cadquery-ocp` pip distribution. `requirements/cad.txt` lists only the
+confirmed CadQuery distribution; it is not sufficient to rebuild the CAD native
+environment by itself. A future separate-environment setup may use the matching
+Conda spec with conda-forge, then qualify distribution constraints and the offline
+baseline. Those solver/install operations have not been performed here.

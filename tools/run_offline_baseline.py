@@ -1,13 +1,81 @@
-"""Run only the recorded offline selectors with isolated outputs and guards."""
-import datetime,json,os,pathlib,subprocess,sys
-N=pathlib.Path(__file__).resolve().parents[1]
-O=N/'outputs'/('offline_'+datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%SZ'))
-O.mkdir(parents=True,exist_ok=False)
-plan=json.loads((N/'docs/migration/offline_nodeids.json').read_text('utf8'))
-env=dict(os.environ);base=pathlib.Path(sys.executable).parent
-env['PATH']=os.pathsep.join(map(str,[base,base/'Library/bin',base/'Scripts']))+os.pathsep+env.get('PATH','')
-env['PYTHONPATH']=os.pathsep.join(map(str,[N/'tools',N/'src',N/'tests',N/'scripts/case2']))
-env.update(PYTHONDONTWRITEBYTECODE='1',PYTEST_DISABLE_PLUGIN_AUTOLOAD='1',LAYOUTGINEER_NEW_ROOT=str(N),LAYOUTGINEER_SOURCE_ROOT=str(N.parent/'thesis'),LAYOUTGINEER_REPORT_ROOT=str(O))
-for name in ['GEMINI_API','GEMINI_API_KEY','GOOGLE_API_KEY','OPENAI_API_KEY']:env.pop(name,None)
-args=[sys.executable,'-B','-m','pytest','-p','no:cacheprovider','-p','offline_baseline_guard','--rootdir',str(N),'--basetemp',str(O/'pytest_tmp'),'--junitxml',str(O/'baseline.xml'),'-q',*plan['nodeids']]
-raise SystemExit(subprocess.run(args,cwd=N,env=env).returncode)
+"""Run explicit qualified selectors from any CWD; no scientific entry point is run."""
+import argparse
+import datetime
+import json
+import os
+from pathlib import Path
+import subprocess
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def build_command(root, output, selectors, *, python):
+    """Absolute file selectors preserve collected nodeids relative to --rootdir."""
+    nodes = []
+    for node in selectors:
+        filename, *suffix = node.split("::")
+        path = (root / filename).resolve()
+        if not path.is_relative_to(root) or not path.is_file():
+            raise ValueError("Invalid/missing recorded test selector: " + node)
+        nodes.append("::".join([str(path), *suffix]))
+    return [str(python), "-B", "-m", "pytest", "-p", "no:cacheprovider",
+            "-p", "offline_baseline_guard", "--rootdir", str(root),
+            "--basetemp", str(output / "pytest_tmp"), "--junitxml",
+            str(output / "baseline.xml"), "-q", *nodes]
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--output", type=Path)
+    parser.add_argument("--working-directory", type=Path)
+    parser.add_argument("--forbid-root", type=Path, action="append", default=[])
+    parser.add_argument("--suite", choices=["baseline", "resources"], default="baseline")
+    parser.add_argument("--resource-config", type=Path)
+    args = parser.parse_args(argv)
+    resources = args.suite == "resources"
+    selectors = (["tests/migration/test_resources.py", "tests/migration/test_portable_bindings.py",
+                  "tests/migration/test_portability_runner.py"] if resources else
+                 json.loads((ROOT / "docs/migration/offline_nodeids.json").read_text("utf-8"))["nodeids"])
+    output = args.output.resolve() if args.output else ROOT / "outputs" / (
+        "offline_" + datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%dT%H%M%S%fZ"))
+    cwd = args.working_directory.resolve() if args.working_directory else ROOT
+    if not cwd.is_dir():
+        parser.error("Working directory must already exist")
+    forbidden = [p.resolve() for p in args.forbid_root]
+    if any(ROOT == p or ROOT.is_relative_to(p) or output == p or output.is_relative_to(p) for p in forbidden):
+        parser.error("Checkout/output cannot be inside a forbidden root")
+    command = build_command(ROOT, output, selectors, python=sys.executable)
+    # Never reuse output, temp files or previous receipts.
+    output.mkdir(parents=True, exist_ok=False)
+    env = dict(os.environ)
+    base = Path(sys.executable).parent
+    env["PATH"] = os.pathsep.join(map(str, [base, base / "Library/bin", base / "Scripts"])) + os.pathsep + env.get("PATH", "")
+    env["PYTHONPATH"] = os.pathsep.join(map(str, [ROOT / "tools", ROOT / "src", ROOT / "tests", ROOT / "scripts/case2"]))
+    env.update(PYTHONDONTWRITEBYTECODE="1", PYTEST_DISABLE_PLUGIN_AUTOLOAD="1",
+               LAYOUTGINEER_NEW_ROOT=str(ROOT), LAYOUTGINEER_REPORT_ROOT=str(output),
+               LAYOUTGINEER_FORBIDDEN_ROOTS=json.dumps([str(p) for p in forbidden]))
+    # Avoid ambient checkout-root or historical guard configuration leaking in.
+    for name in ["LAYOUTGINEER_SOURCE_ROOT", "LAYOUTGINEER_ROOT", "LAYOUTGINEER_RESOURCE_CONFIG",
+                 "GEMINI_API", "GEMINI_API_KEY", "GOOGLE_API_KEY", "OPENAI_API_KEY"]:
+        env.pop(name, None)
+    if args.resource_config:
+        env["LAYOUTGINEER_RESOURCE_CONFIG"] = str(args.resource_config.resolve())
+    start = datetime.datetime.now(datetime.timezone.utc)
+    receipt = {"suite": args.suite, "selectors": selectors, "selector_count": len(selectors),
+               "python": sys.version.split()[0], "working_directory": str(cwd),
+               "checkout": str(ROOT), "forbidden_roots": [str(p) for p in forbidden],
+               "start": start.isoformat(), "environment_changed_globally": False}
+    (output / "execution_plan.json").write_text(json.dumps(receipt, indent=2), encoding="utf-8")
+    # Capture complete failed attempts as well as successful runs.
+    with (output / "console.log").open("x", encoding="utf-8") as console:
+        result = subprocess.run(command, cwd=cwd, env=env, stdout=console, stderr=subprocess.STDOUT)
+    end = datetime.datetime.now(datetime.timezone.utc)
+    receipt.update(exit_code=result.returncode, end=end.isoformat(), wall_s=(end-start).total_seconds())
+    (output / "execution_receipt.json").write_text(json.dumps(receipt, indent=2), encoding="utf-8")
+    print(json.dumps({"output": str(output), "exit_code": result.returncode, "wall_s": receipt["wall_s"]}))
+    return result.returncode
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

@@ -96,6 +96,8 @@ class ResourceManager:
             elif variable in env:
                 value = _absolute(env[variable], variable)
             elif name in configured:
+                if not isinstance(configured[name], str) or not configured[name]:
+                    raise ResourceError(f"Invalid root path: {name}")
                 value = Path(configured[name]).expanduser()
                 value = (anchor / value).resolve() if not value.is_absolute() else value.resolve()
             else:
@@ -115,11 +117,21 @@ class ResourceManager:
                 raise ValueError("unsupported schema")
             self._entries = {}
             for entry in payload["resources"]:
+                if not isinstance(entry, dict) or not isinstance(entry.get("id"), str) or not entry["id"]:
+                    raise ValueError("Invalid resource ID")
+                if not isinstance(entry.get("groups"), list) or not entry["groups"] or any(not isinstance(g, str) or not g for g in entry["groups"]):
+                    raise ValueError("Invalid resource groups")
+                if not isinstance(entry.get("relative_path"), str) or not isinstance(entry.get("provenance"), str):
+                    raise ValueError("Invalid resource location/provenance")
+                if not isinstance(entry.get("sha256"), str):
+                    raise ValueError("Invalid SHA256")
                 if entry["id"] in self._entries or entry["category"] not in DEFAULTS or len(entry["sha256"]) != 64:
                     raise ValueError("duplicate ID, category or invalid SHA256")
                 int(entry["sha256"], 16)
                 _child(self.roots[entry["category"]], entry["relative_path"])
                 self._entries[entry["id"]] = entry
+            if any(not isinstance(v, str) or not v for v in self._files.values()):
+                raise ValueError("Invalid file override path")
             if set(self._files) - set(self._entries):
                 raise ValueError("Unknown resource ID in file overrides")
         except (OSError, ValueError, KeyError, TypeError) as exc:
@@ -152,7 +164,10 @@ class ResourceManager:
             result = self.resolve(entry["category"], entry["relative_path"], required=False)
         if not result.is_file():
             raise ResourceError(f"Missing resource {resource_id}: {result}; configure its category root or files override")
-        actual = sha256_file(result)
+        try:
+            actual = sha256_file(result)
+        except OSError as exc:
+            raise ResourceError(f"Cannot read resource {resource_id}: {result}") from exc
         if actual != entry["sha256"]:
             raise ResourceError(f"SHA256 mismatch for {resource_id}: expected {entry['sha256']}, got {actual}; do not substitute or regenerate pinned assets")
         return ResourceReceipt(resource_id, result, actual, entry["sha256"], entry["provenance"])
@@ -176,6 +191,8 @@ class ResourceManager:
         value = self._env.get("LAYOUTGINEER_CAD_PYTHON") or self._cad_python
         if not value:
             raise ResourceError("Configure LAYOUTGINEER_CAD_PYTHON explicitly; no named Conda environment is assumed")
+        if not isinstance(value, (str, os.PathLike)):
+            raise ResourceError("CAD Python must be an explicit path")
         path = Path(value).expanduser()
         if "LAYOUTGINEER_CAD_PYTHON" in self._env:
             path = _absolute(path, "LAYOUTGINEER_CAD_PYTHON")

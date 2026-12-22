@@ -34,3 +34,22 @@ for parameter forwarding (no claims of simulated behavior). 33 targeted tests
 passed, including all 27 Group 1 tests. All 122 configured resource hashes passed.
 The bootstrap .gitignore append was normalized to LF after a whitespace check
 reported CRLF on newly added lines; no scientific file was normalized.
+
+## Group 3: portable offline execution and configuration qualification
+
+Changed `tools/run_offline_baseline.py` accepts fresh output, different CWD,
+explicit forbidden roots and separate fixed resource-test selectors. Original
+193 scientific selectors and two skip reasons are unchanged; selectors become
+absolute only on the command line. The runner uses sys.executable, not a username
+or environment name, and adjusts only its child environment. The guard now
+blocks reads/listings of multiple forbidden trees and retains native/provider,
+network, subprocess and imported-input write barriers. No scientific test was
+changed. New pure tests qualify command construction and root exclusion.
+
+ResourceManager additionally rejects ill-typed configuration/manifest metadata
+with ResourceError. Native environment identity is corrected to actual Conda
+`ocp`, with explicit main/CAD Conda version/build specs. New guard/CWD run:
+45 resource/runner tests passed. Full qualified baseline from C:/Windows/Temp:
+440 passed, 2 skipped, 3 subtests passed (150.62s); no guard events. The starting
+pre-change rerun was 440/2/3 (162.32s). All 480 imported paths remain byte-identical
+in the active repository AND original thesis against Phase3A references.

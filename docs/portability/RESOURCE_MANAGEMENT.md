@@ -83,3 +83,20 @@ configuration. Arbitrary external benchmark/CAD roots are resolved and validated
 by ResourceManager but are not automatically honored by those legacy consumers.
 The resource bindings are NOT a fully portable campaign launcher. Qualifying and
 routing those consumers is a separate regression-gated Phase 4B task.
+
+## Offline portability checks
+
+The checked-in runner can itself be invoked from any CWD:
+
+```text
+python -B /absolute/checkout/tools/run_offline_baseline.py --working-directory /another/directory --output /fresh/output --forbid-root /historical/thesis
+python -B /absolute/checkout/tools/run_offline_baseline.py --suite resources --output /another/fresh/output --forbid-root /historical/thesis
+```
+
+Paths on the command line are explicit; relative arguments are resolved at the
+call site. No original repository needs to exist. Forbidden roots are an audit
+barrier for the child test process, not an operating-system access-control claim.
+`--suite baseline` always uses the preserved 193 selectors. `--suite resources`
+selects only the three new resource/binding/runner test files. All outputs,
+console logs, per-test timings, skip/failure reasons and receipts are kept in a
+fresh directory. Existing outputs are refused. No shell is used for child pytest.

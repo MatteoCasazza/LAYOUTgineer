@@ -21,3 +21,14 @@ No remote is configured. No project-wide software or asset license is inferred; 
 ## Classification review
 
 Two conservative contact-pattern flags were reviewed as Python matrix-multiplication syntax. Their source bytes remain unchanged and are eligible for the local source commit; see `classification_review.json`. The remaining114 initial local-only paths are assets and historical model/fixture inputs.
+
+
+## Resource configuration and portability
+
+See [resource setup](docs/portability/RESOURCE_MANAGEMENT.md),
+[dependency audit](docs/portability/RESOURCE_AUDIT.md) and
+[qualified environment](docs/portability/ENVIRONMENT.md). Resource identities and
+SHA-256 references are in `config/resources.manifest.json`. Local-only robot/CAD
+assets and experimental inputs are not included in Git. Configure them explicitly;
+new resource-aware entry points never search a sibling thesis or Downloads.
+Historical direct callers retain their documented legacy defaults and pins.

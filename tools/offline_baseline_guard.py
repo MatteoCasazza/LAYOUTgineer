@@ -4,7 +4,20 @@ import os,pathlib,json,socket,subprocess,sys,time,platform
 platform.node=lambda: 'offline-local'
 # Cache actual platform facts before the no-child-process test barrier.
 platform.uname()
-N=pathlib.Path(os.environ['LAYOUTGINEER_NEW_ROOT']).resolve();R=pathlib.Path(os.environ['LAYOUTGINEER_SOURCE_ROOT']).resolve();O=pathlib.Path(os.environ['LAYOUTGINEER_REPORT_ROOT']).resolve();IMPORTED=json.loads((N/'docs/migration/import_provenance.json').read_text('utf8'));protected={str((N/x['path']).resolve()).casefold() for x in IMPORTED['imported']};events=[];reports=[]
+N=pathlib.Path(os.environ['LAYOUTGINEER_NEW_ROOT']).resolve()
+O=pathlib.Path(os.environ['LAYOUTGINEER_REPORT_ROOT']).resolve()
+forbidden=[pathlib.Path(p).resolve() for p in json.loads(os.environ.get('LAYOUTGINEER_FORBIDDEN_ROOTS','[]'))]
+if os.environ.get('LAYOUTGINEER_SOURCE_ROOT'):forbidden.append(pathlib.Path(os.environ['LAYOUTGINEER_SOURCE_ROOT']).resolve())
+IMPORTED=json.loads((N/'docs/migration/import_provenance.json').read_text('utf8'))
+protected={str((N/x['path']).resolve()).casefold() for x in IMPORTED['imported']}
+events=[];reports=[]
+
+def forbidden_path(candidate):
+ return candidate and any(candidate==str(root).casefold() or candidate.startswith(str(root).casefold()+os.sep) for root in forbidden)
+
+def sanitize(reason):
+ for root in forbidden:reason=reason.replace(str(root),'<FORBIDDEN_ROOT>')
+ return reason.replace(str(N),'<REPO_ROOT>').replace(str(O),'<REPORT_ROOT>')
 extra=N/'docs/migration/dependency_additions.json'
 if extra.exists():protected.update(str((N/x['path']).resolve()).casefold() for x in json.loads(extra.read_text('utf8'))['added'])
 def path(value):
@@ -13,10 +26,12 @@ def path(value):
  except (ValueError,OSError):return None
 def audit(event,args):
  writing=False;targets=[]
+ if event in ('os.listdir','os.scandir') and forbidden_path(path(args[0])):
+  events.append(dict(kind='original_fallback_guard',event=event));raise PermissionError('Listing forbidden source tree is prohibited')
  if event=='open':
   p,mode,flags=args
   candidate=path(p)
-  if candidate and (candidate==str(R).casefold() or candidate.startswith(str(R).casefold()+os.sep)):
+  if forbidden_path(candidate):
    events.append(dict(kind='original_fallback_guard',event=event));raise PermissionError('Reading original thesis from migrated baseline is prohibited; qualify/copy the dependency explicitly')
   writing=bool(flags & (os.O_WRONLY|os.O_RDWR|os.O_CREAT|os.O_TRUNC|os.O_APPEND));targets=[p]
  elif event in ['os.remove','os.rmdir','os.mkdir','os.rename','os.chmod','os.utime','os.link','os.symlink']:
@@ -24,7 +39,7 @@ def audit(event,args):
  if writing:
   for target in targets:
    p=path(target)
-   if p and (p==str(R).casefold() or p.startswith(str(R).casefold()+os.sep) or p in protected):
+   if p and (forbidden_path(p) or p in protected):
     events.append(dict(kind='write_guard',event=event));raise PermissionError('Original/imported immutable input write prohibited by baseline guard')
  if event in ['socket.connect','socket.getaddrinfo','subprocess.Popen']:
   events.append(dict(kind='external_guard',event=event));raise RuntimeError('Network and subprocess execution prohibited by offline baseline')
@@ -48,7 +63,7 @@ def pytest_runtest_logreport(report):
   reason=None
   if report.outcome=='skipped':reason=str(report.longrepr[-1]) if isinstance(report.longrepr,tuple) else str(report.longrepr)
   elif report.outcome=='failed':reason=str(report.longrepr)
-  if reason:reason=reason.replace(str(R),'<THESIS_ROOT>').replace(str(N),'<REPO_ROOT>').replace(str(O),'<REPORT_ROOT>')
+  if reason:reason=sanitize(reason)
   reports.append(dict(nodeid=report.nodeid,phase=report.when,outcome=report.outcome,duration_s=report.duration,reason=reason))
 def pytest_sessionfinish(session,exitstatus):
  out=O/'offline_baseline_results.json'
@@ -56,5 +71,5 @@ def pytest_sessionfinish(session,exitstatus):
 
 def pytest_collectreport(report):
  if report.failed:
-  reason=str(report.longrepr).replace(str(R),'<THESIS_ROOT>').replace(str(N),'<REPO_ROOT>').replace(str(O),'<REPORT_ROOT>')
+  reason=sanitize(str(report.longrepr))
   reports.append(dict(nodeid=report.nodeid,phase='collection',outcome='failed',duration_s=0.0,reason=reason))
