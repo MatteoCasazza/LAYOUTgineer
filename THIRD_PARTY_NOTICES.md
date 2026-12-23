@@ -4,9 +4,9 @@ This records evidence and outstanding review. It does not select an open-source 
 
 | Component | Verified evidence | Outstanding decision |
 | --- | --- | --- |
-| Thesis-derived code/docs | Preserved import provenance; completed-thesis context; no project-wide license grant selected | Author/institution/supervisors confirm ownership, contributor list and permitted private/public sharing |
-| VLMgineer reference | Local README names Vision Language Models as Robotic Toolsmiths and links vlmgineer/vlmgineer; MIT badge observed | Establish exact copied/derived scope and applicable notice/license text; a badge is insufficient clearance |
-| Analytical IK / inherited numerical code | Byte-pinned source preserved; no header establishes project-wide rights | Determine derivation/authorship and notices before distributing affected source/binary |
+| Thesis-derived code/docs | Owner confirms private sharing of original thesis code with Christian; official academic credits supplied | General private-code permission resolved; public terms remain separate; specific IK item below remains open |
+| VLMgineer reference | Scientific inspiration per owner; no substantial exact Python reference matches in the bounded current/history comparison; local MIT badge is not treated as a grant | No concrete VLMgineer copy identified in this comparison; do not infer universal independent authorship or conflate the separate UR solver finding |
+| Analytical IK / inherited numerical code | Byte-pinned source unchanged; five normalized expressions match ROS-Industrial ur_kinematics; upstream header has BSD agreement and Georgia Tech copyright | Publication hold for independent-derivation versus adaptation clarification and the appropriate component notice; see Phase5 finding |
 | UR5e / Robotiq Hand-E models | Original hashes and local-only registry | Manufacturer/upstream package attribution and mesh/URDF redistribution terms |
 | Fanuc CRX-10iA/L URDF/visual.zip | Explicit registered original hashes, external-only | Source/license and derivative collision-model permissions |
 | Kitting / electronic-control-box CAD | Versioned original hashes | Author/source ownership and permission for CAD/mesh/render sharing |
@@ -20,4 +20,11 @@ The public [VLMgineer repository](https://github.com/vlmgineer/vlmgineer) API re
 
 ## Decisions for Christian and supervisors
 
-Confirm project/thesis software ownership, final author names/acknowledgements, institutional requirements, project-wide licensing strategy, upstream derivation/notice scope, robot/CAD/render sharing, collaborator access and participant policy. Decide whether a selected clean release history is appropriate; no history is rewritten here. Rights review gates private distribution as well as future public release.
+Private original-code sharing, existing author metadata and official thesis/academic credits are confirmed by the owner in Phase5. The immediate remaining decision is the specific UR5e IK provenance/notice issue. Public project terms, permitted robot/CAD/render/data distribution and future article authorship remain separate decisions; assets/data stay excluded. Existing history is preserved, not rewritten.
+
+
+## Phase5 owner confirmation and specific follow-up
+
+The owner confirms private sharing of original thesis code with Christian Cella and permits existing author metadata subject to historical-content checks. VLMgineer is primarily scientific inspiration; the bounded current/history comparison found no substantial exact Python reference matches. This does not assert universal authorship proof.
+
+The previously generic analytical-IK provenance item now has a [specific ROS-Industrial correspondence finding](docs/release/PHASE5_IK_PROVENANCE.md). The upstream header's BSD notice is verified, but local independent derivation versus adaptation and the appropriate component notice must be clarified before publication. No project-wide license is selected, no upstream source is newly vendored and the byte-pinned local solver is unchanged. Earlier table observations are historical evidence, not a repeated request for the owner's already-confirmed private-code or author-metadata permission.

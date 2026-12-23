@@ -1,11 +1,15 @@
-# Proposed GitHub metadata
+# Authorized Phase5 GitHub target - not created
 
-No remote or metadata has been submitted.
+Owner: MatteoCasazza
 
-Description: Research framework for robotic work-cell layout generation with independent geometric, kinematic and motion validation.
+Repository: LAYOUTgineer
 
-Topics: robotics, robot-layout, industrial-kitting, dual-robot-assembly, vision-language-models, motion-planning, research-software, reproducibility, pybullet.
+Visibility: PRIVATE
 
-Visibility: private after ownership/attribution/privacy/history clearance. Intended collaborator: Christian Cella. No active CI badge, DOI, public dataset or accepted-paper claim.
+Description: Modular research framework for VLM-guided robotic workcell layout optimization, integrating robot capability profiles, simulation-based validation, motion planning and feedback-driven search.
 
-Before public release confirm software/license/asset rights, notices, contributors/participant consent, citation, selected history/artifacts, environment matrix and reproducibility scope. Hosted GitHub execution has not been qualified.
+Topics: robotics, machine-learning, vision-language-models, industrial-robotics, optimization, motion-planning, pybullet, python, robotic-manipulation, workcell-optimization.
+
+Keep package 0.1.0.dev0. Publish only qualified main history, no force/all/mirror push, tags, formal release or local-only artifacts. Only existing asset-free CI is authorized. Do not modify pre-existing remote repositories or invite collaborators. Christian's username is unknown.
+
+Execution suspended on the specific IK provenance/attribution finding. Authentication was verified as MatteoCasazza; target GET returned 404. No remote was created or configured.

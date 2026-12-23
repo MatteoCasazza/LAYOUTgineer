@@ -1,0 +1,47 @@
+{
+  "status": "PUBLICATION_HOLD_SPECIFIC_IK_PROVENANCE_ATTRIBUTION_REVIEW",
+  "local_file": "src/thesis/kinematics/ur5e_analytic_ik.py",
+  "local_raw_sha256": "cf8aeacc0a67bd332a12a89466d84caa7011e75b58818967a3e9da48e38df445",
+  "upstream_repository": "ros-industrial/universal_robot",
+  "upstream_commit": "39ad110d8f2e8f66856a201cca88aa7a7025e3eb",
+  "upstream_file": "ur_kinematics/src/ur_kin.cpp",
+  "upstream_header": "ur_kinematics/include/ur_kinematics/ur_kin.h",
+  "cpp_sha256": "456a3c84dc7a92e5db351c0e29ff17213f2b050b321a6a0534813d94326b0a84",
+  "header_sha256": "027164ea247afcb0778ed59ef0e53b90ef3319e03a17e9b5e7d8cc7bde0cee1d",
+  "license_observed": "BSD License Agreement in ur_kin.h; copyright 2013 Georgia Institute of Technology; author Kelsey Hawkins.",
+  "matches": [
+    {
+      "identifier": "x04x",
+      "local_line": 324,
+      "upstream_line": 387,
+      "normalized_expression_equal": true
+    },
+    {
+      "identifier": "x04y",
+      "local_line": 345,
+      "upstream_line": 388,
+      "normalized_expression_equal": true
+    },
+    {
+      "identifier": "p13x",
+      "local_line": 354,
+      "upstream_line": 389,
+      "normalized_expression_equal": true
+    },
+    {
+      "identifier": "p13y",
+      "local_line": 377,
+      "upstream_line": 391,
+      "normalized_expression_equal": true
+    },
+    {
+      "identifier": "q4 / q4[0]",
+      "local_line": 447,
+      "upstream_line": 412,
+      "normalized_expression_equal": true
+    }
+  ],
+  "normalization": "D1/D4/D5/D6/A2/A3 -> lowercase upstream parameter names; math function qualifier removed; c23_0/s23_0 -> c23/s23.",
+  "interpretation": "Five exact normalized expression matches plus coordinate-convention/identifier correspondence require specific provenance/notice clarification. Not proof of copying, infringement or whole-solver behavioral equivalence.",
+  "action": "No remote creation or push; do not modify byte-pinned solver or rewrite history."
+}

@@ -1,0 +1,36 @@
+{
+  "head": "3e73b1ee627f4943d15fa60a0959fb22c9f9e292",
+  "refs": [
+    "refs/heads/main"
+  ],
+  "summary": {
+    "working_files": 812,
+    "tracked_count": 812,
+    "ignored_files": 5723,
+    "history_blobs": 1005,
+    "commits": 37,
+    "findings_by_kind": {
+      "email_address": 21,
+      "credential_literal_review": 6,
+      "personal_absolute_path": 3
+    },
+    "high_confidence_secret_findings": 0,
+    "automatic_sharing_authorization": false
+  },
+  "history_object_counts": {
+    "commit": 37,
+    "tree": 394,
+    "blob": 1005
+  },
+  "history_blob_bytes": 13841429,
+  "limitations": [
+    "Regex/local provenance review is not proof of absence of secrets or confidential data.",
+    "Commit identity and personal-path findings need explicit sharing review.",
+    "Unverified third-party rights are separate mandatory release gates.",
+    "All reachable refs are scanned; reflog/unreachable objects are not part of a normal push."
+  ],
+  "reviewed_false_positive_hits": 30,
+  "unresolved_security_pattern_findings": [],
+  "author_metadata_private_sharing_approved_by_user": true,
+  "publication_status": "HOLD_SPECIFIC_IK_PROVENANCE_ATTRIBUTION"
+}

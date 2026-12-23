@@ -1,0 +1,59 @@
+{
+  "branch": "main",
+  "head": "3e73b1ee627f4943d15fa60a0959fb22c9f9e292",
+  "reachable_blob_count": 1005,
+  "historical_source_blob_versions": 555,
+  "reference_python_files": 47,
+  "substantial_upstream_matches": [],
+  "forbidden_asset_archive_key_paths_or_hashes": [],
+  "blobs_over_5_MiB": [],
+  "largest_blobs": [
+    {
+      "bytes": 1998041,
+      "path": "docs/portability/resource_dependency_audit.json",
+      "blob": "73c61875b170b5d35101be0e009fe622a68fe277"
+    },
+    {
+      "bytes": 364767,
+      "path": "docs/qualification/phase4c2/source_audit.json",
+      "blob": "85ad28c022820457e9f9226b1b616408b90bb796"
+    },
+    {
+      "bytes": 333140,
+      "path": "docs/release/SHARING_INVENTORY.json",
+      "blob": "2aaf988f49f1c54b813074dbc8c20207a9254da3"
+    },
+    {
+      "bytes": 275605,
+      "path": "docs/packaging/phase4e/installed_native/W03/case2_smoke.json",
+      "blob": "7c9ee3b9fab9ca2b88be149b9003b6ef4b004500"
+    },
+    {
+      "bytes": 233508,
+      "path": "docs/simulation/rcp_first_attempt_per_test.json",
+      "blob": "e3b9f5a7727c9d75661a32d396d0383ee0329549"
+    },
+    {
+      "bytes": 226508,
+      "path": "docs/architecture/phase4d/dependencies_after.json",
+      "blob": "d10897e4bfa6cdb5c00c96519ce74d61417066ce"
+    },
+    {
+      "bytes": 200932,
+      "path": "docs/architecture/phase4d/dependencies_before.json",
+      "blob": "19663f6f5846ad1a5461abf4b2a33b431ad2cf07"
+    },
+    {
+      "bytes": 200344,
+      "path": "docs/migration/import_provenance.json",
+      "blob": "75e0e3f5e2aafa11d2d4fd23c5732c88fb8ffa86"
+    }
+  ],
+  "registered_excluded_asset_hashes": 83,
+  "author_confirmation": "User confirms active thesis code is original; VLMgineer is primarily scientific inspiration.",
+  "scope_notes": [
+    "No nontrivial exact file/function/block match supports but cannot prove independent authorship.",
+    "Qualification receipts and synthetic test fixtures are distinct from original campaign result/checkpoint files.",
+    "Current and historical source unchanged; no upstream code executed."
+  ]
+}

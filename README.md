@@ -1,10 +1,12 @@
 # LAYOUTgineer
 
+*LAYOUTgineer: Vision-Language Model-Guided Robotic Workcell Layout Optimization.*
+
 **Robot work-cell layout generation with independent geometric, kinematic and motion validation.**
 
 LAYOUTgineer studies how Random Search, genetic algorithms and vision-language models propose robotic work-cell layouts, and how robot/task context and evaluator feedback inform subsequent proposals. Developed from a Master's thesis at Politecnico di Milano, it supports Industrial Kitting and Dual-Robot Assembly. The completed thesis remains the scientific reference for methodology, results and conclusions.
 
-**Status:** preparation candidate for private v0.1.0; package `0.1.0.dev0`. No release has been published. Windows CPython 3.10.20 is qualified for the main environment; CAD uses separate CPython 3.11.16. Rights/attribution and sharing decisions remain open: [release readiness](docs/release/READINESS.md).
+**Status:** private development package `0.1.0.dev0`. The owner authorized private GitHub bootstrap, but publication is on hold for a specific UR5e analytical-IK provenance/attribution clarification. No remote or formal release has been created. Windows CPython 3.10.20 is qualified for the main environment; CAD uses separate CPython 3.11.16. See [current readiness](docs/release/READINESS.md).
 
 ## Research motivation and contribution
 
@@ -133,8 +135,14 @@ Complete Case2 cycle/campaign reproduction, historical resume compatibility, arb
 
 ## Citation
 
-[CITATION.cff](CITATION.cff) supplies provisional software citation metadata. Confirm the thesis title, author list, supervisor acknowledgement, institutional repository link and future DOI before a formal release; none is invented here. Distinguish citing software from citing the completed thesis. The anticipated IROS collaboration is not a published paper.
+The completed thesis is the scientific reference:
+
+**Matteo Casazza (2026). LAYOUTgineer: Vision-Language Model-Guided Robotic Workcell Layout Optimization.** Master's degree in Mechanical Engineering, Politecnico di Milano. Academic year 2025-2026.
+
+[CITATION.cff](CITATION.cff) records software metadata and a separate preferred thesis citation. No DOI, ORCID or future article reference is invented. Software authorship and academic supervision are distinct.
 
 ## Acknowledgements
 
-This work originates from a Master's thesis at Politecnico di Milano and the MERLIN Lab/DEIB context described by the original project README. Christian Cella is the intended scientific collaborator for the next private phase. We acknowledge the original VLMgineer reference and the robotics/CAD/open-source software ecosystem; exact source and asset attribution obligations are tracked in [third-party notices](THIRD_PARTY_NOTICES.md). No institutional endorsement or project-wide open-source license is implied.
+Thesis author: Matteo Casazza. Advisor: **Prof. Andrea Maria Zanchettin**. Co-advisors: **Christian Cella, Marco Faroni, Prof. Paolo Rocco**. Institution: Politecnico di Milano. These academic roles do not automatically establish co-authorship of the code or of a future scientific article. Future article authorship will be agreed separately.
+
+VLMgineer is acknowledged as a scientific reference and source of inspiration. The targeted comparison found no substantial exact Python file/function/block matches against the preserved VLMgineer reference, including historical source versions. A separate [UR5e IK provenance finding](docs/release/PHASE5_IK_PROVENANCE.md) requires clarification before sharing. No project-wide open-source license or institutional endorsement is implied.

@@ -1,0 +1,11 @@
+{
+  "reference": "Preserved original vlmgineer_original Python files; no upstream code imported or executed.",
+  "reference_python_files": 47,
+  "current_source_script_python_files": 438,
+  "matches": [],
+  "limitations": [
+    "No detected substantial exact match is not proof of independent authorship.",
+    "Variable-renamed or substantially rewritten derivations require author provenance; user confirms active code is original.",
+    "This comparison does not infer a third-party license from an MIT badge."
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "path": "src/thesis/kinematics/ur5e_analytic_ik.py",
+  "current_raw_sha256": "cf8aeacc0a67bd332a12a89466d84caa7011e75b58818967a3e9da48e38df445",
+  "commits_touching_path": [
+    "709434706d0082433b926b80ff441a91b64718aa"
+  ],
+  "current_file_in_main_history": true,
+  "no_history_rewrite": true
+}

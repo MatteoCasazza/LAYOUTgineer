@@ -1,12 +1,26 @@
 cff-version: 1.2.0
-message: "Provisional software metadata. Confirm thesis citation and author list before formal release."
-title: "LAYOUTgineer: Robot Work-Cell Layout Research Framework"
+message: "Software authorship and academic supervision are distinct. Cite the completed thesis for scientific methodology and results; no future article citation is asserted."
+title: "LAYOUTgineer: Vision-Language Model-Guided Robotic Workcell Layout Optimization."
 type: software
 version: 0.1.0.dev0
 authors:
-  - name: "LAYOUTgineer project contributors"
-abstract: "Research software for candidate generation and independent geometric, kinematic and motion evaluation."
+  - family-names: Casazza
+    given-names: Matteo
+    affiliation: Politecnico di Milano
+abstract: "Research software for VLM-guided robotic workcell layout optimization with independent benchmark-specific evaluation."
 keywords:
   - robotics
-  - work-cell layout
+  - workcell layout
+  - vision-language models
   - research software
+preferred-citation:
+  type: thesis
+  title: "LAYOUTgineer: Vision-Language Model-Guided Robotic Workcell Layout Optimization."
+  authors:
+    - family-names: Casazza
+      given-names: Matteo
+  institution:
+    name: Politecnico di Milano
+  year: 2026
+  thesis-type: "Master's degree in Mechanical Engineering"
+  notes: "Academic year 2025-2026. Advisor: Prof. Andrea Maria Zanchettin. Co-advisors: Christian Cella, Marco Faroni, Prof. Paolo Rocco. These are academic roles, not an assertion of software or future article co-authorship."
