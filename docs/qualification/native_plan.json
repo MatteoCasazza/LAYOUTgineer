@@ -130,6 +130,22 @@
       ],
       "qualifies": "Exact physical-object set, body count and object position readback; logical stations stay nonphysical",
       "effects": "one DIRECT load/query/disconnect; does not replace or edit the three failed legacy assertions"
+    },
+    {
+      "id": "N09",
+      "selection": "one fresh native P1 install attempt with nominal current candidate and CycleBudget defaults",
+      "estimate_s": [
+        5,
+        90
+      ],
+      "cwd": "different temporary directory",
+      "dependencies": [
+        "N03/N05 assets",
+        "current GeneralCycleSession/CycleEngine",
+        "unchanged timing and budget definitions"
+      ],
+      "qualifies": "Observed single-operation state/ownership/commit behavior or explicit bounded inconclusive outcome; no full-cycle metric",
+      "effects": "one DIRECT session and permitted CAD child; original internal budgets unchanged; no finish(), campaign, historical resume or full cycle"
     }
   ],
   "excluded": [

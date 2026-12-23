@@ -132,3 +132,40 @@ def test_case1_scene_matches_authoritative_physical_objects():
   assert all(row['exact_equal'] for row in positions.values())
  finally:disconnect_pybullet(client)
  assert not p.isConnected(0)
+
+
+
+def test_case2_one_P1_operation_with_unchanged_defaults():
+ from dataclasses import asdict
+ from thesis.benchmarks.case2_cycle_candidate import validate
+ from thesis.benchmarks.case2_cycle_v2 import CycleBudget,CycleEngine,CycleStop
+ from thesis.benchmarks.case2_cycle_general_pybullet import GeneralCycleSession
+ from thesis.benchmarks.case2_timing_profile import load_timing_profile,validate_timing_profile
+ candidate=json.loads((ROOT/'src/thesis/configs/case2_cycle_nominal_candidate_v2.json').read_text('utf8'))
+ candidate,projected,domain=validate(candidate)
+ assert domain['in_domain'] is True and domain['validation_complete']
+ profile=validate_timing_profile(load_timing_profile());assert profile['validation_complete']
+ ledger=CycleBudget();budgets={'task':asdict(ledger.task),'candidate':asdict(ledger.candidate)}
+ diagnostics={'queries':[],'active_operation':'qualification_P1_only','terminal_PLACE_witnesses':[],'release_contact_audits':[]}
+ engine=None;outcome='not_started';reason=None
+ try:
+  with GeneralCycleSession(candidate,ledger,diagnostics) as backend:
+   engine=CycleEngine(backend,backend.initial_state(),ledger,profile['profile'],seed=7)
+   for robot in ('UR5e','Fanuc'):
+    engine.state=engine.sample(engine.state,robot,None,'initial_HOME')['state']
+   engine.task('P1',candidate['allocation']['P1'])
+   outcome='P1_committed_by_native_engine'
+ except CycleStop as exc:
+  outcome=exc.status;reason=str(exc)
+ finally:
+  if engine is not None:
+   result={'operation_completed':outcome=='P1_committed_by_native_engine','outcome':outcome,'reason':reason,'budgets':budgets,'ledger':ledger.report(),'state':engine.state,'inventory_commits':engine.commits,'connections':[{'task':x.get('task'),'from':x.get('from'),'to':x.get('to'),'status':x.get('status'),'search_status':x.get('search',{}).get('status'),'search_reason':x.get('search',{}).get('reason')} for x in engine.connections],'events':[{'task':x.get('task'),'event':x.get('event'),'status':x.get('status')} for x in engine.events],'query_count':len(diagnostics['queries']),'CAD':backend.resolver.stats(),'M':None,'A':None,'J':None,'scope':'One fresh P1 attempt, not a campaign/full cycle/resume. Compact diagnostic; no independently replayable trajectory artifact asserted.'}
+   emit('case2_P1_operation.json',result)
+ if engine is not None:
+  assert all(engine.state['inventory'][f'P{i}']=='source' for i in range(2,8))
+  assert len(engine.commits) in (0,1)
+  if outcome=='P1_committed_by_native_engine':
+   assert len(engine.commits)==1 and engine.state['inventory']['P1']=='installed_goal'
+   assert engine.state['robots']['Fanuc']['holding'] is None
+   assert engine.state['robots']['Fanuc']['tool_closed'] is False
+ assert not p.isConnected(0)

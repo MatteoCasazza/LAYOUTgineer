@@ -54,7 +54,7 @@ class Job:
 def main():
  global RECEIPTS
  parser=argparse.ArgumentParser(description=__doc__)
- parser.add_argument("--only",nargs="+",choices=["N01","N02","N03","N04","N05","N06","N07","N08"])
+ parser.add_argument("--only",nargs="+",choices=["N01","N02","N03","N04","N05","N06","N07","N08","N09"])
  parser.add_argument("--resource-config",type=Path,default=ROOT/"config/resources.phase4b.local.json")
  options=parser.parse_args();selected=options.only
  root_receipts=RECEIPTS
@@ -106,7 +106,8 @@ def main():
        ('N05',[new+'test_CAD_worker_real_IPC_and_nominal_pair'],different),
        ('N06',[new+'test_case1_one_frozen_best_layout'],clone),
        ('N07',[new+'test_case2_persistent_initial_state_native'],different),
-       ('N08',[new+'test_case1_scene_matches_authoritative_physical_objects'],clone)]
+       ('N08',[new+'test_case1_scene_matches_authoritative_physical_objects'],clone),
+       ('N09',[new+'test_case2_one_P1_operation_with_unchanged_defaults'],different)]
  receipts=[];elapsed=0.
  initial={'clone':str(clone),'baseline':subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip(),'overlay_files':{rel:digest(clone/rel) for rel in overlays+['src/sitecustomize.py']},'protected':protected,'python':sys.version.split()[0],'cad_python':str(cad_python),'prior_native_elapsed_s':prior,'jobs':[]}
  (RECEIPTS/'native_execution.json').write_text(json.dumps(initial,indent=2),encoding='utf8')
