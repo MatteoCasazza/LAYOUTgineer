@@ -1,1 +1,6 @@
-"""Shared exact numerical geometry; benchmark feasibility policies stay separate."""
+"""Compatibility alias for layoutgineer.geometry."""
+import importlib as _importlib
+import sys as _sys
+
+_implementation = _importlib.import_module("layoutgineer.geometry")
+_sys.modules[__name__] = _implementation

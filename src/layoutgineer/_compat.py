@@ -21,16 +21,30 @@ class _AliasLoader(Loader):
 
 class _AliasFinder(MetaPathFinder):
     def find_spec(self, fullname, path=None, target=None):
-        if not fullname.startswith('layoutgineer.'):return None
-        relative=fullname.split('.')[1:]
-        physical=ROOT.joinpath(*relative)
-        if physical.with_suffix('.py').is_file() or physical.is_dir():return None
-        historical='thesis.'+'.'.join(relative)
-        try:spec=find_spec(historical)
+        if fullname.startswith('layoutgineer.'):
+            relative=fullname.split('.')[1:]
+            physical=ROOT.joinpath(*relative)
+            if physical.with_suffix('.py').is_file() or physical.is_dir():return None
+            implementation='thesis.'+'.'.join(relative)
+        elif fullname.startswith('thesis.'):
+            relative=fullname.split('.')[1:]
+            physical=ROOT.joinpath(*relative)
+            if not (physical.with_suffix('.py').is_file() or physical.is_dir()):return None
+            implementation='layoutgineer.'+'.'.join(relative)
+        else:return None
+        try:spec=find_spec(implementation)
         except (ModuleNotFoundError,AttributeError,ValueError):return None
         if spec is None:return None
-        return ModuleSpec(fullname,_AliasLoader(historical),
+        return ModuleSpec(fullname,_AliasLoader(implementation),
                           is_package=spec.submodule_search_locations is not None)
+
+
+def extend_legacy_path(paths, name):
+    """Keep unmigrated children reachable without loading duplicate modules."""
+    relative=name.removeprefix('layoutgineer.').split('.')
+    historical=ROOT.parent/'thesis'
+    for component in relative:historical=historical/component
+    if historical.is_dir() and str(historical) not in paths:paths.append(str(historical))
 
 
 def install_aliases():

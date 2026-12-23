@@ -1,6 +1,6 @@
-"""Compatibility module alias; implementation: thesis.benchmarks.case2_cycle_v2."""
+"""Compatibility alias for layoutgineer.benchmarks.dual_robot_assembly.cycle."""
 import importlib as _importlib
 import sys as _sys
 
-_implementation = _importlib.import_module("thesis.benchmarks.case2_cycle_v2")
+_implementation = _importlib.import_module("layoutgineer.benchmarks.dual_robot_assembly.cycle")
 _sys.modules[__name__] = _implementation

@@ -1,13 +1,6 @@
-﻿"""Immutable optional image payload for structured model generators."""
-from dataclasses import dataclass
+"""Compatibility alias for layoutgineer.providers.images."""
+import importlib as _importlib
+import sys as _sys
 
-
-@dataclass(frozen=True)
-class ImageAttachment:
-    data: bytes
-    mime_type: str = "image/png"
-
-    def __post_init__(self):
-        if (type(self.data) is not bytes or not self.data.startswith(b"\x89PNG\r\n\x1a\n")
-                or self.mime_type != "image/png"):
-            raise ValueError("Attachment must be immutable PNG bytes with MIME image/png.")
+_implementation = _importlib.import_module("layoutgineer.providers.images")
+_sys.modules[__name__] = _implementation

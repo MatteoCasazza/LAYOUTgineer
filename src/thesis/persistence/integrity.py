@@ -1,9 +1,6 @@
-"""Content hashes, not authentication or proof of experimental execution."""
-import hashlib
-from pathlib import Path
+"""Compatibility alias for layoutgineer.persistence.integrity."""
+import importlib as _importlib
+import sys as _sys
 
-def file_sha256(path):
-    digest=hashlib.sha256()
-    with Path(path).open('rb') as stream:
-        for block in iter(lambda:stream.read(1048576),b''):digest.update(block)
-    return digest.hexdigest()
+_implementation = _importlib.import_module("layoutgineer.persistence.integrity")
+_sys.modules[__name__] = _implementation

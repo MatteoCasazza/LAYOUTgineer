@@ -1,1 +1,6 @@
-"""Versioned sampled Case2 planning; not Case1 dynamic programming."""
+"""Compatibility alias for layoutgineer.planning.dual_robot_assembly."""
+import importlib as _importlib
+import sys as _sys
+
+_implementation = _importlib.import_module("layoutgineer.planning.dual_robot_assembly")
+_sys.modules[__name__] = _implementation

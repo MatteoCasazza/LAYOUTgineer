@@ -15,8 +15,18 @@ ROOT=Path(__file__).resolve().parents[2]
 BASELINE=json.loads((ROOT/'tests/fixtures/architecture/phase4d_baseline.json').read_text('utf-8'))
 
 
-def definition_hashes(path):
+def implementation_path(path):
     tree=ast.parse(path.read_text('utf-8-sig'))
+    for node in tree.body:
+        if isinstance(node,ast.Assign) and isinstance(node.value,ast.Call):
+            call=node.value
+            if isinstance(call.func,ast.Attribute) and call.func.attr=='import_module' and call.args and isinstance(call.args[0],ast.Constant):
+                return Path(importlib.import_module(call.args[0].value).__file__)
+    return path
+
+
+def definition_hashes(path):
+    tree=ast.parse(implementation_path(path).read_text('utf-8-sig'))
     return {n.name:hashlib.sha256(ast.dump(n,include_attributes=False).encode()).hexdigest()
             for n in tree.body if isinstance(n,(ast.ClassDef,ast.FunctionDef))}
 
@@ -155,7 +165,7 @@ def test_exact_search_records_callbacks_and_rng_draws_against_baseline(method,ol
 
 
 def test_provider_transport_has_no_benchmark_or_proposer_dependency():
-    tree=ast.parse((ROOT/'src/thesis/providers/gemini.py').read_text('utf-8-sig'))
+    tree=ast.parse(implementation_path(ROOT/'src/thesis/providers/gemini.py').read_text('utf-8-sig'))
     assert not any(isinstance(n,ast.ImportFrom) and n.module and n.module.startswith(('thesis.benchmarks','thesis.proposers','thesis.evaluator')) for n in ast.walk(tree))
 
 

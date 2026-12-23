@@ -1,23 +1,6 @@
-from thesis.benchmarks.industrial_kitting.sampling import (
-    generate_domain_valid_candidates,
-)
+"""Compatibility alias for layoutgineer.benchmarks.industrial_kitting.calibration."""
+import importlib as _importlib
+import sys as _sys
 
-
-def generate_domain_valid_calibration_candidates(
-    benchmark_definition,
-    count,
-    seed,
-):
-    """
-    Deterministic calibration population.
-
-    Calibration uses only complete domain-valid layouts, while the
-    underlying candidate-sampling implementation is shared with the
-    optimization stack.
-    """
-
-    return generate_domain_valid_candidates(
-        benchmark_definition,
-        count=count,
-        seed=seed,
-    )
+_implementation = _importlib.import_module("layoutgineer.benchmarks.industrial_kitting.calibration")
+_sys.modules[__name__] = _implementation

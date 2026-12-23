@@ -29,3 +29,21 @@ tests (one existing skip and three subtests in that subset). A PEP660 editable
 install in a NEW venv with read-only access to the existing scientific packages
 imports from the editable checkout from an external CWD. Original environments
 were not modified. Rebuilt wheel validates the 146-file support allowlist.
+
+Group B physically relocates 53 unpinned current module/package files to
+src/layoutgineer. Historical paths become aliases, with a bidirectional finder
+and mixed-package paths retaining unmigrated children. Top-level imports use
+the current namespace; scientific function bodies, historical strings and
+versioned local imports stay unchanged. Byte-pinned FK/IK/configuration and
+legacy native/state owners remain under thesis with current import aliases.
+A source-location test helper follows actual aliases without changing any
+frozen body hash assertion. A trusted synthetic pre-migration pickle fixture
+checks old pickle lookup; new owned class/module names are layoutgineer.
+No historical checkpoint/manifest is converted or made permissive.
+
+Group B verification: all original 440 tests passed, with two skips and three
+subtests; all 46 resource, 20 simulation, 62 persistence and 76 architecture
+tests passed. All 644 previous main tests therefore remain qualified. The 21
+new namespace tests also pass, including old trusted pickle lookup. Only test
+source-location resolution was adapted; frozen algorithm-body hashes and
+scientific assertions were not changed. Namespace source identity is new.

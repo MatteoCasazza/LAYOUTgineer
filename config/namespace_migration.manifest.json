@@ -1,0 +1,485 @@
+{
+  "schema": 1,
+  "baseline": "d70e097",
+  "modules": [
+    {
+      "old": "src/thesis/benchmarks/dual_robot_assembly/__init__.py",
+      "new": "src/layoutgineer/benchmarks/dual_robot_assembly/__init__.py",
+      "baseline": "d70e097",
+      "before_sha256": "584b014d70b3a60469f4fe2c074f3a89f834b968c5bd1ca765bb356903302e29",
+      "implementation_body_changed": false,
+      "package_path_extension": true,
+      "current_sha256": "b8831d68a671482599490a724ec064f1af3530cd40a56e9d7184fde181b3766e"
+    },
+    {
+      "old": "src/thesis/benchmarks/dual_robot_assembly/candidate.py",
+      "new": "src/layoutgineer/benchmarks/dual_robot_assembly/candidate.py",
+      "baseline": "d70e097",
+      "before_sha256": "5a3557f35ff39f59d1a550e278744facb440646e844a3e012e393881c88e165b",
+      "implementation_body_changed": false,
+      "package_path_extension": false,
+      "current_sha256": "3600baafa39ebdb113d129cabd69ffe261c4e87def1e87d4f1cccb35466e2c31"
+    },
+    {
+      "old": "src/thesis/benchmarks/dual_robot_assembly/cycle.py",
+      "new": "src/layoutgineer/benchmarks/dual_robot_assembly/cycle.py",
+      "baseline": "d70e097",
+      "before_sha256": "d8d78953146c1518d3700388269cce1e30adc331226891c28a56fd1754bbb10d",
+      "implementation_body_changed": false,
+      "package_path_extension": false,
+      "current_sha256": "d8d78953146c1518d3700388269cce1e30adc331226891c28a56fd1754bbb10d"
+    },
+    {
+      "old": "src/thesis/benchmarks/dual_robot_assembly/cycle_candidate.py",
+      "new": "src/layoutgineer/benchmarks/dual_robot_assembly/cycle_candidate.py",
+      "baseline": "d70e097",
+      "before_sha256": "1aea3e73494ae62b51a7c990b0cfca5fd93d457edd253d7c427365fc4c724e43",
+      "implementation_body_changed": false,
+      "package_path_extension": false,
+      "current_sha256": "0a0354178f032b8baaa6bccf033176d3b6f58c174f6681024d16b9e4aa643a4f"
+    },
+    {
+      "old": "src/thesis/benchmarks/dual_robot_assembly/domain.py",
+      "new": "src/layoutgineer/benchmarks/dual_robot_assembly/domain.py",
+      "baseline": "d70e097",
+      "before_sha256": "c55251eb320d74fe9d75edc43e6183dab95a7e54140533869ab903be90c87d01",
+      "implementation_body_changed": false,
+      "package_path_extension": false,
+      "current_sha256": "c55251eb320d74fe9d75edc43e6183dab95a7e54140533869ab903be90c87d01"
+    },
+    {
+      "old": "src/thesis/benchmarks/dual_robot_assembly/evaluation.py",
+      "new": "src/layoutgineer/benchmarks/dual_robot_assembly/evaluation.py",
+      "baseline": "d70e097",
+      "before_sha256": "2c9bd8fdeee38999bddb8f39f680b3ec1e6207a888dfe4bc4e59a633d0199ecb",
+      "implementation_body_changed": false,
+      "package_path_extension": false,
+      "current_sha256": "2c9bd8fdeee38999bddb8f39f680b3ec1e6207a888dfe4bc4e59a633d0199ecb"
+    },
+    {
+      "old": "src/thesis/benchmarks/dual_robot_assembly/geometry.py",
+      "new": "src/layoutgineer/benchmarks/dual_robot_assembly/geometry.py",
+      "baseline": "d70e097",
+      "before_sha256": "bb6cf76ec1c027d4b6adb1af00e57dbed51bb9e9dd95348e7c9232a3c8e62763",
+      "implementation_body_changed": false,
+      "package_path_extension": false,
+      "current_sha256": "cccc64bad9378d949007612d07f6c51d081347e10f555dde7a30af22819f5e9c"
+    },
+    {
+      "old": "src/thesis/benchmarks/dual_robot_assembly/scene.py",
+      "new": "src/layoutgineer/benchmarks/dual_robot_assembly/scene.py",
+      "baseline": "d70e097",
+      "before_sha256": "dd452fee4dc9a907818188b0aa0cce1c806c32bafe641989b6acf192fe470878",
+      "implementation_body_changed": false,
+      "package_path_extension": false,
+      "current_sha256": "dd452fee4dc9a907818188b0aa0cce1c806c32bafe641989b6acf192fe470878"
+    },
+    {
+      "old": "src/thesis/benchmarks/dual_robot_assembly/timing.py",
+      "new": "src/layoutgineer/benchmarks/dual_robot_assembly/timing.py",
+      "baseline": "d70e097",
+      "before_sha256": "f1277c35b4f79be9d4d0232c71aee7036b40af2693efa1d654bf3d62e975a681",
+      "implementation_body_changed": false,
+      "package_path_extension": false,
+      "current_sha256": "f1277c35b4f79be9d4d0232c71aee7036b40af2693efa1d654bf3d62e975a681"
+    },
+    {
+      "old": "src/thesis/benchmarks/industrial_kitting/__init__.py",
+      "new": "src/layoutgineer/benchmarks/industrial_kitting/__init__.py",
+      "baseline": "d70e097",
+      "before_sha256": "584b014d70b3a60469f4fe2c074f3a89f834b968c5bd1ca765bb356903302e29",
+      "implementation_body_changed": false,
+      "package_path_extension": true,
+      "current_sha256": "b8831d68a671482599490a724ec064f1af3530cd40a56e9d7184fde181b3766e"
+    },
+    {
+      "old": "src/thesis/benchmarks/industrial_kitting/calibration.py",
+      "new": "src/layoutgineer/benchmarks/industrial_kitting/calibration.py",
+      "baseline": "d70e097",
+      "before_sha256": "b0849ed03299e8aabe565d5941703333c2156d6fb2899c029c49288a14d4685e",
+      "implementation_body_changed": false,
+      "package_path_extension": false,
+      "current_sha256": "cf2ee4ce8c0b68d63a55b7e091145f67927e76b185cd38912d862bb260447fb6"
+    },
+    {
+      "old": "src/thesis/benchmarks/industrial_kitting/candidate.py",
+      "new": "src/layoutgineer/benchmarks/industrial_kitting/candidate.py",
+      "baseline": "d70e097",
+      "before_sha256": "743030e4b9425ab2eebe85f805610f15a7ca080e09735dccd9a9fd30b90fa186",
+      "implementation_body_changed": false,
+      "package_path_extension": false,
+      "current_sha256": "8bb13c6e677c1e71be7116112a47fab61008f7131386bc0e89623003b4a9ae16"
+    },
+    {
+      "old": "src/thesis/benchmarks/industrial_kitting/components.py",
+      "new": "src/layoutgineer/benchmarks/industrial_kitting/components.py",
+      "baseline": "d70e097",
+      "before_sha256": "6186bc5e14f26bc9af799bed1802835d35cb7f0fc0ff55fc20be093335a5e06f",
+      "implementation_body_changed": false,
+      "package_path_extension": false,
+      "current_sha256": "6186bc5e14f26bc9af799bed1802835d35cb7f0fc0ff55fc20be093335a5e06f"
+    },
+    {
+      "old": "src/thesis/benchmarks/industrial_kitting/domain.py",
+      "new": "src/layoutgineer/benchmarks/industrial_kitting/domain.py",
+      "baseline": "d70e097",
+      "before_sha256": "bc7c762c7434aa416a58bd880ebc20df62c11bf33d38d7c73e6e2486bbb94222",
+      "implementation_body_changed": false,
+      "package_path_extension": false,
+      "current_sha256": "db769b44a4dd6c34979492b7a2aef8d3c9799ff4c559d11bba150ae5a28eff35"
+    },
+    {
+      "old": "src/thesis/benchmarks/industrial_kitting/evaluation.py",
+      "new": "src/layoutgineer/benchmarks/industrial_kitting/evaluation.py",
+      "baseline": "d70e097",
+      "before_sha256": "35f52e892144352d4ca925999b20c878a8da5da633e531852c6458730a2780a6",
+      "implementation_body_changed": false,
+      "package_path_extension": false,
+      "current_sha256": "69556a83fa890e787a5e0698fc8c551feb34eeed4934a301c8daa66aa94ac8fb"
+    },
+    {
+      "old": "src/thesis/benchmarks/industrial_kitting/metrics.py",
+      "new": "src/layoutgineer/benchmarks/industrial_kitting/metrics.py",
+      "baseline": "d70e097",
+      "before_sha256": "d7890ca52dcbbf3615fe8dfb2112f12797c78760cf35f08179f487a449ae02ac",
+      "implementation_body_changed": false,
+      "package_path_extension": false,
+      "current_sha256": "7760fceda31207cf2c988ba9f37fb1e07bb0be8a4f6b8bc52b1c01462e79ffea"
+    },
+    {
+      "old": "src/thesis/benchmarks/industrial_kitting/objective.py",
+      "new": "src/layoutgineer/benchmarks/industrial_kitting/objective.py",
+      "baseline": "d70e097",
+      "before_sha256": "e0da6d5c68d99333cb47beeed36c29e5b61092f861f96905b2372ef8cdafaaaf",
+      "implementation_body_changed": false,
+      "package_path_extension": false,
+      "current_sha256": "92c383fb0881172255ef818d5b9b2f177a02dc604969ceda256b0e7d8170e324"
+    },
+    {
+      "old": "src/thesis/benchmarks/industrial_kitting/problem.py",
+      "new": "src/layoutgineer/benchmarks/industrial_kitting/problem.py",
+      "baseline": "d70e097",
+      "before_sha256": "78871c89b22dc79f7bdbe8d31a0e6360a469af3443a0334f79471e18ec1b28a3",
+      "implementation_body_changed": false,
+      "package_path_extension": false,
+      "current_sha256": "f0c5c27ec7688201e38616d2a4870cd54352e4147bfa72021df103d9ff749c2b"
+    },
+    {
+      "old": "src/thesis/benchmarks/industrial_kitting/references.py",
+      "new": "src/layoutgineer/benchmarks/industrial_kitting/references.py",
+      "baseline": "d70e097",
+      "before_sha256": "b0bc78235a04af9eec25195a8018b96540fcd79fdf234891ea19c38c1f99ec3b",
+      "implementation_body_changed": false,
+      "package_path_extension": false,
+      "current_sha256": "89917c3a422638bcbf298b382ad9e9e59a223292e230641bc4eeaf87ced6331d"
+    },
+    {
+      "old": "src/thesis/benchmarks/industrial_kitting/sampling.py",
+      "new": "src/layoutgineer/benchmarks/industrial_kitting/sampling.py",
+      "baseline": "d70e097",
+      "before_sha256": "32b70f85c403785ed4e7f1e8ba9754aa460609b2520020422d2738acfdc0fa9a",
+      "implementation_body_changed": false,
+      "package_path_extension": false,
+      "current_sha256": "639181da8eecc3969b53403ab85d09a82fd8fd5258ca6317485dbfa37c59849c"
+    },
+    {
+      "old": "src/thesis/benchmarks/industrial_kitting/scene.py",
+      "new": "src/layoutgineer/benchmarks/industrial_kitting/scene.py",
+      "baseline": "d70e097",
+      "before_sha256": "a95fd01697d90cc9666d331abaaf435e0058101f3d617fb8f37ca4c58e1297fb",
+      "implementation_body_changed": false,
+      "package_path_extension": false,
+      "current_sha256": "92e9ba266864b0757c88b55210dcb94f165aa985591a55a0efd07dec1e1a6d15"
+    },
+    {
+      "old": "src/thesis/benchmarks/industrial_kitting/search_space.py",
+      "new": "src/layoutgineer/benchmarks/industrial_kitting/search_space.py",
+      "baseline": "d70e097",
+      "before_sha256": "3a66ee4da4be8520bb7ccf9be81ac04598d05b308ba0c9068435495bb5950694",
+      "implementation_body_changed": false,
+      "package_path_extension": false,
+      "current_sha256": "791d345649f2290560ad3a32a88dc527fa725bd361dd01a552efa566d9963c88"
+    },
+    {
+      "old": "src/thesis/benchmarks/industrial_kitting/simulation.py",
+      "new": "src/layoutgineer/benchmarks/industrial_kitting/simulation.py",
+      "baseline": "d70e097",
+      "before_sha256": "b23ed3c1a8fcb8256b0d204f0f51e0b68cd4d950eb1a085341dcb6a6324534a0",
+      "implementation_body_changed": false,
+      "package_path_extension": false,
+      "current_sha256": "b23ed3c1a8fcb8256b0d204f0f51e0b68cd4d950eb1a085341dcb6a6324534a0"
+    },
+    {
+      "old": "src/thesis/benchmarks/industrial_kitting/tasks.py",
+      "new": "src/layoutgineer/benchmarks/industrial_kitting/tasks.py",
+      "baseline": "d70e097",
+      "before_sha256": "afb4d367fe19da6335e7989bc01249d21f069503b58a6875647702c23921b8c6",
+      "implementation_body_changed": false,
+      "package_path_extension": false,
+      "current_sha256": "1c530a60fc5d7ea1f0c70fcead7fd723ca00fce646cb9ba9470a0f69f45b3941"
+    },
+    {
+      "old": "src/thesis/benchmarks/industrial_kitting/waypoints.py",
+      "new": "src/layoutgineer/benchmarks/industrial_kitting/waypoints.py",
+      "baseline": "d70e097",
+      "before_sha256": "2ecd42ed4bf7b0701e8abb729a853dd3272924b83a40ee4f3dfc1e25f43d68a6",
+      "implementation_body_changed": false,
+      "package_path_extension": false,
+      "current_sha256": "58500642d18ba6f1d5b21e5d99bd5eb643b125be217d38a707369d6543c99491"
+    },
+    {
+      "old": "src/thesis/core/__init__.py",
+      "new": "src/layoutgineer/core/__init__.py",
+      "baseline": "d70e097",
+      "before_sha256": "91df8d4e1fef0533dbf46ebe228022665348e32e46ceccf6d5989104948aef33",
+      "implementation_body_changed": false,
+      "package_path_extension": true,
+      "current_sha256": "640d245c327c7e0f653f8b8e716ca52970fccda36282b73848327f40127075c2"
+    },
+    {
+      "old": "src/thesis/core/interfaces.py",
+      "new": "src/layoutgineer/core/interfaces.py",
+      "baseline": "d70e097",
+      "before_sha256": "166f4373dd3e41aea0620bcf4b8057d64e4ec1380a6687b1bf091fe642405212",
+      "implementation_body_changed": false,
+      "package_path_extension": false,
+      "current_sha256": "166f4373dd3e41aea0620bcf4b8057d64e4ec1380a6687b1bf091fe642405212"
+    },
+    {
+      "old": "src/thesis/core/results.py",
+      "new": "src/layoutgineer/core/results.py",
+      "baseline": "d70e097",
+      "before_sha256": "052308237cb9795c55a4889cf2f5b7f9c4b4206e9164627f74b65268be0c2153",
+      "implementation_body_changed": false,
+      "package_path_extension": false,
+      "current_sha256": "a9cedc9a627fc5f019eb6f5c227fcbaa3aa3a0f5f0323fc22bf5849416a7a781"
+    },
+    {
+      "old": "src/thesis/geometry/__init__.py",
+      "new": "src/layoutgineer/geometry/__init__.py",
+      "baseline": "d70e097",
+      "before_sha256": "5617d80e6776bec41920d15fe019a077daa1269cebecebd2ce8771b63d890b65",
+      "implementation_body_changed": false,
+      "package_path_extension": true,
+      "current_sha256": "cf50577d4f8eeb356f948c737841766b0d2ea8357b2ae0f5d7dce811e1e18229"
+    },
+    {
+      "old": "src/thesis/geometry/planar.py",
+      "new": "src/layoutgineer/geometry/planar.py",
+      "baseline": "d70e097",
+      "before_sha256": "f7103053289bd8b11c8df06a6746053eec54192b5876725c83124a33ff001f9b",
+      "implementation_body_changed": false,
+      "package_path_extension": false,
+      "current_sha256": "f7103053289bd8b11c8df06a6746053eec54192b5876725c83124a33ff001f9b"
+    },
+    {
+      "old": "src/thesis/geometry/transforms.py",
+      "new": "src/layoutgineer/geometry/transforms.py",
+      "baseline": "d70e097",
+      "before_sha256": "88850bf6199f37759b0bdbb25854403ca18559c506d2ebd1e775fe1bcfbb7727",
+      "implementation_body_changed": false,
+      "package_path_extension": false,
+      "current_sha256": "88850bf6199f37759b0bdbb25854403ca18559c506d2ebd1e775fe1bcfbb7727"
+    },
+    {
+      "old": "src/thesis/kinematics/dual_robot_assembly/__init__.py",
+      "new": "src/layoutgineer/kinematics/dual_robot_assembly/__init__.py",
+      "baseline": "d70e097",
+      "before_sha256": "0a7322d43a8d55b2d3241df9315a2f6defc61ee792917412f61b1f61a9f8299c",
+      "implementation_body_changed": false,
+      "package_path_extension": true,
+      "current_sha256": "8b399e107b8afc7a0bc790af2868923cf39cc48c501fb2b8296b9cb5d7fea393"
+    },
+    {
+      "old": "src/thesis/kinematics/dual_robot_assembly/joint_representations_v1.py",
+      "new": "src/layoutgineer/kinematics/dual_robot_assembly/joint_representations_v1.py",
+      "baseline": "d70e097",
+      "before_sha256": "256e85ca4d4747f29a568543e0dc63858964474135f6c717a9bb8cb1c7c8f0dd",
+      "implementation_body_changed": false,
+      "package_path_extension": false,
+      "current_sha256": "256e85ca4d4747f29a568543e0dc63858964474135f6c717a9bb8cb1c7c8f0dd"
+    },
+    {
+      "old": "src/thesis/optimization/registry.py",
+      "new": "src/layoutgineer/optimization/registry.py",
+      "baseline": "d70e097",
+      "before_sha256": "6c09bd22b43e29aaf655b19ffaf304fb9590970aa97c9a09da7ed2929d260e35",
+      "implementation_body_changed": false,
+      "package_path_extension": false,
+      "current_sha256": "e7e80be3f722737a4ba5db1c45fd2331a56f87ec72598a6b364eb772e0dd7daa"
+    },
+    {
+      "old": "src/thesis/optimization/strategies/__init__.py",
+      "new": "src/layoutgineer/optimization/strategies/__init__.py",
+      "baseline": "d70e097",
+      "before_sha256": "2dbcab48c557389feb1cb7991cf744c3e61a36e1340eb293716b7f8eebb07167",
+      "implementation_body_changed": false,
+      "package_path_extension": true,
+      "current_sha256": "f715c2089a54e072faeef65d7cf7de187aa203fe0d9defb07e4a0d59582e20f7"
+    },
+    {
+      "old": "src/thesis/optimization/strategies/ga_industrial_v1.py",
+      "new": "src/layoutgineer/optimization/strategies/ga_industrial_v1.py",
+      "baseline": "d70e097",
+      "before_sha256": "69d8c0a8447c2917f878c1134761c00faa65a3d64d5724768f9164e49bfe508f",
+      "implementation_body_changed": false,
+      "package_path_extension": false,
+      "current_sha256": "da441524602e940bc21935401b9d43a7c5f903513480fece4fb9182ae2b2f889"
+    },
+    {
+      "old": "src/thesis/optimization/strategies/genetic.py",
+      "new": "src/layoutgineer/optimization/strategies/genetic.py",
+      "baseline": "d70e097",
+      "before_sha256": "deaf740d4a1f9763d2f79666cc1475bd38f958b527e217383c5fd0fdafd7f05b",
+      "implementation_body_changed": false,
+      "package_path_extension": false,
+      "current_sha256": "9f527553810f71eb17e4aeb1a4271e1f850ef8fdcb6ddd93fc6b818e90413e15"
+    },
+    {
+      "old": "src/thesis/optimization/strategies/random.py",
+      "new": "src/layoutgineer/optimization/strategies/random.py",
+      "baseline": "d70e097",
+      "before_sha256": "ba724e36676097f91742db197176ab0a4fee258648736ced01074e854e115f4c",
+      "implementation_body_changed": false,
+      "package_path_extension": false,
+      "current_sha256": "e39eec4730b241da91b36b98ac4c64dda7b584c42c09821aa32e96a3ec87bfcf"
+    },
+    {
+      "old": "src/thesis/optimization/strategies/vlm.py",
+      "new": "src/layoutgineer/optimization/strategies/vlm.py",
+      "baseline": "d70e097",
+      "before_sha256": "118ef676b0ff1fdc133dd00efddadc5b6d9c85d9b2edfb54b74ae7a1ca839c5f",
+      "implementation_body_changed": false,
+      "package_path_extension": false,
+      "current_sha256": "67f0af3209d447df9001943f90d0f8088265edec6db7be2dc32cc8e94ca4affd"
+    },
+    {
+      "old": "src/thesis/persistence/__init__.py",
+      "new": "src/layoutgineer/persistence/__init__.py",
+      "baseline": "d70e097",
+      "before_sha256": "8436d6a6924faff4b296e4f8989828a66ed15d5b94c8f61d675688ab3221504e",
+      "implementation_body_changed": false,
+      "package_path_extension": true,
+      "current_sha256": "81fd7c0e6528a3ddfcbdbb5f3256b1459f8ba93e5c4919af2cd4d998b4358266"
+    },
+    {
+      "old": "src/thesis/persistence/atomic_io.py",
+      "new": "src/layoutgineer/persistence/atomic_io.py",
+      "baseline": "d70e097",
+      "before_sha256": "a8760d8e56dfd2d5a164b721fee2557609910a05f1064135cff79008b87c87cb",
+      "implementation_body_changed": false,
+      "package_path_extension": false,
+      "current_sha256": "38e6cd997396af7d041605c1b48b6a6782094b590247cae08bd2c46cb0e79fb6"
+    },
+    {
+      "old": "src/thesis/persistence/checkpoints/__init__.py",
+      "new": "src/layoutgineer/persistence/checkpoints/__init__.py",
+      "baseline": "d70e097",
+      "before_sha256": "b1f147c461f02ee83592d5f598bd4c7213e2177f17de26761ba6a90bb44ec7ff",
+      "implementation_body_changed": false,
+      "package_path_extension": true,
+      "current_sha256": "2df1364bb558725e5e6f78f949fdf30c6ea5445a138c9d3008b725ff6f631d0e"
+    },
+    {
+      "old": "src/thesis/persistence/checkpoints/objects_v2.py",
+      "new": "src/layoutgineer/persistence/checkpoints/objects_v2.py",
+      "baseline": "d70e097",
+      "before_sha256": "67ae2561f102ebc5738b38fa2117af81cb2251f8eefcbb1e5b9800ef8fba8079",
+      "implementation_body_changed": false,
+      "package_path_extension": false,
+      "current_sha256": "67ae2561f102ebc5738b38fa2117af81cb2251f8eefcbb1e5b9800ef8fba8079"
+    },
+    {
+      "old": "src/thesis/persistence/integrity.py",
+      "new": "src/layoutgineer/persistence/integrity.py",
+      "baseline": "d70e097",
+      "before_sha256": "48d9e9a41dca9ad68eb00c08de5dfda0e2eb90d25e40893f891d4170e5f6a3b8",
+      "implementation_body_changed": false,
+      "package_path_extension": false,
+      "current_sha256": "48d9e9a41dca9ad68eb00c08de5dfda0e2eb90d25e40893f891d4170e5f6a3b8"
+    },
+    {
+      "old": "src/thesis/persistence/serialization.py",
+      "new": "src/layoutgineer/persistence/serialization.py",
+      "baseline": "d70e097",
+      "before_sha256": "31e17acd04cfea809453942b4b3a1b4c281cfb74ee4a58d7fe411d9270a7681e",
+      "implementation_body_changed": false,
+      "package_path_extension": false,
+      "current_sha256": "31e17acd04cfea809453942b4b3a1b4c281cfb74ee4a58d7fe411d9270a7681e"
+    },
+    {
+      "old": "src/thesis/planning/__init__.py",
+      "new": "src/layoutgineer/planning/__init__.py",
+      "baseline": "d70e097",
+      "before_sha256": "6fa2b7d2145089c66612ecc963d59bebdf964e30e0ae3f027890d0106e3eb568",
+      "implementation_body_changed": false,
+      "package_path_extension": true,
+      "current_sha256": "c46731a7511df820249f136e336b926806e728bca728c752da71bb57bb6ccdf7"
+    },
+    {
+      "old": "src/thesis/planning/dual_robot_assembly/__init__.py",
+      "new": "src/layoutgineer/planning/dual_robot_assembly/__init__.py",
+      "baseline": "d70e097",
+      "before_sha256": "44377d7a44e54a9ee52a0955e5d9daceaeda47e5f62dcc7586349a0031dbe224",
+      "implementation_body_changed": false,
+      "package_path_extension": true,
+      "current_sha256": "096a6cad4a21045ed279e84c2e639687c5f02fc3cfb2789f4b287b097003de5a"
+    },
+    {
+      "old": "src/thesis/planning/dual_robot_assembly/detour_v1.py",
+      "new": "src/layoutgineer/planning/dual_robot_assembly/detour_v1.py",
+      "baseline": "d70e097",
+      "before_sha256": "af66e131280f0d42eecd9322dc698044675b14058c12341acff0669bc45f3725",
+      "implementation_body_changed": false,
+      "package_path_extension": false,
+      "current_sha256": "d4aa1c3e7b26f9507de8738a1f8d3d634367d0f8245a676218fa08f53f0144d7"
+    },
+    {
+      "old": "src/thesis/portable.py",
+      "new": "src/layoutgineer/portable.py",
+      "baseline": "d70e097",
+      "before_sha256": "b5da1a88e92f111dd56dd544b28b43b8fd8cd8de786964f89b6509e7fe77eadc",
+      "implementation_body_changed": false,
+      "package_path_extension": false,
+      "current_sha256": "bad0c7dfd3fec5af42b2ab3bb7674328c5073fbf2012a58f6069013dfaeefa69"
+    },
+    {
+      "old": "src/thesis/providers/__init__.py",
+      "new": "src/layoutgineer/providers/__init__.py",
+      "baseline": "d70e097",
+      "before_sha256": "565c564ab2ec5f8679b22b04ce8b949452733cf4a83e14f128f682591e1278ba",
+      "implementation_body_changed": false,
+      "package_path_extension": true,
+      "current_sha256": "722e3e967e598ab31b4f6932e7bd15a8097065b8ae9a1b1f00048e9fd70a601f"
+    },
+    {
+      "old": "src/thesis/providers/gemini.py",
+      "new": "src/layoutgineer/providers/gemini.py",
+      "baseline": "d70e097",
+      "before_sha256": "8ab1d82d554206ca02172aae978ca907de35a2482f89097843c1d75e4fbc3d98",
+      "implementation_body_changed": false,
+      "package_path_extension": false,
+      "current_sha256": "90246425b1d8570ed57fec41c9c68f97bf9fd4ac600f7b57472546020bc0cee3"
+    },
+    {
+      "old": "src/thesis/providers/images.py",
+      "new": "src/layoutgineer/providers/images.py",
+      "baseline": "d70e097",
+      "before_sha256": "b5c96d06067a0db5bef9484a9454341b8c7ded7ac88a6e8f3ce32bf19312dff9",
+      "implementation_body_changed": false,
+      "package_path_extension": false,
+      "current_sha256": "2c6873a0856af3ac7342c95d06b981f8b4c4d7ba9cf70ed28bcc2e94af71bdb1"
+    },
+    {
+      "old": "src/thesis/resources.py",
+      "new": "src/layoutgineer/resources.py",
+      "baseline": "d70e097",
+      "before_sha256": "2f134c85bdb2a809cf4372a0e95008267ef12d3effc378290bd286c48e647e39",
+      "implementation_body_changed": false,
+      "package_path_extension": false,
+      "current_sha256": "2f134c85bdb2a809cf4372a0e95008267ef12d3effc378290bd286c48e647e39"
+    }
+  ],
+  "pinned_owner_policy": "Unmigrated literal source and historical manifests stay unchanged.",
+  "import_policy": "Current top-level imports use layoutgineer. Versioned function-local imports, source strings and literal pinned owners remain explicit compatibility dependencies."
+}
