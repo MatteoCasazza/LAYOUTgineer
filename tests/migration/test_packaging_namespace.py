@@ -68,3 +68,86 @@ def test_pinned_numerical_owner_remains_historical():
     from layoutgineer.kinematics import ur5e_kinematics as current
     from thesis.kinematics import ur5e_kinematics as old
     assert current is old and current.__name__=='thesis.kinematics.ur5e_kinematics'
+
+
+
+def test_configuration_precedence_and_file_relative_paths(tmp_path):
+    from layoutgineer.configuration import load_configuration
+    path=tmp_path/'run.json';path.write_text(json.dumps(dict(schema='layoutgineer_run_config_v1',seed=1,budget=2,protocol='draft-v1',output='result.json')),encoding='utf-8')
+    config=load_configuration(path,environ={'LAYOUTGINEER_SEED':'7'},overrides={'budget':3},require_experiment=True)
+    assert config['values']['seed']==7 and config['origins']['seed']=='environment'
+    assert config['values']['budget']==3 and config['origins']['budget']=='cli'
+    assert config['values']['output']==str((tmp_path/'result.json').resolve())
+    assert config['values']['method']=='random' and config['origins']['method']=='default'
+
+
+@pytest.mark.parametrize('bad',[{'seed':True},{'budget':0},{'budget':False},{'provider':{'api_key':'not-a-real-secret'}},{'provider':{'temperature':float('nan')}}])
+def test_current_configuration_rejects_bad_types_and_credentials(bad):
+    from layoutgineer.configuration import load_configuration
+    with pytest.raises(ValueError) as exc:load_configuration(environ={},overrides=bad)
+    assert 'not-a-real-secret' not in str(exc.value)
+
+
+def test_plan_requires_explicit_experiment_inputs():
+    from layoutgineer.configuration import load_configuration
+    with pytest.raises(ValueError,match='explicit seed'):load_configuration(environ={},require_experiment=True)
+
+
+def test_duplicate_configuration_is_rejected(tmp_path):
+    from layoutgineer.configuration import load_configuration
+    path=tmp_path/'bad.json';path.write_text('{"schema":"layoutgineer_run_config_v1","seed":1,"seed":2}',encoding='utf-8')
+    with pytest.raises(ValueError,match='Duplicate'):load_configuration(path,environ={})
+
+
+def test_new_contract_is_draft_and_locator_changes_do_not_change_identity(tmp_path):
+    from layoutgineer.configuration import load_configuration
+    from layoutgineer.contracts import plan_contract
+    from layoutgineer.cli import resource_manifest
+    first=load_configuration(environ={},overrides=dict(seed=7,budget=3,protocol='layoutgineer-preview-v1',output=str(tmp_path/'a.json')),require_experiment=True)
+    second=load_configuration(environ={},overrides=dict(seed=7,budget=3,protocol='layoutgineer-preview-v1',output=str(tmp_path/'b.json')),require_experiment=True)
+    a=plan_contract(first,resource_manifest());b=plan_contract(second,resource_manifest())
+    assert a['identity_sha256']==b['identity_sha256'] and a['locators']!=b['locators']
+    assert a['execution_qualified'] is False and a['historical_resume_compatible'] is False
+    assert any(k.startswith('layoutgineer/') for k in a['identity']['source_sha256'])
+    assert any(k.startswith('thesis/') for k in a['identity']['source_sha256'])
+
+
+def test_installed_offline_example_preserves_nulls_and_protects_output(tmp_path):
+    from layoutgineer.examples import offline_checkpoint
+    output=tmp_path/'example';receipt=offline_checkpoint(output)
+    assert receipt['next_draws_equal'] and receipt['completed_evaluations']==0 and receipt['budget']==3
+    state=json.loads((output/'checkpoint.json').read_text('utf-8'));assert all(state[k] is None for k in ('M','A','J'))
+    with pytest.raises(FileExistsError):offline_checkpoint(output)
+
+
+def test_cli_plan_is_exclusive_and_never_qualified(tmp_path,capsys,monkeypatch):
+    for key in ('LAYOUTGINEER_SEED','LAYOUTGINEER_BUDGET','LAYOUTGINEER_OUTPUT','LAYOUTGINEER_PROTOCOL'):monkeypatch.delenv(key,raising=False)
+    output=tmp_path/'plan.json'
+    arguments=['plan','--seed','7','--budget','3','--protocol','layoutgineer-preview-v1','--output',str(output)]
+    assert main(arguments)==0
+    assert json.loads(output.read_text('utf-8'))['execution_qualified'] is False
+    before=output.read_bytes()
+    with pytest.raises(SystemExit) as exc:main(arguments)
+    assert exc.value.code==2 and output.read_bytes()==before
+
+
+def test_cli_candidate_is_deterministic_without_feasibility_claim(capsys):
+    from pathlib import Path
+    import tempfile
+    with tempfile.TemporaryDirectory() as name:
+        a=Path(name)/'a.json';b=Path(name)/'b.json'
+        args=['candidate','sample','--benchmark','industrial-kitting','--seed','7']
+        assert main(args+['--output',str(a)])==0 and main(args+['--output',str(b)])==0
+        first=json.loads(a.read_text('utf-8'));second=json.loads(b.read_text('utf-8'))
+        assert first==second and first['fixture_only'] is True
+        assert 'objective' not in first and 'scope' in first
+        status=main(['validate-layout',str(a),'--benchmark','industrial-kitting'])
+        assert status in (0,1)
+        assert 'no IK' in json.loads(capsys.readouterr().out)['scope']
+
+
+def test_cli_result_inspection_only_emits_allowed_fields(tmp_path,capsys):
+    path=tmp_path/'fixture.json';path.write_text(json.dumps(dict(fixture_only=True,J=None,provider_private='must-not-be-emitted')),encoding='utf-8')
+    assert main(['inspect-result',str(path)])==0
+    row=json.loads(capsys.readouterr().out)
+    assert row['fields']=={'J':None,'fixture_only':True} and 'provider_private' not in str(row)

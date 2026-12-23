@@ -47,3 +47,12 @@ tests passed. All 644 previous main tests therefore remain qualified. The 21
 new namespace tests also pass, including old trusted pickle lookup. Only test
 source-location resolution was adapted; frozen algorithm-body hashes and
 scientific assertions were not changed. Namespace source identity is new.
+
+Group C adds JSON current configuration with explicit default < file < environment
+< CLI precedence, anchored paths, duplicate/non-finite/type checks and rejection
+of provider credential fields. CLI commands provide one deterministic candidate,
+schema/domain-only validation, selected-field result inspection and a synthetic
+checkpoint example. New contract plans hash logical inputs/current code/support
+references/environment separately from physical locators; they ALWAYS declare
+execution_qualified=False and never dispatch a campaign. Historical Case1 V2
+freeze/hash guards and stored manifests/checkpoints remain unchanged.
