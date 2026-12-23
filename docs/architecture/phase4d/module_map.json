@@ -1,0 +1,140 @@
+[
+  {
+    "old": "src/thesis/benchmarks/industrial_kitting_domain.py",
+    "new": "src/thesis/benchmarks/industrial_kitting/domain.py",
+    "kind": "relocated",
+    "baseline": "54c23e8"
+  },
+  {
+    "old": "src/thesis/benchmarks/industrial_kitting_layout.py",
+    "new": "src/thesis/benchmarks/industrial_kitting/candidate.py",
+    "kind": "relocated",
+    "baseline": "54c23e8"
+  },
+  {
+    "old": "src/thesis/benchmarks/industrial_kitting_objective.py",
+    "new": "src/thesis/benchmarks/industrial_kitting/objective.py",
+    "kind": "relocated",
+    "baseline": "54c23e8"
+  },
+  {
+    "old": "src/thesis/benchmarks/industrial_kitting_references.py",
+    "new": "src/thesis/benchmarks/industrial_kitting/references.py",
+    "kind": "relocated",
+    "baseline": "54c23e8"
+  },
+  {
+    "old": "src/thesis/benchmarks/industrial_kitting_metrics.py",
+    "new": "src/thesis/benchmarks/industrial_kitting/metrics.py",
+    "kind": "relocated",
+    "baseline": "54c23e8"
+  },
+  {
+    "old": "src/thesis/benchmarks/industrial_kitting_sampling.py",
+    "new": "src/thesis/benchmarks/industrial_kitting/sampling.py",
+    "kind": "relocated",
+    "baseline": "54c23e8"
+  },
+  {
+    "old": "src/thesis/benchmarks/industrial_kitting_search_space.py",
+    "new": "src/thesis/benchmarks/industrial_kitting/search_space.py",
+    "kind": "relocated",
+    "baseline": "54c23e8"
+  },
+  {
+    "old": "src/thesis/benchmarks/industrial_kitting_task.py",
+    "new": "src/thesis/benchmarks/industrial_kitting/tasks.py",
+    "kind": "relocated",
+    "baseline": "54c23e8"
+  },
+  {
+    "old": "src/thesis/benchmarks/industrial_kitting_scene.py",
+    "new": "src/thesis/benchmarks/industrial_kitting/scene.py",
+    "kind": "relocated",
+    "baseline": "54c23e8"
+  },
+  {
+    "old": "src/thesis/benchmarks/industrial_kitting_waypoints.py",
+    "new": "src/thesis/benchmarks/industrial_kitting/waypoints.py",
+    "kind": "relocated",
+    "baseline": "54c23e8"
+  },
+  {
+    "old": "src/thesis/benchmarks/industrial_kitting_problem.py",
+    "new": "src/thesis/benchmarks/industrial_kitting/problem.py",
+    "kind": "relocated",
+    "baseline": "54c23e8"
+  },
+  {
+    "old": "src/thesis/benchmarks/industrial_kitting_benchmark.py",
+    "new": "src/thesis/benchmarks/industrial_kitting/evaluation.py",
+    "kind": "relocated",
+    "baseline": "54c23e8"
+  },
+  {
+    "old": "src/thesis/benchmarks/industrial_kitting_calibration.py",
+    "new": "src/thesis/benchmarks/industrial_kitting/calibration.py",
+    "kind": "relocated",
+    "baseline": "54c23e8"
+  },
+  {
+    "old": "src/thesis/benchmarks/case2_candidate.py",
+    "new": "src/thesis/benchmarks/dual_robot_assembly/candidate.py",
+    "kind": "relocated",
+    "baseline": "54c23e8"
+  },
+  {
+    "old": "src/thesis/benchmarks/case2_geometry_predicates.py",
+    "new": "src/thesis/benchmarks/dual_robot_assembly/geometry.py",
+    "kind": "relocated",
+    "baseline": "54c23e8"
+  },
+  {
+    "old": "src/thesis/benchmarks/case2_cycle_candidate.py",
+    "new": "src/thesis/benchmarks/dual_robot_assembly/cycle_candidate.py",
+    "kind": "relocated",
+    "baseline": "54c23e8"
+  },
+  {
+    "old": "src/thesis/benchmarks/industrial_kitting_components.py",
+    "new": "src/thesis/benchmarks/industrial_kitting/components.py",
+    "kind": "preserved_owner_alias",
+    "reason": "Keep file-relative resources, identities or evaluator/state implementation at its historical owner."
+  },
+  {
+    "old": "src/thesis/benchmarks/industrial_kitting_pybullet.py",
+    "new": "src/thesis/benchmarks/industrial_kitting/simulation.py",
+    "kind": "preserved_owner_alias",
+    "reason": "Keep file-relative resources, identities or evaluator/state implementation at its historical owner."
+  },
+  {
+    "old": "src/thesis/benchmarks/case2_domain.py",
+    "new": "src/thesis/benchmarks/dual_robot_assembly/domain.py",
+    "kind": "preserved_owner_alias",
+    "reason": "Keep file-relative resources, identities or evaluator/state implementation at its historical owner."
+  },
+  {
+    "old": "src/thesis/benchmarks/case2_evaluator.py",
+    "new": "src/thesis/benchmarks/dual_robot_assembly/evaluation.py",
+    "kind": "preserved_owner_alias",
+    "reason": "Keep file-relative resources, identities or evaluator/state implementation at its historical owner."
+  },
+  {
+    "old": "src/thesis/benchmarks/case2_static_scene.py",
+    "new": "src/thesis/benchmarks/dual_robot_assembly/scene.py",
+    "kind": "preserved_owner_alias",
+    "reason": "Keep file-relative resources, identities or evaluator/state implementation at its historical owner."
+  },
+  {
+    "old": "src/thesis/benchmarks/case2_timing_profile.py",
+    "new": "src/thesis/benchmarks/dual_robot_assembly/timing.py",
+    "kind": "preserved_owner_alias",
+    "reason": "Keep file-relative resources, identities or evaluator/state implementation at its historical owner."
+  },
+  {
+    "old": "src/thesis/benchmarks/case2_cycle_v2.py",
+    "new": "src/thesis/benchmarks/dual_robot_assembly/cycle.py",
+    "kind": "preserved_owner_alias",
+    "reason": "Keep file-relative resources, identities or evaluator/state implementation at its historical owner."
+  }
+]

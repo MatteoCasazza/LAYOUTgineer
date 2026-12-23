@@ -56,6 +56,8 @@ def map_sources(root=ROOT):
                 name=ast.unparse(node.func)
                 if any(key in name for key in ('import_module','spec_from_file_location','_private','load_private')):
                     dynamic.append(dict(module=module,line=node.lineno,call=name,args=[ast.unparse(a) for a in node.args[:2]],lazy=bool(self.depth)))
+                if name.endswith('import_module') and node.args and isinstance(node.args[0],ast.Constant) and node.args[0].value in modules:
+                    edges.append(dict(source=module,target=node.args[0].value,line=node.lineno,lazy=bool(self.depth),resolution='literal_dynamic'))
                 self.generic_visit(node)
         Visitor().visit(tree)
     graphs=[]

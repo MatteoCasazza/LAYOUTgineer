@@ -1,13 +1,6 @@
-CALIBRATION_SEED = 2026
+"""Compatibility module alias; implementation: thesis.benchmarks.industrial_kitting.references."""
+import importlib as _importlib
+import sys as _sys
 
-CALIBRATION_DOMAIN_VALID_COUNT = 50
-
-CALIBRATION_FEASIBLE_COUNT = 42
-
-
-INDUSTRIAL_KITTING_OBJECTIVE_REFERENCES = {
-    "T_ref_min_s": 25.431196308601297,
-    "T_ref_max_s": 35.24827873438286,
-    "A_ref_min_m2": 0.41741523964492716,
-    "A_ref_max_m2": 0.8260077652334825,
-}
+_implementation = _importlib.import_module("thesis.benchmarks.industrial_kitting.references")
+_sys.modules[__name__] = _implementation

@@ -1,9 +1,9 @@
 import os
 
-from thesis.benchmarks.industrial_kitting_problem import (
+from thesis.benchmarks.industrial_kitting.problem import (
     IndustrialKittingProblem,
 )
-from thesis.benchmarks.industrial_kitting_references import (
+from thesis.benchmarks.industrial_kitting.references import (
     CALIBRATION_DOMAIN_VALID_COUNT,
     CALIBRATION_FEASIBLE_COUNT,
     CALIBRATION_SEED,

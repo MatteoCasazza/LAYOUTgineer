@@ -62,3 +62,23 @@ def test_case2_serializer_contract_is_identical_without_case1_dependency():
     assert canonical_json_bytes(value)==json.dumps(value,sort_keys=True,separators=(',',':'),ensure_ascii=True,allow_nan=False).encode('utf-8')
     tree=ast.parse((ROOT/'src/thesis/benchmarks/case2_candidate.py').read_text('utf-8-sig'))
     assert not any(isinstance(n,ast.ImportFrom) and n.module=='thesis.experiments.industrial_kitting_visual_input' for n in ast.walk(tree))
+
+
+MODULE_MAP=json.loads((ROOT/'docs/architecture/phase4d/module_map.json').read_text('utf-8'))
+
+
+def module_name(path):
+    return path.removeprefix('src/').removesuffix('.py').replace('/','.')
+
+
+@pytest.mark.parametrize('row',MODULE_MAP,ids=lambda row:row['new'])
+def test_compatibility_paths_share_module_objects_and_patches(row,monkeypatch):
+    old=importlib.import_module(module_name(row['old']));new=importlib.import_module(module_name(row['new']))
+    assert old is new
+    marker=object();monkeypatch.setattr(old,'_phase4d_alias_probe',marker,raising=False)
+    assert new._phase4d_alias_probe is marker
+
+
+@pytest.mark.parametrize('row',[row for row in MODULE_MAP if row['kind']=='relocated'],ids=lambda row:row['new'])
+def test_relocated_algorithm_and_benchmark_bodies_are_frozen(row):
+    assert definition_hashes(ROOT/row['new'])==BASELINE['modules'][row['old']]['definitions']

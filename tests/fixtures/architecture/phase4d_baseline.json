@@ -217,6 +217,14 @@
         "validate_optimization_result": "334153dc987c3f67254b54c7b77bd496338938aa986f5e5d88b4a118dea8d2d3",
         "run_optimizer": "d1c900201e02f3131d67aefacca51f10fbe578892dc6ea6950158b8cb5b066a0"
       }
+    },
+    "src/thesis/benchmarks/case2_cycle_candidate.py": {
+      "file_sha256": "416e450c1e452ecc68d80744315acac27facc12de754e2531134717f000d047e",
+      "definitions": {
+        "fingerprint": "5380c1b97c2b9d897c2854133338bb4aad400eed81c38a781f2c3135b6ac89fe",
+        "from_v1": "449f096c9460360381a8e06a38742c0050013256f3aadff4999e9a9523ffee24",
+        "validate": "996e1fe8ee179c3d75718e3bcd0392ff0ddf74b267957007037c919fdd14d5c1"
+      }
     }
   }
 }

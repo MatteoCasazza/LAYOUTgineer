@@ -66,4 +66,3 @@ def validate_optimization_result(
             "Optimizer must return exactly one record "
             "for each evaluation in the budget."
         )
-

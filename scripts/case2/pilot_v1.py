@@ -20,6 +20,8 @@ def code_hashes():
  files+=list((ROOT/'src/thesis/benchmarks').glob('case2*.py'))
  files+=list((ROOT/'src/thesis/simulation').rglob('*.py'))
  files+=list((ROOT/'src/thesis/persistence').rglob('*.py'))
+ for package in ('benchmarks/industrial_kitting','benchmarks/dual_robot_assembly','core'):
+  files+=list((ROOT/'src/thesis'/package).rglob('*.py'))
  files.append(ROOT/'src/thesis/benchmarks/industrial_kitting_pybullet.py')
  files+=list((ROOT/'scripts/case2/diagnostics').glob('*.py'))
  for directory in ('task_frames','fanuc_proxy'):files+=list((ROOT/'assets/case2'/directory).rglob('*.json'))

@@ -16,3 +16,22 @@ Ownership before/after, source identity deltas and complete test receipts will
 be consolidated in the final report. Existing source/data schemas and old
 checkpoint acceptance rules remain unchanged. Current source identity changes
 are explicit; no historical hashes are rewritten or ignored.
+
+
+Group B relocates 13 Industrial Kitting modules (domain, candidate transforms,
+metrics/objective/references, sampling/search space, tasks/waypoints/scene,
+evaluation/problem/calibration) and three Dual-Robot modules (candidate, cycle
+candidate, Case2-specific SAT). Absolute internal benchmark imports follow the new
+owners. Old paths alias the same module objects, retaining monkeypatch visibility
+and constant/class identity between old/new imports. Class/function __module__ and
+source __file__ now reflect their new owners; source identity is explicitly new.
+No on-disk pickle contract is claimed.
+
+Seven canonical aliases retain implementation at existing file-anchored owners:
+Case1 components/simulation; Case2 domain/evaluation/scene/timing/cycle. Their
+resource-root arithmetic, literal-source reads, evaluator logic and task-state
+semantics are unchanged. Those retained modules are not claimed as relocated.
+The Case1 experiment controller imports the canonical problem/reference modules.
+Current Case2 checkpoint/pilot hashes include new benchmark/core implementations;
+strict old identity and migration allowlist checks are not weakened. RCP/prompt
+source bytes, logical source reference strings and configuration stay frozen.
