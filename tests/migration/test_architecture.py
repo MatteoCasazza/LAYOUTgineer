@@ -105,3 +105,66 @@ def test_fk_outputs_identical_to_frozen_source_bit_for_bit(joints):
 def test_case2_geometry_does_not_import_case1_domain():
     tree=ast.parse((ROOT/'src/thesis/benchmarks/case2_domain.py').read_text('utf-8-sig'))
     assert not any(isinstance(n,ast.ImportFrom) and n.module=='thesis.benchmarks.industrial_kitting_domain' for n in ast.walk(tree))
+
+
+@pytest.mark.parametrize('method,oldpath,newmodule,function,config',[
+    ('random','src/thesis/optimization/random_search.py','thesis.optimization.strategies.random','run_random_search',{}),
+    ('ga','src/thesis/optimization/genetic_search.py','thesis.optimization.strategies.genetic','run_genetic_search',
+     dict(population_size=3,tournament_size=2,mutation_probability=.5,mutation_fraction=.1)),
+    ('vlm','src/thesis/optimization/vlm_search.py','thesis.optimization.strategies.vlm','run_vlm_search',
+     dict(batch_size=3,top_k=2,max_failed=2)),
+])
+def test_exact_search_records_callbacks_and_rng_draws_against_baseline(method,oldpath,newmodule,function,config):
+    import copy
+    import random
+    class Problem:
+        def __init__(self):self.trace=[];self.search_space=self
+        def sample_candidate(self,rng):
+            value=rng.random();self.trace.append(('sample',value));return {'x':value}
+        def evaluate(self,candidate):
+            self.trace.append(('evaluate',copy.deepcopy(candidate)))
+            return {'objective':candidate['x']**2 if candidate['x']>.2 else None,'fixture_only':True}
+        def objective_value(self,evaluation):return evaluation['objective']
+        def crossover(self,a,b,rng):
+            draw=rng.random();self.trace.append(('crossover',draw));return {'x':draw*a['x']+(1-draw)*b['x']}
+        def mutate(self,candidate,rng,*,mutation_probability,mutation_fraction):
+            draw=rng.random();self.trace.append(('mutation',draw));child=copy.deepcopy(candidate)
+            if draw<mutation_probability:
+                delta=rng.gauss(0,mutation_fraction);self.trace.append(('delta',delta));child['x']+=delta
+            return child
+    class Proposer:
+        def __init__(self):self.calls=[]
+        def proposals(self,count,seed):
+            rng=random.Random(seed)
+            return [{'candidate':{'x':rng.random()},'metadata':{'fixture_only':True}} for _ in range(count)]
+        def propose_initial(self,*,problem,count,seed):
+            self.calls.append(('initial',count,seed));return self.proposals(count,seed)
+        def propose_refined(self,*,problem,parents,failed,generation,count,seed):
+            self.calls.append(('refined',copy.deepcopy(parents),copy.deepcopy(failed),generation,count,seed))
+            return self.proposals(count,seed+generation)
+    scope={};exec(BASELINE['modules'][oldpath]['source'],scope)
+    snapshots=[]
+    for run in [scope[function],getattr(importlib.import_module(newmodule),function)]:
+        problem=Problem();proposer=Proposer();evaluations=[];checkpoints=[];kwargs=dict(config)
+        if method=='vlm':kwargs['proposer']=proposer
+        if method=='random':kwargs['on_checkpoint']=checkpoints.append
+        result=run(problem,budget=8,seed=7,on_evaluation=evaluations.append,**kwargs)
+        assert len(result['records'])==8
+        snapshots.append((result,problem.trace,proposer.calls,evaluations,checkpoints))
+    assert snapshots[0]==snapshots[1]
+
+
+def test_provider_transport_has_no_benchmark_or_proposer_dependency():
+    tree=ast.parse((ROOT/'src/thesis/providers/gemini.py').read_text('utf-8-sig'))
+    assert not any(isinstance(n,ast.ImportFrom) and n.module and n.module.startswith(('thesis.benchmarks','thesis.proposers','thesis.evaluator')) for n in ast.walk(tree))
+
+
+def test_current_identity_includes_canonical_implementation_files():
+    from thesis.benchmarks import case2_cycle_checkpoint as store
+    class FixtureBackend:pass
+    ledger=SimpleNamespace(task=SimpleNamespace(limit=7),candidate=SimpleNamespace(limit=9))
+    value=store.identity({},dict(input_sha256='fixture'),dict(sha256='fixture'),7,{},ledger,FixtureBackend)
+    for package in ['core','geometry','kinematics','planning','optimization/strategies','providers',
+                    'benchmarks/industrial_kitting','benchmarks/dual_robot_assembly']:
+        paths=list((ROOT/'src/thesis'/package).rglob('*.py'));assert paths
+        for path in paths:assert value['runtime_sha256'][str(path)]==hashlib.sha256(path.read_bytes()).hexdigest()

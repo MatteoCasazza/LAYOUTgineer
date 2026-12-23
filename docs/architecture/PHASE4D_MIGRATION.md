@@ -54,3 +54,27 @@ checkpoint contracts. Group C qualified 58 new tests and 136 selected original
 tests, with the baseline skip/subtests retained. Current source pin closure now
 includes geometry/kinematics/planning; historical checkpoint migration remains
 strict and no file was converted or resumed.
+
+
+Group D relocates Random, Genetic and VLM search implementations unchanged into
+`optimization/strategies`, together with the versioned GAIndustrial mechanics.
+Registry imports canonical strategies; old modules alias the same objects.
+GAIndustrial is not added as a generic registry method: its Case2 genotype,
+complete/replay-only parent eligibility and campaign accounting stay distinct.
+Historical GA variants/selection/population policies remain at their versioned
+owners. Optimizer checkpoint state machines still live at their existing paths.
+
+Gemini structured transport and immutable image payload move to `providers`;
+old llm imports remain aliases. Prompt/schema/RCP/feedback/visual construction
+remains in versioned proposers/experiment owners. Provider logic has no benchmark
+geometry or evaluator dependency. Retry/telemetry/model configuration bodies are
+unchanged. Current source pin closure includes strategy/provider implementation
+files; old manifest/checkpoint identities and strict checks are not rewritten.
+New golden tests compare full search results, callbacks, mutation/sampling traces,
+feedback calls and Random checkpoint streams against frozen baseline source.
+
+Group D: 75 new tests and 136 qualified original contract tests passed. The first
+new VLM golden fixture used candidate_metadata instead of the proposer metadata
+field; it failed on the frozen baseline before reaching relocated code. Only
+that NEW fixture was corrected. Raw failed and successful receipts are preserved.
+No algorithm, historical assertion, prompt, schema or provider setting changed.

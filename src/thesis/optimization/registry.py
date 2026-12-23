@@ -1,12 +1,12 @@
 from thesis.core.interfaces import OptimizationProblem
 from thesis.core.results import REQUIRED_RESULT_KEYS, validate_optimization_result
-from thesis.optimization.random_search import (
+from thesis.optimization.strategies.random import (
     run_random_search,
 )
-from thesis.optimization.genetic_search import (
+from thesis.optimization.strategies.genetic import (
     run_genetic_search,
 )
-from thesis.optimization.vlm_search import (
+from thesis.optimization.strategies.vlm import (
     run_vlm_search,
 )
 

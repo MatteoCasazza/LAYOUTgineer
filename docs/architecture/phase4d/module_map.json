@@ -165,5 +165,41 @@
     "new": "src/thesis/planning/dual_robot_assembly/detour_v1.py",
     "kind": "relocated",
     "baseline": "54c23e8"
+  },
+  {
+    "old": "src/thesis/optimization/random_search.py",
+    "new": "src/thesis/optimization/strategies/random.py",
+    "kind": "relocated",
+    "baseline": "54c23e8"
+  },
+  {
+    "old": "src/thesis/optimization/genetic_search.py",
+    "new": "src/thesis/optimization/strategies/genetic.py",
+    "kind": "relocated",
+    "baseline": "54c23e8"
+  },
+  {
+    "old": "src/thesis/optimization/vlm_search.py",
+    "new": "src/thesis/optimization/strategies/vlm.py",
+    "kind": "relocated",
+    "baseline": "54c23e8"
+  },
+  {
+    "old": "src/thesis/experiments/ga_industrial_case2_v1.py",
+    "new": "src/thesis/optimization/strategies/ga_industrial_v1.py",
+    "kind": "relocated",
+    "baseline": "54c23e8"
+  },
+  {
+    "old": "src/thesis/llm/gemini_structured_generator.py",
+    "new": "src/thesis/providers/gemini.py",
+    "kind": "relocated",
+    "baseline": "54c23e8"
+  },
+  {
+    "old": "src/thesis/llm/image_attachment.py",
+    "new": "src/thesis/providers/images.py",
+    "kind": "relocated",
+    "baseline": "54c23e8"
   }
 ]

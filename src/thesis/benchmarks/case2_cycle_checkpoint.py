@@ -23,7 +23,7 @@ def identity(candidate, domain, profile, seed, policy, ledger, backend):
              ROOT/'src/thesis/evaluator/waypoint_motion_validator.py']
     files += list((ROOT/"src/thesis/simulation").rglob("*.py"))
     files += list((ROOT/"src/thesis/persistence").rglob("*.py"))
-    for package in ("benchmarks/industrial_kitting", "benchmarks/dual_robot_assembly", "core", "geometry", "kinematics", "planning"):
+    for package in ("benchmarks/industrial_kitting", "benchmarks/dual_robot_assembly", "core", "geometry", "kinematics", "planning", "optimization/strategies", "providers"):
         files += list((ROOT/"src/thesis"/package).rglob("*.py"))
     files += [ROOT/"src/thesis/proposers/rcp_resources.py",
               ROOT/"src/thesis/benchmarks/industrial_kitting_pybullet.py"]

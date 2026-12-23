@@ -13,7 +13,7 @@ from thesis.optimization.registry import (
     run_optimizer,
     supported_methods,
 )
-from thesis.llm.gemini_structured_generator import (
+from thesis.providers.gemini import (
     GeminiStructuredGenerator,
 )
 from thesis.proposers.industrial_kitting_vlm_proposer import (
