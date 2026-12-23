@@ -151,3 +151,27 @@ def test_cli_result_inspection_only_emits_allowed_fields(tmp_path,capsys):
     assert main(['inspect-result',str(path)])==0
     row=json.loads(capsys.readouterr().out)
     assert row['fields']=={'J':None,'fixture_only':True} and 'provider_private' not in str(row)
+
+
+
+def test_runtime_preparation_refuses_original_base_environment(tmp_path,monkeypatch):
+    import sys
+    from layoutgineer.installation import prepare_runtime,InstallationError
+    monkeypatch.setattr(sys,'prefix',sys.base_prefix)
+    with pytest.raises(InstallationError,match='dedicated venv'):prepare_runtime(tmp_path)
+    assert list(tmp_path.iterdir())==[]
+
+
+def test_runtime_exact_write_never_overwrites(tmp_path):
+    from layoutgineer.installation import _write_exact,InstallationError
+    path=tmp_path/'owned';_write_exact(path,b'first');before=path.stat().st_mtime_ns
+    _write_exact(path,b'first');assert path.stat().st_mtime_ns==before
+    with pytest.raises(InstallationError):_write_exact(path,b'different')
+    assert path.read_bytes()==b'first'
+
+
+
+def test_case2_cli_never_uses_implicit_downloads(tmp_path,monkeypatch,capsys):
+    monkeypatch.delenv('LAYOUTGINEER_RCP_CONTRACT',raising=False)
+    with pytest.raises(SystemExit) as exc:main(['validate-layout',str(tmp_path/'not-read.json'),'--benchmark','dual-robot-assembly'])
+    assert exc.value.code==2 and 'no Downloads fallback' in capsys.readouterr().err

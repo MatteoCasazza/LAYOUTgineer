@@ -1,6 +1,7 @@
 """Offline CLI. No command starts a campaign, physics, recovery or provider request."""
 import argparse
 import json
+import os
 from pathlib import Path
 import random
 from . import __version__
@@ -43,7 +44,8 @@ def main(argv=None):
     commands=parser.add_subparsers(dest='command',required=True)
     commands.add_parser('benchmarks',help='List benchmarks and actual qualification scope')
     resources=commands.add_parser('resources',help='Verify external asset identities without simulation')
-    resources.add_argument('action',choices=['check'])
+    resources.add_argument('action',choices=['check','prepare-runtime'])
+    resources.add_argument('--source-root',type=Path)
     resources.add_argument('--config',type=Path);resources.add_argument('--group',choices=['case1','case2'])
     candidate=commands.add_parser('candidate',help='One offline input; no optimizer or feasibility claim')
     candidate.add_argument('action',choices=['sample','reference']);candidate.add_argument('--benchmark',choices=['industrial-kitting','dual-robot-assembly'],required=True)
@@ -62,6 +64,10 @@ def main(argv=None):
     try:
         if args.command=='benchmarks':_emit({'benchmarks':BENCHMARKS});return 0
         if args.command=='resources':
+            if args.action=='prepare-runtime':
+                if args.source_root is None:raise ValueError('prepare-runtime requires an explicit --source-root')
+                from .installation import prepare_runtime
+                _emit(prepare_runtime(args.source_root,config=args.config));return 0
             from .resources import ResourceManager
             manager=ResourceManager(config_file=args.config.resolve() if args.config else None,manifest=resource_manifest().resolve())
             rows=manager.validate(args.group);_emit({'resources':rows})
@@ -77,6 +83,8 @@ def main(argv=None):
                 value=json.loads((files('thesis.configs')/'case2_cycle_nominal_candidate_v2.json').read_text('utf-8'))
             _emit(dict(fixture_only=True,candidate=value,seed=args.seed,scope='offline input, not feasibility or scientific result'),args.output);return 0
         if args.command=='validate-layout':
+            if args.benchmark=='dual-robot-assembly' and os.environ.get('LAYOUTGINEER_RCP_CONTRACT')!='fanuc_resources_v1':
+                raise ValueError('Case2 CLI requires LAYOUTGINEER_RCP_CONTRACT=fanuc_resources_v1 and explicit resources; no Downloads fallback')
             value=_candidate(json.loads(args.layout.read_text('utf-8-sig')))
             if args.benchmark=='industrial-kitting':
                 from .benchmarks.industrial_kitting.domain import validate_layout_domain

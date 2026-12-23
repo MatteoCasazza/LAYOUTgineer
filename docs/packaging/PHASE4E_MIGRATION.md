@@ -56,3 +56,15 @@ checkpoint example. New contract plans hash logical inputs/current code/support
 references/environment separately from physical locators; they ALWAYS declare
 execution_qualified=False and never dispatch a campaign. Historical Case1 V2
 freeze/hash guards and stored manifests/checkpoints remain unchanged.
+
+Group D provides explicit installed-runtime preparation only inside a dedicated
+Windows wheel-installed venv. It refuses base/original/editable targets, validates
+all 122 inputs before copying, preserves immutable existing bytes and uses source
+junctions only to code inside that SAME installation. No asset ships in wheels.
+146 checked support files supply the old literal filesystem closure; source and
+model pins are not edited. A fresh installed venv successfully validates all 122
+resources and runs Case1 sampling/domain checks, Case2 reference/domain checks,
+offline example and result inspection from an external CWD. Fresh process import
+orders and Windows spawn preserve shared class and trusted legacy pickle identity.
+Repeat preparation is byte-idempotent. Runtime preparation is not scientific
+campaign authorization. Case2 CLI refuses implicit legacy/Downloads resolution.
