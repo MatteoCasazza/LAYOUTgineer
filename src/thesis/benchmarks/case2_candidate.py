@@ -8,7 +8,7 @@ import hashlib
 import json
 import math
 
-from thesis.experiments.industrial_kitting_visual_input import canonical_json_bytes
+from thesis.persistence.serialization import canonical_json_bytes
 
 SCHEMA = 'case2_candidate_v1'
 TASKS = tuple(f'P{i}' for i in range(1, 8))

@@ -1,0 +1,222 @@
+{
+  "baseline": "54c23e8",
+  "modules": {
+    "src/thesis/optimization/random_search.py": {
+      "file_sha256": "ba724e36676097f91742db197176ab0a4fee258648736ced01074e854e115f4c",
+      "definitions": {
+        "run_random_search": "65b684881f88610bc5c67a5580fd7f4fe75809dc7e2edfcb1bdb64dfebfcd30d"
+      },
+      "source": "import copy\n\nfrom thesis.optimization.random_checkpoint import (\n    best_from_records, encode_rng, new_checkpoint, restore_rng, validate_checkpoint,\n)\n\n\ndef run_random_search(\n    problem, *, budget, seed, on_evaluation=None, resume_state=None, on_checkpoint=None,\n):\n    \"\"\"Random minimizer; checkpointed evaluations include infeasible candidates.\"\"\"\n    budget, seed = int(budget), int(seed)\n    if budget <= 0:\n        raise ValueError(\"budget must be positive.\")\n    state = validate_checkpoint(\n        resume_state if resume_state is not None else new_checkpoint(budget, seed),\n        budget=budget, seed=seed,\n    )\n    rng = restore_rng(state[\"rng\"])\n\n    def publish():\n        validate_checkpoint(state, budget=budget, seed=seed)\n        if on_checkpoint is not None:\n            on_checkpoint(copy.deepcopy(state))\n\n    while state[\"completed_evaluations\"] < budget:\n        if state[\"pending_candidate\"] is None:\n            state[\"pending_candidate\"] = problem.sample_candidate(rng)\n            state[\"rng\"] = encode_rng(rng)\n            state[\"operation\"] = \"candidate_pending\"\n        # Persist pending candidate and advanced RNG before every evaluator call.\n        publish()\n        candidate = copy.deepcopy(state[\"pending_candidate\"])\n        evaluation = problem.evaluate(candidate)\n        objective = problem.objective_value(evaluation)\n        if objective is not None:\n            objective = float(objective)\n        best_objective = state[\"best\"][\"best_objective\"]\n        if objective is not None and (best_objective is None or objective < best_objective):\n            best_objective = objective\n        record = {\n            \"evaluation_index\": state[\"completed_evaluations\"] + 1,\n            \"candidate\": candidate, \"evaluation\": evaluation, \"objective\": objective,\n            \"best_objective_so_far\": best_objective,\n        }\n        # Assemble the complete post-evaluation state before publishing it.\n        completed = copy.deepcopy(state)\n        completed[\"records\"].append(record)\n        completed[\"completed_evaluations\"] += 1\n        completed[\"best\"] = best_from_records(completed[\"records\"])\n        completed[\"pending_candidate\"] = None\n        completed[\"operation\"] = (\n            \"complete\" if completed[\"completed_evaluations\"] == budget else \"ready\"\n        )\n        state = completed\n        publish()\n        if on_evaluation is not None:\n            on_evaluation(copy.deepcopy(record))\n\n    return {\"method\": \"random\", \"seed\": seed, \"budget\": budget,\n            \"records\": state[\"records\"], **state[\"best\"]}\n"
+    },
+    "src/thesis/optimization/genetic_search.py": {
+      "file_sha256": "91aeab6e27585f18affba5e1cdc8b998beb41e9cd252db72f5f3883481c8fd40",
+      "definitions": {
+        "_validate_config": "c5cc74a878fa6cb9c49f147f708794bc35110728f7c9e7b4484d1064deaab335",
+        "_feasible_individuals": "2e4bf4914ab92be4aceb74045f50b78034f55d5c6d3c7308daa82c3c9c5ce52c",
+        "_choose_parent": "9c34e58b71fd08038ad18b393584fb240360d9d07cdb454e30b5dab87643416c",
+        "_make_child": "f1dce2aa4cf2f9dfe538555247ee71f97c3a62004081893375404db73c04f7d5",
+        "run_genetic_search": "b8b4e4bcb16e28c0e8939a0aa6e8a9c273b8909be48f3e991e370f646b0b86c6"
+      },
+      "source": "import copy\r\nimport random\r\n\r\n\r\ndef _validate_config(\r\n    *,\r\n    budget,\r\n    population_size,\r\n    tournament_size,\r\n    mutation_probability,\r\n    mutation_fraction,\r\n):\r\n    budget = int(budget)\r\n    population_size = int(population_size)\r\n    tournament_size = int(tournament_size)\r\n\r\n    mutation_probability = float(\r\n        mutation_probability\r\n    )\r\n    mutation_fraction = float(\r\n        mutation_fraction\r\n    )\r\n\r\n    if budget <= 0:\r\n        raise ValueError(\r\n            \"budget must be positive.\"\r\n        )\r\n\r\n    if population_size <= 0:\r\n        raise ValueError(\r\n            \"population_size must be positive.\"\r\n        )\r\n\r\n    if population_size > budget:\r\n        raise ValueError(\r\n            \"population_size cannot exceed budget.\"\r\n        )\r\n\r\n    if tournament_size <= 0:\r\n        raise ValueError(\r\n            \"tournament_size must be positive.\"\r\n        )\r\n\r\n    if not (\r\n        0.0\r\n        <= mutation_probability\r\n        <= 1.0\r\n    ):\r\n        raise ValueError(\r\n            \"mutation_probability must be in [0, 1].\"\r\n        )\r\n\r\n    if mutation_fraction < 0.0:\r\n        raise ValueError(\r\n            \"mutation_fraction must be non-negative.\"\r\n        )\r\n\r\n    return {\r\n        \"budget\": budget,\r\n        \"population_size\": population_size,\r\n        \"tournament_size\": tournament_size,\r\n        \"mutation_probability\": (\r\n            mutation_probability\r\n        ),\r\n        \"mutation_fraction\": (\r\n            mutation_fraction\r\n        ),\r\n    }\r\n\r\n\r\ndef _feasible_individuals(\r\n    population,\r\n):\r\n    return [\r\n        individual\r\n        for individual in population\r\n        if individual[\r\n            \"objective\"\r\n        ] is not None\r\n    ]\r\n\r\n\r\ndef _choose_parent(\r\n    population,\r\n    rng,\r\n    tournament_size,\r\n):\r\n    feasible = (\r\n        _feasible_individuals(\r\n            population\r\n        )\r\n    )\r\n\r\n    source = (\r\n        feasible\r\n        if feasible\r\n        else population\r\n    )\r\n\r\n    if not source:\r\n        raise RuntimeError(\r\n            \"Cannot select a parent from \"\r\n            \"an empty population.\"\r\n        )\r\n\r\n    k = min(\r\n        tournament_size,\r\n        len(source),\r\n    )\r\n\r\n    contestants = rng.sample(\r\n        source,\r\n        k,\r\n    )\r\n\r\n    if feasible:\r\n        return min(\r\n            contestants,\r\n            key=lambda individual: float(\r\n                individual[\r\n                    \"objective\"\r\n                ]\r\n            ),\r\n        )\r\n\r\n    return rng.choice(\r\n        contestants\r\n    )\r\n\r\n\r\ndef _make_child(\r\n    problem,\r\n    population,\r\n    rng,\r\n    *,\r\n    tournament_size,\r\n    mutation_probability,\r\n    mutation_fraction,\r\n):\r\n    feasible = (\r\n        _feasible_individuals(\r\n            population\r\n        )\r\n    )\r\n\r\n    parent_a = _choose_parent(\r\n        population,\r\n        rng,\r\n        tournament_size,\r\n    )\r\n\r\n    if len(feasible) >= 2:\r\n        parent_b = _choose_parent(\r\n            population,\r\n            rng,\r\n            tournament_size,\r\n        )\r\n\r\n        candidate = (\r\n            problem.search_space.crossover(\r\n                parent_a[\"candidate\"],\r\n                parent_b[\"candidate\"],\r\n                rng,\r\n            )\r\n        )\r\n    else:\r\n        candidate = copy.deepcopy(\r\n            parent_a[\r\n                \"candidate\"\r\n            ]\r\n        )\r\n\r\n    return problem.search_space.mutate(\r\n        candidate,\r\n        rng,\r\n        mutation_probability=(\r\n            mutation_probability\r\n        ),\r\n        mutation_fraction=(\r\n            mutation_fraction\r\n        ),\r\n    )\r\n\r\n\r\ndef run_genetic_search(\r\n    problem,\r\n    *,\r\n    budget,\r\n    seed,\r\n    population_size,\r\n    tournament_size,\r\n    mutation_probability,\r\n    mutation_fraction,\r\n    on_evaluation=None,\r\n):\r\n    \"\"\"\r\n    Generic generational genetic-search minimizer.\r\n\r\n    Required problem interface:\r\n        problem.sample_candidate(rng)\r\n        problem.evaluate(candidate)\r\n        problem.objective_value(evaluation)\r\n        problem.search_space.crossover(...)\r\n        problem.search_space.mutate(...)\r\n\r\n    Budget semantics:\r\n        Every call to problem.evaluate() consumes one evaluation,\r\n        including infeasible candidates.\r\n\r\n    Selection semantics:\r\n        - if feasible individuals exist, parents are selected only\r\n          among feasible individuals by tournament selection;\r\n        - if none are feasible, parents are sampled from the current\r\n          population;\r\n        - crossover is used when at least two feasible individuals\r\n          exist;\r\n        - otherwise mutation starts from one selected parent.\r\n\r\n    There is no forced elitism. Global best is retained only for\r\n    reporting.\r\n    \"\"\"\r\n\r\n    config = _validate_config(\r\n        budget=budget,\r\n        population_size=population_size,\r\n        tournament_size=tournament_size,\r\n        mutation_probability=(\r\n            mutation_probability\r\n        ),\r\n        mutation_fraction=(\r\n            mutation_fraction\r\n        ),\r\n    )\r\n\r\n    budget = config[\r\n        \"budget\"\r\n    ]\r\n    population_size = config[\r\n        \"population_size\"\r\n    ]\r\n    tournament_size = config[\r\n        \"tournament_size\"\r\n    ]\r\n    mutation_probability = config[\r\n        \"mutation_probability\"\r\n    ]\r\n    mutation_fraction = config[\r\n        \"mutation_fraction\"\r\n    ]\r\n\r\n    if not hasattr(\r\n        problem,\r\n        \"search_space\",\r\n    ):\r\n        raise TypeError(\r\n            \"Genetic search requires \"\r\n            \"problem.search_space.\"\r\n        )\r\n\r\n    rng = random.Random(\r\n        int(seed)\r\n    )\r\n\r\n    records = []\r\n\r\n    best_candidate = None\r\n    best_evaluation = None\r\n    best_objective = None\r\n    best_evaluation_index = None\r\n\r\n    evaluation_index = 0\r\n    generation = 0\r\n\r\n    def evaluate_candidate(\r\n        candidate,\r\n        *,\r\n        phase,\r\n        generation_number,\r\n    ):\r\n        nonlocal evaluation_index\r\n        nonlocal best_candidate\r\n        nonlocal best_evaluation\r\n        nonlocal best_objective\r\n        nonlocal best_evaluation_index\r\n\r\n        evaluation_index += 1\r\n\r\n        evaluation = problem.evaluate(\r\n            candidate\r\n        )\r\n\r\n        objective = problem.objective_value(\r\n            evaluation\r\n        )\r\n\r\n        if objective is not None:\r\n            objective = float(\r\n                objective\r\n            )\r\n\r\n            if (\r\n                best_objective is None\r\n                or objective\r\n                < best_objective\r\n            ):\r\n                best_candidate = (\r\n                    copy.deepcopy(\r\n                        candidate\r\n                    )\r\n                )\r\n                best_evaluation = (\r\n                    copy.deepcopy(\r\n                        evaluation\r\n                    )\r\n                )\r\n                best_objective = objective\r\n                best_evaluation_index = (\r\n                    evaluation_index\r\n                )\r\n\r\n        individual = {\r\n            \"candidate\": candidate,\r\n            \"evaluation\": evaluation,\r\n            \"objective\": objective,\r\n        }\r\n\r\n        record = {\r\n            \"evaluation_index\": (\r\n                evaluation_index\r\n            ),\r\n            \"generation\": int(\r\n                generation_number\r\n            ),\r\n            \"phase\": phase,\r\n            \"candidate\": candidate,\r\n            \"evaluation\": evaluation,\r\n            \"objective\": objective,\r\n            \"best_objective_so_far\": (\r\n                best_objective\r\n            ),\r\n        }\r\n\r\n        records.append(\r\n            record\r\n        )\r\n\r\n        if on_evaluation is not None:\r\n            on_evaluation(\r\n                record\r\n            )\r\n\r\n        return individual\r\n\r\n    population = []\r\n\r\n    for _ in range(\r\n        population_size\r\n    ):\r\n        candidate = (\r\n            problem.sample_candidate(\r\n                rng\r\n            )\r\n        )\r\n\r\n        individual = evaluate_candidate(\r\n            candidate,\r\n            phase=\"initial_population\",\r\n            generation_number=0,\r\n        )\r\n\r\n        population.append(\r\n            individual\r\n        )\r\n\r\n    while evaluation_index < budget:\r\n        generation += 1\r\n\r\n        remaining_budget = (\r\n            budget\r\n            - evaluation_index\r\n        )\r\n\r\n        offspring_count = min(\r\n            population_size,\r\n            remaining_budget,\r\n        )\r\n\r\n        offspring = []\r\n\r\n        for _ in range(\r\n            offspring_count\r\n        ):\r\n            candidate = _make_child(\r\n                problem,\r\n                population,\r\n                rng,\r\n                tournament_size=(\r\n                    tournament_size\r\n                ),\r\n                mutation_probability=(\r\n                    mutation_probability\r\n                ),\r\n                mutation_fraction=(\r\n                    mutation_fraction\r\n                ),\r\n            )\r\n\r\n            individual = (\r\n                evaluate_candidate(\r\n                    candidate,\r\n                    phase=\"offspring\",\r\n                    generation_number=(\r\n                        generation\r\n                    ),\r\n                )\r\n            )\r\n\r\n            offspring.append(\r\n                individual\r\n            )\r\n\r\n        if offspring_count == (\r\n            population_size\r\n        ):\r\n            population = offspring\r\n\r\n        else:\r\n            # The final generation may be partial because the\r\n            # evaluation budget is authoritative. No further parent\r\n            # selection occurs after the budget is exhausted.\r\n            population = offspring\r\n\r\n    return {\r\n        \"method\": \"ga\",\r\n        \"seed\": int(seed),\r\n        \"budget\": budget,\r\n        \"records\": records,\r\n        \"best_candidate\": (\r\n            best_candidate\r\n        ),\r\n        \"best_evaluation\": (\r\n            best_evaluation\r\n        ),\r\n        \"best_objective\": (\r\n            best_objective\r\n        ),\r\n        \"best_evaluation_index\": (\r\n            best_evaluation_index\r\n        ),\r\n        \"config\": {\r\n            \"population_size\": (\r\n                population_size\r\n            ),\r\n            \"tournament_size\": (\r\n                tournament_size\r\n            ),\r\n            \"mutation_probability\": (\r\n                mutation_probability\r\n            ),\r\n            \"mutation_fraction\": (\r\n                mutation_fraction\r\n            ),\r\n        },\r\n        \"completed_generations\": (\r\n            generation\r\n        ),\r\n    }"
+    },
+    "src/thesis/optimization/vlm_search.py": {
+      "file_sha256": "118ef676b0ff1fdc133dd00efddadc5b6d9c85d9b2edfb54b74ae7a1ca839c5f",
+      "definitions": {
+        "_validate_config": "383cc9364ff082b2e8ec477d4ef7bff8c4c9f02a42d409b68b61a4cc8985a46c",
+        "_select_previous_generation_feedback": "64125b65092c35845734ef1e5a90f1a1a6c39be07fe0f17b5ddae3dd898d7d5f",
+        "_normalize_proposer_output": "c0455d76d984d90bc8591fc527fa556cef74ec0ebc7e953a23dfd4a9c92d1b6a",
+        "run_vlm_search": "e3ae2be77ee7beb61f5d87558bda4c356f3e92797aa66638ead7f6f8a85d749a"
+      },
+      "source": "import copy\r\n\r\n\r\ndef _validate_config(\r\n    *,\r\n    budget,\r\n    batch_size,\r\n    top_k,\r\n    max_failed,\r\n):\r\n    budget = int(budget)\r\n    batch_size = int(batch_size)\r\n    top_k = int(top_k)\r\n    max_failed = int(max_failed)\r\n\r\n    if budget <= 0:\r\n        raise ValueError(\r\n            \"budget must be positive.\"\r\n        )\r\n\r\n    if batch_size <= 0:\r\n        raise ValueError(\r\n            \"batch_size must be positive.\"\r\n        )\r\n\r\n    if top_k <= 0:\r\n        raise ValueError(\r\n            \"top_k must be positive.\"\r\n        )\r\n\r\n    if max_failed < 0:\r\n        raise ValueError(\r\n            \"max_failed must be non-negative.\"\r\n        )\r\n\r\n    return {\r\n        \"budget\": budget,\r\n        \"batch_size\": batch_size,\r\n        \"top_k\": top_k,\r\n        \"max_failed\": max_failed,\r\n    }\r\n\r\n\r\ndef _select_previous_generation_feedback(\r\n    previous_generation,\r\n    *,\r\n    top_k,\r\n    max_failed,\r\n):\r\n    \"\"\"\r\n    Parents come only from the immediately previous generation.\r\n\r\n    Feasible candidates may become parents.\r\n    Failed candidates are negative examples only.\r\n    \"\"\"\r\n\r\n    feasible = [\r\n        item\r\n        for item in previous_generation\r\n        if item[\"objective\"] is not None\r\n    ]\r\n\r\n    feasible = sorted(\r\n        feasible,\r\n        key=lambda item: float(\r\n            item[\"objective\"]\r\n        ),\r\n    )\r\n\r\n    parents = feasible[\r\n        :top_k\r\n    ]\r\n\r\n    failed = [\r\n        item\r\n        for item in previous_generation\r\n        if item[\"objective\"] is None\r\n    ][\r\n        :max_failed\r\n    ]\r\n\r\n    return parents, failed\r\n\r\n\r\ndef _normalize_proposer_output(\r\n    output,\r\n):\r\n    \"\"\"\r\n    Accept either:\r\n        - a plain list of candidates;\r\n        - a richer proposal batch with candidate/generation metadata.\r\n\r\n    Metadata is never passed to problem.evaluate().\r\n    \"\"\"\r\n\r\n    if (\r\n        isinstance(output, dict)\r\n        and \"candidates\" in output\r\n    ):\r\n        raw_candidates = list(\r\n            output[\"candidates\"]\r\n        )\r\n\r\n        generation_metadata = dict(\r\n            output.get(\r\n                \"generation_metadata\",\r\n                {},\r\n            )\r\n            or {}\r\n        )\r\n    else:\r\n        raw_candidates = list(\r\n            output\r\n        )\r\n\r\n        generation_metadata = {}\r\n\r\n    normalized = []\r\n\r\n    for item in raw_candidates:\r\n        if (\r\n            isinstance(item, dict)\r\n            and \"candidate\" in item\r\n            and \"metadata\" in item\r\n        ):\r\n            candidate = item[\r\n                \"candidate\"\r\n            ]\r\n\r\n            candidate_metadata = dict(\r\n                item.get(\r\n                    \"metadata\",\r\n                    {},\r\n                )\r\n                or {}\r\n            )\r\n        else:\r\n            candidate = item\r\n            candidate_metadata = {}\r\n\r\n        normalized.append(\r\n            {\r\n                \"candidate\": candidate,\r\n                \"candidate_metadata\": (\r\n                    candidate_metadata\r\n                ),\r\n            }\r\n        )\r\n\r\n    return (\r\n        normalized,\r\n        generation_metadata,\r\n    )\r\n\r\n\r\ndef run_vlm_search(\r\n    problem,\r\n    *,\r\n    budget,\r\n    seed,\r\n    proposer,\r\n    batch_size,\r\n    top_k,\r\n    max_failed,\n    on_evaluation=None,\n    resume_state=None,\n    on_checkpoint=None,\n    checkpoint_context=None,\n):\r\n    \"\"\"\r\n    Generic VLM-guided iterative search minimizer.\r\n\r\n    Required problem interface:\r\n        problem.evaluate(candidate)\r\n        problem.objective_value(evaluation)\r\n\r\n    Required proposer interface:\r\n        proposer.propose_initial(\r\n            problem=...,\r\n            count=...,\r\n            seed=...,\r\n        )\r\n\r\n        proposer.propose_refined(\r\n            problem=...,\r\n            parents=...,\r\n            failed=...,\r\n            generation=...,\r\n            count=...,\r\n            seed=...,\r\n        )\r\n\r\n    Evolution policy:\r\n        - initial generation is produced by the proposer;\r\n        - later generations use feasible top-k parents only from the\r\n          immediately previous generation;\r\n        - failed candidates are supplied only as negative examples;\r\n        - global best is retained only for reporting;\r\n        - no elite is automatically inserted into later generations.\r\n\r\n    Every evaluated candidate consumes one unit of budget.\r\n    \"\"\"\r\n\r\n    config = _validate_config(\r\n        budget=budget,\r\n        batch_size=batch_size,\r\n        top_k=top_k,\r\n        max_failed=max_failed,\r\n    )\r\n\r\n    budget = config[\"budget\"]\r\n    batch_size = config[\r\n        \"batch_size\"\r\n    ]\r\n    top_k = config[\"top_k\"]\r\n    max_failed = config[\r\n        \"max_failed\"\r\n    ]\r\n    seed = int(seed)\n\n    if resume_state is not None or on_checkpoint is not None:\n        from thesis.optimization.vlm_checkpoint import run_checkpointed_search\n\n        return run_checkpointed_search(\n            problem, budget=budget, seed=seed, proposer=proposer,\n            config={\"batch_size\": batch_size, \"top_k\": top_k, \"max_failed\": max_failed},\n            resume_state=resume_state, on_checkpoint=on_checkpoint,\n            on_evaluation=on_evaluation, context=checkpoint_context,\n        )\n\r\n    records = []\r\n    generation_history = []\r\n\r\n    best_candidate = None\r\n    best_evaluation = None\r\n    best_objective = None\r\n    best_evaluation_index = None\r\n\r\n    evaluation_index = 0\r\n    generation = 0\r\n    previous_generation = []\r\n\r\n    while evaluation_index < budget:\r\n        remaining_budget = (\r\n            budget\r\n            - evaluation_index\r\n        )\r\n\r\n        generation_size = min(\r\n            batch_size,\r\n            remaining_budget,\r\n        )\r\n\r\n        if generation == 0:\r\n            candidates = (\r\n                proposer.propose_initial(\r\n                    problem=problem,\r\n                    count=generation_size,\r\n                    seed=seed,\r\n                )\r\n            )\r\n        else:\r\n            (\r\n                parents,\r\n                failed,\r\n            ) = (\r\n                _select_previous_generation_feedback(\r\n                    previous_generation,\r\n                    top_k=top_k,\r\n                    max_failed=max_failed,\r\n                )\r\n            )\r\n\r\n            candidates = (\r\n                proposer.propose_refined(\r\n                    problem=problem,\r\n                    parents=parents,\r\n                    failed=failed,\r\n                    generation=generation,\r\n                    count=generation_size,\r\n                    seed=seed,\r\n                )\r\n            )\r\n\r\n        (\r\n            proposals,\r\n            generation_metadata,\r\n        ) = _normalize_proposer_output(\r\n            candidates\r\n        )\r\n\r\n        if len(proposals) != (\r\n            generation_size\r\n        ):\r\n            raise RuntimeError(\r\n                \"VLM proposer returned \"\r\n                f\"{len(proposals)} candidates, \"\r\n                f\"expected {generation_size}.\"\r\n            )\r\n\r\n        generation_history.append(\r\n            {\r\n                \"generation\": generation,\r\n                \"num_candidates\": len(\r\n                    proposals\r\n                ),\r\n                \"metadata\": copy.deepcopy(\r\n                    generation_metadata\r\n                ),\r\n            }\r\n        )\r\n\r\n        current_generation = []\r\n\r\n        for proposal in proposals:\r\n            candidate = proposal[\r\n                \"candidate\"\r\n            ]\r\n\r\n            candidate_metadata = proposal[\r\n                \"candidate_metadata\"\r\n            ]\r\n            evaluation_index += 1\r\n\r\n            evaluation = (\r\n                problem.evaluate(\r\n                    candidate\r\n                )\r\n            )\r\n\r\n            objective = (\r\n                problem.objective_value(\r\n                    evaluation\r\n                )\r\n            )\r\n\r\n            if objective is not None:\r\n                objective = float(\r\n                    objective\r\n                )\r\n\r\n                if (\r\n                    best_objective is None\r\n                    or objective\r\n                    < best_objective\r\n                ):\r\n                    best_candidate = (\r\n                        copy.deepcopy(\r\n                            candidate\r\n                        )\r\n                    )\r\n                    best_evaluation = (\r\n                        copy.deepcopy(\r\n                            evaluation\r\n                        )\r\n                    )\r\n                    best_objective = (\r\n                        objective\r\n                    )\r\n                    best_evaluation_index = (\r\n                        evaluation_index\r\n                    )\r\n\r\n            individual = {\r\n                \"candidate\": candidate,\r\n                \"candidate_metadata\": copy.deepcopy(\r\n                    candidate_metadata\r\n                ),\r\n                \"evaluation\": evaluation,\r\n                \"objective\": objective,\r\n            }\r\n\r\n            record = {\r\n                \"evaluation_index\": (\r\n                    evaluation_index\r\n                ),\r\n                \"generation\": generation,\r\n                \"candidate\": candidate,\r\n                \"candidate_metadata\": copy.deepcopy(\r\n                    candidate_metadata\r\n                ),\r\n                \"evaluation\": evaluation,\r\n                \"objective\": objective,\r\n                \"best_objective_so_far\": (\r\n                    best_objective\r\n                ),\r\n            }\r\n\r\n            current_generation.append(\r\n                individual\r\n            )\r\n\r\n            records.append(\r\n                record\r\n            )\r\n\r\n            if on_evaluation is not None:\r\n                on_evaluation(\r\n                    record\r\n                )\r\n\r\n        previous_generation = (\r\n            current_generation\r\n        )\r\n\r\n        generation += 1\r\n\r\n    return {\r\n        \"method\": \"vlm\",\r\n        \"seed\": seed,\r\n        \"budget\": budget,\r\n        \"records\": records,\r\n        \"best_candidate\": best_candidate,\r\n        \"best_evaluation\": best_evaluation,\r\n        \"best_objective\": best_objective,\r\n        \"best_evaluation_index\": (\r\n            best_evaluation_index\r\n        ),\r\n        \"config\": {\r\n            \"batch_size\": batch_size,\r\n            \"top_k\": top_k,\r\n            \"max_failed\": max_failed,\r\n        },\r\n        \"completed_generations\": (\r\n            generation\r\n        ),\r\n        \"generation_history\": generation_history,\r\n    }\n"
+    },
+    "src/thesis/experiments/ga_industrial_case2_v1.py": {
+      "file_sha256": "69d8c0a8447c2917f878c1134761c00faa65a3d64d5724768f9164e49bfe508f",
+      "definitions": {
+        "state_json": "4ac3634bc3f594fd1bcbe13fcffd2e83285860766d16491c5e1e359755dfb5e6",
+        "restore": "acce66fbed9836e4d3e685b21c37787ea55c74c9c50e86c9260f5de12b67cb2b",
+        "selectable": "5419a0e7d279a2b80fc2151f7a6a11a0b1a295951f909901f9fc41a49ab43afd",
+        "TraceRNG": "54b395b76481fb69a5a551b0b18f3fd3824be599b74749e3fa2a904fbf7e541c",
+        "SearchSpace": "968c0109f161f7e0dd9e5a34edff84553e6e6c6a24e635b8ce79100b9d7e8971",
+        "propose": "242522784459d505bcab28ebf3df72ce3ea87355ca51c00e79a3cd075804a57d",
+        "validate": "7b1ff352bb86508c2e342f24caa371652e84a3081e87f37d83b054b7b9f80b83"
+      }
+    },
+    "src/thesis/llm/gemini_structured_generator.py": {
+      "file_sha256": "5af308f363922cad3d19e7c32488819a9ec825948a0030c5dd4d2b65fad2649d",
+      "definitions": {
+        "GeminiStructuredGenerator": "2610d17b42836dd6f521a75188402b47f649ad7b9519798cbf29bd462bdd7ef9"
+      }
+    },
+    "src/thesis/llm/image_attachment.py": {
+      "file_sha256": "2829dcf1e72fee1b44a1665e807824d4fe78d6f00d18d3fc49c230b22983cd05",
+      "definitions": {
+        "ImageAttachment": "c40b6bd17253c954c00da8d67680f0e9ec23777d010edb35e464cf6a6d8ce01e"
+      }
+    },
+    "src/thesis/kinematics/ur5e_kinematics.py": {
+      "file_sha256": "afeb2008860202096079b20249a57183b2cb35e78b876b7384d2285b3d4f31fb",
+      "definitions": {
+        "translation_matrix": "22e2b6561e141d1b8de65b8b85daf73ff02a052e5dcf43ae08583a1ec40a396b",
+        "rotation_x": "ea90bc9dc44d18e208521445ddad1604bf357b7e88f56d410fdec1ef82843ea7",
+        "rotation_y": "defa328ad211b28d7acee2f1b2bc167b3d91919b6f0c93917c9c984a4cbc6900",
+        "rotation_z": "0941ebf3243e337de377cdb24fda4833420487c899078ba5eb3666354ad1b1d9",
+        "rpy_matrix": "4a2c50e4d0c800f31842ee29b68624a5f8ca5df3a2ac16d77b4bda0db8e7a5bd",
+        "origin_transform": "b4c7e850406f034d70854ed93deb0871705c62e500e151265069ab3d2c060f2e",
+        "forward_kinematics_tool0": "98343c185ab3de3f9db8db1d0ee57578f1c01b0e183e4c6091ce089e6d925ddc",
+        "tool0_to_tcp_transform": "664cd7831c7133aa1462255f4c8aeecfbf24d8068a8cfe449f431a5175821fd1",
+        "forward_kinematics_tcp": "e798755db0913b06df058791ebdaa507a9d4be100e0a5b5488c501a49bb406d0",
+        "tool0_to_ee_link_transform": "7fafa6e04c59d252f67423f4f0c92726d062e1852c1521b0e09d21d870408ae8",
+        "forward_kinematics_ee_link": "f13c0289f248fd8f249bee72aeacb2c0612696ab044070d146e8be723233efaf"
+      },
+      "source": "import math\r\n\r\nimport numpy as np\r\n\r\n\r\nPI = math.pi\r\n\r\n\r\ndef translation_matrix(x, y, z):\r\n    matrix = np.eye(4, dtype=float)\r\n    matrix[:3, 3] = [x, y, z]\r\n    return matrix\r\n\r\n\r\ndef rotation_x(angle):\r\n    c = math.cos(angle)\r\n    s = math.sin(angle)\r\n\r\n    return np.array(\r\n        [\r\n            [1.0, 0.0, 0.0, 0.0],\r\n            [0.0, c, -s, 0.0],\r\n            [0.0, s, c, 0.0],\r\n            [0.0, 0.0, 0.0, 1.0],\r\n        ],\r\n        dtype=float,\r\n    )\r\n\r\n\r\ndef rotation_y(angle):\r\n    c = math.cos(angle)\r\n    s = math.sin(angle)\r\n\r\n    return np.array(\r\n        [\r\n            [c, 0.0, s, 0.0],\r\n            [0.0, 1.0, 0.0, 0.0],\r\n            [-s, 0.0, c, 0.0],\r\n            [0.0, 0.0, 0.0, 1.0],\r\n        ],\r\n        dtype=float,\r\n    )\r\n\r\n\r\ndef rotation_z(angle):\r\n    c = math.cos(angle)\r\n    s = math.sin(angle)\r\n\r\n    return np.array(\r\n        [\r\n            [c, -s, 0.0, 0.0],\r\n            [s, c, 0.0, 0.0],\r\n            [0.0, 0.0, 1.0, 0.0],\r\n            [0.0, 0.0, 0.0, 1.0],\r\n        ],\r\n        dtype=float,\r\n    )\r\n\r\n\r\ndef rpy_matrix(roll, pitch, yaw):\r\n    \"\"\"\r\n    URDF fixed-axis RPY convention.\r\n    \"\"\"\r\n    return (\r\n        rotation_z(yaw)\r\n        @ rotation_y(pitch)\r\n        @ rotation_x(roll)\r\n    )\r\n\r\n\r\ndef origin_transform(xyz, rpy):\r\n    return (\r\n        translation_matrix(*xyz)\r\n        @ rpy_matrix(*rpy)\r\n    )\r\n\r\n\r\ndef forward_kinematics_tool0(joint_values):\r\n    \"\"\"\r\n    Forward kinematics from UR5e base_link to tool0.\r\n\r\n    The chain is reproduced directly from the URDF used by PyBullet,\r\n    rather than from an independent DH parameter table.\r\n\r\n    joint_values:\r\n        [q1, q2, q3, q4, q5, q6]\r\n    \"\"\"\r\n    if len(joint_values) != 6:\r\n        raise ValueError(\r\n            \"UR5e forward kinematics requires exactly 6 joints.\"\r\n        )\r\n\r\n    q1, q2, q3, q4, q5, q6 = joint_values\r\n\r\n    transform = np.eye(4, dtype=float)\r\n\r\n    # shoulder_pan_joint\r\n    transform = (\r\n        transform\r\n        @ origin_transform(\r\n            [0.0, 0.0, 0.163],\r\n            [0.0, 0.0, 0.0],\r\n        )\r\n        @ rotation_z(q1)\r\n    )\r\n\r\n    # shoulder_lift_joint\r\n    transform = (\r\n        transform\r\n        @ origin_transform(\r\n            [0.0, 0.138, 0.0],\r\n            [0.0, PI / 2.0, 0.0],\r\n        )\r\n        @ rotation_y(q2)\r\n    )\r\n\r\n    # elbow_joint\r\n    transform = (\r\n        transform\r\n        @ origin_transform(\r\n            [0.0, -0.131, 0.425],\r\n            [0.0, 0.0, 0.0],\r\n        )\r\n        @ rotation_y(q3)\r\n    )\r\n\r\n    # wrist_1_joint\r\n    transform = (\r\n        transform\r\n        @ origin_transform(\r\n            [0.0, 0.0, 0.392],\r\n            [0.0, PI / 2.0, 0.0],\r\n        )\r\n        @ rotation_y(q4)\r\n    )\r\n\r\n    # wrist_2_joint\r\n    transform = (\r\n        transform\r\n        @ origin_transform(\r\n            [0.0, 0.127, 0.0],\r\n            [0.0, 0.0, 0.0],\r\n        )\r\n        @ rotation_z(q5)\r\n    )\r\n\r\n    # wrist_3_joint\r\n    transform = (\r\n        transform\r\n        @ origin_transform(\r\n            [0.0, 0.0, 0.1],\r\n            [0.0, 0.0, 0.0],\r\n        )\r\n        @ rotation_y(q6)\r\n    )\r\n\r\n    # wrist_3_link -> tool0\r\n    transform = (\r\n        transform\r\n        @ origin_transform(\r\n            [0.0, 0.1, 0.0],\r\n            [-PI / 2.0, 0.0, 0.0],\r\n        )\r\n    )\r\n\r\n    return transform\r\n\r\n\r\ndef tool0_to_tcp_transform():\r\n    \"\"\"\r\n    Fixed transform from UR5e tool0 to robotiq_hande_end.\r\n    Verified against the PyBullet URDF.\r\n    \"\"\"\r\n    return translation_matrix(\r\n        0.0,\r\n        0.0,\r\n        0.1565,\r\n    )\r\n\r\n\r\ndef forward_kinematics_tcp(joint_values):\r\n    \"\"\"\r\n    Forward kinematics from base_link to robotiq_hande_end.\r\n    \"\"\"\r\n    return (\r\n        forward_kinematics_tool0(joint_values)\r\n        @ tool0_to_tcp_transform()\r\n    )\r\n\r\ndef tool0_to_ee_link_transform():\r\n    \"\"\"\r\n    Fixed transform from tool0 to the UR ee_link.\r\n\r\n    Both frames have the same origin relative to wrist_3_link,\r\n    but different orientations in the URDF.\r\n    \"\"\"\r\n    return (\r\n        rotation_x(PI / 2.0)\r\n        @ rotation_z(PI / 2.0)\r\n    )\r\n\r\n\r\ndef forward_kinematics_ee_link(joint_values):\r\n    \"\"\"\r\n    Forward kinematics from base_link to ee_link.\r\n    \"\"\"\r\n    return (\r\n        forward_kinematics_tool0(joint_values)\r\n        @ tool0_to_ee_link_transform()\r\n    )"
+    },
+    "src/thesis/benchmarks/case2_candidate.py": {
+      "file_sha256": "ab649367737e56940920771787f0127a3d62fc9306fd0352bc266dc0cf66dc25",
+      "definitions": {
+        "CandidateValidationError": "8b1298fe7e19d721b309c57149f4d9fa665f0ac39c429cb864c661c8de1f5459",
+        "exact_keys": "0d418c478771f72edb94c0ed5fc94cc8eb0f3be850080c280d60002c6d33767a",
+        "PlanarPose": "d7c383aa64e68da380a340711620ec91f37c9086ca12aea37144d9cdd1e5eabf",
+        "TaskAssignment": "d7c7e1ce1c58f92e9f9410f95d86cb1ac38a904a325a8a194d988ab5f5f60ee7",
+        "Case2Candidate": "52481e192e1401eb0c466a17ae948a8e0ffc05197f02fb1724ff8574e108586c",
+        "_json_object": "5eb1df47e52a4ca4c6bc377885c6ff394ac331dbdfbb90f9662c35dcf8b66472",
+        "_reject_constant": "3980591bc9a47ec6c53acad43d98ea15c761a3f157407fdd7e257b9cce1a02d2",
+        "parse_case2_candidate": "97515ace231bbea8b42566aace84516854fe8f70a20e28bf1ab3b50cf19b938c"
+      }
+    },
+    "src/thesis/benchmarks/case2_geometry_predicates.py": {
+      "file_sha256": "6494cc859439bc448d877139379fe77866390ae8241694cb8a91c60455ad2c28",
+      "definitions": {
+        "rectangles_overlap": "75f64083ea861611d27b0a9ef2f61a9cd5379869ffd3e149431e83280d3944b5"
+      }
+    },
+    "src/thesis/benchmarks/case2_joint_representations.py": {
+      "file_sha256": "256e85ca4d4747f29a568543e0dc63858964474135f6c717a9bb8cb1c7c8f0dd",
+      "definitions": {
+        "RepresentationQuota": "371cb742177e0d42c993bf4b35e59c98f8787add672edeceea08b1eb6396b422",
+        "equivalent_targets": "acf3d6bb3059716ac6919b2df6296deaffd3d1fc0d30b4ab5fec747747a55705"
+      }
+    },
+    "src/thesis/benchmarks/case2_joint_detour.py": {
+      "file_sha256": "af66e131280f0d42eecd9322dc698044675b14058c12341acff0669bc45f3725",
+      "definitions": {
+        "DetourBudget": "1c69243d877ea58a6c53934598265155890fb57e77c33bcf122e3b503c6d05d4",
+        "_Stop": "3c47fb5e76c3551095226ff854ad8e9948570d879f9e5d59e843832fd7d1fc62",
+        "search_joint_detour": "4b82f463e860f048731c18907b6c9a80e4e9f8ea3f3f7855d0bafaab0f958b62",
+        "connection_row": "2054f4f47274c3e115a3d4798de7e36076d55ed525ba349fbe9bfaeb5c1668ac"
+      }
+    },
+    "src/thesis/benchmarks/industrial_kitting_domain.py": {
+      "file_sha256": "62a2813050cbccf12c2dbd16f8632168aae2913e2966febd2b4e606237a7d94e",
+      "definitions": {
+        "yaw_in_domain": "9da311a546ff21c91d162b4400b7e24d3bb3e8dd018eda6a74179378bd8e503f",
+        "rectangle_corners": "cc66ab781b770b810dea495a836d788b94e2e2c4527f76ec7627221a92ee1415",
+        "_project_polygon": "798394aec98c5261ed44fa654f945aa944a047605c38909dcc36a7791a5a150a",
+        "_rectangle_axes": "ed67e2fed49cc3a3b0e6eb28d73d58458069188f383e4ec023d7744556de48a4",
+        "rectangles_overlap": "2f5d6c536a4f0ca07146187728e9917f61a24d5b252c205983237e13b58f72b0",
+        "circle_rectangle_overlap": "a0b30c439302520c28a8bb9065e6fe0912db66fe9d1603399454f79ed50b5a47",
+        "_resource_footprint": "aacdb534ef9d1ba6ae96f9a5a7d5327428f593c98a35be4983b99c6a74c0365c",
+        "resource_inside_table": "a4b06bb953156b52b6d6e7a143438a2a7472fbdd9eb9ad3e32af8ba8f21cea27",
+        "_footprints_overlap": "4c04b9d1471b13fb960eb449057a08eb96f9643482a9160fad497f4147ee947f",
+        "validate_layout_domain": "b05c37f3c25988446129192482114f2a6712961086aef3a9698fd5e9bd6d4b66"
+      }
+    },
+    "src/thesis/benchmarks/industrial_kitting_layout.py": {
+      "file_sha256": "5ad42285d379a95ff283e6b14e8d6b47544b0328e5edf77c1c76dc80abd4247f",
+      "definitions": {
+        "pose_spec_to_transform": "4365d31ab04df8341f26c5c7ec1076e6414dd3909cd227a1d65995432d238b36",
+        "transform_to_payload": "909e5e66c9f8f6ec7d4f845ce6479774d390d991c7c10833c87b15713a1d04e4",
+        "resolve_optimized_resource_transform": "33aa0385c91ad7d9006799f6830bc1ed7a0c6f32fb3026742f50ac2a6de298e4",
+        "require_candidate_resources": "1038dc1be9c12ccd22157c2e48e98a6b9385bb96ce8e6155fa12f30bffeebc67",
+        "resolve_candidate": "e539bc3605f1a86a9fbb6a79621a3362c95aa7959fb3fc1efb4cb61400fb1cdb"
+      }
+    },
+    "src/thesis/benchmarks/industrial_kitting_objective.py": {
+      "file_sha256": "574a9af1e1e28c81a2110a7fa0f8596b887d9635247b2b5070b00ff31c614c74",
+      "definitions": {
+        "normalize_reference_value": "e44cff5a18d23073c4056133442c9bc37793ad8db19fa6d3202364c6ea3c1c42",
+        "compute_industrial_kitting_objective": "07692c06e42c0afb332580856256ede87faaee4fed5766d56588be944613db94"
+      }
+    },
+    "src/thesis/benchmarks/industrial_kitting_references.py": {
+      "file_sha256": "e5ca7417698a47dbf9b6c1c67a90849d79080fd3aa75c5c9bd9bd7530dcf728c",
+      "definitions": {}
+    },
+    "src/thesis/benchmarks/industrial_kitting_metrics.py": {
+      "file_sha256": "9c43ad49139d043c9f9e370e919119329b2f787203174c120da2a362ad50f7c1",
+      "definitions": {
+        "_rectangle_xy_bounds": "310d56d2be5d4415d0f688ccfd44bf9ce9bea407db73a4e829ad868685b5fb03",
+        "_circle_xy_bounds": "678056bbc3a9ede39e772e5b68b92c5b741b7abbb98c0c914f7bcc55203410b0",
+        "resource_xy_bounds": "f5bfbddc70adbed48f6618a26473b0a7538ff8103202683ad4a5a655bc06334f",
+        "compute_industrial_kitting_workcell_bbox": "56852779710e82dfb5c0e50d6c38a58429d13e3be3892d1bcdb415e016be0edb",
+        "compute_industrial_kitting_workcell_area": "c708d940c716e87cb179ec00dd0871eb5d64d702a733eeec8fe2adeeeb7ea7ec"
+      }
+    },
+    "src/thesis/benchmarks/industrial_kitting_sampling.py": {
+      "file_sha256": "69d74ebdf9f09c634dd0df370f74f6f7705945d52f0b6e5556bbf93899be612c",
+      "definitions": {
+        "resource_center_bounds_for_yaw": "24f6470621b5abb7527317b9cc190dae3832196e406d4b36c162cd5b307f3ffd",
+        "sample_yaw": "df8ad8a49770e78e2b5d20449cb1c687c37d2e9cecf4d63b4390f6ee47a522df",
+        "sample_candidate_in_table_bounds": "e9ab3bd58c2517f36a30aeccf8a988d9493babf40777a3140cf81b62f11cb8ec",
+        "sample_domain_valid_candidate": "8406e359f74884c5d56991a12ca5053f3394432c7f55e1755f9edafcefe010cb",
+        "generate_domain_valid_candidates": "46e56533bf5d57d1eebe4cb09a187e1eae2c648a9de0e1c5418e423c4338be91"
+      }
+    },
+    "src/thesis/benchmarks/industrial_kitting_search_space.py": {
+      "file_sha256": "079d937d7c7eeba9881df1494d099ec4217211252c577ab68d396531a6302fd3",
+      "definitions": {
+        "wrap_yaw": "160baac2463fbf95d9637c31ac9842e36f1b2ed470fb2262fe0cc443c7dd7fcf",
+        "circular_yaw_blend": "23f761aec2a6c18f92f4a87483d95528070da99ebce22e8245423c65064cf2af",
+        "IndustrialKittingSearchSpace": "a609e5afbc78182672ca3f304a8fe52f8bfe67b27dca81ef7b85a2bbf5dae079"
+      }
+    },
+    "src/thesis/benchmarks/industrial_kitting_task.py": {
+      "file_sha256": "bfa699976e23e61a0b2f76970b56b0f0a35d229f40fc553f07e1a36c410101b2",
+      "definitions": {
+        "_mesh_geometry_from_component_spec": "7b251b39a06fa577cb78470af9724527dc6d427e1ccf57b84c08ead1203ea007",
+        "_manipulation_from_component_spec": "6f09d0fa4dbc3322d902f409145ce59b2574d532eb41397bd8df87886422cc2a",
+        "build_industrial_kitting_benchmark_definition": "1cd3b1c9cb0a02872da5b16d0d02c6a724435fd4f5e9727ae89b7460b806c2ee"
+      }
+    },
+    "src/thesis/benchmarks/industrial_kitting_scene.py": {
+      "file_sha256": "6bb353e6b92068ccebc13b0e22aa86825b6d9b021e52398354c41f9dc95c0d9c",
+      "definitions": {
+        "build_industrial_kitting_scene": "4446bfc86b0a96a0bd79e47d35708dd6d875014aee2f77bb8dd20e226482c181"
+      }
+    },
+    "src/thesis/benchmarks/industrial_kitting_waypoints.py": {
+      "file_sha256": "d882798a006144412ac85f123d06d2493295b7d40ecdc6f36770b6febd7a3bdc",
+      "definitions": {
+        "_as_transform": "527a687f2b40ea881e2500a337c0c3d3d61489a5946a2aa0d00e0854e887a286",
+        "_translate_in_world": "3f9c4fc17cd65f7c64670769f48fe5907cb4771e34aadd16e724cbbabfe26ea7",
+        "_waypoint": "4bf8b23af327b537ea5b0fc4f3482ca12322a8886a0ed0279a44f679cdd12102",
+        "build_industrial_kitting_waypoints": "2c7656b030e58908eadf6f74071e4317569e6be00479a131b91d08bd265ccb0f"
+      }
+    },
+    "src/thesis/benchmarks/industrial_kitting_problem.py": {
+      "file_sha256": "7040948c8c52e9b277e65f02a2f9a31329cdefd840c911d098e9af53499c496a",
+      "definitions": {
+        "IndustrialKittingProblem": "cfcba55ef483f66a3e86ed90b606078d624b353f7163a5c3457850a062eba78c"
+      }
+    },
+    "src/thesis/benchmarks/industrial_kitting_benchmark.py": {
+      "file_sha256": "ccc62ba082bd2f098f9941341ead006842c53de1bd1e715e5880f1f4f82ad4d9",
+      "definitions": {
+        "evaluate_industrial_kitting_candidate": "e63cd671a3aed480fe249901d5ff3020dff03aab904b60b47ccfdf97f4adccb4"
+      }
+    },
+    "src/thesis/benchmarks/industrial_kitting_calibration.py": {
+      "file_sha256": "24e671598d924843b9f71b99d17e9c4055b4a38e189913fc42a797c9935558a8",
+      "definitions": {
+        "generate_domain_valid_calibration_candidates": "b17f19ae1177f0431f28f3c1cd3f19b6e562d4672a7dc2fc58e3c9cf8aad0934"
+      }
+    },
+    "src/thesis/optimization/registry.py": {
+      "file_sha256": "56a994facde2d0d6f3186af77dd7f875918cfce651d8fe86d424b9711ebbd691",
+      "definitions": {
+        "supported_methods": "a48cb77e697ffa2d99d74ea62561339da9b16e16d740fedd1ba089a354d229f8",
+        "validate_optimization_result": "334153dc987c3f67254b54c7b77bd496338938aa986f5e5d88b4a118dea8d2d3",
+        "run_optimizer": "d1c900201e02f3131d67aefacca51f10fbe578892dc6ea6950158b8cb5b066a0"
+      }
+    }
+  }
+}
