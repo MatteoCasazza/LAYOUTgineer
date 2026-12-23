@@ -1,0 +1,18 @@
+{
+  "suite": "architecture",
+  "resource_contract": "fanuc_resources_v1",
+  "selectors": [
+    "tests/migration/test_architecture.py"
+  ],
+  "selector_count": 1,
+  "python": "3.10.20",
+  "working_directory": "<TEMP>\\layoutgineer_phase4e_final_fvz8gdw6",
+  "checkout": "<TEMP>\\layoutgineer_phase4e_final_fvz8gdw6\\checkout",
+  "forbidden_roots": [
+    "<ACTIVE_REPOSITORY>",
+    "<ORIGINAL_REPOSITORY>",
+    "<USER_HOME>\\Downloads"
+  ],
+  "start": "2026-12-23T18:32:07.138811+00:00",
+  "environment_changed_globally": false
+}

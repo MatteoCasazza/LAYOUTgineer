@@ -1,0 +1,2377 @@
+{
+  "baseline": "0d27fc3",
+  "current_commit": "5311b9311e6bbec1037fd6c3a91f0ca7c067a5b5",
+  "original_count": 480,
+  "original_checks": [
+    {
+      "path": ".gitattributes",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/electronic_control_box/v2_1/README.md",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/electronic_control_box/v2_1/STEP/P0_lower_enclosure.step",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/electronic_control_box/v2_1/STEP/P1_pcb_mounting_tray.step",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/electronic_control_box/v2_1/STEP/P2_pcb_dummy.step",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/electronic_control_box/v2_1/STEP/P3_terminal_block_A.step",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/electronic_control_box/v2_1/STEP/P4_power_mounting_tray.step",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/electronic_control_box/v2_1/STEP/P5_power_module.step",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/electronic_control_box/v2_1/STEP/P6_terminal_block_B.step",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/electronic_control_box/v2_1/STEP/P7_ventilated_lid.step",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/electronic_control_box/v2_1/STL/P0_lower_enclosure.stl",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/electronic_control_box/v2_1/STL/P1_pcb_mounting_tray.stl",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/electronic_control_box/v2_1/STL/P2_pcb_dummy.stl",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/electronic_control_box/v2_1/STL/P3_terminal_block_A.stl",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/electronic_control_box/v2_1/STL/P4_power_mounting_tray.stl",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/electronic_control_box/v2_1/STL/P5_power_module.stl",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/electronic_control_box/v2_1/STL/P6_terminal_block_B.stl",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/electronic_control_box/v2_1/STL/P7_ventilated_lid.stl",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/electronic_control_box/v2_1/design_manifest.json",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/electronic_control_box/v2_1/electronic_control_box_v2_1_assembly.step",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/electronic_control_box/v2_1/generate_cad.py",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/electronic_control_box/v2_1/validate_v2_1.py",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/electronic_control_box/v2_1/validation_report.json",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/electronic_control_box/v2_1_1/.gitattributes",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/electronic_control_box/v2_1_1/README.md",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/electronic_control_box/v2_1_1/REVISION.diff",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/electronic_control_box/v2_1_1/STEP/P0_lower_enclosure.step",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/electronic_control_box/v2_1_1/STEP/P1_pcb_mounting_tray.step",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/electronic_control_box/v2_1_1/STEP/P2_pcb_dummy.step",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/electronic_control_box/v2_1_1/STEP/P3_terminal_block_A.step",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/electronic_control_box/v2_1_1/STEP/P4_power_mounting_tray.step",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/electronic_control_box/v2_1_1/STEP/P5_power_module.step",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/electronic_control_box/v2_1_1/STEP/P6_terminal_block_B.step",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/electronic_control_box/v2_1_1/STEP/P7_ventilated_lid.step",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/electronic_control_box/v2_1_1/STL/P0_lower_enclosure.stl",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/electronic_control_box/v2_1_1/STL/P1_pcb_mounting_tray.stl",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/electronic_control_box/v2_1_1/STL/P2_pcb_dummy.stl",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/electronic_control_box/v2_1_1/STL/P3_terminal_block_A.stl",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/electronic_control_box/v2_1_1/STL/P4_power_mounting_tray.stl",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/electronic_control_box/v2_1_1/STL/P5_power_module.stl",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/electronic_control_box/v2_1_1/STL/P6_terminal_block_B.stl",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/electronic_control_box/v2_1_1/STL/P7_ventilated_lid.stl",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/electronic_control_box/v2_1_1/design_manifest.json",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/electronic_control_box/v2_1_1/electronic_control_box_v2_1_1_assembly.step",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/electronic_control_box/v2_1_1/generate_cad.py",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/electronic_control_box/v2_1_1/previews/assembly_closed_isometric.png",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/electronic_control_box/v2_1_1/previews/assembly_closed_side_section_gap.png",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/electronic_control_box/v2_1_1/render_previews.py",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/electronic_control_box/v2_1_1/validate_v2_1_1.py",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/electronic_control_box/v2_1_1/validate_vertical_assembly_sweep.py",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/electronic_control_box/v2_1_1/validation_report.json",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/electronic_control_box/v2_1_1/vertical_assembly_sweep_report.json",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/fanuc_proxy/v1/fanuc_collision_proxy_v1.json",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/fanuc_proxy/v1/fanuc_vacuum_tool_v1.json",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/fanuc_proxy/v2/fanuc_vacuum_tool_v2.json",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/task_frames/fanuc_lateral_candidates_v2.json",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/task_frames/task_frame_spec_v1.json",
+      "matched": true
+    },
+    {
+      "path": "assets/case2/task_frames/task_frame_spec_v2.json",
+      "matched": true
+    },
+    {
+      "path": "assets/industrial_kitting/cad/source/07160-12X80.stp",
+      "matched": true
+    },
+    {
+      "path": "assets/industrial_kitting/cad/source/22004-051524.stp",
+      "matched": true
+    },
+    {
+      "path": "assets/industrial_kitting/cad/source/K2060.0030.stp",
+      "matched": true
+    },
+    {
+      "path": "assets/industrial_kitting/meshes/collision/07160-12X80.stl",
+      "matched": true
+    },
+    {
+      "path": "assets/industrial_kitting/meshes/collision/22004-051524.stl",
+      "matched": true
+    },
+    {
+      "path": "assets/industrial_kitting/meshes/collision/K2060.0030.stl",
+      "matched": true
+    },
+    {
+      "path": "assets/industrial_kitting/meshes/mesh_manifest.json",
+      "matched": true
+    },
+    {
+      "path": "assets/industrial_kitting/meshes/visual/07160-12X80.stl",
+      "matched": true
+    },
+    {
+      "path": "assets/industrial_kitting/meshes/visual/22004-051524.stl",
+      "matched": true
+    },
+    {
+      "path": "assets/industrial_kitting/meshes/visual/K2060.0030.stl",
+      "matched": true
+    },
+    {
+      "path": "docs/industrial_kitting/freeze.md",
+      "matched": true
+    },
+    {
+      "path": "environment.yaml",
+      "matched": true
+    },
+    {
+      "path": "results/case2/diagnostic/seed9_admitted_0124_cycles_20261023/e0/candidates/0000.json",
+      "matched": true
+    },
+    {
+      "path": "results/case2/pc5/evaluation/candidates/0000.json",
+      "matched": true
+    },
+    {
+      "path": "results/case2/pc5/manifest.json",
+      "matched": true
+    },
+    {
+      "path": "results/case2/pc5/qualification.json",
+      "matched": true
+    },
+    {
+      "path": "results/case2/pc5/report.json",
+      "matched": true
+    },
+    {
+      "path": "results/industrial_kitting/final_v1_ga_seed7_budget100.json",
+      "matched": true
+    },
+    {
+      "path": "results/industrial_kitting_calibration_seed2026_n50.json",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/audit_rcp_v2_raw_refinement_v1.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/base_pose_audit_v1.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/case2_self_collision_early_exit_v1.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/compact_export_v1.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/compact_export_v2.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/continue_fixed_sources_stop_v1.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/continue_rcp_v2_one_generation_v1.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnose_api_availability_AB_v1.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnose_final2_A_only_v1.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnose_reduced_batch_six_v1.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/analyze_case2_P1_grasp_timeout.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/analyze_case2_p4_terminal_sample.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/analyze_case2_p5_PLACE.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/analyze_case2_p7_terminal_witness.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/audit_case2_domain_only_sample.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/audit_case2_fanuc_mount_contact.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/audit_case2_p3_p0_cad_segment.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/audit_case2_p3_p1_p2_alpha1.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/audit_case2_p3_p2_sensitivity.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/audit_case2_vacuum_diameter.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/audit_case2_vacuum_v2_sources.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/audit_fanuc_proxy_conservativeness.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/case2_exact_goal_release.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/case2_p1_p0_cad_fallback.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/case2_p3_p0_cad_fallback.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/case2_part_pair_cad_worker.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/check_case2_Fanuc_HOME_after_P5.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/check_case2_Fanuc_HOME_after_P7.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/check_case2_UR5e_HOME_after_P6.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/check_case2_base_translation_candidate.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/check_case2_changed_source_fresh_planning.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/check_case2_cross_tool_candidates.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/check_case2_cycle_v2_p1_prefix.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/check_case2_cycle_v2_p2_suffix.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/check_case2_cycle_v2_p3_suffix.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/check_case2_cycle_v2_p4_suffix.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/check_case2_endpoint_ik.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/check_case2_grasp_interfaces.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/check_case2_joint_detour.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/check_case2_nominal_assembly_state.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/check_case2_p1_batch_adapter.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/check_case2_p1_detour_task.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/check_case2_p1_p2_transition.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/check_case2_p1_place_cad.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/check_case2_p1_release_contact.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/check_case2_p2_direct_pair_cad.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/check_case2_p2_release_retreat_next.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/check_case2_p3_after_P4.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/check_case2_p3_timed_trace.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/check_case2_p5_after_P3.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/check_case2_p6_after_Fanuc_HOME.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/check_case2_p6_after_P5.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/check_case2_p6_source_fixture.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/check_case2_p7_after_P6.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/check_case2_p7_after_UR5e_HOME.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/check_case2_sampled_joint_path.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/check_case2_schedule_swap_P3_P4.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/check_case2_serial_evaluator.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/check_case2_single_task_adapter.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/check_case2_static_scene.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/check_case2_task_frames.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/check_fanuc_vacuum_proxy.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/compare_case2_P1_portfolio_runs.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/compare_case2_p6_direct_wait_pose.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/diagnose_case2_base_variants.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/diagnose_case2_p1_place_axis.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/diagnose_case2_p6_opposite.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/evaluate_case2_cycle_actions.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/preview_case2_dual_robot_cell.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/replay_case2_verified_cycle.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/resume_case2_p4_exact_release.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/resume_case2_p5_refined_PLACE.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/run_case2_P1_grasp_frontier.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/run_case2_general_portfolio_P1_complete.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/run_case2_general_portfolio_p1.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/run_case2_nominal_cold_start.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/run_case2_p1_branch_portfolio.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/run_case2_task_frontier_P1.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/diagnostics/run_case2_work_portfolio_P1_edge.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/evaluate_rcp_card_v4_slot4_v1.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/evaluate_rcp_v2_admitted_v1.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/evaluate_seed9_admitted_four_v1.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/evaluate_world_groups_twelve_v1.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/exploratory_five_v1.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/export_wf20_sealed_scientific_v1.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/feedback_certificate_v5.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/feedback_endpoint_v4.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/final_campaign_v1.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/final_campaign_v3.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/fixed_sources_five_v1.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/ga_industrial_fast_v1.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/iteration_cost_pilot_v1.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/journal_windows_v2.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/main_free_five_v1.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/main_free_physics_v1.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/measured_feedback_report_v3.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/n5_system_control_v1.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/offline_world_inverse_v1.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/phase_timing.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/pilot_v1.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/plan_iterations_v1.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/rcp_v3_timeout180_v1.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/recover_wf20_API_exhaustion_v1.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/recover_wf20_native_crash_v1.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/recover_wf20_operator_interrupt_v1.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/retry_rcp_distinct_seed9_v1.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/retry_ur5e_rcp_v3_batch_v1.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/run_base_region_six_v1.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/seven_pregrasp_protocol_v3.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/smoke_rcp_card_v4_batch6.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/smoke_rcp_distinct_seed9_v1.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/smoke_rcp_v2_P1_ik_v1.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/smoke_world_normalized_v2.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/stop_feedback_v2.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/technical_continuation_wall_v1.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/ur5e_preflight_rcp_batch_v2.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/ur5e_protocol_v2.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/vlm_loop_v1.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/vlm_self_incumbent_v2.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/vlm_single_proposal_v2.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/vlm_three_proposals_v1.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/wf20_extra_API_session_transport_v1.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/wf20_fast_scientific_v1.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/wf20_independent_methods_recovery_v1.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/wf20_overnight_v1.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/wf20_post_native_fault_v1.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/wf20_second_native_fault_plan_v1.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/wg1_base_retry_v1.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/world_campaign_20x4_GA_selection_v2.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/world_campaign_20x4_compact_storage_v2.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/world_campaign_20x4_core_v1.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/world_campaign_20x4_review_v1.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/world_campaign_20x4_v1.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/world_campaign_ten_v1.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/world_ga_smoke_v1.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/world_target_base_cap_v2.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/world_target_groups_RCP_smoke_v3.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/world_target_groups_smoke_v3.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/world_target_smoke_v1.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/industrial_kitting/run_industrial_kitting_experiment.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/__init__.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/case2_base_footprints.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/case2_branch_portfolio.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/case2_candidate.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/case2_capability_frames_v1.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/case2_cross_tool_candidates.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/case2_cycle_actions.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/case2_cycle_candidate.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/case2_cycle_checkpoint.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/case2_cycle_checkpoint_v2.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/case2_cycle_general_pybullet.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/case2_cycle_policy.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/case2_cycle_v2.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/case2_cycle_v2_pybullet.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/case2_domain.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/case2_edge_budget.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/case2_endpoint_ik.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/case2_evaluator.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/case2_exact_edge_cache.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/case2_fanuc_mount_contact.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/case2_fanuc_proxy_conservativeness.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/case2_fanuc_proxy_pybullet.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/case2_geometry_predicates.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/case2_grasp_frontier.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/case2_grasp_interfaces.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/case2_inactive_wait.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/case2_joint_detour.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/case2_joint_representations.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/case2_oriented_fixture_separation.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/case2_p3_timed_trace.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/case2_p6_source_fixture.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/case2_part_pair_cad.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/case2_place_refinement.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/case2_pybullet_batch_validator.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/case2_reachability_preflight_v1.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/case2_sampled_joint_path.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/case2_single_task_evaluator.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/case2_static_pybullet.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/case2_static_scene.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/case2_target_release_contact.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/case2_task_continuation.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/case2_task_frames.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/case2_task_frontier.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/case2_timed_batch_motion.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/case2_timed_batch_pybullet.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/case2_timing_profile.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/case2_vacuum_diameter_audit.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/case2_vacuum_v2_source_audit.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/case2_work_portfolio.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/handoff_evaluator_v1.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/handoff_home_v1.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/handoff_replay_v1.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/industrial_kitting_benchmark.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/industrial_kitting_calibration.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/industrial_kitting_components.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/industrial_kitting_domain.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/industrial_kitting_layout.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/industrial_kitting_metrics.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/industrial_kitting_objective.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/industrial_kitting_problem.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/industrial_kitting_pybullet.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/industrial_kitting_references.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/industrial_kitting_sampling.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/industrial_kitting_scene.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/industrial_kitting_search_space.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/industrial_kitting_task.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/industrial_kitting_waypoints.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/multi_pick_place_task.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/seven_pregrasp_preflight_v3.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/benchmarks/ur5e_preflight_v2.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/configs/case2_cycle_nominal_candidate_v2.json",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/configs/case2_fanuc_vacuum_config.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/configs/case2_pilot_v1.json",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/configs/case2_pilot_v2_proposal.json",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/configs/case2_timing_profile_v1.json",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/configs/case2_vlm_schedule_catalog_v2.json",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/configs/robot_config.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/evaluator/industrial_kitting_sequence_validator.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/evaluator/multi_pick_place_sequence_validator.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/evaluator/waypoint_motion_validator.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/case2_final_protocol_v1.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/case2_layout_sampling_v2.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/case2_pilot_v1.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/case2_vlm_feedback_v3.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/case2_vlm_iterative_v2.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/case2_vlm_loop_v1.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/case2_vlm_prompt_v3.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/case2_vlm_prompt_v4.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/case2_vlm_protocol_v1.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/case2_vlm_protocol_v2.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/case2_vlm_rcp_block_v2.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/constructive_layout_v1.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/exploratory_five_v1.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/final2_generation.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/final3_protocol.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/fixed_reach_feedback_v2.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/fixed_reach_layout_v1.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/fixed_sources_campaign_v1.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/free_footprint_transport_v1.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/ga_case1_configurable_v1.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/ga_case1_population6_v1.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/ga_case1_selection_v1.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/ga_industrial_case2_v1.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/ga_selection_configurable_v2.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/industrial_kitting_experiment.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/industrial_kitting_multimodal.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/industrial_kitting_protocol.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/industrial_kitting_v2.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/industrial_kitting_v2_provenance.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/industrial_kitting_v2_runner.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/industrial_kitting_v2_runtime.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/industrial_kitting_visual_input.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/industrial_kitting_vlm_resume.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/iteration_protocol_v1.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/main_free_protocol_v1.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/pilot_iteration_protocol_v1.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/reach_region_transport_v1.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/reduced_batch_v1.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/reduced_selector_v1.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/relative_layout_domain_v1_proposed.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/relative_layout_protocol_v2.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/vlm_self_incumbent_v2.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/wf20_closed_history_maintenance_v3.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/wf20_compact_projection_v2.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/wf20_compact_retention_v2.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/wf20_compact_schema_v1.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/wf20_compact_schema_v2.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/wf20_compact_verify_v1.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/wf20_compact_verify_v2.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/wf20_maintenance_optimized_v1.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/wf20_readonly_hash_epoch_v1.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/world_campaign_four_normalized_v1.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/world_campaign_four_v1.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/world_campaign_groups_v1.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/world_campaign_groups_v2.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/world_refinement_v3.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/world_target_groups_four_v1.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/world_target_groups_v3.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/world_target_inverse_v1.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/world_target_refinement_four_v1.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/world_target_refinement_v1.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/kinematics/ur5e_analytic_ik.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/kinematics/ur5e_kinematics.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/llm/gemini_structured_generator.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/llm/image_attachment.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/models/robots/hande/meshes/finger.dae",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/models/robots/hande/meshes/finger_collision.dae",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/models/robots/hande/meshes/hande.dae",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/models/robots/hande/meshes/io_coupler.dae",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/models/robots/hande/urdf/hande_simple.urdf",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/models/robots/ur5e/meshes/ur5e/collision/base.stl",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/models/robots/ur5e/meshes/ur5e/collision/forearm.stl",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/models/robots/ur5e/meshes/ur5e/collision/shoulder.stl",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/models/robots/ur5e/meshes/ur5e/collision/upperarm.stl",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/models/robots/ur5e/meshes/ur5e/collision/wrist1.stl",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/models/robots/ur5e/meshes/ur5e/collision/wrist2.stl",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/models/robots/ur5e/meshes/ur5e/collision/wrist3.stl",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/models/robots/ur5e/meshes/ur5e/visual/base.dae",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/models/robots/ur5e/meshes/ur5e/visual/forearm.dae",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/models/robots/ur5e/meshes/ur5e/visual/shoulder.dae",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/models/robots/ur5e/meshes/ur5e/visual/upperarm.dae",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/models/robots/ur5e/meshes/ur5e/visual/wrist1.dae",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/models/robots/ur5e/meshes/ur5e/visual/wrist2.dae",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/models/robots/ur5e/meshes/ur5e/visual/wrist3.dae",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/models/robots/ur5e/urdf/ur5e.urdf",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/models/robots/ur5e_hande/meshes/hande/finger.dae",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/models/robots/ur5e_hande/meshes/hande/finger_collision.dae",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/models/robots/ur5e_hande/meshes/hande/hande.dae",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/models/robots/ur5e_hande/meshes/hande/io_coupler.dae",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/models/robots/ur5e_hande/meshes/ur5e/collision/base.stl",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/models/robots/ur5e_hande/meshes/ur5e/collision/forearm.stl",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/models/robots/ur5e_hande/meshes/ur5e/collision/shoulder.stl",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/models/robots/ur5e_hande/meshes/ur5e/collision/upperarm.stl",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/models/robots/ur5e_hande/meshes/ur5e/collision/wrist1.stl",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/models/robots/ur5e_hande/meshes/ur5e/collision/wrist2.stl",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/models/robots/ur5e_hande/meshes/ur5e/collision/wrist3.stl",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/models/robots/ur5e_hande/meshes/ur5e/visual/base.dae",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/models/robots/ur5e_hande/meshes/ur5e/visual/forearm.dae",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/models/robots/ur5e_hande/meshes/ur5e/visual/shoulder.dae",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/models/robots/ur5e_hande/meshes/ur5e/visual/upperarm.dae",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/models/robots/ur5e_hande/meshes/ur5e/visual/wrist1.dae",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/models/robots/ur5e_hande/meshes/ur5e/visual/wrist2.dae",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/models/robots/ur5e_hande/meshes/ur5e/visual/wrist3.dae",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/models/robots/ur5e_hande/urdf/ur5e_hande.urdf",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/models/robots/ur5e_hande/urdf/ur5e_hande_kitting.urdf",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/optimization/genetic_search.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/optimization/random_checkpoint.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/optimization/random_search.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/optimization/registry.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/optimization/vlm_checkpoint.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/optimization/vlm_search.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/proposers/case2_rcp_v1.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/proposers/fanuc_rcp_context_v2.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/proposers/industrial_kitting_rcp.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/proposers/industrial_kitting_vlm_proposer.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/proposers/refinement_distinct_v1.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/proposers/seven_pregrasp_card_v1.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/proposers/ur5e_constraint_card_v4_proposed.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/proposers/ur5e_rcp_card_v4.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/proposers/ur5e_rcp_context_v3.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/visualization/case2_initial_scene_v1.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/visualization/industrial_kitting_pybullet_clean_renderer.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/visualization/industrial_kitting_pybullet_composite_renderer.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/visualization/industrial_kitting_pybullet_renderer.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/visualization/industrial_kitting_scene_renderer.py",
+      "matched": true
+    },
+    {
+      "path": "tests/fixtures/industrial_kitting/legacy_vlm_rcp.json",
+      "matched": true
+    },
+    {
+      "path": "tests/test_case2_candidate_domain.py",
+      "matched": true
+    },
+    {
+      "path": "tests/test_case2_checkpoint_v2.py",
+      "matched": true
+    },
+    {
+      "path": "tests/test_case2_cycle_actions.py",
+      "matched": true
+    },
+    {
+      "path": "tests/test_case2_cycle_portfolio_resume.py",
+      "matched": true
+    },
+    {
+      "path": "tests/test_case2_cycle_v2.py",
+      "matched": true
+    },
+    {
+      "path": "tests/test_case2_endpoint_ik.py",
+      "matched": true
+    },
+    {
+      "path": "tests/test_case2_exact_goal_release.py",
+      "matched": true
+    },
+    {
+      "path": "tests/test_case2_geometry_roundoff_feedback.py",
+      "matched": true
+    },
+    {
+      "path": "tests/test_case2_joint_detour.py",
+      "matched": true
+    },
+    {
+      "path": "tests/test_case2_part_pair_cad.py",
+      "matched": true
+    },
+    {
+      "path": "tests/test_case2_pilot_v1.py",
+      "matched": true
+    },
+    {
+      "path": "tests/test_case2_sampled_joint_path.py",
+      "matched": true
+    },
+    {
+      "path": "tests/test_case2_single_task_adapter.py",
+      "matched": true
+    },
+    {
+      "path": "tests/test_case2_task_frontier.py",
+      "matched": true
+    },
+    {
+      "path": "tests/test_case2_timing_profile.py",
+      "matched": true
+    },
+    {
+      "path": "tests/test_case2_vlm_benchmark_20261110_v1.py",
+      "matched": true
+    },
+    {
+      "path": "tests/test_case2_vlm_benchmark_503_20261110_v2.py",
+      "matched": true
+    },
+    {
+      "path": "tests/test_case2_vlm_benchmark_503_20261110_v3.py",
+      "matched": true
+    },
+    {
+      "path": "tests/test_case2_vlm_three_proposals.py",
+      "matched": true
+    },
+    {
+      "path": "tests/test_case2_work_portfolio.py",
+      "matched": true
+    },
+    {
+      "path": "tests/test_fixed_reach_layout_v1.py",
+      "matched": true
+    },
+    {
+      "path": "tests/test_ga_industrial_case2_v1.py",
+      "matched": true
+    },
+    {
+      "path": "tests/test_gemini_structured_generator.py",
+      "matched": true
+    },
+    {
+      "path": "tests/test_gemini_telemetry_integration.py",
+      "matched": true
+    },
+    {
+      "path": "tests/test_genetic_search.py",
+      "matched": true
+    },
+    {
+      "path": "tests/test_handoff_home_v1.py",
+      "matched": true
+    },
+    {
+      "path": "tests/test_industrial_kitting_collision_sync.py",
+      "matched": true
+    },
+    {
+      "path": "tests/test_industrial_kitting_domain.py",
+      "matched": true
+    },
+    {
+      "path": "tests/test_industrial_kitting_objective.py",
+      "matched": true
+    },
+    {
+      "path": "tests/test_industrial_kitting_pybullet.py",
+      "matched": true
+    },
+    {
+      "path": "tests/test_industrial_kitting_runner.py",
+      "matched": true
+    },
+    {
+      "path": "tests/test_industrial_kitting_sequence_validator.py",
+      "matched": true
+    },
+    {
+      "path": "tests/test_industrial_kitting_vlm_proposer.py",
+      "matched": true
+    },
+    {
+      "path": "tests/test_joint_angle_representations.py",
+      "matched": true
+    },
+    {
+      "path": "tests/test_offline_world_inverse_v1.py",
+      "matched": true
+    },
+    {
+      "path": "tests/test_random_resume.py",
+      "matched": true
+    },
+    {
+      "path": "tests/test_random_search.py",
+      "matched": true
+    },
+    {
+      "path": "tests/test_ur5e_analytic_ik.py",
+      "matched": true
+    },
+    {
+      "path": "tests/test_ur5e_custom_fk.py",
+      "matched": true
+    },
+    {
+      "path": "tests/test_vlm_resume.py",
+      "matched": true
+    },
+    {
+      "path": "tests/test_vlm_search.py",
+      "matched": true
+    },
+    {
+      "path": "tests/test_wf20_compact_projection_v2.py",
+      "matched": true
+    },
+    {
+      "path": "tests/test_wf20_compact_storage_v1.py",
+      "matched": true
+    },
+    {
+      "path": "tests/test_wf20_maintenance_optimized_v1.py",
+      "matched": true
+    },
+    {
+      "path": "tests/test_world_campaign_20x4_API_v1.py",
+      "matched": true
+    },
+    {
+      "path": "tests/test_world_campaign_ten_v1.py",
+      "matched": true
+    },
+    {
+      "path": "tests/test_world_normalized_v2.py",
+      "matched": true
+    },
+    {
+      "path": "tests/test_world_target_groups_v3.py",
+      "matched": true
+    },
+    {
+      "path": "tests/test_world_target_smoke_v1.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/vlm_loop_prompt_v4.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/world_campaign_20x4_GA_selection_artifacts_v2.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/world_campaign_20x4_compact_artifacts_v1.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/case2/world_campaign_20x4_compact_storage_v1.py",
+      "matched": true
+    },
+    {
+      "path": "scripts/industrial_kitting/smoke/run_industrial_kitting_vlm_visual_api_smoke.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/case2_historical_fixtures.py",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/experiments/wf20_compact_retention_v1.py",
+      "matched": true
+    },
+    {
+      "path": "docs/case2/evaluator_contract_v1.md",
+      "matched": true
+    }
+  ],
+  "moves": [
+    {
+      "old": "src/thesis/benchmarks/dual_robot_assembly/__init__.py",
+      "new": "src/layoutgineer/benchmarks/dual_robot_assembly/__init__.py",
+      "before_hash_matches": true,
+      "current_hash_matches": true,
+      "named_bodies_equal": true
+    },
+    {
+      "old": "src/thesis/benchmarks/dual_robot_assembly/candidate.py",
+      "new": "src/layoutgineer/benchmarks/dual_robot_assembly/candidate.py",
+      "before_hash_matches": true,
+      "current_hash_matches": true,
+      "named_bodies_equal": true
+    },
+    {
+      "old": "src/thesis/benchmarks/dual_robot_assembly/cycle.py",
+      "new": "src/layoutgineer/benchmarks/dual_robot_assembly/cycle.py",
+      "before_hash_matches": true,
+      "current_hash_matches": true,
+      "named_bodies_equal": true
+    },
+    {
+      "old": "src/thesis/benchmarks/dual_robot_assembly/cycle_candidate.py",
+      "new": "src/layoutgineer/benchmarks/dual_robot_assembly/cycle_candidate.py",
+      "before_hash_matches": true,
+      "current_hash_matches": true,
+      "named_bodies_equal": true
+    },
+    {
+      "old": "src/thesis/benchmarks/dual_robot_assembly/domain.py",
+      "new": "src/layoutgineer/benchmarks/dual_robot_assembly/domain.py",
+      "before_hash_matches": true,
+      "current_hash_matches": true,
+      "named_bodies_equal": true
+    },
+    {
+      "old": "src/thesis/benchmarks/dual_robot_assembly/evaluation.py",
+      "new": "src/layoutgineer/benchmarks/dual_robot_assembly/evaluation.py",
+      "before_hash_matches": true,
+      "current_hash_matches": true,
+      "named_bodies_equal": true
+    },
+    {
+      "old": "src/thesis/benchmarks/dual_robot_assembly/geometry.py",
+      "new": "src/layoutgineer/benchmarks/dual_robot_assembly/geometry.py",
+      "before_hash_matches": true,
+      "current_hash_matches": true,
+      "named_bodies_equal": true
+    },
+    {
+      "old": "src/thesis/benchmarks/dual_robot_assembly/scene.py",
+      "new": "src/layoutgineer/benchmarks/dual_robot_assembly/scene.py",
+      "before_hash_matches": true,
+      "current_hash_matches": true,
+      "named_bodies_equal": true
+    },
+    {
+      "old": "src/thesis/benchmarks/dual_robot_assembly/timing.py",
+      "new": "src/layoutgineer/benchmarks/dual_robot_assembly/timing.py",
+      "before_hash_matches": true,
+      "current_hash_matches": true,
+      "named_bodies_equal": true
+    },
+    {
+      "old": "src/thesis/benchmarks/industrial_kitting/__init__.py",
+      "new": "src/layoutgineer/benchmarks/industrial_kitting/__init__.py",
+      "before_hash_matches": true,
+      "current_hash_matches": true,
+      "named_bodies_equal": true
+    },
+    {
+      "old": "src/thesis/benchmarks/industrial_kitting/calibration.py",
+      "new": "src/layoutgineer/benchmarks/industrial_kitting/calibration.py",
+      "before_hash_matches": true,
+      "current_hash_matches": true,
+      "named_bodies_equal": true
+    },
+    {
+      "old": "src/thesis/benchmarks/industrial_kitting/candidate.py",
+      "new": "src/layoutgineer/benchmarks/industrial_kitting/candidate.py",
+      "before_hash_matches": true,
+      "current_hash_matches": true,
+      "named_bodies_equal": true
+    },
+    {
+      "old": "src/thesis/benchmarks/industrial_kitting/components.py",
+      "new": "src/layoutgineer/benchmarks/industrial_kitting/components.py",
+      "before_hash_matches": true,
+      "current_hash_matches": true,
+      "named_bodies_equal": true
+    },
+    {
+      "old": "src/thesis/benchmarks/industrial_kitting/domain.py",
+      "new": "src/layoutgineer/benchmarks/industrial_kitting/domain.py",
+      "before_hash_matches": true,
+      "current_hash_matches": true,
+      "named_bodies_equal": true
+    },
+    {
+      "old": "src/thesis/benchmarks/industrial_kitting/evaluation.py",
+      "new": "src/layoutgineer/benchmarks/industrial_kitting/evaluation.py",
+      "before_hash_matches": true,
+      "current_hash_matches": true,
+      "named_bodies_equal": true
+    },
+    {
+      "old": "src/thesis/benchmarks/industrial_kitting/metrics.py",
+      "new": "src/layoutgineer/benchmarks/industrial_kitting/metrics.py",
+      "before_hash_matches": true,
+      "current_hash_matches": true,
+      "named_bodies_equal": true
+    },
+    {
+      "old": "src/thesis/benchmarks/industrial_kitting/objective.py",
+      "new": "src/layoutgineer/benchmarks/industrial_kitting/objective.py",
+      "before_hash_matches": true,
+      "current_hash_matches": true,
+      "named_bodies_equal": true
+    },
+    {
+      "old": "src/thesis/benchmarks/industrial_kitting/problem.py",
+      "new": "src/layoutgineer/benchmarks/industrial_kitting/problem.py",
+      "before_hash_matches": true,
+      "current_hash_matches": true,
+      "named_bodies_equal": true
+    },
+    {
+      "old": "src/thesis/benchmarks/industrial_kitting/references.py",
+      "new": "src/layoutgineer/benchmarks/industrial_kitting/references.py",
+      "before_hash_matches": true,
+      "current_hash_matches": true,
+      "named_bodies_equal": true
+    },
+    {
+      "old": "src/thesis/benchmarks/industrial_kitting/sampling.py",
+      "new": "src/layoutgineer/benchmarks/industrial_kitting/sampling.py",
+      "before_hash_matches": true,
+      "current_hash_matches": true,
+      "named_bodies_equal": true
+    },
+    {
+      "old": "src/thesis/benchmarks/industrial_kitting/scene.py",
+      "new": "src/layoutgineer/benchmarks/industrial_kitting/scene.py",
+      "before_hash_matches": true,
+      "current_hash_matches": true,
+      "named_bodies_equal": true
+    },
+    {
+      "old": "src/thesis/benchmarks/industrial_kitting/search_space.py",
+      "new": "src/layoutgineer/benchmarks/industrial_kitting/search_space.py",
+      "before_hash_matches": true,
+      "current_hash_matches": true,
+      "named_bodies_equal": true
+    },
+    {
+      "old": "src/thesis/benchmarks/industrial_kitting/simulation.py",
+      "new": "src/layoutgineer/benchmarks/industrial_kitting/simulation.py",
+      "before_hash_matches": true,
+      "current_hash_matches": true,
+      "named_bodies_equal": true
+    },
+    {
+      "old": "src/thesis/benchmarks/industrial_kitting/tasks.py",
+      "new": "src/layoutgineer/benchmarks/industrial_kitting/tasks.py",
+      "before_hash_matches": true,
+      "current_hash_matches": true,
+      "named_bodies_equal": true
+    },
+    {
+      "old": "src/thesis/benchmarks/industrial_kitting/waypoints.py",
+      "new": "src/layoutgineer/benchmarks/industrial_kitting/waypoints.py",
+      "before_hash_matches": true,
+      "current_hash_matches": true,
+      "named_bodies_equal": true
+    },
+    {
+      "old": "src/thesis/core/__init__.py",
+      "new": "src/layoutgineer/core/__init__.py",
+      "before_hash_matches": true,
+      "current_hash_matches": true,
+      "named_bodies_equal": true
+    },
+    {
+      "old": "src/thesis/core/interfaces.py",
+      "new": "src/layoutgineer/core/interfaces.py",
+      "before_hash_matches": true,
+      "current_hash_matches": true,
+      "named_bodies_equal": true
+    },
+    {
+      "old": "src/thesis/core/results.py",
+      "new": "src/layoutgineer/core/results.py",
+      "before_hash_matches": true,
+      "current_hash_matches": true,
+      "named_bodies_equal": true
+    },
+    {
+      "old": "src/thesis/geometry/__init__.py",
+      "new": "src/layoutgineer/geometry/__init__.py",
+      "before_hash_matches": true,
+      "current_hash_matches": true,
+      "named_bodies_equal": true
+    },
+    {
+      "old": "src/thesis/geometry/planar.py",
+      "new": "src/layoutgineer/geometry/planar.py",
+      "before_hash_matches": true,
+      "current_hash_matches": true,
+      "named_bodies_equal": true
+    },
+    {
+      "old": "src/thesis/geometry/transforms.py",
+      "new": "src/layoutgineer/geometry/transforms.py",
+      "before_hash_matches": true,
+      "current_hash_matches": true,
+      "named_bodies_equal": true
+    },
+    {
+      "old": "src/thesis/kinematics/dual_robot_assembly/__init__.py",
+      "new": "src/layoutgineer/kinematics/dual_robot_assembly/__init__.py",
+      "before_hash_matches": true,
+      "current_hash_matches": true,
+      "named_bodies_equal": true
+    },
+    {
+      "old": "src/thesis/kinematics/dual_robot_assembly/joint_representations_v1.py",
+      "new": "src/layoutgineer/kinematics/dual_robot_assembly/joint_representations_v1.py",
+      "before_hash_matches": true,
+      "current_hash_matches": true,
+      "named_bodies_equal": true
+    },
+    {
+      "old": "src/thesis/optimization/registry.py",
+      "new": "src/layoutgineer/optimization/registry.py",
+      "before_hash_matches": true,
+      "current_hash_matches": true,
+      "named_bodies_equal": true
+    },
+    {
+      "old": "src/thesis/optimization/strategies/__init__.py",
+      "new": "src/layoutgineer/optimization/strategies/__init__.py",
+      "before_hash_matches": true,
+      "current_hash_matches": true,
+      "named_bodies_equal": true
+    },
+    {
+      "old": "src/thesis/optimization/strategies/ga_industrial_v1.py",
+      "new": "src/layoutgineer/optimization/strategies/ga_industrial_v1.py",
+      "before_hash_matches": true,
+      "current_hash_matches": true,
+      "named_bodies_equal": true
+    },
+    {
+      "old": "src/thesis/optimization/strategies/genetic.py",
+      "new": "src/layoutgineer/optimization/strategies/genetic.py",
+      "before_hash_matches": true,
+      "current_hash_matches": true,
+      "named_bodies_equal": true
+    },
+    {
+      "old": "src/thesis/optimization/strategies/random.py",
+      "new": "src/layoutgineer/optimization/strategies/random.py",
+      "before_hash_matches": true,
+      "current_hash_matches": true,
+      "named_bodies_equal": true
+    },
+    {
+      "old": "src/thesis/optimization/strategies/vlm.py",
+      "new": "src/layoutgineer/optimization/strategies/vlm.py",
+      "before_hash_matches": true,
+      "current_hash_matches": true,
+      "named_bodies_equal": true
+    },
+    {
+      "old": "src/thesis/persistence/__init__.py",
+      "new": "src/layoutgineer/persistence/__init__.py",
+      "before_hash_matches": true,
+      "current_hash_matches": true,
+      "named_bodies_equal": true
+    },
+    {
+      "old": "src/thesis/persistence/atomic_io.py",
+      "new": "src/layoutgineer/persistence/atomic_io.py",
+      "before_hash_matches": true,
+      "current_hash_matches": true,
+      "named_bodies_equal": true
+    },
+    {
+      "old": "src/thesis/persistence/checkpoints/__init__.py",
+      "new": "src/layoutgineer/persistence/checkpoints/__init__.py",
+      "before_hash_matches": true,
+      "current_hash_matches": true,
+      "named_bodies_equal": true
+    },
+    {
+      "old": "src/thesis/persistence/checkpoints/objects_v2.py",
+      "new": "src/layoutgineer/persistence/checkpoints/objects_v2.py",
+      "before_hash_matches": true,
+      "current_hash_matches": true,
+      "named_bodies_equal": true
+    },
+    {
+      "old": "src/thesis/persistence/integrity.py",
+      "new": "src/layoutgineer/persistence/integrity.py",
+      "before_hash_matches": true,
+      "current_hash_matches": true,
+      "named_bodies_equal": true
+    },
+    {
+      "old": "src/thesis/persistence/serialization.py",
+      "new": "src/layoutgineer/persistence/serialization.py",
+      "before_hash_matches": true,
+      "current_hash_matches": true,
+      "named_bodies_equal": true
+    },
+    {
+      "old": "src/thesis/planning/__init__.py",
+      "new": "src/layoutgineer/planning/__init__.py",
+      "before_hash_matches": true,
+      "current_hash_matches": true,
+      "named_bodies_equal": true
+    },
+    {
+      "old": "src/thesis/planning/dual_robot_assembly/__init__.py",
+      "new": "src/layoutgineer/planning/dual_robot_assembly/__init__.py",
+      "before_hash_matches": true,
+      "current_hash_matches": true,
+      "named_bodies_equal": true
+    },
+    {
+      "old": "src/thesis/planning/dual_robot_assembly/detour_v1.py",
+      "new": "src/layoutgineer/planning/dual_robot_assembly/detour_v1.py",
+      "before_hash_matches": true,
+      "current_hash_matches": true,
+      "named_bodies_equal": true
+    },
+    {
+      "old": "src/thesis/portable.py",
+      "new": "src/layoutgineer/portable.py",
+      "before_hash_matches": true,
+      "current_hash_matches": true,
+      "named_bodies_equal": true
+    },
+    {
+      "old": "src/thesis/providers/__init__.py",
+      "new": "src/layoutgineer/providers/__init__.py",
+      "before_hash_matches": true,
+      "current_hash_matches": true,
+      "named_bodies_equal": true
+    },
+    {
+      "old": "src/thesis/providers/gemini.py",
+      "new": "src/layoutgineer/providers/gemini.py",
+      "before_hash_matches": true,
+      "current_hash_matches": true,
+      "named_bodies_equal": true
+    },
+    {
+      "old": "src/thesis/providers/images.py",
+      "new": "src/layoutgineer/providers/images.py",
+      "before_hash_matches": true,
+      "current_hash_matches": true,
+      "named_bodies_equal": true
+    },
+    {
+      "old": "src/thesis/resources.py",
+      "new": "src/layoutgineer/resources.py",
+      "before_hash_matches": true,
+      "current_hash_matches": true,
+      "named_bodies_equal": true
+    }
+  ],
+  "pinned_owners": [
+    {
+      "path": "src/thesis/models/robots/ur5e_hande/urdf/ur5e_hande_kitting.urdf",
+      "matched": true,
+      "sha256": "c2bfa2cebdde8d6910ea5b6e8ac3f65dcb770d8eab2ef63912f0c2c0db7a499c"
+    },
+    {
+      "path": "src/thesis/kinematics/ur5e_kinematics.py",
+      "matched": true,
+      "sha256": "afeb2008860202096079b20249a57183b2cb35e78b876b7384d2285b3d4f31fb"
+    },
+    {
+      "path": "src/thesis/kinematics/ur5e_analytic_ik.py",
+      "matched": true,
+      "sha256": "cf8aeacc0a67bd332a12a89466d84caa7011e75b58818967a3e9da48e38df445"
+    }
+  ],
+  "protected_scientific_path_changes": [],
+  "historical_freeze": {
+    "total": 48,
+    "matched": 35,
+    "mismatches": [
+      {
+        "path": "src/thesis/benchmarks/industrial_kitting_benchmark.py",
+        "unchanged_since_phase4d": true
+      },
+      {
+        "path": "src/thesis/benchmarks/industrial_kitting_calibration.py",
+        "unchanged_since_phase4d": true
+      },
+      {
+        "path": "src/thesis/benchmarks/industrial_kitting_domain.py",
+        "unchanged_since_phase4d": true
+      },
+      {
+        "path": "src/thesis/benchmarks/industrial_kitting_layout.py",
+        "unchanged_since_phase4d": true
+      },
+      {
+        "path": "src/thesis/benchmarks/industrial_kitting_metrics.py",
+        "unchanged_since_phase4d": true
+      },
+      {
+        "path": "src/thesis/benchmarks/industrial_kitting_objective.py",
+        "unchanged_since_phase4d": true
+      },
+      {
+        "path": "src/thesis/benchmarks/industrial_kitting_problem.py",
+        "unchanged_since_phase4d": true
+      },
+      {
+        "path": "src/thesis/benchmarks/industrial_kitting_references.py",
+        "unchanged_since_phase4d": true
+      },
+      {
+        "path": "src/thesis/benchmarks/industrial_kitting_sampling.py",
+        "unchanged_since_phase4d": true
+      },
+      {
+        "path": "src/thesis/benchmarks/industrial_kitting_scene.py",
+        "unchanged_since_phase4d": true
+      },
+      {
+        "path": "src/thesis/benchmarks/industrial_kitting_search_space.py",
+        "unchanged_since_phase4d": true
+      },
+      {
+        "path": "src/thesis/benchmarks/industrial_kitting_task.py",
+        "unchanged_since_phase4d": true
+      },
+      {
+        "path": "src/thesis/benchmarks/industrial_kitting_waypoints.py",
+        "unchanged_since_phase4d": true
+      }
+    ]
+  },
+  "source_case1_full_reference_equal": true
+}

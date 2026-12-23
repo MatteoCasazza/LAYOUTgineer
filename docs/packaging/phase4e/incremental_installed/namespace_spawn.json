@@ -1,0 +1,14 @@
+[
+  {
+    "first": "thesis",
+    "exit_code": 0,
+    "stdout": "{\"first\": \"thesis\", \"module\": \"<TEMP>\\\\layoutgineer_phase4e_install_6p6hevwk\\\\venv\\\\lib\\\\site-packages\\\\layoutgineer\\\\benchmarks\\\\dual_robot_assembly\\\\candidate.py\", \"pickle_equal\": true, \"spawn_equal\": true}\n",
+    "stderr": ""
+  },
+  {
+    "first": "layoutgineer",
+    "exit_code": 0,
+    "stdout": "{\"first\": \"layoutgineer\", \"module\": \"<TEMP>\\\\layoutgineer_phase4e_install_6p6hevwk\\\\venv\\\\lib\\\\site-packages\\\\layoutgineer\\\\benchmarks\\\\dual_robot_assembly\\\\candidate.py\", \"pickle_equal\": true, \"spawn_equal\": true}\n",
+    "stderr": ""
+  }
+]

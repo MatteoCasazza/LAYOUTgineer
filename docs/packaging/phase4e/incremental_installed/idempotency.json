@@ -1,0 +1,6 @@
+{
+  "exit_code": 0,
+  "stdout": "{\n  \"schema\": \"layoutgineer_installed_runtime_v1\",\n  \"package_version\": \"0.1.0.dev0\",\n  \"resource_count\": 122,\n  \"resource_manifest_sha256\": \"c0174172e2948030995f06628874ad4554977a419ee198d60358ec368a8d5204\",\n  \"support_manifest_sha256\": \"efdad546a18663c49556bf9b5ddd175f905977cb638f90874b62675cc49b9f0c\",\n  \"support_count\": 146,\n  \"runtime_root\": \"<TEMP>\\\\layoutgineer_phase4e_install_6p6hevwk\\\\venv\\\\Lib\",\n  \"resource_config\": \"<TEMP>\\\\layoutgineer_phase4e_install_6p6hevwk\\\\venv\\\\Lib\\\\config\\\\resources.installed.local.json\",\n  \"asset_redistribution\": false,\n  \"scientific_execution_qualified\": false\n}\n",
+  "stderr": "",
+  "receipt_equal": true
+}

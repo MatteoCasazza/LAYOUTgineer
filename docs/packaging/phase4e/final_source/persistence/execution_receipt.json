@@ -1,0 +1,23 @@
+{
+  "suite": "persistence",
+  "resource_contract": "fanuc_resources_v1",
+  "selectors": [
+    "tests/migration/test_persistence_primitives.py",
+    "tests/migration/test_persistence_objects.py",
+    "tests/migration/test_persistence_journal.py"
+  ],
+  "selector_count": 3,
+  "python": "3.10.20",
+  "working_directory": "<TEMP>\\layoutgineer_phase4e_final_fvz8gdw6",
+  "checkout": "<TEMP>\\layoutgineer_phase4e_final_fvz8gdw6\\checkout",
+  "forbidden_roots": [
+    "<ACTIVE_REPOSITORY>",
+    "<ORIGINAL_REPOSITORY>",
+    "<USER_HOME>\\Downloads"
+  ],
+  "start": "2026-12-23T18:32:02.288742+00:00",
+  "environment_changed_globally": false,
+  "exit_code": 0,
+  "end": "2026-12-23T18:32:06.992935+00:00",
+  "wall_s": 4.704193
+}

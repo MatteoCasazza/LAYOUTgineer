@@ -1,0 +1,1849 @@
+{
+  "fixture_sha256": "39f7d64d5bd1924bf9b5e444a78989d0c0ab787963668294b928b5df75546e54",
+  "candidate": {
+    "robot": {
+      "x": -0.34336314973669085,
+      "y": 0.034751105292809795,
+      "yaw": -1.2616012828314895
+    },
+    "station_A": {
+      "x": -0.04127609311172831,
+      "y": -0.045713262136528945,
+      "yaw": -2.153376685879965
+    },
+    "station_B": {
+      "x": 0.033589854947827985,
+      "y": -0.2572323942001448,
+      "yaw": -2.6678610564307994
+    },
+    "station_C": {
+      "x": -0.3210864187935723,
+      "y": -0.233653981078663,
+      "yaw": -0.8030971334538299
+    },
+    "tray": {
+      "x": 0.23097590605451113,
+      "y": -0.14319034443461423,
+      "yaw": -1.2429141096969438
+    }
+  },
+  "comparison": {
+    "in_domain": {
+      "reference": true,
+      "actual": true,
+      "exact_equal": true
+    },
+    "motion_feasible": {
+      "reference": true,
+      "actual": true,
+      "exact_equal": true
+    },
+    "cycle_time_s": {
+      "reference": 28.449804744423595,
+      "actual": 28.449804744423595,
+      "exact_equal": true,
+      "difference": 0.0
+    },
+    "workcell_area_m2": {
+      "reference": 0.37958308457696843,
+      "actual": 0.37958308457696843,
+      "exact_equal": true,
+      "difference": 0.0
+    },
+    "objective": {
+      "reference": 0.10744694361912022,
+      "actual": 0.10744694361912022,
+      "exact_equal": true,
+      "difference": 0.0
+    },
+    "T_hat": {
+      "reference": 0.3074852899161616,
+      "actual": 0.3074852899161616,
+      "exact_equal": true,
+      "difference": 0.0
+    },
+    "A_hat": {
+      "reference": -0.09259140267792114,
+      "actual": -0.09259140267792114,
+      "exact_equal": true,
+      "difference": 0.0
+    },
+    "task_count": {
+      "reference": 3,
+      "actual": 3,
+      "exact_equal": true,
+      "difference": 0
+    }
+  },
+  "actual": {
+    "in_domain": true,
+    "motion_feasible": true,
+    "failure_reasons": [],
+    "cycle_time_s": 28.449804744423595,
+    "task_cycle_time_s": 24.382409474210146,
+    "workcell_area_m2": 0.37958308457696843,
+    "workcell_bbox": {
+      "x_min": -0.43395549578256054,
+      "x_max": 0.3739543721233066,
+      "y_min": -0.3605823497197674,
+      "y_max": 0.10925110529280979,
+      "width": 0.8079098679058672,
+      "height": 0.4698334550125772,
+      "area_m2": 0.37958308457696843,
+      "included_resources": [
+        "robot",
+        "station_A",
+        "station_B",
+        "station_C",
+        "tray"
+      ]
+    },
+    "objective": 0.10744694361912022,
+    "T_hat": 0.3074852899161616,
+    "A_hat": -0.09259140267792114,
+    "manipulability_metrics": {
+      "evaluated_waypoints": 27,
+      "min_sigma": 0.11100132254143716,
+      "mean_sigma": 0.20145020582258796,
+      "worst_sigma_waypoint": "task_3/grasp",
+      "max_condition_number": 16.812405819396663,
+      "worst_condition_waypoint": "task_3/grasp",
+      "min_translational_manipulability": 0.036587602217661885,
+      "mean_translational_manipulability": 0.13914009279330858,
+      "worst_translational_waypoint": "task_3/grasp",
+      "exact_zero_sigma_waypoints": []
+    },
+    "waypoint_results": [
+      {
+        "name": "task_1/pre_grasp",
+        "position": [
+          -0.04457717601545672,
+          -0.050723536746040084,
+          0.859
+        ],
+        "grasp_point": null,
+        "place_point": null,
+        "gripper": "open",
+        "allowed_objects": [
+          "component_A"
+        ],
+        "reachable": true,
+        "ik_error": 2.4577170142999612e-12,
+        "collision_free": true,
+        "collisions": [],
+        "collision_details": [],
+        "carried_object_collision_free": true,
+        "carried_object_collisions": [],
+        "waypoint_ok": true,
+        "joint_solution": [
+          0.5371643043202733,
+          -1.9626863750512158,
+          2.4695170768412775,
+          -2.0776270285849585,
+          -1.5707963267948966,
+          -1.7126529462210447
+        ],
+        "analytic_branch_index": 3,
+        "manipulability": {
+          "sigma_min": 0.16119523491770515,
+          "sigma_max": 1.8523395448647342,
+          "condition_number": 11.491279787584338,
+          "translational_manipulability": 0.05607540064529339
+        }
+      },
+      {
+        "name": "task_1/grasp",
+        "position": [
+          -0.04457717601545672,
+          -0.050723536746040084,
+          0.759
+        ],
+        "grasp_point": null,
+        "place_point": null,
+        "gripper": "open",
+        "allowed_objects": [
+          "component_A"
+        ],
+        "reachable": true,
+        "ik_error": 2.76818159502222e-12,
+        "collision_free": true,
+        "collisions": [],
+        "collision_details": [],
+        "carried_object_collision_free": true,
+        "carried_object_collisions": [],
+        "waypoint_ok": true,
+        "joint_solution": [
+          0.5371643043202733,
+          -1.6792806178360182,
+          2.634309708675484,
+          -2.5258254176343624,
+          -1.5707963267948966,
+          -1.7126529462210447
+        ],
+        "analytic_branch_index": 3,
+        "manipulability": {
+          "sigma_min": 0.13961090574695698,
+          "sigma_max": 1.8730608090063403,
+          "condition_number": 13.416292939186567,
+          "translational_manipulability": 0.050810787539502945
+        }
+      },
+      {
+        "name": "task_1/close_gripper",
+        "position": [
+          -0.04457717601545672,
+          -0.050723536746040084,
+          0.759
+        ],
+        "grasp_point": null,
+        "place_point": null,
+        "gripper": 0.006,
+        "allowed_objects": [
+          "component_A"
+        ],
+        "reachable": true,
+        "ik_error": 2.76818159502222e-12,
+        "collision_free": true,
+        "collisions": [],
+        "collision_details": [],
+        "carried_object_collision_free": true,
+        "carried_object_collisions": [],
+        "waypoint_ok": true,
+        "joint_solution": [
+          0.5371643043202733,
+          -1.6792806178360182,
+          2.634309708675484,
+          -2.5258254176343624,
+          -1.5707963267948966,
+          -1.7126529462210447
+        ],
+        "analytic_branch_index": 3,
+        "manipulability": {
+          "sigma_min": 0.13961090574695698,
+          "sigma_max": 1.8730608090063403,
+          "condition_number": 13.416292939186567,
+          "translational_manipulability": 0.050810787539502945
+        }
+      },
+      {
+        "name": "task_1/lift",
+        "position": [
+          -0.04457717601545672,
+          -0.050723536746040084,
+          0.859
+        ],
+        "grasp_point": null,
+        "place_point": null,
+        "gripper": 0.006,
+        "allowed_objects": [
+          "component_A"
+        ],
+        "reachable": true,
+        "ik_error": 2.4577170142999612e-12,
+        "collision_free": true,
+        "collisions": [],
+        "collision_details": [],
+        "carried_object_collision_free": true,
+        "carried_object_collisions": [],
+        "waypoint_ok": true,
+        "joint_solution": [
+          0.5371643043202733,
+          -1.9626863750512158,
+          2.4695170768412775,
+          -2.0776270285849585,
+          -1.5707963267948966,
+          -1.7126529462210447
+        ],
+        "analytic_branch_index": 3,
+        "manipulability": {
+          "sigma_min": 0.16119523491770515,
+          "sigma_max": 1.8523395448647342,
+          "condition_number": 11.491279787584338,
+          "translational_manipulability": 0.05607540064529339
+        }
+      },
+      {
+        "name": "task_1/transfer",
+        "position": [
+          0.20767277371698245,
+          -0.05605272900212936,
+          0.879
+        ],
+        "grasp_point": null,
+        "place_point": null,
+        "gripper": 0.006,
+        "allowed_objects": [
+          "component_A"
+        ],
+        "reachable": true,
+        "ik_error": 3.298141119239097e-12,
+        "collision_free": true,
+        "collisions": [],
+        "collision_details": [],
+        "carried_object_collision_free": true,
+        "carried_object_collisions": [],
+        "waypoint_ok": true,
+        "joint_solution": [
+          0.8559750684361831,
+          -1.334145249384004,
+          1.8420686876368761,
+          -2.0787197650477687,
+          -1.5707963267948972,
+          -3.875101085083052
+        ],
+        "analytic_branch_index": 3,
+        "manipulability": {
+          "sigma_min": 0.23620364273832464,
+          "sigma_max": 1.8942063838080532,
+          "condition_number": 8.019378371342592,
+          "translational_manipulability": 0.1658654551240808
+        }
+      },
+      {
+        "name": "task_1/pre_place",
+        "position": [
+          0.20767277371698245,
+          -0.05605272900212936,
+          0.879
+        ],
+        "grasp_point": null,
+        "place_point": null,
+        "gripper": 0.006,
+        "allowed_objects": [
+          "component_A"
+        ],
+        "reachable": true,
+        "ik_error": 3.298141119239097e-12,
+        "collision_free": true,
+        "collisions": [],
+        "collision_details": [],
+        "carried_object_collision_free": true,
+        "carried_object_collisions": [],
+        "waypoint_ok": true,
+        "joint_solution": [
+          0.8559750684361831,
+          -1.334145249384004,
+          1.8420686876368761,
+          -2.0787197650477687,
+          -1.5707963267948972,
+          -3.875101085083052
+        ],
+        "analytic_branch_index": 3,
+        "manipulability": {
+          "sigma_min": 0.23620364273832464,
+          "sigma_max": 1.8942063838080532,
+          "condition_number": 8.019378371342592,
+          "translational_manipulability": 0.1658654551240808
+        }
+      },
+      {
+        "name": "task_1/place",
+        "position": [
+          0.20767277371698245,
+          -0.05605272900212936,
+          0.779
+        ],
+        "grasp_point": null,
+        "place_point": null,
+        "gripper": 0.006,
+        "allowed_objects": [
+          "component_A"
+        ],
+        "reachable": true,
+        "ik_error": 3.45781960986418e-12,
+        "collision_free": true,
+        "collisions": [],
+        "collision_details": [],
+        "carried_object_collision_free": true,
+        "carried_object_collisions": [],
+        "waypoint_ok": true,
+        "joint_solution": [
+          0.8559750684361831,
+          -1.1863871903832781,
+          1.951419268531938,
+          -2.3358284049435567,
+          -1.5707963267948972,
+          -3.875101085083052
+        ],
+        "analytic_branch_index": 3,
+        "manipulability": {
+          "sigma_min": 0.24108720580378554,
+          "sigma_max": 1.9099586228659797,
+          "condition_number": 7.922272841058369,
+          "translational_manipulability": 0.1637427005114253
+        }
+      },
+      {
+        "name": "task_1/open_gripper",
+        "position": [
+          0.20767277371698245,
+          -0.05605272900212936,
+          0.779
+        ],
+        "grasp_point": null,
+        "place_point": null,
+        "gripper": "open",
+        "allowed_objects": [
+          "component_A"
+        ],
+        "reachable": true,
+        "ik_error": 3.45781960986418e-12,
+        "collision_free": true,
+        "collisions": [],
+        "collision_details": [],
+        "carried_object_collision_free": true,
+        "carried_object_collisions": [],
+        "waypoint_ok": true,
+        "joint_solution": [
+          0.8559750684361831,
+          -1.1863871903832781,
+          1.951419268531938,
+          -2.3358284049435567,
+          -1.5707963267948972,
+          -3.875101085083052
+        ],
+        "analytic_branch_index": 3,
+        "manipulability": {
+          "sigma_min": 0.24108720580378554,
+          "sigma_max": 1.9099586228659797,
+          "condition_number": 7.922272841058369,
+          "translational_manipulability": 0.1637427005114253
+        }
+      },
+      {
+        "name": "task_1/retreat",
+        "position": [
+          0.20767277371698245,
+          -0.05605272900212936,
+          0.879
+        ],
+        "grasp_point": null,
+        "place_point": null,
+        "gripper": "open",
+        "allowed_objects": [],
+        "reachable": true,
+        "ik_error": 3.298141119239097e-12,
+        "collision_free": true,
+        "collisions": [],
+        "collision_details": [],
+        "carried_object_collision_free": true,
+        "carried_object_collisions": [],
+        "waypoint_ok": true,
+        "joint_solution": [
+          0.8559750684361831,
+          -1.334145249384004,
+          1.8420686876368761,
+          -2.0787197650477687,
+          -1.5707963267948972,
+          -3.875101085083052
+        ],
+        "analytic_branch_index": 3,
+        "manipulability": {
+          "sigma_min": 0.23620364273832464,
+          "sigma_max": 1.8942063838080532,
+          "condition_number": 8.019378371342592,
+          "translational_manipulability": 0.1658654551240808
+        }
+      },
+      {
+        "name": "task_2/pre_grasp",
+        "position": [
+          0.033589854947827985,
+          -0.2572323942001448,
+          0.8534999999999999
+        ],
+        "grasp_point": null,
+        "place_point": null,
+        "gripper": "open",
+        "allowed_objects": [
+          "component_B"
+        ],
+        "reachable": true,
+        "ik_error": 3.5143756678750464e-12,
+        "collision_free": true,
+        "collisions": [],
+        "collision_details": [],
+        "carried_object_collision_free": true,
+        "carried_object_collisions": [],
+        "waypoint_ok": true,
+        "joint_solution": [
+          0.31767663965286186,
+          -1.4823530947439147,
+          2.0978876651997522,
+          -2.186330897250734,
+          -1.5707963267948972,
+          -0.6322580769401731
+        ],
+        "analytic_branch_index": 3,
+        "manipulability": {
+          "sigma_min": 0.24578279821336374,
+          "sigma_max": 1.8828991266930497,
+          "condition_number": 7.660825494624352,
+          "translational_manipulability": 0.1241898809175339
+        }
+      },
+      {
+        "name": "task_2/grasp",
+        "position": [
+          0.033589854947827985,
+          -0.2572323942001448,
+          0.7535
+        ],
+        "grasp_point": null,
+        "place_point": null,
+        "gripper": "open",
+        "allowed_objects": [
+          "component_B"
+        ],
+        "reachable": true,
+        "ik_error": 3.835638058107377e-12,
+        "collision_free": true,
+        "collisions": [],
+        "collision_details": [],
+        "carried_object_collision_free": true,
+        "carried_object_collisions": [],
+        "waypoint_ok": true,
+        "joint_solution": [
+          0.31767663965286186,
+          -1.2870620539268123,
+          2.2034127570413062,
+          -2.4871470299093903,
+          -1.5707963267948972,
+          -0.6322580769401731
+        ],
+        "analytic_branch_index": 3,
+        "manipulability": {
+          "sigma_min": 0.23748832116286228,
+          "sigma_max": 1.8989625023749872,
+          "condition_number": 7.996024785878782,
+          "translational_manipulability": 0.12294709339648127
+        }
+      },
+      {
+        "name": "task_2/close_gripper",
+        "position": [
+          0.033589854947827985,
+          -0.2572323942001448,
+          0.7535
+        ],
+        "grasp_point": null,
+        "place_point": null,
+        "gripper": 0.0225,
+        "allowed_objects": [
+          "component_B"
+        ],
+        "reachable": true,
+        "ik_error": 3.835638058107377e-12,
+        "collision_free": true,
+        "collisions": [],
+        "collision_details": [],
+        "carried_object_collision_free": true,
+        "carried_object_collisions": [],
+        "waypoint_ok": true,
+        "joint_solution": [
+          0.31767663965286186,
+          -1.2870620539268123,
+          2.2034127570413062,
+          -2.4871470299093903,
+          -1.5707963267948972,
+          -0.6322580769401731
+        ],
+        "analytic_branch_index": 3,
+        "manipulability": {
+          "sigma_min": 0.23748832116286228,
+          "sigma_max": 1.8989625023749872,
+          "condition_number": 7.996024785878782,
+          "translational_manipulability": 0.12294709339648127
+        }
+      },
+      {
+        "name": "task_2/lift",
+        "position": [
+          0.033589854947827985,
+          -0.2572323942001448,
+          0.8534999999999999
+        ],
+        "grasp_point": null,
+        "place_point": null,
+        "gripper": 0.0225,
+        "allowed_objects": [
+          "component_B"
+        ],
+        "reachable": true,
+        "ik_error": 3.5143756678750464e-12,
+        "collision_free": true,
+        "collisions": [],
+        "collision_details": [],
+        "carried_object_collision_free": true,
+        "carried_object_collisions": [],
+        "waypoint_ok": true,
+        "joint_solution": [
+          0.31767663965286186,
+          -1.4823530947439147,
+          2.0978876651997522,
+          -2.186330897250734,
+          -1.5707963267948972,
+          -0.6322580769401731
+        ],
+        "analytic_branch_index": 3,
+        "manipulability": {
+          "sigma_min": 0.24578279821336374,
+          "sigma_max": 1.8828991266930497,
+          "condition_number": 7.660825494624352,
+          "translational_manipulability": 0.1241898809175339
+        }
+      },
+      {
+        "name": "task_2/transfer",
+        "position": [
+          0.2976345572250215,
+          -0.18389199334627643,
+          0.8734999999999999
+        ],
+        "grasp_point": null,
+        "place_point": null,
+        "gripper": 0.0225,
+        "allowed_objects": [
+          "component_B"
+        ],
+        "reachable": true,
+        "ik_error": 4.064993301330065e-12,
+        "collision_free": true,
+        "collisions": [],
+        "collision_details": [],
+        "carried_object_collision_free": true,
+        "carried_object_collisions": [],
+        "waypoint_ok": true,
+        "joint_solution": [
+          0.7337089156522322,
+          -1.069749469641632,
+          1.4783708566280405,
+          -1.979417713781305,
+          -1.5707963267948961,
+          -1.6411727476746585
+        ],
+        "analytic_branch_index": 3,
+        "manipulability": {
+          "sigma_min": 0.2050484618353443,
+          "sigma_max": 1.9200015017940355,
+          "condition_number": 9.363647425630598,
+          "translational_manipulability": 0.22549557491633387
+        }
+      },
+      {
+        "name": "task_2/pre_place",
+        "position": [
+          0.2976345572250215,
+          -0.18389199334627643,
+          0.8734999999999999
+        ],
+        "grasp_point": null,
+        "place_point": null,
+        "gripper": 0.0225,
+        "allowed_objects": [
+          "component_B"
+        ],
+        "reachable": true,
+        "ik_error": 4.064993301330065e-12,
+        "collision_free": true,
+        "collisions": [],
+        "collision_details": [],
+        "carried_object_collision_free": true,
+        "carried_object_collisions": [],
+        "waypoint_ok": true,
+        "joint_solution": [
+          0.7337089156522322,
+          -1.069749469641632,
+          1.4783708566280405,
+          -1.979417713781305,
+          -1.5707963267948961,
+          -1.6411727476746585
+        ],
+        "analytic_branch_index": 3,
+        "manipulability": {
+          "sigma_min": 0.2050484618353443,
+          "sigma_max": 1.9200015017940355,
+          "condition_number": 9.363647425630598,
+          "translational_manipulability": 0.22549557491633387
+        }
+      },
+      {
+        "name": "task_2/place",
+        "position": [
+          0.2976345572250215,
+          -0.18389199334627643,
+          0.7735
+        ],
+        "grasp_point": null,
+        "place_point": null,
+        "gripper": 0.0225,
+        "allowed_objects": [
+          "component_B"
+        ],
+        "reachable": true,
+        "ik_error": 4.258077568752942e-12,
+        "collision_free": true,
+        "collisions": [],
+        "collision_details": [],
+        "carried_object_collision_free": true,
+        "carried_object_collisions": [],
+        "waypoint_ok": true,
+        "joint_solution": [
+          0.7337089156522322,
+          -0.9532703554688147,
+          1.578742570360065,
+          -2.196268541686147,
+          -1.5707963267948961,
+          -1.6411727476746585
+        ],
+        "analytic_branch_index": 3,
+        "manipulability": {
+          "sigma_min": 0.2148109577449188,
+          "sigma_max": 1.935776265386784,
+          "condition_number": 9.011534074930465,
+          "translational_manipulability": 0.2241773314160711
+        }
+      },
+      {
+        "name": "task_2/open_gripper",
+        "position": [
+          0.2976345572250215,
+          -0.18389199334627643,
+          0.7735
+        ],
+        "grasp_point": null,
+        "place_point": null,
+        "gripper": "open",
+        "allowed_objects": [
+          "component_B"
+        ],
+        "reachable": true,
+        "ik_error": 4.258077568752942e-12,
+        "collision_free": true,
+        "collisions": [],
+        "collision_details": [],
+        "carried_object_collision_free": true,
+        "carried_object_collisions": [],
+        "waypoint_ok": true,
+        "joint_solution": [
+          0.7337089156522322,
+          -0.9532703554688147,
+          1.578742570360065,
+          -2.196268541686147,
+          -1.5707963267948961,
+          -1.6411727476746585
+        ],
+        "analytic_branch_index": 3,
+        "manipulability": {
+          "sigma_min": 0.2148109577449188,
+          "sigma_max": 1.935776265386784,
+          "condition_number": 9.011534074930465,
+          "translational_manipulability": 0.2241773314160711
+        }
+      },
+      {
+        "name": "task_2/retreat",
+        "position": [
+          0.2976345572250215,
+          -0.18389199334627643,
+          0.8734999999999999
+        ],
+        "grasp_point": null,
+        "place_point": null,
+        "gripper": "open",
+        "allowed_objects": [],
+        "reachable": true,
+        "ik_error": 4.064993301330065e-12,
+        "collision_free": true,
+        "collisions": [],
+        "collision_details": [],
+        "carried_object_collision_free": true,
+        "carried_object_collisions": [],
+        "waypoint_ok": true,
+        "joint_solution": [
+          0.7337089156522322,
+          -1.069749469641632,
+          1.4783708566280405,
+          -1.979417713781305,
+          -1.5707963267948961,
+          -1.6411727476746585
+        ],
+        "analytic_branch_index": 3,
+        "manipulability": {
+          "sigma_min": 0.2050484618353443,
+          "sigma_max": 1.9200015017940355,
+          "condition_number": 9.363647425630598,
+          "translational_manipulability": 0.22549557491633387
+        }
+      },
+      {
+        "name": "task_3/pre_grasp",
+        "position": [
+          -0.3210864187935723,
+          -0.233653981078663,
+          0.8640985555648804
+        ],
+        "grasp_point": null,
+        "place_point": null,
+        "gripper": "open",
+        "allowed_objects": [
+          "component_C"
+        ],
+        "reachable": true,
+        "ik_error": 1.8306643051792547e-12,
+        "collision_free": true,
+        "collisions": [],
+        "collision_details": [],
+        "carried_object_collision_free": true,
+        "carried_object_collisions": [],
+        "waypoint_ok": true,
+        "joint_solution": [
+          -0.747142579976664,
+          -2.1374063265879615,
+          2.5327932031539477,
+          -1.966183203360883,
+          -1.5707963267948966,
+          -2.77644305614922
+        ],
+        "analytic_branch_index": 3,
+        "manipulability": {
+          "sigma_min": 0.13292989149762532,
+          "sigma_max": 1.8422181475400263,
+          "condition_number": 13.85856955711828,
+          "translational_manipulability": 0.04532277011837445
+        }
+      },
+      {
+        "name": "task_3/grasp",
+        "position": [
+          -0.3210864187935723,
+          -0.233653981078663,
+          0.7640985555648804
+        ],
+        "grasp_point": null,
+        "place_point": null,
+        "gripper": "open",
+        "allowed_objects": [
+          "component_C"
+        ],
+        "reachable": true,
+        "ik_error": 2.0869642975568702e-12,
+        "collision_free": true,
+        "collisions": [],
+        "collision_details": [],
+        "carried_object_collision_free": true,
+        "carried_object_collisions": [],
+        "waypoint_ok": true,
+        "joint_solution": [
+          -0.747142579976664,
+          -1.851637261705272,
+          2.726136118789147,
+          -2.4452951838787715,
+          -1.5707963267948966,
+          -2.77644305614922
+        ],
+        "analytic_branch_index": 3,
+        "manipulability": {
+          "sigma_min": 0.11100132254143716,
+          "sigma_max": 1.866199281056384,
+          "condition_number": 16.812405819396663,
+          "translational_manipulability": 0.036587602217661885
+        }
+      },
+      {
+        "name": "task_3/close_gripper",
+        "position": [
+          -0.3210864187935723,
+          -0.233653981078663,
+          0.7640985555648804
+        ],
+        "grasp_point": null,
+        "place_point": null,
+        "gripper": 0.021,
+        "allowed_objects": [
+          "component_C"
+        ],
+        "reachable": true,
+        "ik_error": 2.0869642975568702e-12,
+        "collision_free": true,
+        "collisions": [],
+        "collision_details": [],
+        "carried_object_collision_free": true,
+        "carried_object_collisions": [],
+        "waypoint_ok": true,
+        "joint_solution": [
+          -0.747142579976664,
+          -1.851637261705272,
+          2.726136118789147,
+          -2.4452951838787715,
+          -1.5707963267948966,
+          -2.77644305614922
+        ],
+        "analytic_branch_index": 3,
+        "manipulability": {
+          "sigma_min": 0.11100132254143716,
+          "sigma_max": 1.866199281056384,
+          "condition_number": 16.812405819396663,
+          "translational_manipulability": 0.036587602217661885
+        }
+      },
+      {
+        "name": "task_3/lift",
+        "position": [
+          -0.3210864187935723,
+          -0.233653981078663,
+          0.8640985555648804
+        ],
+        "grasp_point": null,
+        "place_point": null,
+        "gripper": 0.021,
+        "allowed_objects": [
+          "component_C"
+        ],
+        "reachable": true,
+        "ik_error": 1.8306643051792547e-12,
+        "collision_free": true,
+        "collisions": [],
+        "collision_details": [],
+        "carried_object_collision_free": true,
+        "carried_object_collisions": [],
+        "waypoint_ok": true,
+        "joint_solution": [
+          -0.747142579976664,
+          -2.1374063265879615,
+          2.5327932031539477,
+          -1.966183203360883,
+          -1.5707963267948966,
+          -2.77644305614922
+        ],
+        "analytic_branch_index": 3,
+        "manipulability": {
+          "sigma_min": 0.13292989149762532,
+          "sigma_max": 1.8422181475400263,
+          "condition_number": 13.85856955711828,
+          "translational_manipulability": 0.04532277011837445
+        }
+      },
+      {
+        "name": "task_3/transfer",
+        "position": [
+          0.20296190979509937,
+          -0.21609587243885864,
+          0.8840985555648804
+        ],
+        "grasp_point": null,
+        "place_point": null,
+        "gripper": 0.021,
+        "allowed_objects": [
+          "component_C"
+        ],
+        "reachable": true,
+        "ik_error": 3.874671544486919e-12,
+        "collision_free": true,
+        "collisions": [],
+        "collision_details": [],
+        "carried_object_collision_free": true,
+        "carried_object_collisions": [],
+        "waypoint_ok": true,
+        "joint_solution": [
+          0.6063714124263645,
+          -1.246565861054338,
+          1.710069685385525,
+          -2.0343001511260836,
+          -1.5707963267948961,
+          -0.9831120875030779
+        ],
+        "analytic_branch_index": 3,
+        "manipulability": {
+          "sigma_min": 0.22651672860931088,
+          "sigma_max": 1.9020575547627037,
+          "condition_number": 8.396984922218767,
+          "translational_manipulability": 0.18780331283875648
+        }
+      },
+      {
+        "name": "task_3/pre_place",
+        "position": [
+          0.20296190979509937,
+          -0.21609587243885864,
+          0.8840985555648804
+        ],
+        "grasp_point": null,
+        "place_point": null,
+        "gripper": 0.021,
+        "allowed_objects": [
+          "component_C"
+        ],
+        "reachable": true,
+        "ik_error": 3.874671544486919e-12,
+        "collision_free": true,
+        "collisions": [],
+        "collision_details": [],
+        "carried_object_collision_free": true,
+        "carried_object_collisions": [],
+        "waypoint_ok": true,
+        "joint_solution": [
+          0.6063714124263645,
+          -1.246565861054338,
+          1.710069685385525,
+          -2.0343001511260836,
+          -1.5707963267948961,
+          -0.9831120875030779
+        ],
+        "analytic_branch_index": 3,
+        "manipulability": {
+          "sigma_min": 0.22651672860931088,
+          "sigma_max": 1.9020575547627037,
+          "condition_number": 8.396984922218767,
+          "translational_manipulability": 0.18780331283875648
+        }
+      },
+      {
+        "name": "task_3/place",
+        "position": [
+          0.20296190979509937,
+          -0.21609587243885864,
+          0.7840985555648804
+        ],
+        "grasp_point": null,
+        "place_point": null,
+        "gripper": 0.021,
+        "allowed_objects": [
+          "component_C"
+        ],
+        "reachable": true,
+        "ik_error": 4.128036822062055e-12,
+        "collision_free": true,
+        "collisions": [],
+        "collision_details": [],
+        "carried_object_collision_free": true,
+        "carried_object_collisions": [],
+        "waypoint_ok": true,
+        "joint_solution": [
+          0.6063714124263645,
+          -1.1142669781287733,
+          1.8187547335478238,
+          -2.2752840822139473,
+          -1.5707963267948961,
+          -0.9831120875030779
+        ],
+        "analytic_branch_index": 3,
+        "manipulability": {
+          "sigma_min": 0.23401789120181293,
+          "sigma_max": 1.91768858522598,
+          "condition_number": 8.194623818621624,
+          "translational_manipulability": 0.18579117162856465
+        }
+      },
+      {
+        "name": "task_3/open_gripper",
+        "position": [
+          0.20296190979509937,
+          -0.21609587243885864,
+          0.7840985555648804
+        ],
+        "grasp_point": null,
+        "place_point": null,
+        "gripper": "open",
+        "allowed_objects": [
+          "component_C"
+        ],
+        "reachable": true,
+        "ik_error": 4.128036822062055e-12,
+        "collision_free": true,
+        "collisions": [],
+        "collision_details": [],
+        "carried_object_collision_free": true,
+        "carried_object_collisions": [],
+        "waypoint_ok": true,
+        "joint_solution": [
+          0.6063714124263645,
+          -1.1142669781287733,
+          1.8187547335478238,
+          -2.2752840822139473,
+          -1.5707963267948961,
+          -0.9831120875030779
+        ],
+        "analytic_branch_index": 3,
+        "manipulability": {
+          "sigma_min": 0.23401789120181293,
+          "sigma_max": 1.91768858522598,
+          "condition_number": 8.194623818621624,
+          "translational_manipulability": 0.18579117162856465
+        }
+      },
+      {
+        "name": "task_3/retreat",
+        "position": [
+          0.20296190979509937,
+          -0.21609587243885864,
+          0.8840985555648804
+        ],
+        "grasp_point": null,
+        "place_point": null,
+        "gripper": "open",
+        "allowed_objects": [],
+        "reachable": true,
+        "ik_error": 3.874671544486919e-12,
+        "collision_free": true,
+        "collisions": [],
+        "collision_details": [],
+        "carried_object_collision_free": true,
+        "carried_object_collisions": [],
+        "waypoint_ok": true,
+        "joint_solution": [
+          0.6063714124263645,
+          -1.246565861054338,
+          1.710069685385525,
+          -2.0343001511260836,
+          -1.5707963267948961,
+          -0.9831120875030779
+        ],
+        "analytic_branch_index": 3,
+        "manipulability": {
+          "sigma_min": 0.22651672860931088,
+          "sigma_max": 1.9020575547627037,
+          "condition_number": 8.396984922218767,
+          "translational_manipulability": 0.18780331283875648
+        }
+      }
+    ],
+    "segment_results": [
+      {
+        "from": "home_start",
+        "to": "task_1/pre_grasp",
+        "segment_ok": true,
+        "failed_step": null,
+        "failed_alpha": null,
+        "collisions": [],
+        "collision_details": [],
+        "carried_object_collision_free": true,
+        "carried_object_collisions": [],
+        "num_steps": 10,
+        "estimated_motion_time_s": 2.3810980440200424,
+        "joint_motion_times_s": [
+          1.2388523540764578,
+          1.0592266384371676,
+          1.6066829303250263,
+          1.2043101505900242,
+          0.047699260098978354,
+          2.3810980440200424
+        ],
+        "task_index": 1
+      },
+      {
+        "from": "task_1/pre_grasp",
+        "to": "task_1/grasp",
+        "segment_ok": true,
+        "failed_step": null,
+        "failed_alpha": null,
+        "collisions": [],
+        "collision_details": [],
+        "carried_object_collision_free": true,
+        "carried_object_collisions": [],
+        "num_steps": 10,
+        "estimated_motion_time_s": 1.1316213261756072,
+        "joint_motion_times_s": [
+          0.0,
+          0.8998503958439783,
+          0.686174971093289,
+          1.1316213261756072,
+          0.0,
+          0.0
+        ],
+        "task_index": 1
+      },
+      {
+        "from": "task_1/grasp",
+        "to": "task_1/close_gripper",
+        "segment_ok": true,
+        "failed_step": null,
+        "failed_alpha": null,
+        "collisions": [],
+        "collision_details": [],
+        "carried_object_collision_free": true,
+        "carried_object_collisions": [],
+        "num_steps": 10,
+        "estimated_motion_time_s": 0.0,
+        "joint_motion_times_s": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "task_index": 1
+      },
+      {
+        "from": "task_1/close_gripper",
+        "to": "task_1/lift",
+        "segment_ok": true,
+        "failed_step": null,
+        "failed_alpha": null,
+        "collisions": [],
+        "collision_details": [],
+        "carried_object_collision_free": true,
+        "carried_object_collisions": [],
+        "num_steps": 10,
+        "estimated_motion_time_s": 1.1316213261756072,
+        "joint_motion_times_s": [
+          0.0,
+          0.8998503958439783,
+          0.686174971093289,
+          1.1316213261756072,
+          0.0,
+          0.0
+        ],
+        "task_index": 1
+      },
+      {
+        "from": "task_1/lift",
+        "to": "task_1/transfer",
+        "segment_ok": true,
+        "failed_step": null,
+        "failed_alpha": null,
+        "collisions": [],
+        "collision_details": [],
+        "carried_object_collision_free": true,
+        "carried_object_collisions": [],
+        "num_steps": 10,
+        "estimated_motion_time_s": 2.809474417963817,
+        "joint_motion_times_s": [
+          0.9544044726812779,
+          1.3400864851272118,
+          1.3389210893257104,
+          0.055875792428005944,
+          4.362613288828134e-08,
+          2.809474417963817
+        ],
+        "task_index": 1
+      },
+      {
+        "from": "task_1/transfer",
+        "to": "task_1/pre_place",
+        "segment_ok": true,
+        "failed_step": null,
+        "failed_alpha": null,
+        "collisions": [],
+        "collision_details": [],
+        "carried_object_collision_free": true,
+        "carried_object_collisions": [],
+        "num_steps": 10,
+        "estimated_motion_time_s": 0.0,
+        "joint_motion_times_s": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "task_index": 1
+      },
+      {
+        "from": "task_1/pre_place",
+        "to": "task_1/place",
+        "segment_ok": true,
+        "failed_step": null,
+        "failed_alpha": null,
+        "collisions": [],
+        "collision_details": [],
+        "carried_object_collision_free": true,
+        "carried_object_collisions": [],
+        "num_steps": 10,
+        "estimated_motion_time_s": 0.8570858265004537,
+        "joint_motion_times_s": [
+          0.0,
+          0.6497429359825445,
+          0.5589545877159864,
+          0.8570858265004537,
+          0.0,
+          0.0
+        ],
+        "task_index": 1
+      },
+      {
+        "from": "task_1/place",
+        "to": "task_1/open_gripper",
+        "segment_ok": true,
+        "failed_step": null,
+        "failed_alpha": null,
+        "collisions": [],
+        "collision_details": [],
+        "carried_object_collision_free": true,
+        "carried_object_collisions": [],
+        "num_steps": 10,
+        "estimated_motion_time_s": 0.0,
+        "joint_motion_times_s": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "task_index": 1
+      },
+      {
+        "from": "task_1/open_gripper",
+        "to": "task_1/retreat",
+        "segment_ok": true,
+        "failed_step": null,
+        "failed_alpha": null,
+        "collisions": [],
+        "collision_details": [],
+        "carried_object_collision_free": true,
+        "carried_object_collisions": [],
+        "num_steps": 10,
+        "estimated_motion_time_s": 0.8570858265004537,
+        "joint_motion_times_s": [
+          0.0,
+          0.6497429359825445,
+          0.5589545877159864,
+          0.8570858265004537,
+          0.0,
+          0.0
+        ],
+        "task_index": 1,
+        "settled_task_object_pose": {
+          "position": [
+            0.20199241487118713,
+            -0.05798496174768429,
+            0.779
+          ],
+          "orientation": [
+            0.0,
+            0.0,
+            0.1632077291380197,
+            0.986591727691658
+          ]
+        },
+        "canonical_task_object_pose": {
+          "position": [
+            0.20199241487118713,
+            -0.05798496174768429,
+            0.779
+          ],
+          "orientation": [
+            0.0,
+            0.0,
+            0.16320772913801973,
+            0.9865917276916581
+          ]
+        },
+        "release_model": "deterministic_exact_goal_pose"
+      },
+      {
+        "from": "task_1/retreat",
+        "to": "task_2/pre_grasp",
+        "segment_ok": true,
+        "failed_step": null,
+        "failed_alpha": null,
+        "collisions": [],
+        "collision_details": [],
+        "carried_object_collision_free": true,
+        "carried_object_collisions": [],
+        "num_steps": 10,
+        "estimated_motion_time_s": 3.8384219125170276,
+        "joint_motion_times_s": [
+          1.2401594699108214,
+          0.6507311170849309,
+          0.8549335438882723,
+          0.5544910979652948,
+          0.0,
+          3.8384219125170276
+        ],
+        "task_index": 2
+      },
+      {
+        "from": "task_2/pre_grasp",
+        "to": "task_2/grasp",
+        "segment_ok": true,
+        "failed_step": null,
+        "failed_alpha": null,
+        "collisions": [],
+        "collision_details": [],
+        "carried_object_collision_free": true,
+        "carried_object_collisions": [],
+        "num_steps": 10,
+        "estimated_motion_time_s": 0.9270785644911751,
+        "joint_motion_times_s": [
+          0.0,
+          0.7469768418997864,
+          0.5490903954764097,
+          0.9270785644911751,
+          0.0,
+          0.0
+        ],
+        "task_index": 2
+      },
+      {
+        "from": "task_2/grasp",
+        "to": "task_2/close_gripper",
+        "segment_ok": true,
+        "failed_step": null,
+        "failed_alpha": null,
+        "collisions": [],
+        "collision_details": [],
+        "carried_object_collision_free": true,
+        "carried_object_collisions": [],
+        "num_steps": 10,
+        "estimated_motion_time_s": 0.0,
+        "joint_motion_times_s": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "task_index": 2
+      },
+      {
+        "from": "task_2/close_gripper",
+        "to": "task_2/lift",
+        "segment_ok": true,
+        "failed_step": null,
+        "failed_alpha": null,
+        "collisions": [],
+        "collision_details": [],
+        "carried_object_collision_free": true,
+        "carried_object_collisions": [],
+        "num_steps": 10,
+        "estimated_motion_time_s": 0.9270785644911751,
+        "joint_motion_times_s": [
+          0.0,
+          0.7469768418997864,
+          0.5490903954764097,
+          0.9270785644911751,
+          0.0,
+          0.0
+        ],
+        "task_index": 2
+      },
+      {
+        "from": "task_2/lift",
+        "to": "task_2/transfer",
+        "segment_ok": true,
+        "failed_step": null,
+        "failed_alpha": null,
+        "collisions": [],
+        "collision_details": [],
+        "carried_object_collision_free": true,
+        "carried_object_collisions": [],
+        "num_steps": 10,
+        "estimated_motion_time_s": 1.7108711149852243,
+        "joint_motion_times_s": [
+          1.0902585224213965,
+          1.0857566487442,
+          1.3304315181513873,
+          0.7688826465712234,
+          5.6321095378581765e-08,
+          1.7108711149852243
+        ],
+        "task_index": 2
+      },
+      {
+        "from": "task_2/transfer",
+        "to": "task_2/pre_place",
+        "segment_ok": true,
+        "failed_step": null,
+        "failed_alpha": null,
+        "collisions": [],
+        "collision_details": [],
+        "carried_object_collision_free": true,
+        "carried_object_collisions": [],
+        "num_steps": 10,
+        "estimated_motion_time_s": 0.0,
+        "joint_motion_times_s": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "task_index": 2
+      },
+      {
+        "from": "task_2/pre_place",
+        "to": "task_2/place",
+        "segment_ok": true,
+        "failed_step": null,
+        "failed_alpha": null,
+        "collisions": [],
+        "collision_details": [],
+        "carried_object_collision_free": true,
+        "carried_object_collisions": [],
+        "num_steps": 10,
+        "estimated_motion_time_s": 0.7871300998017,
+        "joint_motion_times_s": [
+          0.0,
+          0.5768860104606391,
+          0.5355150090787761,
+          0.7871300998017,
+          0.0,
+          0.0
+        ],
+        "task_index": 2
+      },
+      {
+        "from": "task_2/place",
+        "to": "task_2/open_gripper",
+        "segment_ok": true,
+        "failed_step": null,
+        "failed_alpha": null,
+        "collisions": [],
+        "collision_details": [],
+        "carried_object_collision_free": true,
+        "carried_object_collisions": [],
+        "num_steps": 10,
+        "estimated_motion_time_s": 0.0,
+        "joint_motion_times_s": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "task_index": 2
+      },
+      {
+        "from": "task_2/open_gripper",
+        "to": "task_2/retreat",
+        "segment_ok": true,
+        "failed_step": null,
+        "failed_alpha": null,
+        "collisions": [],
+        "collision_details": [],
+        "carried_object_collision_free": true,
+        "carried_object_collisions": [],
+        "num_steps": 10,
+        "estimated_motion_time_s": 0.7871300998017,
+        "joint_motion_times_s": [
+          0.0,
+          0.5768860104606391,
+          0.5355150090787761,
+          0.7871300998017,
+          0.0,
+          0.0
+        ],
+        "task_index": 2,
+        "settled_task_object_pose": {
+          "position": [
+            0.2976345572250215,
+            -0.18389199334627643,
+            0.7735
+          ],
+          "orientation": [
+            0.0,
+            0.0,
+            -0.582220408897772,
+            0.8130309929288743
+          ]
+        },
+        "canonical_task_object_pose": {
+          "position": [
+            0.2976345572250215,
+            -0.18389199334627643,
+            0.7735
+          ],
+          "orientation": [
+            0.0,
+            0.0,
+            -0.582220408897772,
+            0.8130309929288743
+          ]
+        },
+        "release_model": "deterministic_exact_goal_pose"
+      },
+      {
+        "from": "task_2/retreat",
+        "to": "task_3/pre_grasp",
+        "segment_ok": true,
+        "failed_step": null,
+        "failed_alpha": null,
+        "collisions": [],
+        "collision_details": [],
+        "carried_object_collision_free": true,
+        "carried_object_collisions": [],
+        "num_steps": 10,
+        "estimated_motion_time_s": 2.160334757741806,
+        "joint_motion_times_s": [
+          2.160334757741806,
+          1.7668160542345994,
+          1.7542117585961023,
+          0.1944553596985466,
+          3.562058834238033e-08,
+          1.8312098175948206
+        ],
+        "task_index": 3
+      },
+      {
+        "from": "task_3/pre_grasp",
+        "to": "task_3/grasp",
+        "segment_ok": true,
+        "failed_step": null,
+        "failed_alpha": null,
+        "collisions": [],
+        "collision_details": [],
+        "carried_object_collision_free": true,
+        "carried_object_collisions": [],
+        "num_steps": 10,
+        "estimated_motion_time_s": 1.1699963132028464,
+        "joint_motion_times_s": [
+          0.0,
+          0.9035945122243548,
+          0.7432417711527544,
+          1.1699963132028464,
+          0.0,
+          0.0
+        ],
+        "task_index": 3
+      },
+      {
+        "from": "task_3/grasp",
+        "to": "task_3/close_gripper",
+        "segment_ok": true,
+        "failed_step": null,
+        "failed_alpha": null,
+        "collisions": [],
+        "collision_details": [],
+        "carried_object_collision_free": true,
+        "carried_object_collisions": [],
+        "num_steps": 10,
+        "estimated_motion_time_s": 0.0,
+        "joint_motion_times_s": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "task_index": 3
+      },
+      {
+        "from": "task_3/close_gripper",
+        "to": "task_3/lift",
+        "segment_ok": true,
+        "failed_step": null,
+        "failed_alpha": null,
+        "collisions": [],
+        "collision_details": [],
+        "carried_object_collision_free": true,
+        "carried_object_collisions": [],
+        "num_steps": 10,
+        "estimated_motion_time_s": 1.1699963132028464,
+        "joint_motion_times_s": [
+          0.0,
+          0.9035945122243548,
+          0.7432417711527544,
+          1.1699963132028464,
+          0.0,
+          0.0
+        ],
+        "task_index": 3
+      },
+      {
+        "from": "task_3/lift",
+        "to": "task_3/transfer",
+        "segment_ok": true,
+        "failed_step": null,
+        "failed_alpha": null,
+        "collisions": [],
+        "collision_details": [],
+        "carried_object_collision_free": true,
+        "carried_object_collisions": [],
+        "num_steps": 10,
+        "estimated_motion_time_s": 2.457934255853469,
+        "joint_motion_times_s": [
+          2.0390609451457418,
+          1.5984194909844034,
+          1.533546207398498,
+          0.44115739907397683,
+          3.562058834238033e-08,
+          2.457934255853469
+        ],
+        "task_index": 3
+      },
+      {
+        "from": "task_3/transfer",
+        "to": "task_3/pre_place",
+        "segment_ok": true,
+        "failed_step": null,
+        "failed_alpha": null,
+        "collisions": [],
+        "collision_details": [],
+        "carried_object_collision_free": true,
+        "carried_object_collisions": [],
+        "num_steps": 10,
+        "estimated_motion_time_s": 0.0,
+        "joint_motion_times_s": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "task_index": 3
+      },
+      {
+        "from": "task_3/pre_place",
+        "to": "task_3/place",
+        "segment_ok": true,
+        "failed_step": null,
+        "failed_alpha": null,
+        "collisions": [],
+        "collision_details": [],
+        "carried_object_collision_free": true,
+        "carried_object_collisions": [],
+        "num_steps": 10,
+        "estimated_motion_time_s": 0.8297743774026143,
+        "joint_motion_times_s": [
+          0.0,
+          0.6148144503496614,
+          0.5572510287430067,
+          0.8297743774026143,
+          0.0,
+          0.0
+        ],
+        "task_index": 3
+      },
+      {
+        "from": "task_3/place",
+        "to": "task_3/open_gripper",
+        "segment_ok": true,
+        "failed_step": null,
+        "failed_alpha": null,
+        "collisions": [],
+        "collision_details": [],
+        "carried_object_collision_free": true,
+        "carried_object_collisions": [],
+        "num_steps": 10,
+        "estimated_motion_time_s": 0.0,
+        "joint_motion_times_s": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "task_index": 3
+      },
+      {
+        "from": "task_3/open_gripper",
+        "to": "task_3/retreat",
+        "segment_ok": true,
+        "failed_step": null,
+        "failed_alpha": null,
+        "collisions": [],
+        "collision_details": [],
+        "carried_object_collision_free": true,
+        "carried_object_collisions": [],
+        "num_steps": 10,
+        "estimated_motion_time_s": 0.8297743774026143,
+        "joint_motion_times_s": [
+          0.0,
+          0.6148144503496614,
+          0.5572510287430067,
+          0.8297743774026143,
+          0.0,
+          0.0
+        ],
+        "task_index": 3,
+        "settled_task_object_pose": {
+          "position": [
+            0.20296190979509937,
+            -0.21609587243885864,
+            0.7840985555648804
+          ],
+          "orientation": [
+            0.0,
+            0.0,
+            -0.582220408897772,
+            0.8130309929288743
+          ]
+        },
+        "canonical_task_object_pose": {
+          "position": [
+            0.20296190979509937,
+            -0.21609587243885864,
+            0.7840985555648804
+          ],
+          "orientation": [
+            0.0,
+            0.0,
+            -0.582220408897772,
+            0.8130309929288743
+          ]
+        },
+        "release_model": "deterministic_exact_goal_pose"
+      },
+      {
+        "from": "task_3/retreat",
+        "to": "home_end",
+        "segment_ok": true,
+        "failed_step": null,
+        "failed_alpha": null,
+        "collisions": [],
+        "collision_details": [],
+        "carried_object_collision_free": true,
+        "carried_object_collisions": [],
+        "num_steps": 10,
+        "estimated_motion_time_s": 1.6862972261934077,
+        "joint_motion_times_s": [
+          1.3162407643701106,
+          0.9612999218998974,
+          0.632612915692922,
+          1.1517690134572292,
+          0.04769926009896505,
+          1.6862972261934077
+        ],
+        "task_index": null,
+        "sequence_phase": "return_home"
+      }
+    ],
+    "task_count": 3,
+    "cycle_time_model": {
+      "model": "synchronized_joint_triangular_trapezoidal",
+      "joint_velocity_rad_s": 1.05,
+      "joint_acceleration_rad_s2": 1.4,
+      "start_waypoint": "home_start",
+      "end_waypoint": "home_end",
+      "home_configuration_rad": [
+        0.0,
+        -1.57,
+        1.57,
+        -1.57,
+        -1.57,
+        0.0
+      ],
+      "zero_velocity_at_each_waypoint": true,
+      "blend_radius": 0.0,
+      "includes_gripper_actuation": false,
+      "includes_home_to_pre_grasp": true,
+      "includes_retreat_to_home": true,
+      "home_segments_collision_validated": true,
+      "task_count": 3,
+      "returns_home_between_tasks": false,
+      "multi_task_sequence": "HOME -> task_1 -> ... -> task_N -> HOME",
+      "completed_task_object_state": "exact_goal_object_pose_after_open_gripper_before_retreat_validation",
+      "post_task_state_uses_rounding_or_tolerance": false,
+      "multi_task_search": "exact_layer_by_layer_dynamic_programming",
+      "multi_task_search_uses_beam_or_top_k_pruning": false,
+      "release_settling_per_exact_open_gripper_state": "not_used",
+      "multi_task_dp_state_identity": "exact_joint_configuration_plus_grasp_branch_plus_exact_scene",
+      "carried_transform_part_of_dp_state_identity": false,
+      "grasp_branch_cleared_at_open_gripper": true,
+      "release_model": "deterministic_exact_goal_pose",
+      "uses_gravity_release_settling": false,
+      "release_pose_uses_rounding_or_tolerance": false
+    }
+  },
+  "reference_scope": "One frozen candidate, no optimizer or campaign replay; producing revision not proven solely by this JSON"
+}

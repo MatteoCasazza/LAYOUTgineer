@@ -1,0 +1,19 @@
+{
+  "suite": "simulation",
+  "resource_contract": "fanuc_resources_v1",
+  "selectors": [
+    "tests/migration/test_rcp_resources.py",
+    "tests/migration/test_extracted_helpers.py"
+  ],
+  "selector_count": 2,
+  "python": "3.10.20",
+  "working_directory": "<TEMP>\\layoutgineer_phase4e_final_fvz8gdw6",
+  "checkout": "<TEMP>\\layoutgineer_phase4e_final_fvz8gdw6\\checkout",
+  "forbidden_roots": [
+    "<ACTIVE_REPOSITORY>",
+    "<ORIGINAL_REPOSITORY>",
+    "<USER_HOME>\\Downloads"
+  ],
+  "start": "2026-12-23T18:31:56.975342+00:00",
+  "environment_changed_globally": false
+}

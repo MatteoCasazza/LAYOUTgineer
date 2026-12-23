@@ -1,0 +1,21 @@
+{
+  "base": "<TEMP>\\layoutgineer_phase4e_install_6p6hevwk",
+  "venv": "<TEMP>\\layoutgineer_phase4e_install_6p6hevwk\\venv",
+  "python": "<TEMP>\\layoutgineer_phase4e_install_6p6hevwk\\venv\\Scripts\\python.exe",
+  "wheel": "<ACTIVE_REPOSITORY>\\outputs\\phase4e\\buildD_runtime\\layoutgineer-0.1.0.dev0-py3-none-any.whl",
+  "source_assets": "<TEMP>\\layoutgineer_native_idvc8_1w\\checkout",
+  "exit_code": 0,
+  "original_environment_changed": false,
+  "runtime": {
+    "schema": "layoutgineer_installed_runtime_v1",
+    "package_version": "0.1.0.dev0",
+    "resource_count": 122,
+    "resource_manifest_sha256": "c0174172e2948030995f06628874ad4554977a419ee198d60358ec368a8d5204",
+    "support_manifest_sha256": "efdad546a18663c49556bf9b5ddd175f905977cb638f90874b62675cc49b9f0c",
+    "support_count": 146,
+    "runtime_root": "<TEMP>\\layoutgineer_phase4e_install_6p6hevwk\\venv\\Lib",
+    "resource_config": "<TEMP>\\layoutgineer_phase4e_install_6p6hevwk\\venv\\Lib\\config\\resources.installed.local.json",
+    "asset_redistribution": false,
+    "scientific_execution_qualified": false
+  }
+}

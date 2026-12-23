@@ -1,0 +1,52 @@
+{
+  "exit_status": 0,
+  "tests": [
+    {
+      "nodeid": "tests/native/test_native_qualification.py::test_case1_one_frozen_best_layout",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 203.23391930002254,
+      "reason": null
+    }
+  ],
+  "guard_events": [
+    {
+      "kind": "network",
+      "event": "socket.bind",
+      "call_stack": [
+        {
+          "module": "native_guard",
+          "function": "audit"
+        },
+        {
+          "module": "urllib3.util.connection",
+          "function": "_has_ipv6"
+        },
+        {
+          "module": "urllib3.util.connection",
+          "function": "<module>"
+        },
+        {
+          "module": "importlib._bootstrap",
+          "function": "_call_with_frames_removed"
+        },
+        {
+          "module": "importlib._bootstrap_external",
+          "function": "exec_module"
+        },
+        {
+          "module": "importlib._bootstrap",
+          "function": "_load_unlocked"
+        },
+        {
+          "module": "importlib._bootstrap",
+          "function": "_find_and_load_unlocked"
+        },
+        {
+          "module": "importlib._bootstrap",
+          "function": "_find_and_load"
+        }
+      ]
+    }
+  ]
+}

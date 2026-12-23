@@ -1,0 +1,46 @@
+{
+  "wheel_sha256": "50b1be1b2ff3a4fe7965819d619f4d39e769d033f684fd576bd98d74d46e59b4",
+  "wheel": "layoutgineer-0.1.0.dev0-py3-none-any.whl",
+  "asset_workspace": "<TEMP>\\layoutgineer_native_sq3cbldn\\checkout",
+  "environment": "<TEMP>\\layoutgineer_wheel_qualified_p65eximl\\venv",
+  "runtime_root": "<TEMP>\\layoutgineer_wheel_qualified_p65eximl\\venv\\Lib",
+  "system_site_packages": true,
+  "scientific_packages_reused_read_only": true,
+  "original_environment_changed": false,
+  "prior_native_wall_s": 1311.5149999998976,
+  "jobs": [
+    {
+      "id": "W03",
+      "exit_code": 0,
+      "status": "PASS",
+      "wall_s": 7.327999999979511,
+      "external_limit_s": 300.0,
+      "cwd": "<TEMP>\\layoutgineer_wheel_qualified_p65eximl\\different_cwd",
+      "output": "<TEMP>\\layoutgineer_wheel_qualified_p65eximl\\W03"
+    },
+    {
+      "id": "W05",
+      "exit_code": 0,
+      "status": "PASS",
+      "wall_s": 6.155999999959022,
+      "external_limit_s": 300.0,
+      "cwd": "<TEMP>\\layoutgineer_wheel_qualified_p65eximl\\different_cwd",
+      "output": "<TEMP>\\layoutgineer_wheel_qualified_p65eximl\\W05"
+    },
+    {
+      "id": "W06",
+      "exit_code": 0,
+      "status": "PASS",
+      "wall_s": 206.15599999995902,
+      "external_limit_s": 300.0,
+      "cwd": "<TEMP>\\layoutgineer_wheel_qualified_p65eximl\\venv\\Lib",
+      "output": "<TEMP>\\layoutgineer_wheel_qualified_p65eximl\\W06"
+    }
+  ],
+  "protected_count": 710,
+  "guard_sha256": "061037adae2238358eeb19b77c5475819684aa998f717a225e64bae0257323c4",
+  "native_total_elapsed_s": 219.63999999989755,
+  "protected_input_drift": [],
+  "full_reference_equal": true,
+  "differing_evaluation_keys": []
+}

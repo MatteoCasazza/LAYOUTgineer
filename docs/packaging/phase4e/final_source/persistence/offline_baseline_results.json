@@ -1,0 +1,445 @@
+{
+  "exit_status": 0,
+  "tests": [
+    {
+      "nodeid": "tests/migration/test_persistence_primitives.py::test_canonical_bytes_match_baseline_and_roundtrip[None]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0015203999355435371,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_primitives.py::test_canonical_bytes_match_baseline_and_roundtrip[value1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0012332999613136053,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_primitives.py::test_canonical_bytes_match_baseline_and_roundtrip[value2]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0012879000278189778,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_primitives.py::test_canonical_bytes_match_baseline_and_roundtrip[value3]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0011971000349149108,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_primitives.py::test_canonical_bytes_match_baseline_and_roundtrip[value4]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0014528000028803945,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_primitives.py::test_invalid_canonical_data_fails_like_baseline[nan]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0011511999182403088,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_primitives.py::test_invalid_canonical_data_fails_like_baseline[inf]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.001345900003798306,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_primitives.py::test_invalid_canonical_data_fails_like_baseline[-inf]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0018846000311896205,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_primitives.py::test_invalid_canonical_data_fails_like_baseline[value3]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.001699000014923513,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_primitives.py::test_rng_exact_gaussian_cache_and_stream_after_json[0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0019294999074190855,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_primitives.py::test_rng_exact_gaussian_cache_and_stream_after_json[7]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0015147000085562468,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_primitives.py::test_rng_exact_gaussian_cache_and_stream_after_json[987654321]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0015358999371528625,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_primitives.py::test_streamed_hash_matches_baseline",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.016124699963256717,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_primitives.py::test_atomic_bytes_exact_old_output_and_order",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.024628299986943603,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_primitives.py::test_interrupted_atomic_bytes_contract_matches_baseline[open]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.007392800063826144,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_primitives.py::test_interrupted_atomic_bytes_contract_matches_baseline[write]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.011656900052912533,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_primitives.py::test_interrupted_atomic_bytes_contract_matches_baseline[flush]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.010933400015346706,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_primitives.py::test_interrupted_atomic_bytes_contract_matches_baseline[fsync]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.012085200054571033,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_primitives.py::test_interrupted_atomic_bytes_contract_matches_baseline[before_replace]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.024489899980835617,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_primitives.py::test_interrupted_atomic_bytes_contract_matches_baseline[replace]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.023817299981601536,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_primitives.py::test_interrupted_atomic_bytes_contract_matches_baseline[after_replace]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.024391300044953823,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_primitives.py::test_windows_replace_retry_policy_matches_baseline[5]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.025019400054588914,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_primitives.py::test_windows_replace_retry_policy_matches_baseline[32]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.02204530010931194,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_primitives.py::test_windows_replace_retry_policy_matches_baseline[33]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.021973100025206804,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_primitives.py::test_windows_replace_retry_policy_matches_baseline[112]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.020504400017671287,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_primitives.py::test_windows_retry_exhaustion_and_no_parent_creation",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.009773600031621754,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_primitives.py::test_reader_corruption_is_not_retried",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.002500099944882095,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_objects.py::test_text_formats_and_failure_order_match_frozen_writer[case1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.03641879989299923,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_objects.py::test_text_formats_and_failure_order_match_frozen_writer[boundary_v1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.03862719994504005,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_objects.py::test_result_nan_acceptance_is_preserved_and_text_v1_rejects_it",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.025834500091150403,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_objects.py::test_object_bytes_refs_existing_identity_and_mtime_match_baseline",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.026433699997141957,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_objects.py::test_create_if_absent_race_verifies_never_replaces[valid]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.016255099908448756,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_objects.py::test_create_if_absent_race_verifies_never_replaces[corrupted]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.01206330000422895,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_objects.py::test_object_integrity_failure_is_explicit[missing]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.009420099901035428,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_objects.py::test_object_integrity_failure_is_explicit[bytes]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.017499599955044687,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_objects.py::test_object_integrity_failure_is_explicit[length]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.009406600031070411,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_objects.py::test_object_integrity_failure_is_explicit[digest]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.009601600002497435,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_objects.py::test_object_integrity_failure_is_explicit[traversal]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.009267200017347932,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_objects.py::test_no_in_memory_pending_commit_before_manifest_publication[after_evidence]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.01749040000140667,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_objects.py::test_no_in_memory_pending_commit_before_manifest_publication[before_manifest_replace]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.023361400002613664,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_objects.py::test_compact_checkpoint_rejects_bad_fixture[truncated]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.008010899997316301,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_objects.py::test_compact_checkpoint_rejects_bad_fixture[schema]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.008775900001637638,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_objects.py::test_compact_checkpoint_rejects_bad_fixture[hash]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.008861100068315864,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_objects.py::test_compact_checkpoint_rejects_bad_fixture[budget]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.01252109999768436,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_objects.py::test_compact_checkpoint_rejects_bad_fixture[cursor]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.008364900015294552,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_objects.py::test_compact_checkpoint_rejects_bad_fixture[incomplete]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.009340999997220933,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_objects.py::test_compact_checkpoint_rejects_bad_fixture[identity]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00830579991452396,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_objects.py::test_checkpoint_state_restore_does_not_spend_or_change_budget",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.008911499986425042,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_objects.py::test_current_identity_explicitly_pins_extracted_sources",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.07056389993522316,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_objects.py::test_offline_example_roundtrip_and_existing_output_protection",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.03333470004145056,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_journal.py::test_repair_pending_event_exactly_once_and_preserve_counts[after_prepare]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.04095589998178184,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_journal.py::test_repair_pending_event_exactly_once_and_preserve_counts[after_append]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.042214700020849705,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_journal.py::test_repair_pending_event_exactly_once_and_preserve_counts[after_status]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.047960399999283254,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_journal.py::test_repair_pending_event_exactly_once_and_preserve_counts[after_cleanup]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.035855800029821694,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_journal.py::test_prepared_partial_append_is_repaired_not_redispatched",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.04294539999682456,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_journal.py::test_corrupt_or_duplicate_receipt_rejected[truncated]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.031932199955917895,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_journal.py::test_corrupt_or_duplicate_receipt_rejected[duplicate_line]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.029910899931564927,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_journal.py::test_corrupt_or_duplicate_receipt_rejected[hash]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.030260900035500526,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_journal.py::test_corrupt_or_duplicate_receipt_rejected[status]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.037663099938072264,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_journal.py::test_invalid_pending_intent_hash_does_not_publish_event",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.01922379992902279,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_journal.py::test_genuinely_new_duplicate_event_is_not_silently_deduplicated",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.05396109994035214,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_persistence_journal.py::test_writer_lock_excludes_second_writer",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.023229600046761334,
+      "reason": null
+    }
+  ],
+  "guard_events": [],
+  "network_allowed": false,
+  "physics_allowed": false,
+  "subprocess_allowed": false,
+  "code_modified_for_pass": false,
+  "removed_forbidden_import_paths": 1
+}

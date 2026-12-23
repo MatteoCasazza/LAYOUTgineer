@@ -1,0 +1,148 @@
+{
+  "incremental_offline_attempts": [
+    {
+      "output": "outputs\\phase4e\\before_architecture",
+      "suite": "architecture",
+      "exit_code": 0,
+      "wall_s": 4.195199
+    },
+    {
+      "output": "outputs\\phase4e\\before_baseline",
+      "suite": "baseline",
+      "exit_code": 0,
+      "wall_s": 159.240747
+    },
+    {
+      "output": "outputs\\phase4e\\before_persistence",
+      "suite": "persistence",
+      "exit_code": 0,
+      "wall_s": 4.787813
+    },
+    {
+      "output": "outputs\\phase4e\\before_resources",
+      "suite": "resources",
+      "exit_code": 0,
+      "wall_s": 3.872133
+    },
+    {
+      "output": "outputs\\phase4e\\before_simulation",
+      "suite": "simulation",
+      "exit_code": 0,
+      "wall_s": 4.345254
+    },
+    {
+      "output": "outputs\\phase4e\\groupA_architecture",
+      "suite": "architecture",
+      "exit_code": 0,
+      "wall_s": 4.114717
+    },
+    {
+      "output": "outputs\\phase4e\\groupA_architecture-contracts",
+      "suite": "architecture-contracts",
+      "exit_code": 0,
+      "wall_s": 8.471841
+    },
+    {
+      "output": "outputs\\phase4e\\groupA_namespace",
+      "suite": "packaging",
+      "exit_code": 0,
+      "wall_s": 2.503425
+    },
+    {
+      "output": "outputs\\phase4e\\groupB_architecture",
+      "suite": "architecture",
+      "exit_code": 0,
+      "wall_s": 3.929494
+    },
+    {
+      "output": "outputs\\phase4e\\groupB_architecture_qualified",
+      "suite": "architecture",
+      "exit_code": 0,
+      "wall_s": 4.562574
+    },
+    {
+      "output": "outputs\\phase4e\\groupB_baseline",
+      "suite": "baseline",
+      "exit_code": 0,
+      "wall_s": 156.442039
+    },
+    {
+      "output": "outputs\\phase4e\\groupB_namespace",
+      "suite": "packaging",
+      "exit_code": 0,
+      "wall_s": 2.612128
+    },
+    {
+      "output": "outputs\\phase4e\\groupB_packaging_qualified",
+      "suite": "packaging",
+      "exit_code": 0,
+      "wall_s": 3.361589
+    },
+    {
+      "output": "outputs\\phase4e\\groupB_persistence_qualified",
+      "suite": "persistence",
+      "exit_code": 0,
+      "wall_s": 5.570932
+    },
+    {
+      "output": "outputs\\phase4e\\groupB_resources_qualified",
+      "suite": "resources",
+      "exit_code": 0,
+      "wall_s": 5.16084
+    },
+    {
+      "output": "outputs\\phase4e\\groupB_simulation",
+      "suite": "simulation",
+      "exit_code": 0,
+      "wall_s": 4.90385
+    },
+    {
+      "output": "outputs\\phase4e\\groupC_cli",
+      "suite": "packaging",
+      "exit_code": 0,
+      "wall_s": 3.217433
+    },
+    {
+      "output": "outputs\\phase4e\\groupC_cli_contract",
+      "suite": "packaging",
+      "exit_code": 0,
+      "wall_s": 3.410446
+    },
+    {
+      "output": "outputs\\phase4e\\groupD_qualified",
+      "suite": "packaging",
+      "exit_code": 0,
+      "wall_s": 3.336047
+    },
+    {
+      "output": "outputs\\phase4e\\groupD_runtime_unit",
+      "suite": "packaging",
+      "exit_code": 0,
+      "wall_s": 3.272023
+    },
+    {
+      "output": "outputs\\phase4e\\groupE_frontend",
+      "suite": "packaging",
+      "exit_code": 0,
+      "wall_s": 3.46285
+    }
+  ],
+  "verification_tool_errors": [
+    {
+      "output": "outputs/phase4e/preservation_final",
+      "reason": "Initial audit compared the evaluation receipt envelope instead of its actual field; corrected reader, no scientific input/code change."
+    },
+    {
+      "output": "outputs/phase4e/distribution_final",
+      "reason": "Initial installation verifier imported nonexistent Pose2D from core; corrected verifier uses existing core.results API; built artifacts retained."
+    },
+    {
+      "output": "outputs/phase4e/installed_cli_final",
+      "reason": "Initial verifier JSON-decoded empty stdout from a successful file-output command; corrected verifier distinguishes output modes."
+    }
+  ],
+  "final_offline": "final_source/qualification.json",
+  "final_native": "installed_native/installed_execution.json",
+  "final_distribution": "distribution/distribution.json",
+  "historical_failures": "Three Phase4C1 scene assertions remain failed; P1/N09 remains inconclusive. See Phase4C1 and Phase4D reports."
+}

@@ -1,0 +1,12 @@
+{
+  "schema": "layoutgineer_installed_runtime_v1",
+  "package_version": "0.1.0.dev0",
+  "resource_count": 122,
+  "resource_manifest_sha256": "c0174172e2948030995f06628874ad4554977a419ee198d60358ec368a8d5204",
+  "support_manifest_sha256": "efdad546a18663c49556bf9b5ddd175f905977cb638f90874b62675cc49b9f0c",
+  "support_count": 146,
+  "runtime_root": "<TEMP>\\layoutgineer_wheel_qualified_p65eximl\\venv\\Lib",
+  "resource_config": "<TEMP>\\layoutgineer_wheel_qualified_p65eximl\\venv\\Lib\\config\\resources.installed.local.json",
+  "asset_redistribution": false,
+  "scientific_execution_qualified": false
+}

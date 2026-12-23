@@ -1,0 +1,543 @@
+{
+  "exit_status": 0,
+  "tests": [
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_common_result_validator_is_original_body_and_export",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.004774699918925762,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_common_protocol_does_not_require_a_candidate_schema_or_sampler",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0003630999708548188,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_result_validation_retains_existing_rejections[type]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00025070004630833864,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_result_validation_retains_existing_rejections[missing]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002516999375075102,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_result_validation_retains_existing_rejections[method]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002474000211805105,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_result_validation_retains_existing_rejections[seed]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0003698000218719244,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_result_validation_retains_existing_rejections[budget]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0004802999319508672,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_result_validation_retains_existing_rejections[records]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00021590001415461302,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_all_infeasible_result_keeps_nulls_and_budget",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00032680004369467497,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_case2_serializer_contract_is_identical_without_case1_dependency",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.016257199924439192,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_compatibility_paths_share_module_objects_and_patches[src/thesis/benchmarks/industrial_kitting/domain.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.019929299945943058,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_compatibility_paths_share_module_objects_and_patches[src/thesis/benchmarks/industrial_kitting/candidate.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0019163000397384167,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_compatibility_paths_share_module_objects_and_patches[src/thesis/benchmarks/industrial_kitting/objective.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.004927300033159554,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_compatibility_paths_share_module_objects_and_patches[src/thesis/benchmarks/industrial_kitting/references.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0033780999947339296,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_compatibility_paths_share_module_objects_and_patches[src/thesis/benchmarks/industrial_kitting/metrics.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0041186000453308225,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_compatibility_paths_share_module_objects_and_patches[src/thesis/benchmarks/industrial_kitting/sampling.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.004365599947050214,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_compatibility_paths_share_module_objects_and_patches[src/thesis/benchmarks/industrial_kitting/search_space.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0040213000029325485,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_compatibility_paths_share_module_objects_and_patches[src/thesis/benchmarks/industrial_kitting/tasks.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00855650007724762,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_compatibility_paths_share_module_objects_and_patches[src/thesis/benchmarks/industrial_kitting/scene.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.003586999955587089,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_compatibility_paths_share_module_objects_and_patches[src/thesis/benchmarks/industrial_kitting/waypoints.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.004171099979430437,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_compatibility_paths_share_module_objects_and_patches[src/thesis/benchmarks/industrial_kitting/problem.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.047430100035853684,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_compatibility_paths_share_module_objects_and_patches[src/thesis/benchmarks/industrial_kitting/evaluation.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0015988999512046576,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_compatibility_paths_share_module_objects_and_patches[src/thesis/benchmarks/industrial_kitting/calibration.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0030225999653339386,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_compatibility_paths_share_module_objects_and_patches[src/thesis/benchmarks/dual_robot_assembly/candidate.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00021600001491606236,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_compatibility_paths_share_module_objects_and_patches[src/thesis/benchmarks/dual_robot_assembly/geometry.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.003821499994955957,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_compatibility_paths_share_module_objects_and_patches[src/thesis/benchmarks/dual_robot_assembly/cycle_candidate.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.014319400070235133,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_compatibility_paths_share_module_objects_and_patches[src/thesis/benchmarks/industrial_kitting/components.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0003656999906525016,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_compatibility_paths_share_module_objects_and_patches[src/thesis/benchmarks/industrial_kitting/simulation.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.002252599922940135,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_compatibility_paths_share_module_objects_and_patches[src/thesis/benchmarks/dual_robot_assembly/domain.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00037080002948641777,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_compatibility_paths_share_module_objects_and_patches[src/thesis/benchmarks/dual_robot_assembly/evaluation.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.005344700068235397,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_compatibility_paths_share_module_objects_and_patches[src/thesis/benchmarks/dual_robot_assembly/scene.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.4650705000385642,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_compatibility_paths_share_module_objects_and_patches[src/thesis/benchmarks/dual_robot_assembly/timing.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.005638399976305664,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_compatibility_paths_share_module_objects_and_patches[src/thesis/benchmarks/dual_robot_assembly/cycle.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.017972299945540726,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_compatibility_paths_share_module_objects_and_patches[src/thesis/kinematics/dual_robot_assembly/joint_representations_v1.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.004866500035859644,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_compatibility_paths_share_module_objects_and_patches[src/thesis/planning/dual_robot_assembly/detour_v1.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.03699749999213964,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_compatibility_paths_share_module_objects_and_patches[src/thesis/optimization/strategies/random.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.001582200056873262,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_compatibility_paths_share_module_objects_and_patches[src/thesis/optimization/strategies/genetic.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0013328000204637647,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_compatibility_paths_share_module_objects_and_patches[src/thesis/optimization/strategies/vlm.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0012776999501511455,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_compatibility_paths_share_module_objects_and_patches[src/thesis/optimization/strategies/ga_industrial_v1.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0037726000882685184,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_compatibility_paths_share_module_objects_and_patches[src/thesis/providers/gemini.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.005818299949169159,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_compatibility_paths_share_module_objects_and_patches[src/thesis/providers/images.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0029579000547528267,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_relocated_algorithm_and_benchmark_bodies_are_frozen[src/thesis/benchmarks/industrial_kitting/domain.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.007078299997374415,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_relocated_algorithm_and_benchmark_bodies_are_frozen[src/thesis/benchmarks/industrial_kitting/candidate.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0033270999556407332,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_relocated_algorithm_and_benchmark_bodies_are_frozen[src/thesis/benchmarks/industrial_kitting/objective.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0016277000540867448,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_relocated_algorithm_and_benchmark_bodies_are_frozen[src/thesis/benchmarks/industrial_kitting/references.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.001330800005234778,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_relocated_algorithm_and_benchmark_bodies_are_frozen[src/thesis/benchmarks/industrial_kitting/metrics.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0026691999519243836,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_relocated_algorithm_and_benchmark_bodies_are_frozen[src/thesis/benchmarks/industrial_kitting/sampling.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.002810999983921647,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_relocated_algorithm_and_benchmark_bodies_are_frozen[src/thesis/benchmarks/industrial_kitting/search_space.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0028226999565958977,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_relocated_algorithm_and_benchmark_bodies_are_frozen[src/thesis/benchmarks/industrial_kitting/tasks.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.002773500047624111,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_relocated_algorithm_and_benchmark_bodies_are_frozen[src/thesis/benchmarks/industrial_kitting/scene.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0017183000454679132,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_relocated_algorithm_and_benchmark_bodies_are_frozen[src/thesis/benchmarks/industrial_kitting/waypoints.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0026669000508263707,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_relocated_algorithm_and_benchmark_bodies_are_frozen[src/thesis/benchmarks/industrial_kitting/problem.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0013674999354407191,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_relocated_algorithm_and_benchmark_bodies_are_frozen[src/thesis/benchmarks/industrial_kitting/evaluation.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.001587199978530407,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_relocated_algorithm_and_benchmark_bodies_are_frozen[src/thesis/benchmarks/industrial_kitting/calibration.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0009738000808283687,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_relocated_algorithm_and_benchmark_bodies_are_frozen[src/thesis/benchmarks/dual_robot_assembly/candidate.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0036205999786034226,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_relocated_algorithm_and_benchmark_bodies_are_frozen[src/thesis/benchmarks/dual_robot_assembly/geometry.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0020111999474465847,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_relocated_algorithm_and_benchmark_bodies_are_frozen[src/thesis/benchmarks/dual_robot_assembly/cycle_candidate.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.002535599982365966,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_relocated_algorithm_and_benchmark_bodies_are_frozen[src/thesis/kinematics/dual_robot_assembly/joint_representations_v1.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0024507000343874097,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_relocated_algorithm_and_benchmark_bodies_are_frozen[src/thesis/planning/dual_robot_assembly/detour_v1.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.005942800082266331,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_relocated_algorithm_and_benchmark_bodies_are_frozen[src/thesis/optimization/strategies/random.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0019454999128356576,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_relocated_algorithm_and_benchmark_bodies_are_frozen[src/thesis/optimization/strategies/genetic.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.003378199995495379,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_relocated_algorithm_and_benchmark_bodies_are_frozen[src/thesis/optimization/strategies/vlm.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0033425999572500587,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_relocated_algorithm_and_benchmark_bodies_are_frozen[src/thesis/optimization/strategies/ga_industrial_v1.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.005652399966493249,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_relocated_algorithm_and_benchmark_bodies_are_frozen[src/thesis/providers/gemini.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.003324700053781271,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_relocated_algorithm_and_benchmark_bodies_are_frozen[src/thesis/providers/images.py]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0012271000305190682,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_transform_extraction_preserves_fk_and_each_original_body[row0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.005391699960455298,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_fk_outputs_identical_to_frozen_source_bit_for_bit[joints0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.010139200021512806,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_fk_outputs_identical_to_frozen_source_bit_for_bit[joints1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0017213000683113933,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_fk_outputs_identical_to_frozen_source_bit_for_bit[joints2]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0017226999625563622,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_case2_geometry_does_not_import_case1_domain",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.006133500020951033,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_exact_search_records_callbacks_and_rng_draws_against_baseline[random-src/thesis/optimization/random_search.py-thesis.optimization.strategies.random-run_random_search-config0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.06166040000971407,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_exact_search_records_callbacks_and_rng_draws_against_baseline[ga-src/thesis/optimization/genetic_search.py-thesis.optimization.strategies.genetic-run_genetic_search-config1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0016633999766781926,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_exact_search_records_callbacks_and_rng_draws_against_baseline[vlm-src/thesis/optimization/vlm_search.py-thesis.optimization.strategies.vlm-run_vlm_search-config2]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.001965199946425855,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_provider_transport_has_no_benchmark_or_proposer_dependency",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00272749993018806,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_current_identity_includes_canonical_implementation_files",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.09589950006920844,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_architecture.py::test_transform_api_preserves_pinned_owner_bytes_and_callable_identity",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0005428999429568648,
+      "reason": null
+    }
+  ],
+  "guard_events": [],
+  "network_allowed": false,
+  "physics_allowed": false,
+  "subprocess_allowed": false,
+  "code_modified_for_pass": false,
+  "removed_forbidden_import_paths": 1
+}

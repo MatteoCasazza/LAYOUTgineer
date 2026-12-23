@@ -1,0 +1,1 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="0" skipped="0" tests="1" time="203.295" timestamp="2026-12-23T19:22:43.681477+01:00" hostname="installed-wheel-isolated"><testcase classname="tests.native.test_native_qualification" name="test_case1_one_frozen_best_layout" time="203.234" /></testsuite></testsuites>

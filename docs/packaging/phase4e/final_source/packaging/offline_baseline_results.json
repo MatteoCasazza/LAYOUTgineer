@@ -1,0 +1,277 @@
+{
+  "exit_status": 0,
+  "tests": [
+    {
+      "nodeid": "tests/migration/test_packaging_namespace.py::test_namespaces_share_module_and_patch_identity[legacy_first-core.interfaces]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.004482300020754337,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_packaging_namespace.py::test_namespaces_share_module_and_patch_identity[legacy_first-core.results]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0015379999531432986,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_packaging_namespace.py::test_namespaces_share_module_and_patch_identity[legacy_first-optimization.registry]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.016843199962750077,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_packaging_namespace.py::test_namespaces_share_module_and_patch_identity[legacy_first-persistence.serialization]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00021870003547519445,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_packaging_namespace.py::test_namespaces_share_module_and_patch_identity[legacy_first-benchmarks.dual_robot_assembly.candidate]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00838590005878359,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_packaging_namespace.py::test_namespaces_share_module_and_patch_identity[legacy_first-geometry.transforms]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.007053400040604174,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_packaging_namespace.py::test_namespaces_share_module_and_patch_identity[legacy_first-providers.images]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0037660999223589897,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_packaging_namespace.py::test_namespaces_share_module_and_patch_identity[current_first-core.interfaces]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00019639998208731413,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_packaging_namespace.py::test_namespaces_share_module_and_patch_identity[current_first-core.results]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00019080005586147308,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_packaging_namespace.py::test_namespaces_share_module_and_patch_identity[current_first-optimization.registry]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00019829999655485153,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_packaging_namespace.py::test_namespaces_share_module_and_patch_identity[current_first-persistence.serialization]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00022320006974041462,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_packaging_namespace.py::test_namespaces_share_module_and_patch_identity[current_first-benchmarks.dual_robot_assembly.candidate]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.000219699926674366,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_packaging_namespace.py::test_namespaces_share_module_and_patch_identity[current_first-geometry.transforms]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0001930000726133585,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_packaging_namespace.py::test_namespaces_share_module_and_patch_identity[current_first-providers.images]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0001903999364003539,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_packaging_namespace.py::test_candidate_pickle_class_identity_is_preserved",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00215849990490824,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_packaging_namespace.py::test_cli_benchmarks_reports_limits",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0048961000284180045,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_packaging_namespace.py::test_cli_version",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.005005599930882454,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_packaging_namespace.py::test_unknown_campaign_command_is_not_exposed",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0059859000612050295,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_packaging_namespace.py::test_trusted_legacy_pickle_fixture_remains_readable",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0008584000170230865,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_packaging_namespace.py::test_current_owned_classes_have_current_namespace",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00016629998572170734,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_packaging_namespace.py::test_pinned_numerical_owner_remains_historical",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00014849996659904718,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_packaging_namespace.py::test_configuration_precedence_and_file_relative_paths",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.005520800012163818,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_packaging_namespace.py::test_current_configuration_rejects_bad_types_and_credentials[bad0]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00018279999494552612,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_packaging_namespace.py::test_current_configuration_rejects_bad_types_and_credentials[bad1]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00017470004968345165,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_packaging_namespace.py::test_current_configuration_rejects_bad_types_and_credentials[bad2]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00018209998961538076,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_packaging_namespace.py::test_current_configuration_rejects_bad_types_and_credentials[bad3]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0001756999408826232,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_packaging_namespace.py::test_current_configuration_rejects_bad_types_and_credentials[bad4]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0001759000588208437,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_packaging_namespace.py::test_plan_requires_explicit_experiment_inputs",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0006844999734312296,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_packaging_namespace.py::test_duplicate_configuration_is_rejected",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0021791000617668033,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_packaging_namespace.py::test_new_contract_is_draft_and_locator_changes_do_not_change_identity",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.27856689994223416,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_packaging_namespace.py::test_installed_offline_example_preserves_nulls_and_protects_output",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.03046749997884035,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_packaging_namespace.py::test_cli_plan_is_exclusive_and_never_qualified",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.28913799999281764,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_packaging_namespace.py::test_cli_candidate_is_deterministic_without_feasibility_claim",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.038405200000852346,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_packaging_namespace.py::test_cli_result_inspection_only_emits_allowed_fields",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.006969699985347688,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_packaging_namespace.py::test_runtime_preparation_refuses_original_base_environment",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.005946699995547533,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_packaging_namespace.py::test_runtime_exact_write_never_overwrites",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0036418999079614878,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_packaging_namespace.py::test_case2_cli_never_uses_implicit_downloads",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.004933499963954091,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_packaging_namespace.py::test_cli_optional_dependency_error_is_explicit",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.004921399988234043,
+      "reason": null
+    }
+  ],
+  "guard_events": [],
+  "network_allowed": false,
+  "physics_allowed": false,
+  "subprocess_allowed": false,
+  "code_modified_for_pass": false,
+  "removed_forbidden_import_paths": 1
+}
