@@ -1,0 +1,145 @@
+{
+  "baseline": "9037dc0",
+  "external_per_job_limit_s": 300,
+  "aggregate_native_wall_limit_s": 1800,
+  "scientific_budgets_reduced": false,
+  "jobs": [
+    {
+      "id": "N01",
+      "selection": "existing TestIndustrialKittingPyBullet: complete_scene_loads, nine_bodies, station_position, robot_base",
+      "estimate_s": [
+        2,
+        20
+      ],
+      "cwd": "checkout root (legacy Case1 loader contract)",
+      "dependencies": [
+        "PyBullet main runtime",
+        "UR5e/Hand-E URDF/meshes",
+        "Kitting CAD meshes"
+      ],
+      "qualifies": "Native load, body counts and exact nominal station/base poses",
+      "effects": "DIRECT scene; reset joints; disconnect; no dynamics"
+    },
+    {
+      "id": "N02",
+      "selection": "existing test_all_twenty_seven_6d_waypoints_have_analytical_ik + test_all_6d_waypoints_have_collision_free_endpoint_branch",
+      "estimate_s": [
+        5,
+        120
+      ],
+      "cwd": "checkout root",
+      "dependencies": [
+        "N01 assets",
+        "NumPy/SciPy",
+        "original validator"
+      ],
+      "qualifies": "27 nominal 6D waypoints, analytic IK limits, native endpoint collision queries",
+      "effects": "DIRECT scene and reset/query; no path search"
+    },
+    {
+      "id": "N03",
+      "selection": "existing Case2 test_smoke_direct_mapping_fk_limits_and_cleanup via resolver-supplied sources",
+      "estimate_s": [
+        10,
+        180
+      ],
+      "cwd": "different temporary directory",
+      "dependencies": [
+        "UR5e/Hand-E",
+        "pinned Fanuc original + visual.zip",
+        "proxy/v2 vacuum config",
+        "Case2 STL/frame inputs"
+      ],
+      "qualifies": "Dual robot scene, mapping, four endpoint searches, FK/limits, collisions, cleanup",
+      "effects": "temporary Fanuc proxy directory; no dynamics/full cycle"
+    },
+    {
+      "id": "N04",
+      "selection": "native CAD primitive checks (qualified P1 STEP self and separated transforms)",
+      "estimate_s": [
+        5,
+        90
+      ],
+      "cwd": "different temporary directory",
+      "dependencies": [
+        "separate CAD Python",
+        "CadQuery/OCP",
+        "validated V2.1.1 STEP"
+      ],
+      "qualifies": "Native STEP import, four Boolean operations (both orders); positive/zero, transform units",
+      "effects": "in-memory solids, no CAD generation or files rewritten"
+    },
+    {
+      "id": "N05",
+      "selection": "PartPairCADWorker exact nominal P1/P0 + invalid same-identity protocol request",
+      "estimate_s": [
+        5,
+        180
+      ],
+      "cwd": "different temporary directory",
+      "dependencies": [
+        "N04 assets/env",
+        "new worker IPC and source hashing"
+      ],
+      "qualifies": "Worker startup, readiness identity, JSON IPC, nominal Boolean result, explicit error, close",
+      "effects": "one CAD subprocess; standalone request timeout 240s, external job cap 300s"
+    },
+    {
+      "id": "N06",
+      "selection": "one frozen GA seed7/budget100 best Kitting candidate, no optimizer invocation",
+      "estimate_s": [
+        20,
+        300
+      ],
+      "cwd": "checkout root",
+      "dependencies": [
+        "N01 assets",
+        "frozen best candidate and references",
+        "unchanged evaluator"
+      ],
+      "qualifies": "Domain, full single-layout evaluation, area/time/objective; raw comparisons with saved metrics",
+      "effects": "one DIRECT evaluator; fresh output only; may time out externally without a feasibility conclusion"
+    },
+    {
+      "id": "N07",
+      "selection": "PyBulletCycleSession initial persistent state apply/check for both robots",
+      "estimate_s": [
+        5,
+        90
+      ],
+      "cwd": "different temporary directory",
+      "dependencies": [
+        "N03 assets",
+        "unchanged nominal cycle candidate",
+        "CycleBudget defaults"
+      ],
+      "qualifies": "Native initial state/readback, passive robot queries and no inventory advancement",
+      "effects": "one DIRECT scene; no CycleEngine execution, handoff, grasp/place or full cycle"
+    },
+    {
+      "id": "N08",
+      "selection": "additional current-contract scene characterization after N01 legacy failures",
+      "estimate_s": [
+        2,
+        20
+      ],
+      "cwd": "checkout root",
+      "dependencies": [
+        "N01 assets",
+        "unchanged authoritative scene builder"
+      ],
+      "qualifies": "Exact physical-object set, body count and object position readback; logical stations stay nonphysical",
+      "effects": "one DIRECT load/query/disconnect; does not replace or edit the three failed legacy assertions"
+    }
+  ],
+  "excluded": [
+    {
+      "node": "test_components_are_cylinders",
+      "reason": "Body explicitly asserts GEOM_CYLINDER; current loader uses CAD GEOM_MESH. Stale representation assertion, not selected or rewritten."
+    },
+    {
+      "node": "test_P3_DIRECT_matches_recorded_diagnostics_and_does_not_commit_release_alone",
+      "reason": "Requires additional pinned historical sweep reports and contains a fake prefix; not selected as proof of a real complete operation."
+    }
+  ]
+}
