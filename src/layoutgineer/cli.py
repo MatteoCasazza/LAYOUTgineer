@@ -109,6 +109,8 @@ def main(argv=None):
             overrides={key:getattr(args,key) for key in ('benchmark','method','protocol','output','resource_config','resource_root','seed','budget')}
             config=load_configuration(args.config,overrides=overrides,require_experiment=True)
             proposal=plan_contract(config,resource_manifest());_emit(proposal,config['values']['output']);return 0
+    except ModuleNotFoundError as exc:
+        parser.exit(2,'Missing optional dependency '+str(exc.name)+'; install the documented core/simulation/vlm extra in your chosen environment; nothing was installed automatically\n')
     except (ValueError,OSError,KeyError,TypeError) as exc:parser.exit(2,str(exc)+'\n')
 
 

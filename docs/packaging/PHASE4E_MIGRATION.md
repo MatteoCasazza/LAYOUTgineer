@@ -68,3 +68,9 @@ offline example and result inspection from an external CWD. Fresh process import
 orders and Windows spawn preserve shared class and trusted legacy pickle identity.
 Repeat preparation is byte-idempotent. Runtime preparation is not scientific
 campaign authorization. Case2 CLI refuses implicit legacy/Downloads resolution.
+
+Group E frontend checks: 38 new tests pass. Missing numerical/provider extras
+produce explicit CLI errors without installing anything. Numerical algorithms,
+namespace routing and native/backend code are unchanged by this error-reporting
+addition. Installed-wheel native gates additionally assert actual module files
+are inside the new venv and forbid the source workspace code/scripts.

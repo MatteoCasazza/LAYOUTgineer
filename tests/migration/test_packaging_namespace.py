@@ -175,3 +175,13 @@ def test_case2_cli_never_uses_implicit_downloads(tmp_path,monkeypatch,capsys):
     monkeypatch.delenv('LAYOUTGINEER_RCP_CONTRACT',raising=False)
     with pytest.raises(SystemExit) as exc:main(['validate-layout',str(tmp_path/'not-read.json'),'--benchmark','dual-robot-assembly'])
     assert exc.value.code==2 and 'no Downloads fallback' in capsys.readouterr().err
+
+
+
+def test_cli_optional_dependency_error_is_explicit(monkeypatch,capsys,tmp_path):
+    import layoutgineer.cli as cli
+    def missing():raise ModuleNotFoundError("Missing numerical extra",name='numpy')
+    monkeypatch.setattr(cli,'_problem',missing)
+    with pytest.raises(SystemExit) as exc:cli.main(['candidate','sample','--benchmark','industrial-kitting','--seed','7','--output',str(tmp_path/'not-created.json')])
+    assert exc.value.code==2 and 'Missing optional dependency numpy' in capsys.readouterr().err
+    assert not (tmp_path/'not-created.json').exists()
