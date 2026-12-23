@@ -10,3 +10,14 @@ prune outputs
 prune logs
 prune artifacts
 global-exclude *.pyc __pycache__ .env .env.* *.pem *.key
+
+include docs/packaging/INSTALLATION.md
+include docs/packaging/QUICK_START.md
+include docs/packaging/CLI_REFERENCE.md
+include docs/packaging/CONFIGURATION.md
+include docs/packaging/PACKAGE_STRUCTURE.md
+include docs/packaging/RESOURCE_SETUP.md
+include docs/packaging/HISTORICAL_COMPATIBILITY.md
+include docs/packaging/REPRODUCIBILITY.md
+include docs/packaging/KNOWN_LIMITATIONS.md
+include docs/packaging/DEVELOPER_GUIDE.md

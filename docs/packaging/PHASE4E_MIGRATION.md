@@ -74,3 +74,13 @@ produce explicit CLI errors without installing anything. Numerical algorithms,
 namespace routing and native/backend code are unchanged by this error-reporting
 addition. Installed-wheel native gates additionally assert actual module files
 are inside the new venv and forbid the source workspace code/scripts.
+
+
+Final gates: isolated clone 5311b93 passed all 644 previous +38 new main tests,
+with two existing skips and three subtests. Source N03/N05/N06 and installed
+W03/W05/W06 passed; Case1 full evaluation dictionaries exactly equal the saved
+reference, no protected drift. The documented wheel b8251c3a... differs from the
+native-qualified wheel 50b1be1b... only in README metadata/RECORD; every runtime
+member is identical. Strict-base, final editable, final installed CLI and sdist
+rebuild gates passed. See PHASE4E_REPORT.md and phase4e/ for actual receipts,
+original preservation, historical 13-mismatch freeze and residual limitations.

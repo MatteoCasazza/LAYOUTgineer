@@ -1,61 +1,22 @@
 # LAYOUTgineer
 
-Private local research framework bootstrap for Industrial Kitting and Dual-Robot Assembly.
+Private research framework for Industrial Kitting (UR5e/Hand-E) and Dual-Robot Assembly (UR5e/Fanuc). The completed thesis is the scientific reference; original results, objective functions and experimental conditions are preserved.
 
-This checkout preserves the original `src/thesis` namespace, relative paths and source bytes. Modularization and the final `layoutgineer` namespace have not started. The completed thesis is the scientific reference; discrepancies must be recorded before any methodological change.
+Version **0.1.0.dev0** provides an installable `layoutgineer` namespace, `thesis` compatibility imports and an offline CLI. Python 3.10.20 on Windows is qualified; CAD uses a separately configured Python 3.11.16 environment. This is a development package, not a fully reproducible public research release.
 
-## Status
+```powershell
+python -m pip install .
+layoutgineer --help
+layoutgineer benchmarks
+layoutgineer example --output new-synthetic-example
+```
 
-- Source-checkout execution only; no clean-install/wheel portability claim.
-- Original evaluation formulas, collision policies, planning budgets and scientific results unchanged.
-- No VLM calls, campaigns, V5 recovery, expensive simulation or full replay authorized by this bootstrap.
-- Assets under `assets/` and `src/thesis/models/`, and historical fixture/model inputs under `results/`, are local-only pending rights/privacy qualification and are intentionally ignored by Git. A clone alone is not executable without them. See the import register and asset registry.
-- External Fanuc originals remain outside the repository. CAD uses a separately qualified environment.
+Use a new environment. Base CLI installation needs only the standard library; numerical domain work needs the core extra. See the [installation guide](docs/packaging/INSTALLATION.md), [quick start](docs/packaging/QUICK_START.md), [CLI reference](docs/packaging/CLI_REFERENCE.md), [configuration](docs/packaging/CONFIGURATION.md) and [external resource setup](docs/packaging/RESOURCE_SETUP.md). Assets, meshes, CAD and historical result/fixture inputs are excluded from distributions pending rights/privacy review. Installing the package alone does not provision a scientific environment.
 
-## Offline baseline
+The CLI lists benchmarks, validates resource identities, emits deterministic/example candidates, checks schema/domain, reads selected result fields, demonstrates synthetic checkpoint restoration and writes explicitly non-executable experiment plans. It does not launch optimization, VLM requests, recovery or historical campaigns. Domain checks do not prove physical feasibility.
 
-The selected offline tests use an explicit nodeid allowlist and an isolation guard. See `docs/migration/` for results, skips and provenance. A fake backend validates contracts, not physical feasibility. Do not execute the entire legacy test suite or historical runner defaults.
+Current architecture and scope: [package structure](docs/packaging/PACKAGE_STRUCTURE.md), [developer guide](docs/packaging/DEVELOPER_GUIDE.md), [historical compatibility](docs/packaging/HISTORICAL_COMPATIBILITY.md), [reproducibility](docs/packaging/REPRODUCIBILITY.md) and [known limitations](docs/packaging/KNOWN_LIMITATIONS.md). Numerical/native owners with frozen byte identities remain under the compatible thesis namespace. Current software identities do not authorize reuse of old checkpoints.
 
-No remote is configured. No project-wide software or asset license is inferred; review is pending.
+The [Phase4E report](docs/packaging/PHASE4E_REPORT.md) records regression, isolated-install and bounded native evidence. Earlier evidence remains in [migration](docs/migration/), [resources](docs/portability/PHASE4A_REPORT.md), [simulation](docs/simulation/PHASE4B_REPORT.md), [native qualification](docs/qualification/PHASE4C1_REPORT.md), [persistence](docs/qualification/PHASE4C2_REPORT.md) and [architecture](docs/architecture/PHASE4D_REPORT.md). Known historical failures and incomplete Case2 qualification remain documented.
 
-## Classification review
-
-Two conservative contact-pattern flags were reviewed as Python matrix-multiplication syntax. Their source bytes remain unchanged and are eligible for the local source commit; see `classification_review.json`. The remaining114 initial local-only paths are assets and historical model/fixture inputs.
-
-
-## Resource configuration and portability
-
-See [resource setup](docs/portability/RESOURCE_MANAGEMENT.md),
-[dependency audit](docs/portability/RESOURCE_AUDIT.md) and
-[qualified environment](docs/portability/ENVIRONMENT.md). Resource identities and
-SHA-256 references are in `config/resources.manifest.json`. Local-only robot/CAD
-assets and experimental inputs are not included in Git. Configure them explicitly;
-new resource-aware entry points never search a sibling thesis or Downloads.
-Historical direct callers retain their documented legacy defaults and pins.
-
-Phase 4A outcomes and limits: [technical report](docs/portability/PHASE4A_REPORT.md).
-
-
-Phase 4B: [simulation architecture and RCP resource contracts](docs/simulation/PHASE4B_REPORT.md).
-For explicitly portable offline development, use `--resource-contract fanuc_resources_v1`
-and an explicit `--resource-config` with the offline runner. Legacy remains the
-unchanged lookup default; no historical resume compatibility is implied.
-
-
-Native qualification: [Phase 4C.1 report](docs/qualification/PHASE4C1_REPORT.md),
-[bounded test controller](tools/qualification/README.md), and
-[Phase 4C.2 persistence proposal](docs/qualification/PHASE4C2_PLAN.md).
-The report preserves three incompatible historical scene assertions and an
-inconclusive P1 attempt; it does not claim complete campaign/hardware reproducibility.
-
-
-Persistence qualification: [Phase 4C.2 report](docs/qualification/PHASE4C2_REPORT.md),
-[format contracts](docs/qualification/PHASE4C2_FORMATS.md),
-[offline example](examples/offline_persistence.py), and
-[proposed Phase 4D](docs/qualification/PHASE4D_PLAN.md).
-
-
-Architecture: [Phase 4D report](docs/architecture/PHASE4D_REPORT.md),
-[package responsibilities and extension guide](docs/architecture/ARCHITECTURE.md),
-and [Phase 4E packaging/CLI/namespace proposal](docs/architecture/PHASE4E_PLAN.md).
-Historical imports remain compatible; pinned numerical owners retain their source bytes.
+No remote publication or project-wide redistribution grant is implied. License/third-party attribution review remains a release gate; metadata is LicenseRef-Proprietary. The original thesis repository is preserved independently.

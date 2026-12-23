@@ -6,8 +6,8 @@
   },
   "sdist": {
     "file": "layoutgineer-0.1.0.dev0.tar.gz",
-    "sha256": "a706a140bbafb33fcb538eb147521e7ed3f718e87def2559eacb6b2af664fa6d",
-    "size": 1048675,
+    "sha256": "1d02d37c50d94e78194b9afcbc0ae5a715e27f64a415d826804679c84d658b22",
+    "size": 1048689,
     "members": 568
   },
   "native_qualified_wheel_sha256": "50b1be1b2ff3a4fe7965819d619f4d39e769d033f684fd576bd98d74d46e59b4",
@@ -540,5 +540,13 @@
     }
   ],
   "temporary_base": "<TEMP>\\layoutgineer_distribution_verified_yafkyy0n",
-  "original_environment_changed": false
+  "original_environment_changed": false,
+  "previous_sdist": {
+    "file": "layoutgineer-0.1.0.dev0.tar.gz",
+    "sha256": "a706a140bbafb33fcb538eb147521e7ed3f718e87def2559eacb6b2af664fa6d",
+    "size": 1048675,
+    "members": 568
+  },
+  "documentation_update": "Resource setup guide adds explicit generated runtime-root/config environment exports; runtime payload unchanged; final sdist rebuilt and all rebuilt wheel member bytes equal the installed documented wheel.",
+  "final_artifact_directory": "outputs/phase4e/documentation_final/dist"
 }
