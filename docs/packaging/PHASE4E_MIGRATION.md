@@ -1,0 +1,31 @@
+# Phase4E incremental record
+
+Baseline `0d27fc3`: 644 qualified offline tests, two skips, three subtests.
+The approved request authorizes namespace/package/CLI work and NEW isolated
+environments, not changes to original environments or campaigns.
+
+Group A introduces a lightweight public layoutgineer namespace, with one-object
+aliases for retained thesis owners. Physical current modules take precedence.
+No code is forked and ordinary import order must preserve patch/class/registry
+identity. Literal pinned owners remain byte-identical. pyproject defines a
+stdlib-only base install and explicit qualified-version optional groups. Only
+Python3.10 on Windows is currently advertised; CAD remains a separate qualified
+Python3.11 environment rather than an implicit main-environment extra.
+
+Build support includes repository-authored Python scripts and the unchanged
+resource/freeze metadata. Assets, robot models, results, checkpoints, logs and
+credentials are excluded. Resource provisioning is separate and explicit.
+No build or install is allowed to execute a campaign or API transport.
+
+Group A verified 18 namespace/CLI tests, wheel construction and installation into
+a NEW stdlib-only venv with no NumPy/PyBullet/Google SDK available. Installed
+--help, --version, benchmarks and core import work from C:/Windows/Temp. Package
+inspection excludes assets/models/results/logs/checkpoints/credentials and has
+no personal absolute paths. Runtime support now uses an explicit reviewed
+source/hash allowlist rather than collecting arbitrary files during build.
+
+Group A also passed all 76 Phase4D tests and 136 qualified original contract
+tests (one existing skip and three subtests in that subset). A PEP660 editable
+install in a NEW venv with read-only access to the existing scientific packages
+imports from the editable checkout from an external CWD. Original environments
+were not modified. Rebuilt wheel validates the 146-file support allowlist.

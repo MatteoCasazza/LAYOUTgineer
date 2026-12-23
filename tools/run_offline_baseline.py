@@ -43,7 +43,7 @@ def main(argv=None):
     parser.add_argument("--output", type=Path)
     parser.add_argument("--working-directory", type=Path)
     parser.add_argument("--forbid-root", type=Path, action="append", default=[])
-    parser.add_argument("--suite", choices=["baseline", "resources", "simulation", "persistence", "persistence-contracts", "architecture", "architecture-contracts"], default="baseline")
+    parser.add_argument("--suite", choices=["baseline", "resources", "simulation", "persistence", "persistence-contracts", "architecture", "architecture-contracts", "packaging"], default="baseline")
     parser.add_argument("--resource-config", type=Path)
     parser.add_argument("--resource-contract", choices=["legacy_v1", "fanuc_resources_v1"], default="legacy_v1")
     args = parser.parse_args(argv)
@@ -75,6 +75,8 @@ def main(argv=None):
         selectors = [node for node in selectors if node.split("::")[0] in files]
         if not selectors:
             parser.error("The recorded architecture selection is empty")
+    if args.suite == "packaging":
+        selectors = ["tests/migration/test_packaging_namespace.py"]
     output = args.output.resolve() if args.output else ROOT / "outputs" / (
         "offline_" + datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%dT%H%M%S%fZ"))
     cwd = args.working_directory.resolve() if args.working_directory else ROOT

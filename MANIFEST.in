@@ -1,0 +1,12 @@
+include README.md pyproject.toml setup.py
+include config/resources.manifest.json config/runtime_support.manifest.json
+recursive-include src *.py *.json
+recursive-include scripts *.py
+include docs/industrial_kitting/freeze.md
+prune src/thesis/models
+prune assets
+prune results
+prune outputs
+prune logs
+prune artifacts
+global-exclude *.pyc __pycache__ .env .env.* *.pem *.key
