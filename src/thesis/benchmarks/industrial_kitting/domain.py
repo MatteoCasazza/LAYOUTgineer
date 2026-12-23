@@ -1,3 +1,4 @@
+from thesis.geometry.planar import YAW_MIN_RAD, YAW_MAX_RAD, yaw_in_domain, rectangle_corners
 import math
 from itertools import combinations
 
@@ -6,62 +7,10 @@ from thesis.benchmarks.industrial_kitting.candidate import (
 )
 
 
-YAW_MIN_RAD = -math.pi
-YAW_MAX_RAD = math.pi
 
 
-def yaw_in_domain(yaw):
-    yaw = float(yaw)
-
-    return (
-        yaw >= YAW_MIN_RAD
-        and yaw < YAW_MAX_RAD
-    )
 
 
-def rectangle_corners(
-    x,
-    y,
-    yaw,
-    length,
-    width,
-):
-    half_x = 0.5 * float(length)
-    half_y = 0.5 * float(width)
-
-    c = math.cos(float(yaw))
-    s = math.sin(float(yaw))
-
-    local_corners = (
-        (-half_x, -half_y),
-        (+half_x, -half_y),
-        (+half_x, +half_y),
-        (-half_x, +half_y),
-    )
-
-    result = []
-
-    for local_x, local_y in local_corners:
-        world_x = (
-            float(x)
-            + c * local_x
-            - s * local_y
-        )
-
-        world_y = (
-            float(y)
-            + s * local_x
-            + c * local_y
-        )
-
-        result.append(
-            (
-                float(world_x),
-                float(world_y),
-            )
-        )
-
-    return tuple(result)
 
 
 def _project_polygon(

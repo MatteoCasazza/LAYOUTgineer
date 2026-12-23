@@ -35,3 +35,22 @@ The Case1 experiment controller imports the canonical problem/reference modules.
 Current Case2 checkpoint/pilot hashes include new benchmark/core implementations;
 strict old identity and migration allowlist checks are not weakened. RCP/prompt
 source bytes, logical source reference strings and configuration stay frozen.
+
+
+Group C extracts six homogeneous transform functions from robot-specific FK into
+`geometry/transforms.py` and two already shared planar functions/conventions into
+`geometry/planar.py`. UR5e FK/IK stays in kinematics; Case1 and Case2 overlap
+policies remain distinct. Case2 domain no longer imports the Case1 domain for
+planar construction. Finite Case2 equivalent-joint enumeration moves to
+`kinematics/dual_robot_assembly/joint_representations_v1.py`; its quotas, sorting
+and exceptions are unchanged. The seeded RRT moves intact to
+`planning/dual_robot_assembly/detour_v1.py`, retaining the existing sampled-edge
+adapter and budgets. This is intentionally benchmark-specific planning, not a
+new universal planner. DP, collisions, grasp/release and state transitions remain
+at their qualified owners. Tests compare function AST hashes and FK array bytes.
+
+Group B qualified 49 new tests, 136 selected original tests and 107 existing
+checkpoint contracts. Group C qualified 58 new tests and 136 selected original
+tests, with the baseline skip/subtests retained. Current source pin closure now
+includes geometry/kinematics/planning; historical checkpoint migration remains
+strict and no file was converted or resumed.

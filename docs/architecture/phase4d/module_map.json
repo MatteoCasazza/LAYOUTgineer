@@ -3,7 +3,11 @@
     "old": "src/thesis/benchmarks/industrial_kitting_domain.py",
     "new": "src/thesis/benchmarks/industrial_kitting/domain.py",
     "kind": "relocated",
-    "baseline": "54c23e8"
+    "baseline": "54c23e8",
+    "extracted_definitions": {
+      "yaw_in_domain": "src/thesis/geometry/planar.py",
+      "rectangle_corners": "src/thesis/geometry/planar.py"
+    }
   },
   {
     "old": "src/thesis/benchmarks/industrial_kitting_layout.py",
@@ -136,5 +140,30 @@
     "new": "src/thesis/benchmarks/dual_robot_assembly/cycle.py",
     "kind": "preserved_owner_alias",
     "reason": "Keep file-relative resources, identities or evaluator/state implementation at its historical owner."
+  },
+  {
+    "old": "src/thesis/kinematics/ur5e_kinematics.py",
+    "new": "src/thesis/geometry/transforms.py",
+    "kind": "partial_extraction",
+    "definitions": [
+      "translation_matrix",
+      "rotation_x",
+      "rotation_y",
+      "rotation_z",
+      "rpy_matrix",
+      "origin_transform"
+    ]
+  },
+  {
+    "old": "src/thesis/benchmarks/case2_joint_representations.py",
+    "new": "src/thesis/kinematics/dual_robot_assembly/joint_representations_v1.py",
+    "kind": "relocated",
+    "baseline": "54c23e8"
+  },
+  {
+    "old": "src/thesis/benchmarks/case2_joint_detour.py",
+    "new": "src/thesis/planning/dual_robot_assembly/detour_v1.py",
+    "kind": "relocated",
+    "baseline": "54c23e8"
   }
 ]

@@ -71,7 +71,7 @@ def module_name(path):
     return path.removeprefix('src/').removesuffix('.py').replace('/','.')
 
 
-@pytest.mark.parametrize('row',MODULE_MAP,ids=lambda row:row['new'])
+@pytest.mark.parametrize('row',[r for r in MODULE_MAP if r['kind']!='partial_extraction'],ids=lambda row:row['new'])
 def test_compatibility_paths_share_module_objects_and_patches(row,monkeypatch):
     old=importlib.import_module(module_name(row['old']));new=importlib.import_module(module_name(row['new']))
     assert old is new
@@ -81,4 +81,27 @@ def test_compatibility_paths_share_module_objects_and_patches(row,monkeypatch):
 
 @pytest.mark.parametrize('row',[row for row in MODULE_MAP if row['kind']=='relocated'],ids=lambda row:row['new'])
 def test_relocated_algorithm_and_benchmark_bodies_are_frozen(row):
-    assert definition_hashes(ROOT/row['new'])==BASELINE['modules'][row['old']]['definitions']
+    observed=definition_hashes(ROOT/row['new'])
+    for name,path in row.get('extracted_definitions',{}).items():observed[name]=definition_hashes(ROOT/path)[name]
+    assert observed==BASELINE['modules'][row['old']]['definitions']
+
+
+@pytest.mark.parametrize('row',[r for r in MODULE_MAP if r['kind']=='partial_extraction'])
+def test_transform_extraction_preserves_fk_and_each_original_body(row):
+    combined=definition_hashes(ROOT/row['old']);moved=definition_hashes(ROOT/row['new'])
+    combined.update(moved)
+    assert combined==BASELINE['modules'][row['old']]['definitions']
+
+
+@pytest.mark.parametrize('joints',[[0.]*6,[.1,-.2,.3,-.4,.5,-.6],[3.141592653589793,-1.57,0.,.75,-.25,2.]])
+def test_fk_outputs_identical_to_frozen_source_bit_for_bit(joints):
+    from thesis.kinematics import ur5e_kinematics as current
+    scope={};exec(BASELINE['modules']['src/thesis/kinematics/ur5e_kinematics.py']['source'],scope)
+    for name in ['forward_kinematics_tool0','forward_kinematics_tcp','forward_kinematics_ee_link']:
+        before=scope[name](joints);after=getattr(current,name)(joints)
+        assert before.dtype==after.dtype and before.shape==after.shape and before.tobytes()==after.tobytes()
+
+
+def test_case2_geometry_does_not_import_case1_domain():
+    tree=ast.parse((ROOT/'src/thesis/benchmarks/case2_domain.py').read_text('utf-8-sig'))
+    assert not any(isinstance(n,ast.ImportFrom) and n.module=='thesis.benchmarks.industrial_kitting_domain' for n in ast.walk(tree))

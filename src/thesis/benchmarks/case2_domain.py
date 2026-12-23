@@ -17,7 +17,7 @@ from thesis.benchmarks.case2_candidate import (
     BASES, RESOURCES, TASKS, PlanarPose, CandidateValidationError, parse_case2_candidate,
 )
 from thesis.benchmarks.case2_base_footprints import load_base_footprints
-from thesis.benchmarks.industrial_kitting_domain import rectangle_corners, yaw_in_domain
+from thesis.geometry.planar import rectangle_corners, yaw_in_domain
 from thesis.benchmarks.case2_geometry_predicates import rectangles_overlap
 
 ROOT = Path(__file__).resolve().parents[3]
