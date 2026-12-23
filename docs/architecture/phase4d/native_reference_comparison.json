@@ -1,0 +1,14 @@
+{
+  "full_evaluation_equal": true,
+  "differing_keys": [],
+  "fixture_sha256": "39f7d64d5bd1924bf9b5e444a78989d0c0ab787963668294b928b5df75546e54",
+  "source_commit": "36534fe16648ad6c306b2209f174b232b64937f2",
+  "wall_s": 211.1720000000205,
+  "metrics": {
+    "cycle_time_s": 28.449804744423595,
+    "workcell_area_m2": 0.37958308457696843,
+    "objective": 0.10744694361912022,
+    "T_hat": 0.3074852899161616,
+    "A_hat": -0.09259140267792114
+  }
+}

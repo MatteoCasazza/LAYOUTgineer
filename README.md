@@ -53,3 +53,9 @@ Persistence qualification: [Phase 4C.2 report](docs/qualification/PHASE4C2_REPOR
 [format contracts](docs/qualification/PHASE4C2_FORMATS.md),
 [offline example](examples/offline_persistence.py), and
 [proposed Phase 4D](docs/qualification/PHASE4D_PLAN.md).
+
+
+Architecture: [Phase 4D report](docs/architecture/PHASE4D_REPORT.md),
+[package responsibilities and extension guide](docs/architecture/ARCHITECTURE.md),
+and [Phase 4E packaging/CLI/namespace proposal](docs/architecture/PHASE4E_PLAN.md).
+Historical imports remain compatible; pinned numerical owners retain their source bytes.

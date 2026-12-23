@@ -1,0 +1,108 @@
+{
+  "attempts": [
+    {
+      "commit": "592c08ec8ff7b8541a8eb880d9c6dc0a5f5db7c9",
+      "jobs": [
+        {
+          "id": "N02",
+          "exit_code": 0,
+          "status": "PASS",
+          "wall_s": 45.53099999995902,
+          "output": "<FIRST_ISOLATED_CHECKOUT>\\outputs\\native\\N02",
+          "cwd": "<FIRST_ISOLATED_CHECKOUT>",
+          "external_limit_s": 300.0,
+          "selectors": [
+            "tests/test_industrial_kitting_sequence_validator.py::TestIndustrialKittingSequenceValidator::test_all_twenty_seven_6d_waypoints_have_analytical_ik",
+            "tests/test_industrial_kitting_sequence_validator.py::TestIndustrialKittingSequenceValidator::test_all_6d_waypoints_have_collision_free_endpoint_branch"
+          ],
+          "process_tree_kill_on_close": true,
+          "native_total_elapsed_s": 45.53099999995902
+        },
+        {
+          "id": "N03",
+          "exit_code": 0,
+          "status": "PASS",
+          "wall_s": 7.078000000095926,
+          "output": "<FIRST_ISOLATED_CHECKOUT>\\outputs\\native\\N03",
+          "cwd": "<FIRST_ISOLATED_ROOT>\\different_cwd",
+          "external_limit_s": 300.0,
+          "selectors": [
+            "tests/native/test_native_qualification.py::test_case2_endpoint_smoke_from_resolver"
+          ],
+          "process_tree_kill_on_close": true,
+          "native_total_elapsed_s": 52.60900000005495
+        },
+        {
+          "id": "N06",
+          "exit_code": 0,
+          "status": "PASS",
+          "wall_s": 211.35899999993853,
+          "output": "<FIRST_ISOLATED_CHECKOUT>\\outputs\\native\\N06",
+          "cwd": "<FIRST_ISOLATED_CHECKOUT>",
+          "external_limit_s": 300.0,
+          "selectors": [
+            "tests/native/test_native_qualification.py::test_case1_one_frozen_best_layout"
+          ],
+          "process_tree_kill_on_close": true,
+          "native_total_elapsed_s": 263.9679999999935
+        }
+      ],
+      "input_drift": [],
+      "native_wall_s": 263.9679999999935
+    },
+    {
+      "commit": "36534fe16648ad6c306b2209f174b232b64937f2",
+      "jobs": [
+        {
+          "id": "N02",
+          "exit_code": 0,
+          "status": "PASS",
+          "wall_s": 45.26600000006147,
+          "output": "<ISOLATED_CHECKOUT>\\outputs\\native\\N02",
+          "cwd": "<ISOLATED_CHECKOUT>",
+          "external_limit_s": 300.0,
+          "selectors": [
+            "tests/test_industrial_kitting_sequence_validator.py::TestIndustrialKittingSequenceValidator::test_all_twenty_seven_6d_waypoints_have_analytical_ik",
+            "tests/test_industrial_kitting_sequence_validator.py::TestIndustrialKittingSequenceValidator::test_all_6d_waypoints_have_collision_free_endpoint_branch"
+          ],
+          "process_tree_kill_on_close": true,
+          "native_total_elapsed_s": 45.26600000006147
+        },
+        {
+          "id": "N03",
+          "exit_code": 0,
+          "status": "PASS",
+          "wall_s": 7.061999999918044,
+          "output": "<ISOLATED_CHECKOUT>\\outputs\\native\\N03",
+          "cwd": "<ISOLATED_ROOT>\\different_cwd",
+          "external_limit_s": 300.0,
+          "selectors": [
+            "tests/native/test_native_qualification.py::test_case2_endpoint_smoke_from_resolver"
+          ],
+          "process_tree_kill_on_close": true,
+          "native_total_elapsed_s": 52.32799999997951
+        },
+        {
+          "id": "N06",
+          "exit_code": 0,
+          "status": "PASS",
+          "wall_s": 211.1720000000205,
+          "output": "<ISOLATED_CHECKOUT>\\outputs\\native\\N06",
+          "cwd": "<ISOLATED_CHECKOUT>",
+          "external_limit_s": 300.0,
+          "selectors": [
+            "tests/native/test_native_qualification.py::test_case1_one_frozen_best_layout"
+          ],
+          "process_tree_kill_on_close": true,
+          "native_total_elapsed_s": 263.5
+        }
+      ],
+      "input_drift": [],
+      "native_wall_s": 263.5
+    }
+  ],
+  "phase4d_total_native_wall_s": 527.4679999999935,
+  "accumulated_harness_native_wall_s": 1088.7809999998426,
+  "external_job_cap_s": 300,
+  "aggregate_cap_s": 1800
+}

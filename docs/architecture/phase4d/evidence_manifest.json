@@ -1,0 +1,50 @@
+{
+  "schema": "phase4d_qualification_evidence_v1",
+  "files": {
+    "dependencies_after.json": {
+      "sha256": "04b1cddbf11a1700809f9f8987780aeccbbf7580fd83710fbaa4520611897385",
+      "bytes": 226508
+    },
+    "dependencies_before.json": {
+      "sha256": "d694421d3eba255f5fa87ef806f93f1d080e90919cef4dcc37a76bf400c83e76",
+      "bytes": 200932
+    },
+    "diagnostic_failures.json": {
+      "sha256": "c31e327e035a6e654a0bdec17b4f85a070ac0071f332ccd0d6401f1f270945d2",
+      "bytes": 38030
+    },
+    "frozen_contracts.json": {
+      "sha256": "5b2d4b27c6b2813e347397e06adad71fa2cce5e86bf3d378458ad2974fc6afc4",
+      "bytes": 28026
+    },
+    "isolation.json": {
+      "sha256": "986e4237991c7c615dd6b80424884657b199abcfc94f7dff95db0d3118df8897",
+      "bytes": 2674
+    },
+    "module_map.json": {
+      "sha256": "ad66c047412207323741b9739e9dc04832d422f737c33eb81bc56a71745575ab",
+      "bytes": 7113
+    },
+    "native_qualification.json": {
+      "sha256": "997845690b8ea4699cab32c17728001595af8ee2552a52bdecf82e85464876eb",
+      "bytes": 4083
+    },
+    "native_reference_comparison.json": {
+      "sha256": "ad405803505d29e4ec2bd39aaa15842ab2565371db33c7919f3b7dc6b51ddeeb",
+      "bytes": 452
+    },
+    "preservation_audit.json": {
+      "sha256": "bd61dfa50b8ed5779e2deb89c7bd5b3820d2d25fc901d4180d3ab2b9a60ca0c5",
+      "bytes": 23279
+    },
+    "regression_per_test.json": {
+      "sha256": "43b09e629b40c0e44eb7e5ed501306d06b8bf08e90f902234dff6d7d33e08e34",
+      "bytes": 172238
+    },
+    "regression_summary.json": {
+      "sha256": "cb8e94e29d03ca88d2ebd0168dd0427633e9221991d7c84abd183087db3f4efb",
+      "bytes": 12628
+    }
+  },
+  "note": "New qualification evidence only; no historical experimental manifest is modified."
+}

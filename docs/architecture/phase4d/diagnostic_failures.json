@@ -1,0 +1,265 @@
+{
+  "note": "Failed attempts are preserved. Excerpts do not replace full raw logs/tracebacks retained at the named ignored outputs and identified by SHA-256.",
+  "attempts": [
+    {
+      "attempt": "groupD_new",
+      "failures": [
+        {
+          "nodeid": "tests/migration/test_architecture.py::test_exact_search_records_callbacks_and_rng_draws_against_baseline[vlm-src/thesis/optimization/vlm_search.py-thesis.optimization.strategies.vlm-run_vlm_search-config2]",
+          "phase": "call",
+          "reason_excerpt": "    ???\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\n\nself = <test_architecture.test_exact_search_records_callbacks_and_rng_draws_against_baseline.<locals>.Problem object at 0x000001D7BEA22D40>\ncandidate = {'candidate': {'x': 0.32383276483316237}, 'candidate_metadata': {'fixture_only': True}}\n\n    def evaluate(self,candidate):\n        self.trace.append(('evaluate',copy.deepcopy(candidate)))\n>       return {'objective':candidate['x']**2 if candidate['x']>.2 else None,'fixture_only':True}\nE       KeyError: 'x'\n\n<REPO_ROOT>\\tests\\migration\\test_architecture.py:126: KeyError",
+          "full_sanitized_reason_sha256": "c8d44148ca98ff48fce9569754603ad6e823f5da7a9599aa5664051f3518e522"
+        }
+      ],
+      "raw_console": "<ACTIVE_REPO>\\outputs\\phase4d\\groupD_new\\console.log",
+      "console_sha256": "878980ab47c4d08c065bc1bcd1998d56f330dcc12ff9a83851d06929f7652c83"
+    },
+    {
+      "attempt": "first_isolated_baseline",
+      "failures": [
+        {
+          "nodeid": "tests/test_case2_checkpoint_v2.py::test_corruption_or_missing_evidence_is_rejected_before_scene[missing]",
+          "phase": "setup",
+          "reason_excerpt": "    @pytest.fixture\n    def migrated(tmp_path):\n        source=tmp_path/'v1.json';target=tmp_path/'v2'/'manifest.json'\n        InterruptedFake.stop_at=(None,'park_Fanuc_after_P5')\n        first=evaluate(source)\n>       assert first['evaluation_status']=='execution_interrupted'\nE       AssertionError: assert 'configuration_error' == 'execution_interrupted'\nE         \nE         - execution_interrupted\nE         + configuration_error\n\n<REPO_ROOT>\\tests\\test_case2_checkpoint_v2.py:24: AssertionError",
+          "full_sanitized_reason_sha256": "0b18ede54965a736e996ee96d53d5a1582c49409d7b204d53ae5fc0629394e90"
+        },
+        {
+          "nodeid": "tests/test_case2_checkpoint_v2.py::test_corruption_or_missing_evidence_is_rejected_before_scene[bytes]",
+          "phase": "setup",
+          "reason_excerpt": "    @pytest.fixture\n    def migrated(tmp_path):\n        source=tmp_path/'v1.json';target=tmp_path/'v2'/'manifest.json'\n        InterruptedFake.stop_at=(None,'park_Fanuc_after_P5')\n        first=evaluate(source)\n>       assert first['evaluation_status']=='execution_interrupted'\nE       AssertionError: assert 'configuration_error' == 'execution_interrupted'\nE         \nE         - execution_interrupted\nE         + configuration_error\n\n<REPO_ROOT>\\tests\\test_case2_checkpoint_v2.py:24: AssertionError",
+          "full_sanitized_reason_sha256": "f7dc914e33609a6e6e8619298554b89a7d8590d204fd7548466d80206cad28dc"
+        },
+        {
+          "nodeid": "tests/test_case2_checkpoint_v2.py::test_corruption_or_missing_evidence_is_rejected_before_scene[manifest]",
+          "phase": "setup",
+          "reason_excerpt": "    @pytest.fixture\n    def migrated(tmp_path):\n        source=tmp_path/'v1.json';target=tmp_path/'v2'/'manifest.json'\n        InterruptedFake.stop_at=(None,'park_Fanuc_after_P5')\n        first=evaluate(source)\n>       assert first['evaluation_status']=='execution_interrupted'\nE       AssertionError: assert 'configuration_error' == 'execution_interrupted'\nE         \nE         - execution_interrupted\nE         + configuration_error\n\n<REPO_ROOT>\\tests\\test_case2_checkpoint_v2.py:24: AssertionError",
+          "full_sanitized_reason_sha256": "4ee79a6a4f508adea38c39fee521d29874531801f0dccf69c52f6998bdebfd1a"
+        },
+        {
+          "nodeid": "tests/test_case2_checkpoint_v2.py::test_corruption_or_missing_evidence_is_rejected_before_scene[identity]",
+          "phase": "setup",
+          "reason_excerpt": "    @pytest.fixture\n    def migrated(tmp_path):\n        source=tmp_path/'v1.json';target=tmp_path/'v2'/'manifest.json'\n        InterruptedFake.stop_at=(None,'park_Fanuc_after_P5')\n        first=evaluate(source)\n>       assert first['evaluation_status']=='execution_interrupted'\nE       AssertionError: assert 'configuration_error' == 'execution_interrupted'\nE         \nE         - execution_interrupted\nE         + configuration_error\n\n<REPO_ROOT>\\tests\\test_case2_checkpoint_v2.py:24: AssertionError",
+          "full_sanitized_reason_sha256": "b09f32d1e7319c739d9beca35498ef8e4377c4916e25e049edf85d9ec0506714"
+        },
+        {
+          "nodeid": "tests/test_case2_checkpoint_v2.py::test_cost_update_never_rewrites_immutable_operations",
+          "phase": "setup",
+          "reason_excerpt": "    @pytest.fixture\n    def migrated(tmp_path):\n        source=tmp_path/'v1.json';target=tmp_path/'v2'/'manifest.json'\n        InterruptedFake.stop_at=(None,'park_Fanuc_after_P5')\n        first=evaluate(source)\n>       assert first['evaluation_status']=='execution_interrupted'\nE       AssertionError: assert 'configuration_error' == 'execution_interrupted'\nE         \nE         - execution_interrupted\nE         + configuration_error\n\n<REPO_ROOT>\\tests\\test_case2_checkpoint_v2.py:24: AssertionError",
+          "full_sanitized_reason_sha256": "8d059f7d60b8f7c3ab427a505dea986118158501cca2aa9a87bf63480f4bb2c7"
+        },
+        {
+          "nodeid": "tests/test_case2_checkpoint_v2.py::test_failed_fsync_during_manifest_write_keeps_old_checkpoint",
+          "phase": "setup",
+          "reason_excerpt": "    @pytest.fixture\n    def migrated(tmp_path):\n        source=tmp_path/'v1.json';target=tmp_path/'v2'/'manifest.json'\n        InterruptedFake.stop_at=(None,'park_Fanuc_after_P5')\n        first=evaluate(source)\n>       assert first['evaluation_status']=='execution_interrupted'\nE       AssertionError: assert 'configuration_error' == 'execution_interrupted'\nE         \nE         - execution_interrupted\nE         + configuration_error\n\n<REPO_ROOT>\\tests\\test_case2_checkpoint_v2.py:24: AssertionError",
+          "full_sanitized_reason_sha256": "0713f25c7af2b1b7c39064a16c93dedba1b60322ac56c29d710d8bab5cdfe8a7"
+        },
+        {
+          "nodeid": "tests/test_case2_checkpoint_v2.py::test_interrupted_blob_publication_does_not_publish_a_partial_operation",
+          "phase": "setup",
+          "reason_excerpt": "    @pytest.fixture\n    def migrated(tmp_path):\n        source=tmp_path/'v1.json';target=tmp_path/'v2'/'manifest.json'\n        InterruptedFake.stop_at=(None,'park_Fanuc_after_P5')\n        first=evaluate(source)\n>       assert first['evaluation_status']=='execution_interrupted'\nE       AssertionError: assert 'configuration_error' == 'execution_interrupted'\nE         \nE         - execution_interrupted\nE         + configuration_error\n\n<REPO_ROOT>\\tests\\test_case2_checkpoint_v2.py:24: AssertionError",
+          "full_sanitized_reason_sha256": "23f443f1cac5a24b394a25da4b742ff9d5e38f7fd94f8da88055e7c1902d0cbd"
+        },
+        {
+          "nodeid": "tests/test_case2_checkpoint_v2.py::test_interruption_before_manifest_replace_preserves_previous_boundary",
+          "phase": "setup",
+          "reason_excerpt": "    @pytest.fixture\n    def migrated(tmp_path):\n        source=tmp_path/'v1.json';target=tmp_path/'v2'/'manifest.json'\n        InterruptedFake.stop_at=(None,'park_Fanuc_after_P5')\n        first=evaluate(source)\n>       assert first['evaluation_status']=='execution_interrupted'\nE       AssertionError: assert 'configuration_error' == 'execution_interrupted'\nE         \nE         - execution_interrupted\nE         + configuration_error\n\n<REPO_ROOT>\\tests\\test_case2_checkpoint_v2.py:24: AssertionError",
+          "full_sanitized_reason_sha256": "1689880998a9b23fff97e4ba6f4374ed4a44c80fe4da47ead5f6316b1dbcb898"
+        },
+        {
+          "nodeid": "tests/test_case2_checkpoint_v2.py::test_migration_cannot_change_seed_or_domain",
+          "phase": "setup",
+          "reason_excerpt": "    @pytest.fixture\n    def migrated(tmp_path):\n        source=tmp_path/'v1.json';target=tmp_path/'v2'/'manifest.json'\n        InterruptedFake.stop_at=(None,'park_Fanuc_after_P5')\n        first=evaluate(source)\n>       assert first['evaluation_status']=='execution_interrupted'\nE       AssertionError: assert 'configuration_error' == 'execution_interrupted'\nE         \nE         - execution_interrupted\nE         + configuration_error\n\n<REPO_ROOT>\\tests\\test_case2_checkpoint_v2.py:24: AssertionError",
+          "full_sanitized_reason_sha256": "2844c7d56123d004bb29d49189b930a6b7f23371c8d1877f47a8d9cc3595a781"
+        },
+        {
+          "nodeid": "tests/test_case2_checkpoint_v2.py::test_migration_lossless_and_one_time_only",
+          "phase": "setup",
+          "reason_excerpt": "    @pytest.fixture\n    def migrated(tmp_path):\n        source=tmp_path/'v1.json';target=tmp_path/'v2'/'manifest.json'\n        InterruptedFake.stop_at=(None,'park_Fanuc_after_P5')\n        first=evaluate(source)\n>       assert first['evaluation_status']=='execution_interrupted'\nE       AssertionError: assert 'configuration_error' == 'execution_interrupted'\nE         \nE         - execution_interrupted\nE         + configuration_error\n\n<REPO_ROOT>\\tests\\test_case2_checkpoint_v2.py:24: AssertionError",
+          "full_sanitized_reason_sha256": "3cdfc0a3b655293d2cd98087397a791c0a31924d861ff309f1046451356de144"
+        },
+        {
+          "nodeid": "tests/test_case2_checkpoint_v2.py::test_native_v2_capture_and_interrupted_resume",
+          "phase": "call",
+          "reason_excerpt": "\n    def test_native_v2_capture_and_interrupted_resume(tmp_path):\n        target=tmp_path/'manifest.json';InterruptedFake.stop_at=('P2','pre_grasp')\n        first=evaluate(target,checkpoint_format='v2')\n>       assert first['evaluation_status']=='execution_interrupted',first.get('error')\nE       AssertionError: None\nE       assert 'configuration_error' == 'execution_interrupted'\nE         \nE         - execution_interrupted\nE         + configuration_error\n\n<REPO_ROOT>\\tests\\test_case2_checkpoint_v2.py:109: AssertionError",
+          "full_sanitized_reason_sha256": "7b4b9ffbeb37133d85ef38196d0689647f7b74a286baebde3d37fc7e94fe8b5a"
+        },
+        {
+          "nodeid": "tests/test_case2_checkpoint_v2.py::test_resume_hashes_evidence_without_JSON_decoding_history",
+          "phase": "setup",
+          "reason_excerpt": "    @pytest.fixture\n    def migrated(tmp_path):\n        source=tmp_path/'v1.json';target=tmp_path/'v2'/'manifest.json'\n        InterruptedFake.stop_at=(None,'park_Fanuc_after_P5')\n        first=evaluate(source)\n>       assert first['evaluation_status']=='execution_interrupted'\nE       AssertionError: assert 'configuration_error' == 'execution_interrupted'\nE         \nE         - execution_interrupted\nE         + configuration_error\n\n<REPO_ROOT>\\tests\\test_case2_checkpoint_v2.py:24: AssertionError",
+          "full_sanitized_reason_sha256": "4e5a7705272d8341e898197e1fe58a1cfb2a442b0b23e7bb36e46175ea7dfae6"
+        },
+        {
+          "nodeid": "tests/test_case2_checkpoint_v2.py::test_round_trip_resume_skips_completed_actions_and_extended_report_is_explicit",
+          "phase": "setup",
+          "reason_excerpt": "    @pytest.fixture\n    def migrated(tmp_path):\n        source=tmp_path/'v1.json';target=tmp_path/'v2'/'manifest.json'\n        InterruptedFake.stop_at=(None,'park_Fanuc_after_P5')\n        first=evaluate(source)\n>       assert first['evaluation_status']=='execution_interrupted'\nE       AssertionError: assert 'configuration_error' == 'execution_interrupted'\nE         \nE         - execution_interrupted\nE         + configuration_error\n\n<REPO_ROOT>\\tests\\test_case2_checkpoint_v2.py:24: AssertionError",
+          "full_sanitized_reason_sha256": "d88bc29105eabb06441d388ae2f07551621f50db0b81fd599a16a65e91efb275"
+        },
+        {
+          "nodeid": "tests/test_case2_cycle_portfolio_resume.py::test_edge_only_general_diagnostic_never_starts_grasp",
+          "phase": "call",
+          "reason_excerpt": "checkpoint = WindowsPath('<FIRST_ISOLATED_CHECKOUT>/results/case2/cycle_resume_htra776i/checkpoint.json')\n\n    def test_edge_only_general_diagnostic_never_starts_grasp(checkpoint):\n        result=evaluate(stop_after_edge=('P1','pre_grasp'))\n>       assert result['evaluation_status']=='diagnostic_edge_pass'\nE       AssertionError: assert 'configuration_error' == 'diagnostic_edge_pass'\nE         \nE         - diagnostic_edge_pass\nE         + configuration_error\n\n<REPO_ROOT>\\tests\\test_case2_cycle_portfolio_resume.py:129: AssertionError",
+          "full_sanitized_reason_sha256": "ee60ca2d24eb75875431ee0c0d533c2ad1b870107de02e8053e310c74692e5fb"
+        },
+        {
+          "nodeid": "tests/test_case2_cycle_portfolio_resume.py::test_general_task_fallback_covers_second_branch_and_restores_cad_budget_view",
+          "phase": "call",
+          "reason_excerpt": "        result=Case2Evaluator(variant='case2_cycle_v2',cycle_backend=TwoBranches,\n            planning_policy=POLICY,progress=None,\n            task_budget=MotionBudget(max_samples=5000,max_segments=128),\n            candidate_budget=CandidateBudget(max_samples=30000)).evaluate(candidate())\n>       assert result['evaluation_status']=='pass',result.get('error') or result['failure_reasons']\nE       AssertionError: ['preflight_model_version_changed:src/thesis/kinematics/ur5e_kinematics.py']\nE       assert 'configuration_error' == 'pass'\nE         \nE         - pass\nE         + configuration_error\n\n<REPO_ROOT>\\tests\\test_case2_cycle_portfolio_resume.py:163: AssertionError",
+          "full_sanitized_reason_sha256": "965dd1dc30097288fd4a9ddc2530e38dea1e59bb8622e127fd4d2a49ce14c0fa"
+        },
+        {
+          "nodeid": "tests/test_case2_cycle_portfolio_resume.py::test_incompatible_or_corrupt_resume_rejected_before_scene[hash]",
+          "phase": "call",
+          "reason_excerpt": "             errors=None, newline=None):\n        \"\"\"\n        Open the file pointed by this path and return a file object, as\n        the built-in open() function does.\n        \"\"\"\n        if \"b\" not in mode:\n            encoding = io.text_encoding(encoding)\n>       return self._accessor.open(self, mode, buffering, encoding, errors,\n                                   newline)\nE       FileNotFoundError: [Errno 2] No such file or directory: '<FIRST_ISOLATED_CHECKOUT>\\\\results\\\\case2\\\\cycle_resume_wnyam9y3\\\\checkpoint.json'\n\n<CONDA_ROOT>\\envs\\vlmgineer\\lib\\pathlib.py:1119: FileNotFoundError",
+          "full_sanitized_reason_sha256": "f6dab610fe1e15a06c56cc14f220e1c8e467f2a4fc76f9e2e6bc86419b54c686"
+        },
+        {
+          "nodeid": "tests/test_case2_cycle_portfolio_resume.py::test_incompatible_or_corrupt_resume_rejected_before_scene[seed]",
+          "phase": "call",
+          "reason_excerpt": "             errors=None, newline=None):\n        \"\"\"\n        Open the file pointed by this path and return a file object, as\n        the built-in open() function does.\n        \"\"\"\n        if \"b\" not in mode:\n            encoding = io.text_encoding(encoding)\n>       return self._accessor.open(self, mode, buffering, encoding, errors,\n                                   newline)\nE       FileNotFoundError: [Errno 2] No such file or directory: '<FIRST_ISOLATED_CHECKOUT>\\\\results\\\\case2\\\\cycle_resume_b6qdb0e7\\\\checkpoint.json'\n\n<CONDA_ROOT>\\envs\\vlmgineer\\lib\\pathlib.py:1119: FileNotFoundError",
+          "full_sanitized_reason_sha256": "c61124873d6822e4ea9a630ada312190b38dde188fd5c3b7b4d32bf7d472ae9f"
+        },
+        {
+          "nodeid": "tests/test_case2_cycle_portfolio_resume.py::test_incompatible_or_corrupt_resume_rejected_before_scene[policy]",
+          "phase": "call",
+          "reason_excerpt": "             errors=None, newline=None):\n        \"\"\"\n        Open the file pointed by this path and return a file object, as\n        the built-in open() function does.\n        \"\"\"\n        if \"b\" not in mode:\n            encoding = io.text_encoding(encoding)\n>       return self._accessor.open(self, mode, buffering, encoding, errors,\n                                   newline)\nE       FileNotFoundError: [Errno 2] No such file or directory: '<FIRST_ISOLATED_CHECKOUT>\\\\results\\\\case2\\\\cycle_resume_x80r6_q2\\\\checkpoint.json'\n\n<CONDA_ROOT>\\envs\\vlmgineer\\lib\\pathlib.py:1119: FileNotFoundError",
+          "full_sanitized_reason_sha256": "6530cf6a9ae686e53f7959d0b48b9564ff49e7eda72fcce8f530037e4ab166b3"
+        },
+        {
+          "nodeid": "tests/test_case2_cycle_portfolio_resume.py::test_incompatible_or_corrupt_resume_rejected_before_scene[inventory]",
+          "phase": "call",
+          "reason_excerpt": "             errors=None, newline=None):\n        \"\"\"\n        Open the file pointed by this path and return a file object, as\n        the built-in open() function does.\n        \"\"\"\n        if \"b\" not in mode:\n            encoding = io.text_encoding(encoding)\n>       return self._accessor.open(self, mode, buffering, encoding, errors,\n                                   newline)\nE       FileNotFoundError: [Errno 2] No such file or directory: '<FIRST_ISOLATED_CHECKOUT>\\\\results\\\\case2\\\\cycle_resume_6a_7nyoy\\\\checkpoint.json'\n\n<CONDA_ROOT>\\envs\\vlmgineer\\lib\\pathlib.py:1119: FileNotFoundError",
+          "full_sanitized_reason_sha256": "ba87f64c5a50d4c025bef32c66adf2cad1dbf46cd508c558d4faa79f96e461d9"
+        },
+        {
+          "nodeid": "tests/test_case2_cycle_portfolio_resume.py::test_incompatible_or_corrupt_resume_rejected_before_scene[budget]",
+          "phase": "call",
+          "reason_excerpt": "             errors=None, newline=None):\n        \"\"\"\n        Open the file pointed by this path and return a file object, as\n        the built-in open() function does.\n        \"\"\"\n        if \"b\" not in mode:\n            encoding = io.text_encoding(encoding)\n>       return self._accessor.open(self, mode, buffering, encoding, errors,\n                                   newline)\nE       FileNotFoundError: [Errno 2] No such file or directory: '<FIRST_ISOLATED_CHECKOUT>\\\\results\\\\case2\\\\cycle_resume_f__sa1tm\\\\checkpoint.json'\n\n<CONDA_ROOT>\\envs\\vlmgineer\\lib\\pathlib.py:1119: FileNotFoundError",
+          "full_sanitized_reason_sha256": "262b6684fb5a5ce4c5c9a31792b9c763aaa12a76dbb2e6c4829fe941383e9594"
+        },
+        {
+          "nodeid": "tests/test_case2_cycle_portfolio_resume.py::test_incompatible_or_corrupt_resume_rejected_before_scene[runtime]",
+          "phase": "call",
+          "reason_excerpt": "             errors=None, newline=None):\n        \"\"\"\n        Open the file pointed by this path and return a file object, as\n        the built-in open() function does.\n        \"\"\"\n        if \"b\" not in mode:\n            encoding = io.text_encoding(encoding)\n>       return self._accessor.open(self, mode, buffering, encoding, errors,\n                                   newline)\nE       FileNotFoundError: [Errno 2] No such file or directory: '<FIRST_ISOLATED_CHECKOUT>\\\\results\\\\case2\\\\cycle_resume_v5x_0r4i\\\\checkpoint.json'\n\n<CONDA_ROOT>\\envs\\vlmgineer\\lib\\pathlib.py:1119: FileNotFoundError",
+          "full_sanitized_reason_sha256": "a983bd4fd201d38ff27d23f3405e4a36518a8ea35fbfc4ca424fb7b1057b286c"
+        },
+        {
+          "nodeid": "tests/test_case2_cycle_portfolio_resume.py::test_resume_after_final_parking_dispatches_no_completed_operation",
+          "phase": "call",
+          "reason_excerpt": "checkpoint = WindowsPath('<FIRST_ISOLATED_CHECKOUT>/results/case2/cycle_resume_olp4ezv5/checkpoint.json')\n\n    def test_resume_after_final_parking_dispatches_no_completed_operation(checkpoint):\n        first=evaluate(checkpoint)\n>       assert first['evaluation_status']=='pass'\nE       AssertionError: assert 'configuration_error' == 'pass'\nE         \nE         - pass\nE         + configuration_error\n\n<REPO_ROOT>\\tests\\test_case2_cycle_portfolio_resume.py:83: AssertionError",
+          "full_sanitized_reason_sha256": "453c5b35bbf546593a9d90d4902397f8c2a72814ed5e97bb6b0f7cd62bc7dbb2"
+        },
+        {
+          "nodeid": "tests/test_case2_cycle_portfolio_resume.py::test_resume_skips_completed_tasks_and_parking_and_preserves_makespan[stop_at0-1]",
+          "phase": "call",
+          "reason_excerpt": "    @pytest.mark.parametrize('stop_at,completed',[(('P2','pre_grasp'),1),\n        ((None,'park_Fanuc_after_P5'),5),(('P6','grasp'),6)])\n    def test_resume_skips_completed_tasks_and_parking_and_preserves_makespan(checkpoint,stop_at,completed):\n        uninterrupted=evaluate()\n>       assert uninterrupted['evaluation_status']=='pass',uninterrupted['failure_reasons']\nE       AssertionError: ['preflight_model_version_changed:src/thesis/kinematics/ur5e_kinematics.py']\nE       assert 'configuration_error' == 'pass'\nE         \nE         - pass\nE         + configuration_error\n\n<REPO_ROOT>\\tests\\test_case2_cycle_portfolio_resume.py:54: AssertionError",
+          "full_sanitized_reason_sha256": "1f1843a63fb559e2f48813dfa08c01d3f034357a8a9bbcb92491a40e6c40aef2"
+        },
+        {
+          "nodeid": "tests/test_case2_cycle_portfolio_resume.py::test_resume_skips_completed_tasks_and_parking_and_preserves_makespan[stop_at1-5]",
+          "phase": "call",
+          "reason_excerpt": "    @pytest.mark.parametrize('stop_at,completed',[(('P2','pre_grasp'),1),\n        ((None,'park_Fanuc_after_P5'),5),(('P6','grasp'),6)])\n    def test_resume_skips_completed_tasks_and_parking_and_preserves_makespan(checkpoint,stop_at,completed):\n        uninterrupted=evaluate()\n>       assert uninterrupted['evaluation_status']=='pass',uninterrupted['failure_reasons']\nE       AssertionError: ['preflight_model_version_changed:src/thesis/kinematics/ur5e_kinematics.py']\nE       assert 'configuration_error' == 'pass'\nE         \nE         - pass\nE         + configuration_error\n\n<REPO_ROOT>\\tests\\test_case2_cycle_portfolio_resume.py:54: AssertionError",
+          "full_sanitized_reason_sha256": "079cb96f3c7899a5bbbf5823444c1cf9cc430b6dad14e3e0fad9114d24926973"
+        },
+        {
+          "nodeid": "tests/test_case2_cycle_portfolio_resume.py::test_resume_skips_completed_tasks_and_parking_and_preserves_makespan[stop_at2-6]",
+          "phase": "call",
+          "reason_excerpt": "    @pytest.mark.parametrize('stop_at,completed',[(('P2','pre_grasp'),1),\n        ((None,'park_Fanuc_after_P5'),5),(('P6','grasp'),6)])\n    def test_resume_skips_completed_tasks_and_parking_and_preserves_makespan(checkpoint,stop_at,completed):\n        uninterrupted=evaluate()\n>       assert uninterrupted['evaluation_status']=='pass',uninterrupted['failure_reasons']\nE       AssertionError: ['preflight_model_version_changed:src/thesis/kinematics/ur5e_kinematics.py']\nE       assert 'configuration_error' == 'pass'\nE         \nE         - pass\nE         + configuration_error\n\n<REPO_ROOT>\\tests\\test_case2_cycle_portfolio_resume.py:54: AssertionError",
+          "full_sanitized_reason_sha256": "b03eb984dcbc4d613127683b93efa27732ea970bd313d39642db7fb7536cf34a"
+        },
+        {
+          "nodeid": "tests/test_case2_cycle_v2.py::test_candidate_samples_shared_with_search_replay_and_tool_holds",
+          "phase": "call",
+          "reason_excerpt": "def test_candidate_samples_shared_with_search_replay_and_tool_holds():\n        result, sessions = evaluate(candidate_budget=CandidateBudget(max_samples=70))\n>       assert result['evaluation_status'] == 'path_search_exhausted'\nE       AssertionError: assert 'incomplete' == 'path_search_exhausted'\nE         \nE         - path_search_exhausted\nE         + incomplete\n\n<REPO_ROOT>\\tests\\test_case2_cycle_v2.py:127: AssertionError",
+          "full_sanitized_reason_sha256": "a49768c79b1136120cf2fc472d32cfd0501e904612e5b7f645c89fb702bcbc42"
+        },
+        {
+          "nodeid": "tests/test_case2_cycle_v2.py::test_complete_cycle_persists_both_robots_and_commits_before_final_HOME",
+          "phase": "call",
+          "reason_excerpt": "def test_complete_cycle_persists_both_robots_and_commits_before_final_HOME():\n        original = serial_candidate(); saved = copy.deepcopy(original)\n        result, sessions = evaluate(c=original)\n        assert original == saved\n>       assert result['evaluation_status'] == 'pass', result.get('error')\nE       AssertionError: {'type': 'ValueError', 'message': 'preflight_model_version_changed:src/thesis/kinematics/ur5e_kinematics.py'}\nE       assert 'incomplete' == 'pass'\nE         \nE         - pass\nE         + incomplete\n\n<REPO_ROOT>\\tests\\test_case2_cycle_v2.py:83: AssertionError",
+          "full_sanitized_reason_sha256": "27eb987ce3da7e55f652592c900225f49f237030b2aafa39a6b0b137d106e197"
+        },
+        {
+          "nodeid": "tests/test_case2_cycle_v2.py::test_failed_release_or_retreat_never_commits_inventory[failure0]",
+          "phase": "call",
+          "reason_excerpt": "failure = ('P1', 'release')\n\n    @pytest.mark.parametrize('failure', [('P1', 'release'), ('P1', 'initial_retreat')])\n    def test_failed_release_or_retreat_never_commits_inventory(failure):\n        result, sessions = evaluate(fail=failure)\n>       assert result['evaluation_status'] == 'collision'\nE       AssertionError: assert 'incomplete' == 'collision'\nE         \nE         - collision\nE         + incomplete\n\n<REPO_ROOT>\\tests\\test_case2_cycle_v2.py:111: AssertionError",
+          "full_sanitized_reason_sha256": "a556aa9edf36d341c19c2dde34e878d6806aed72827d8e57e7193b7f43899a11"
+        },
+        {
+          "nodeid": "tests/test_case2_cycle_v2.py::test_failed_release_or_retreat_never_commits_inventory[failure1]",
+          "phase": "call",
+          "reason_excerpt": "failure = ('P1', 'initial_retreat')\n\n    @pytest.mark.parametrize('failure', [('P1', 'release'), ('P1', 'initial_retreat')])\n    def test_failed_release_or_retreat_never_commits_inventory(failure):\n        result, sessions = evaluate(fail=failure)\n>       assert result['evaluation_status'] == 'collision'\nE       AssertionError: assert 'incomplete' == 'collision'\nE         \nE         - collision\nE         + incomplete\n\n<REPO_ROOT>\\tests\\test_case2_cycle_v2.py:111: AssertionError",
+          "full_sanitized_reason_sha256": "b490f1044150c85b64dd3ec1eba4bcecda926b51e8caae5bfccbaef83d9a8e31"
+        },
+        {
+          "nodeid": "tests/test_case2_cycle_v2.py::test_final_HOME_failure_keeps_installed_inventory_but_no_makespan",
+          "phase": "call",
+          "reason_excerpt": "def test_final_HOME_failure_keeps_installed_inventory_but_no_makespan():\n        result, _ = evaluate(fail=('final', 'motion'))\n>       assert result['evaluation_status'] == 'collision'\nE       AssertionError: assert 'incomplete' == 'collision'\nE         \nE         - collision\nE         + incomplete\n\n<REPO_ROOT>\\tests\\test_case2_cycle_v2.py:119: AssertionError",
+          "full_sanitized_reason_sha256": "8454cf95431dd0a57b5d9ad1a046160b3fb4d493ccea6273e18933b5d4899cc8"
+        },
+        {
+          "nodeid": "tests/test_case2_cycle_v2.py::test_parallel_batches_are_not_silently_serialized",
+          "phase": "call",
+          "reason_excerpt": "def test_parallel_batches_are_not_silently_serialized():\n        candidate = serial_candidate()\n        candidate['schedule']['batches'][2:4] = [['P3', 'P4']]\n        result, sessions = evaluate(c=candidate)\n        assert result['evaluation_status'] == 'incomplete'\n>       assert result['failure_reasons'] == ['v2_requires_explicit_singleton_order']\nE       AssertionError: assert ['cycle_v2_integration_error'] == ['v2_requires...gleton_order']\nE         \nE         At index 0 diff: 'cycle_v2_integration_error' != 'v2_requires_explicit_singleton_order'\nE         Use -v to get more diff\n\n<REPO_ROOT>\\tests\\test_case2_cycle_v2.py:138: AssertionError",
+          "full_sanitized_reason_sha256": "dc98e84110b1c5dc8242fd17b1d17af12f9ebab0dfbc2bbe7516df885b0ce09a"
+        },
+        {
+          "nodeid": "tests/test_case2_task_frontier.py::test_checkpoint_written_only_after_complete_task_and_general_evaluator_stops_at_commit[False]",
+          "phase": "call",
+          "reason_excerpt": "                candidate_budget=CandidateBudget(max_samples=10000,max_segments=2000)).evaluate(candidate())\n            assert r.get('error') is None,r\n            if fail:\n                assert not path.exists() and not r['inventory_transitions']\n            else:\n>               assert path.exists() and r['evaluation_status']=='diagnostic_task_pass',r['failure_reasons']\nE               AssertionError: ['preflight_model_version_changed:src/thesis/kinematics/ur5e_kinematics.py']\nE               assert (False)\nE                +  where False = exists()\nE                +    where exists = WindowsPath('<FIRST_ISOLATED_CHECKOUT>/results/case2/tmpallpagwu/boundary.json').exists\n\n<REPO_ROOT>\\tests\\test_case2_task_frontier.py:154: AssertionError",
+          "full_sanitized_reason_sha256": "f6ad623d35eb7abad7f2b1e9e68872fd7ddd32006eebe1f79331ed63766a1acf"
+        },
+        {
+          "nodeid": "tests/test_case2_task_frontier.py::test_checkpoint_written_only_after_complete_task_and_general_evaluator_stops_at_commit[True]",
+          "phase": "call",
+          "reason_excerpt": "            path=Path(name)/'boundary.json'\n            r=Case2Evaluator(variant='case2_cycle_v2',cycle_backend=factory,progress=progress,\n                planning_policy=TaskFrontierPolicy(edge=MotionBudget(max_samples=5000,max_segments=1000),\n                    portfolio=WorkPortfolioBudget(replay_reserve_s=0.,replay_reserve_samples=0)),checkpoint_path=path,\n                task_budget=MotionBudget(max_samples=10000,max_segments=2000),\n                candidate_budget=CandidateBudget(max_samples=10000,max_segments=2000)).evaluate(candidate())\n            assert r.get('error') is None,r\n            if fail:\n>               assert not path.exists() and not r['inventory_transitions']\nE               KeyError: 'inventory_transitions'\n\n<REPO_ROOT>\\tests\\test_case2_task_frontier.py:152: KeyError",
+          "full_sanitized_reason_sha256": "7f79c17790651e45060d4a70f0616888482dc8c4a384fa5e7a4f5a06beeccfdf"
+        },
+        {
+          "nodeid": "tests/test_fixed_reach_layout_v1.py::test_curved_numeric_cap_keeps_partial_cells_and_does_not_retry",
+          "phase": "call",
+          "reason_excerpt": "    outer,inner,proof=reach_disks(task,yaw,layout)\n<REPO_ROOT>\\src\\thesis\\experiments\\fixed_reach_layout_v1.py:72: in reach_disks\n    m,_=old.reach.description();tail=T@np.linalg.inv(np.array(m[\"T_L6_TCP\"]))\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\n\n    def description():\n        m,pins=_description()\n        for path,digest in pins.items():\n>           if sha(path)!=digest:raise ValueError('Fanuc_preflight_model_changed:'+path)\nE           ValueError: Fanuc_preflight_model_changed:<REPO_ROOT>\\src\\thesis\\kinematics\\ur5e_kinematics.py\n\n<REPO_ROOT>\\src\\thesis\\benchmarks\\seven_pregrasp_preflight_v3.py:37: ValueError",
+          "full_sanitized_reason_sha256": "4d21c218b872359f926acaf1440c25dce6eb46f7de4de951198031e5d650a7fc"
+        },
+        {
+          "nodeid": "tests/test_fixed_reach_layout_v1.py::test_disk_reduction_matches_matrix_for_yaws_and_boundaries",
+          "phase": "call",
+          "reason_excerpt": "_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\n<REPO_ROOT>\\src\\thesis\\experiments\\fixed_reach_layout_v1.py:72: in reach_disks\n    m,_=old.reach.description();tail=T@np.linalg.inv(np.array(m[\"T_L6_TCP\"]))\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\n\n    def description():\n        m,pins=_description()\n        for path,digest in pins.items():\n>           if sha(path)!=digest:raise ValueError('Fanuc_preflight_model_changed:'+path)\nE           ValueError: Fanuc_preflight_model_changed:<REPO_ROOT>\\src\\thesis\\kinematics\\ur5e_kinematics.py\n\n<REPO_ROOT>\\src\\thesis\\benchmarks\\seven_pregrasp_preflight_v3.py:37: ValueError",
+          "full_sanitized_reason_sha256": "9ea842582c4d2958fd618f18fd51f8b1802daebadc6627511302ab81bf7f5652"
+        },
+        {
+          "nodeid": "tests/test_fixed_reach_layout_v1.py::test_fixed_reference_and_deterministic_four_methods",
+          "phase": "call",
+          "reason_excerpt": "    outer,inner,proof=reach_disks(task,yaw,layout)\n<REPO_ROOT>\\src\\thesis\\experiments\\fixed_reach_layout_v1.py:72: in reach_disks\n    m,_=old.reach.description();tail=T@np.linalg.inv(np.array(m[\"T_L6_TCP\"]))\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\n\n    def description():\n        m,pins=_description()\n        for path,digest in pins.items():\n>           if sha(path)!=digest:raise ValueError('Fanuc_preflight_model_changed:'+path)\nE           ValueError: Fanuc_preflight_model_changed:<REPO_ROOT>\\src\\thesis\\kinematics\\ur5e_kinematics.py\n\n<REPO_ROOT>\\src\\thesis\\benchmarks\\seven_pregrasp_preflight_v3.py:37: ValueError",
+          "full_sanitized_reason_sha256": "8caeb67644c88b412bf06dc7bc02f0edeecec79c7fab0efe9debb38698d2457a"
+        },
+        {
+          "nodeid": "tests/test_fixed_reach_layout_v1.py::test_original_gate_checks_all_seven_and_integrity",
+          "phase": "call",
+          "reason_excerpt": "    outer,inner,proof=reach_disks(task,yaw,layout)\n<REPO_ROOT>\\src\\thesis\\experiments\\fixed_reach_layout_v1.py:72: in reach_disks\n    m,_=old.reach.description();tail=T@np.linalg.inv(np.array(m[\"T_L6_TCP\"]))\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\n\n    def description():\n        m,pins=_description()\n        for path,digest in pins.items():\n>           if sha(path)!=digest:raise ValueError('Fanuc_preflight_model_changed:'+path)\nE           ValueError: Fanuc_preflight_model_changed:<REPO_ROOT>\\src\\thesis\\kinematics\\ur5e_kinematics.py\n\n<REPO_ROOT>\\src\\thesis\\benchmarks\\seven_pregrasp_preflight_v3.py:37: ValueError",
+          "full_sanitized_reason_sha256": "8fd28d514453b0b866624a68a139d8b7e30d8719c2e95867ef19e365e7d6ffe6"
+        },
+        {
+          "nodeid": "tests/test_handoff_home_v1.py::test_budget_stop_during_handoff_keeps_last_completed_boundary",
+          "phase": "call",
+          "reason_excerpt": "             errors=None, newline=None):\n        \"\"\"\n        Open the file pointed by this path and return a file object, as\n        the built-in open() function does.\n        \"\"\"\n        if \"b\" not in mode:\n            encoding = io.text_encoding(encoding)\n>       return self._accessor.open(self, mode, buffering, encoding, errors,\n                                   newline)\nE       FileNotFoundError: [Errno 2] No such file or directory: '<FIRST_ISOLATED_CHECKOUT>\\\\outputs\\\\phase4d\\\\final_baseline\\\\pytest_tmp\\\\test_budget_stop_during_handof0\\\\checkpoint\\\\manifest.json'\n\n<CONDA_ROOT>\\envs\\vlmgineer\\lib\\pathlib.py:1119: FileNotFoundError",
+          "full_sanitized_reason_sha256": "1f013ca75fbe2aa6895d91bfb6f51e55e869acf9e59d2c96c0a36de3c859dfa7"
+        },
+        {
+          "nodeid": "tests/test_handoff_home_v1.py::test_fake_complete_cycle_replays_in_one_scene_and_accounts_parking",
+          "phase": "call",
+          "reason_excerpt": "tmp_path = WindowsPath('<FIRST_ISOLATED_CHECKOUT>/outputs/phase4d/final_baseline/pytest_tmp/test_fake_complete_cycle_repla0')\n\n    def test_fake_complete_cycle_replays_in_one_scene_and_accounts_parking(tmp_path):\n        r=evaluator(tmp_path/'checkpoint/manifest.json').evaluate(candidate())\n>       assert r['evaluation_status']=='pass',r.get('failure_reasons',[])+[r.get('error'),r.get('continuous_replay',{}).get('error')]\nE       AssertionError: ['preflight_model_version_changed:src/thesis/kinematics/ur5e_kinematics.py', None, None]\nE       assert 'configuration_error' == 'pass'\nE         \nE         - pass\nE         + configuration_error\n\n<REPO_ROOT>\\tests\\test_handoff_home_v1.py:82: AssertionError",
+          "full_sanitized_reason_sha256": "1d085edd6d1f65ff0400937428a64e7f208ba229081f0fd133ac3c4cc624a282"
+        },
+        {
+          "nodeid": "tests/test_handoff_home_v1.py::test_resume_skips_completed_tasks_and_handoff",
+          "phase": "call",
+          "reason_excerpt": "tmp_path = WindowsPath('<FIRST_ISOLATED_CHECKOUT>/outputs/phase4d/final_baseline/pytest_tmp/test_resume_skips_completed_ta0')\n\n    def test_resume_skips_completed_tasks_and_handoff(tmp_path):\n        path=tmp_path/'checkpoint/manifest.json';completed=[]\n        first=evaluator(path,stop_requested=lambda:len(completed)>=3,boundary_callback=lambda cp,a,row:completed.append(a['id'])).evaluate(candidate())\n>       assert first['evaluation_status']=='execution_interrupted' and completed==['P1','P2','handoff_HOME_Fanuc_before_P3']\nE       AssertionError: assert ('configuration_error' == 'execution_interrupted'\nE         \nE         - execution_interrupted\nE         + configuration_error)\n\n<REPO_ROOT>\\tests\\test_handoff_home_v1.py:95: AssertionError",
+          "full_sanitized_reason_sha256": "7cb9dc8e1f17145e33a791d40870c41b04fbaf94124d759725c0075cf29bf8ac"
+        }
+      ],
+      "raw_console": "<ACTIVE_REPO>\\outputs\\phase4d\\final_isolated\\baseline\\console.log",
+      "console_sha256": "a0353a0b0a4f53d60aef237115c9825e7e1e52f0767d4504335596e4831bb117"
+    }
+  ]
+}

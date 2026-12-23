@@ -1,0 +1,489 @@
+{
+  "scope": "Read-only historical 48-file frozen-core gate; no provenance builder, provider, RCP child or campaign invoked",
+  "files": [
+    {
+      "path": "assets/industrial_kitting/cad/source/07160-12X80.stp",
+      "expected_sha256": "b3d468f0030a453eaf6f8b4f52bbe222c3e12439eadc89125ec8c90ff251b9e8",
+      "baseline_sha256": "b3d468f0030a453eaf6f8b4f52bbe222c3e12439eadc89125ec8c90ff251b9e8",
+      "current_sha256": "b3d468f0030a453eaf6f8b4f52bbe222c3e12439eadc89125ec8c90ff251b9e8",
+      "baseline_matches": true,
+      "current_matches": true,
+      "baseline_evidence": "Phase3A import/dependency provenance; local-only file not in Git"
+    },
+    {
+      "path": "assets/industrial_kitting/cad/source/22004-051524.stp",
+      "expected_sha256": "9550d7f53678e6d38f556012a2e0e61c8b85570ba6e9162d7202919d13de826c",
+      "baseline_sha256": "9550d7f53678e6d38f556012a2e0e61c8b85570ba6e9162d7202919d13de826c",
+      "current_sha256": "9550d7f53678e6d38f556012a2e0e61c8b85570ba6e9162d7202919d13de826c",
+      "baseline_matches": true,
+      "current_matches": true,
+      "baseline_evidence": "Phase3A import/dependency provenance; local-only file not in Git"
+    },
+    {
+      "path": "assets/industrial_kitting/cad/source/K2060.0030.stp",
+      "expected_sha256": "569c26d028c505dc0ab45189019123bb9ffb5281a906e22dfd867f9a33f45940",
+      "baseline_sha256": "569c26d028c505dc0ab45189019123bb9ffb5281a906e22dfd867f9a33f45940",
+      "current_sha256": "569c26d028c505dc0ab45189019123bb9ffb5281a906e22dfd867f9a33f45940",
+      "baseline_matches": true,
+      "current_matches": true,
+      "baseline_evidence": "Phase3A import/dependency provenance; local-only file not in Git"
+    },
+    {
+      "path": "assets/industrial_kitting/meshes/collision/07160-12X80.stl",
+      "expected_sha256": "d5980a51e301b455da73eff50eb161496284216657e18510998b5dbd96d6b704",
+      "baseline_sha256": "d5980a51e301b455da73eff50eb161496284216657e18510998b5dbd96d6b704",
+      "current_sha256": "d5980a51e301b455da73eff50eb161496284216657e18510998b5dbd96d6b704",
+      "baseline_matches": true,
+      "current_matches": true,
+      "baseline_evidence": "Phase3A import/dependency provenance; local-only file not in Git"
+    },
+    {
+      "path": "assets/industrial_kitting/meshes/collision/22004-051524.stl",
+      "expected_sha256": "b81192a9d4f2cc3f3a4cdc83b166b70caf366151e360d8c040938dcb8bb627c2",
+      "baseline_sha256": "b81192a9d4f2cc3f3a4cdc83b166b70caf366151e360d8c040938dcb8bb627c2",
+      "current_sha256": "b81192a9d4f2cc3f3a4cdc83b166b70caf366151e360d8c040938dcb8bb627c2",
+      "baseline_matches": true,
+      "current_matches": true,
+      "baseline_evidence": "Phase3A import/dependency provenance; local-only file not in Git"
+    },
+    {
+      "path": "assets/industrial_kitting/meshes/collision/K2060.0030.stl",
+      "expected_sha256": "9c98c4134d124bf0f005d6b4b147c51b64c225908a12ce8d8eeace57a8b66f9c",
+      "baseline_sha256": "9c98c4134d124bf0f005d6b4b147c51b64c225908a12ce8d8eeace57a8b66f9c",
+      "current_sha256": "9c98c4134d124bf0f005d6b4b147c51b64c225908a12ce8d8eeace57a8b66f9c",
+      "baseline_matches": true,
+      "current_matches": true,
+      "baseline_evidence": "Phase3A import/dependency provenance; local-only file not in Git"
+    },
+    {
+      "path": "assets/industrial_kitting/meshes/mesh_manifest.json",
+      "expected_sha256": "611b0ab450b89c7440f75f34620bc49fba43796fef123c22f6d82d7d78f0591f",
+      "baseline_sha256": "611b0ab450b89c7440f75f34620bc49fba43796fef123c22f6d82d7d78f0591f",
+      "current_sha256": "611b0ab450b89c7440f75f34620bc49fba43796fef123c22f6d82d7d78f0591f",
+      "baseline_matches": true,
+      "current_matches": true,
+      "baseline_evidence": "Phase3A import/dependency provenance; local-only file not in Git"
+    },
+    {
+      "path": "assets/industrial_kitting/meshes/visual/07160-12X80.stl",
+      "expected_sha256": "d5980a51e301b455da73eff50eb161496284216657e18510998b5dbd96d6b704",
+      "baseline_sha256": "d5980a51e301b455da73eff50eb161496284216657e18510998b5dbd96d6b704",
+      "current_sha256": "d5980a51e301b455da73eff50eb161496284216657e18510998b5dbd96d6b704",
+      "baseline_matches": true,
+      "current_matches": true,
+      "baseline_evidence": "Phase3A import/dependency provenance; local-only file not in Git"
+    },
+    {
+      "path": "assets/industrial_kitting/meshes/visual/22004-051524.stl",
+      "expected_sha256": "b81192a9d4f2cc3f3a4cdc83b166b70caf366151e360d8c040938dcb8bb627c2",
+      "baseline_sha256": "b81192a9d4f2cc3f3a4cdc83b166b70caf366151e360d8c040938dcb8bb627c2",
+      "current_sha256": "b81192a9d4f2cc3f3a4cdc83b166b70caf366151e360d8c040938dcb8bb627c2",
+      "baseline_matches": true,
+      "current_matches": true,
+      "baseline_evidence": "Phase3A import/dependency provenance; local-only file not in Git"
+    },
+    {
+      "path": "assets/industrial_kitting/meshes/visual/K2060.0030.stl",
+      "expected_sha256": "9c98c4134d124bf0f005d6b4b147c51b64c225908a12ce8d8eeace57a8b66f9c",
+      "baseline_sha256": "9c98c4134d124bf0f005d6b4b147c51b64c225908a12ce8d8eeace57a8b66f9c",
+      "current_sha256": "9c98c4134d124bf0f005d6b4b147c51b64c225908a12ce8d8eeace57a8b66f9c",
+      "baseline_matches": true,
+      "current_matches": true,
+      "baseline_evidence": "Phase3A import/dependency provenance; local-only file not in Git"
+    },
+    {
+      "path": "src/thesis/benchmarks/industrial_kitting_benchmark.py",
+      "expected_sha256": "ccc62ba082bd2f098f9941341ead006842c53de1bd1e715e5880f1f4f82ad4d9",
+      "baseline_sha256": "ccc62ba082bd2f098f9941341ead006842c53de1bd1e715e5880f1f4f82ad4d9",
+      "current_sha256": "e6bd46a98aa20f999aba9659c81e0260c2cd90f5e265b1453afc69e891b063a3",
+      "baseline_matches": true,
+      "current_matches": false,
+      "baseline_evidence": "Git 54c23e8"
+    },
+    {
+      "path": "src/thesis/benchmarks/industrial_kitting_calibration.py",
+      "expected_sha256": "24e671598d924843b9f71b99d17e9c4055b4a38e189913fc42a797c9935558a8",
+      "baseline_sha256": "24e671598d924843b9f71b99d17e9c4055b4a38e189913fc42a797c9935558a8",
+      "current_sha256": "64391582c5d80d9b086b65b7492c90768df84c56d0d4e7f52b7f40cade7935cf",
+      "baseline_matches": true,
+      "current_matches": false,
+      "baseline_evidence": "Git 54c23e8"
+    },
+    {
+      "path": "src/thesis/benchmarks/industrial_kitting_components.py",
+      "expected_sha256": "a83c07d599958435b6c2959deb7c5fe953ef7156fa92fef76bdf17834c190333",
+      "baseline_sha256": "a83c07d599958435b6c2959deb7c5fe953ef7156fa92fef76bdf17834c190333",
+      "current_sha256": "a83c07d599958435b6c2959deb7c5fe953ef7156fa92fef76bdf17834c190333",
+      "baseline_matches": true,
+      "current_matches": true,
+      "baseline_evidence": "Git 54c23e8"
+    },
+    {
+      "path": "src/thesis/benchmarks/industrial_kitting_domain.py",
+      "expected_sha256": "62a2813050cbccf12c2dbd16f8632168aae2913e2966febd2b4e606237a7d94e",
+      "baseline_sha256": "62a2813050cbccf12c2dbd16f8632168aae2913e2966febd2b4e606237a7d94e",
+      "current_sha256": "0778c78f7fe8e626ec6a7099c98ee1107588307fe665f29b7901398ad48d4de5",
+      "baseline_matches": true,
+      "current_matches": false,
+      "baseline_evidence": "Git 54c23e8"
+    },
+    {
+      "path": "src/thesis/benchmarks/industrial_kitting_layout.py",
+      "expected_sha256": "5ad42285d379a95ff283e6b14e8d6b47544b0328e5edf77c1c76dc80abd4247f",
+      "baseline_sha256": "5ad42285d379a95ff283e6b14e8d6b47544b0328e5edf77c1c76dc80abd4247f",
+      "current_sha256": "3396469ffd80d368eb4d0a7e71df9e58aad9f630ad46daefd2f3c7046b1df6bb",
+      "baseline_matches": true,
+      "current_matches": false,
+      "baseline_evidence": "Git 54c23e8"
+    },
+    {
+      "path": "src/thesis/benchmarks/industrial_kitting_metrics.py",
+      "expected_sha256": "9c43ad49139d043c9f9e370e919119329b2f787203174c120da2a362ad50f7c1",
+      "baseline_sha256": "9c43ad49139d043c9f9e370e919119329b2f787203174c120da2a362ad50f7c1",
+      "current_sha256": "d14406f929d8cd186ad56d0c379dfd6a41aaddef5a67ee2dff0e66208c2837c3",
+      "baseline_matches": true,
+      "current_matches": false,
+      "baseline_evidence": "Git 54c23e8"
+    },
+    {
+      "path": "src/thesis/benchmarks/industrial_kitting_objective.py",
+      "expected_sha256": "574a9af1e1e28c81a2110a7fa0f8596b887d9635247b2b5070b00ff31c614c74",
+      "baseline_sha256": "574a9af1e1e28c81a2110a7fa0f8596b887d9635247b2b5070b00ff31c614c74",
+      "current_sha256": "82a3b919a0c44adc63d7ad3400e24fbeb1263f2a8415b16e5fae3e405e68c8ff",
+      "baseline_matches": true,
+      "current_matches": false,
+      "baseline_evidence": "Git 54c23e8"
+    },
+    {
+      "path": "src/thesis/benchmarks/industrial_kitting_problem.py",
+      "expected_sha256": "7040948c8c52e9b277e65f02a2f9a31329cdefd840c911d098e9af53499c496a",
+      "baseline_sha256": "7040948c8c52e9b277e65f02a2f9a31329cdefd840c911d098e9af53499c496a",
+      "current_sha256": "921435bdfa109813705604350ad8419ab1d7a1c10395e88d6ec1e4141ea73f7e",
+      "baseline_matches": true,
+      "current_matches": false,
+      "baseline_evidence": "Git 54c23e8"
+    },
+    {
+      "path": "src/thesis/benchmarks/industrial_kitting_pybullet.py",
+      "expected_sha256": "111d368f0331cea3cc6efa83896c9211e4853ea2d34e1274d481b63bff6061ce",
+      "baseline_sha256": "111d368f0331cea3cc6efa83896c9211e4853ea2d34e1274d481b63bff6061ce",
+      "current_sha256": "111d368f0331cea3cc6efa83896c9211e4853ea2d34e1274d481b63bff6061ce",
+      "baseline_matches": true,
+      "current_matches": true,
+      "baseline_evidence": "Git 54c23e8"
+    },
+    {
+      "path": "src/thesis/benchmarks/industrial_kitting_references.py",
+      "expected_sha256": "e5ca7417698a47dbf9b6c1c67a90849d79080fd3aa75c5c9bd9bd7530dcf728c",
+      "baseline_sha256": "e5ca7417698a47dbf9b6c1c67a90849d79080fd3aa75c5c9bd9bd7530dcf728c",
+      "current_sha256": "f9185822f60eee7dcf32700d207d126d543bdc9620caa6c3ba4292738b51c2fd",
+      "baseline_matches": true,
+      "current_matches": false,
+      "baseline_evidence": "Git 54c23e8"
+    },
+    {
+      "path": "src/thesis/benchmarks/industrial_kitting_sampling.py",
+      "expected_sha256": "69d74ebdf9f09c634dd0df370f74f6f7705945d52f0b6e5556bbf93899be612c",
+      "baseline_sha256": "69d74ebdf9f09c634dd0df370f74f6f7705945d52f0b6e5556bbf93899be612c",
+      "current_sha256": "ca958ac7cf24a0101e937cacbace3254388b4787bf061e5a0cc721fd62505c01",
+      "baseline_matches": true,
+      "current_matches": false,
+      "baseline_evidence": "Git 54c23e8"
+    },
+    {
+      "path": "src/thesis/benchmarks/industrial_kitting_scene.py",
+      "expected_sha256": "6bb353e6b92068ccebc13b0e22aa86825b6d9b021e52398354c41f9dc95c0d9c",
+      "baseline_sha256": "6bb353e6b92068ccebc13b0e22aa86825b6d9b021e52398354c41f9dc95c0d9c",
+      "current_sha256": "93f1189d0a24af05f2ad64f1fb7c5a72803c42ae629e345aaca4616541488479",
+      "baseline_matches": true,
+      "current_matches": false,
+      "baseline_evidence": "Git 54c23e8"
+    },
+    {
+      "path": "src/thesis/benchmarks/industrial_kitting_search_space.py",
+      "expected_sha256": "079d937d7c7eeba9881df1494d099ec4217211252c577ab68d396531a6302fd3",
+      "baseline_sha256": "079d937d7c7eeba9881df1494d099ec4217211252c577ab68d396531a6302fd3",
+      "current_sha256": "932bce5d93b064f071c2ff203b69ec85b4d7c2b796a5b5a37913cd7dd9e79403",
+      "baseline_matches": true,
+      "current_matches": false,
+      "baseline_evidence": "Git 54c23e8"
+    },
+    {
+      "path": "src/thesis/benchmarks/industrial_kitting_task.py",
+      "expected_sha256": "bfa699976e23e61a0b2f76970b56b0f0a35d229f40fc553f07e1a36c410101b2",
+      "baseline_sha256": "bfa699976e23e61a0b2f76970b56b0f0a35d229f40fc553f07e1a36c410101b2",
+      "current_sha256": "93203afd3331f8b9b94d79d9b56830c35dc37dbb82d649e063c2df2fa3d6e29e",
+      "baseline_matches": true,
+      "current_matches": false,
+      "baseline_evidence": "Git 54c23e8"
+    },
+    {
+      "path": "src/thesis/benchmarks/industrial_kitting_waypoints.py",
+      "expected_sha256": "d882798a006144412ac85f123d06d2493295b7d40ecdc6f36770b6febd7a3bdc",
+      "baseline_sha256": "d882798a006144412ac85f123d06d2493295b7d40ecdc6f36770b6febd7a3bdc",
+      "current_sha256": "63395705a4d9a126b41f4f34933a17a96aa73e186c9b2712308cad50ec37851c",
+      "baseline_matches": true,
+      "current_matches": false,
+      "baseline_evidence": "Git 54c23e8"
+    },
+    {
+      "path": "src/thesis/configs/robot_config.py",
+      "expected_sha256": "a7866b48cdbd42a940346a49832b7d989d46120d04e722234b65f273fa60776e",
+      "baseline_sha256": "a7866b48cdbd42a940346a49832b7d989d46120d04e722234b65f273fa60776e",
+      "current_sha256": "a7866b48cdbd42a940346a49832b7d989d46120d04e722234b65f273fa60776e",
+      "baseline_matches": true,
+      "current_matches": true,
+      "baseline_evidence": "Git 54c23e8"
+    },
+    {
+      "path": "src/thesis/evaluator/industrial_kitting_sequence_validator.py",
+      "expected_sha256": "7e4550f025f2ab6532885b0c734543d2d98c8df56ef047a7e54e25f09ae22243",
+      "baseline_sha256": "7e4550f025f2ab6532885b0c734543d2d98c8df56ef047a7e54e25f09ae22243",
+      "current_sha256": "7e4550f025f2ab6532885b0c734543d2d98c8df56ef047a7e54e25f09ae22243",
+      "baseline_matches": true,
+      "current_matches": true,
+      "baseline_evidence": "Git 54c23e8"
+    },
+    {
+      "path": "src/thesis/evaluator/waypoint_motion_validator.py",
+      "expected_sha256": "1a2f136bc8b2c2331d01e7cbdd7cd69fd9dcb04d9a85222443914eb4ebe9d359",
+      "baseline_sha256": "1a2f136bc8b2c2331d01e7cbdd7cd69fd9dcb04d9a85222443914eb4ebe9d359",
+      "current_sha256": "1a2f136bc8b2c2331d01e7cbdd7cd69fd9dcb04d9a85222443914eb4ebe9d359",
+      "baseline_matches": true,
+      "current_matches": true,
+      "baseline_evidence": "Git 54c23e8"
+    },
+    {
+      "path": "src/thesis/models/robots/ur5e_hande/meshes/hande/finger.dae",
+      "expected_sha256": "2e46fbe8009e78322e5649db7d0483ca8f4abbaff099929036b31f10b2b36e97",
+      "baseline_sha256": "2e46fbe8009e78322e5649db7d0483ca8f4abbaff099929036b31f10b2b36e97",
+      "current_sha256": "2e46fbe8009e78322e5649db7d0483ca8f4abbaff099929036b31f10b2b36e97",
+      "baseline_matches": true,
+      "current_matches": true,
+      "baseline_evidence": "Phase3A import/dependency provenance; local-only file not in Git"
+    },
+    {
+      "path": "src/thesis/models/robots/ur5e_hande/meshes/hande/finger_collision.dae",
+      "expected_sha256": "144f0c4e86b358c3de5fcf50484592ce0be13bd3257eb808e7cb8dc944fbb2aa",
+      "baseline_sha256": "144f0c4e86b358c3de5fcf50484592ce0be13bd3257eb808e7cb8dc944fbb2aa",
+      "current_sha256": "144f0c4e86b358c3de5fcf50484592ce0be13bd3257eb808e7cb8dc944fbb2aa",
+      "baseline_matches": true,
+      "current_matches": true,
+      "baseline_evidence": "Phase3A import/dependency provenance; local-only file not in Git"
+    },
+    {
+      "path": "src/thesis/models/robots/ur5e_hande/meshes/hande/hande.dae",
+      "expected_sha256": "5d5ed4d659d3e7196c0e7d22fc3ebe759d4f87641094cb558122960c5d867358",
+      "baseline_sha256": "5d5ed4d659d3e7196c0e7d22fc3ebe759d4f87641094cb558122960c5d867358",
+      "current_sha256": "5d5ed4d659d3e7196c0e7d22fc3ebe759d4f87641094cb558122960c5d867358",
+      "baseline_matches": true,
+      "current_matches": true,
+      "baseline_evidence": "Phase3A import/dependency provenance; local-only file not in Git"
+    },
+    {
+      "path": "src/thesis/models/robots/ur5e_hande/meshes/hande/io_coupler.dae",
+      "expected_sha256": "fb079afc378f772744ed791f704876c0962b3b8d351c67af62399bcf295e0c68",
+      "baseline_sha256": "fb079afc378f772744ed791f704876c0962b3b8d351c67af62399bcf295e0c68",
+      "current_sha256": "fb079afc378f772744ed791f704876c0962b3b8d351c67af62399bcf295e0c68",
+      "baseline_matches": true,
+      "current_matches": true,
+      "baseline_evidence": "Phase3A import/dependency provenance; local-only file not in Git"
+    },
+    {
+      "path": "src/thesis/models/robots/ur5e_hande/meshes/ur5e/collision/base.stl",
+      "expected_sha256": "9a145e0d46f2130afdf2a2e8825a00a929870c4c3d6d8e4d1adc5f04db3aac1b",
+      "baseline_sha256": "9a145e0d46f2130afdf2a2e8825a00a929870c4c3d6d8e4d1adc5f04db3aac1b",
+      "current_sha256": "9a145e0d46f2130afdf2a2e8825a00a929870c4c3d6d8e4d1adc5f04db3aac1b",
+      "baseline_matches": true,
+      "current_matches": true,
+      "baseline_evidence": "Phase3A import/dependency provenance; local-only file not in Git"
+    },
+    {
+      "path": "src/thesis/models/robots/ur5e_hande/meshes/ur5e/collision/forearm.stl",
+      "expected_sha256": "2e7423cab807c34160ec4f770daee5e747d70e777eb01b7beeace2b8c5751816",
+      "baseline_sha256": "2e7423cab807c34160ec4f770daee5e747d70e777eb01b7beeace2b8c5751816",
+      "current_sha256": "2e7423cab807c34160ec4f770daee5e747d70e777eb01b7beeace2b8c5751816",
+      "baseline_matches": true,
+      "current_matches": true,
+      "baseline_evidence": "Phase3A import/dependency provenance; local-only file not in Git"
+    },
+    {
+      "path": "src/thesis/models/robots/ur5e_hande/meshes/ur5e/collision/shoulder.stl",
+      "expected_sha256": "ceb92532177daa77682f5fbd628e01c2137d168f949a7a706ce1dabe9f002387",
+      "baseline_sha256": "ceb92532177daa77682f5fbd628e01c2137d168f949a7a706ce1dabe9f002387",
+      "current_sha256": "ceb92532177daa77682f5fbd628e01c2137d168f949a7a706ce1dabe9f002387",
+      "baseline_matches": true,
+      "current_matches": true,
+      "baseline_evidence": "Phase3A import/dependency provenance; local-only file not in Git"
+    },
+    {
+      "path": "src/thesis/models/robots/ur5e_hande/meshes/ur5e/collision/upperarm.stl",
+      "expected_sha256": "ee893044caf00075cb55b4cf666d1f1311c7979786212a501009f33bee945209",
+      "baseline_sha256": "ee893044caf00075cb55b4cf666d1f1311c7979786212a501009f33bee945209",
+      "current_sha256": "ee893044caf00075cb55b4cf666d1f1311c7979786212a501009f33bee945209",
+      "baseline_matches": true,
+      "current_matches": true,
+      "baseline_evidence": "Phase3A import/dependency provenance; local-only file not in Git"
+    },
+    {
+      "path": "src/thesis/models/robots/ur5e_hande/meshes/ur5e/collision/wrist1.stl",
+      "expected_sha256": "f8c9f9337b6fd98c75f052e96de10e14a107ddb6874ba6b904e546f8a4e4f43a",
+      "baseline_sha256": "f8c9f9337b6fd98c75f052e96de10e14a107ddb6874ba6b904e546f8a4e4f43a",
+      "current_sha256": "f8c9f9337b6fd98c75f052e96de10e14a107ddb6874ba6b904e546f8a4e4f43a",
+      "baseline_matches": true,
+      "current_matches": true,
+      "baseline_evidence": "Phase3A import/dependency provenance; local-only file not in Git"
+    },
+    {
+      "path": "src/thesis/models/robots/ur5e_hande/meshes/ur5e/collision/wrist2.stl",
+      "expected_sha256": "2964a63f60ce3e3cf3ad55bcf190d7876d50e373cb64b70a57cea5885eaf3c86",
+      "baseline_sha256": "2964a63f60ce3e3cf3ad55bcf190d7876d50e373cb64b70a57cea5885eaf3c86",
+      "current_sha256": "2964a63f60ce3e3cf3ad55bcf190d7876d50e373cb64b70a57cea5885eaf3c86",
+      "baseline_matches": true,
+      "current_matches": true,
+      "baseline_evidence": "Phase3A import/dependency provenance; local-only file not in Git"
+    },
+    {
+      "path": "src/thesis/models/robots/ur5e_hande/meshes/ur5e/collision/wrist3.stl",
+      "expected_sha256": "83b3666b4ae2badd54af0d2c25a921682ecbc29e849eec646c3ed55fb74c78a3",
+      "baseline_sha256": "83b3666b4ae2badd54af0d2c25a921682ecbc29e849eec646c3ed55fb74c78a3",
+      "current_sha256": "83b3666b4ae2badd54af0d2c25a921682ecbc29e849eec646c3ed55fb74c78a3",
+      "baseline_matches": true,
+      "current_matches": true,
+      "baseline_evidence": "Phase3A import/dependency provenance; local-only file not in Git"
+    },
+    {
+      "path": "src/thesis/models/robots/ur5e_hande/meshes/ur5e/visual/base.dae",
+      "expected_sha256": "a7d37bb19bd062ca80ea00dfcd758b1145455c5cfad87d41756b101ac5b2a8a4",
+      "baseline_sha256": "a7d37bb19bd062ca80ea00dfcd758b1145455c5cfad87d41756b101ac5b2a8a4",
+      "current_sha256": "a7d37bb19bd062ca80ea00dfcd758b1145455c5cfad87d41756b101ac5b2a8a4",
+      "baseline_matches": true,
+      "current_matches": true,
+      "baseline_evidence": "Phase3A import/dependency provenance; local-only file not in Git"
+    },
+    {
+      "path": "src/thesis/models/robots/ur5e_hande/meshes/ur5e/visual/forearm.dae",
+      "expected_sha256": "6cb2f094ffba59f124f70881cabea985abfd399f2fbbe76fba7c18d2ece943b9",
+      "baseline_sha256": "6cb2f094ffba59f124f70881cabea985abfd399f2fbbe76fba7c18d2ece943b9",
+      "current_sha256": "6cb2f094ffba59f124f70881cabea985abfd399f2fbbe76fba7c18d2ece943b9",
+      "baseline_matches": true,
+      "current_matches": true,
+      "baseline_evidence": "Phase3A import/dependency provenance; local-only file not in Git"
+    },
+    {
+      "path": "src/thesis/models/robots/ur5e_hande/meshes/ur5e/visual/shoulder.dae",
+      "expected_sha256": "b2b58abbef50ce03d4704465d3b619a7da5b2ecb2efc236eadfd221116cbbef0",
+      "baseline_sha256": "b2b58abbef50ce03d4704465d3b619a7da5b2ecb2efc236eadfd221116cbbef0",
+      "current_sha256": "b2b58abbef50ce03d4704465d3b619a7da5b2ecb2efc236eadfd221116cbbef0",
+      "baseline_matches": true,
+      "current_matches": true,
+      "baseline_evidence": "Phase3A import/dependency provenance; local-only file not in Git"
+    },
+    {
+      "path": "src/thesis/models/robots/ur5e_hande/meshes/ur5e/visual/upperarm.dae",
+      "expected_sha256": "6486526456e11585a41080958b97a0c8821da856e93b2059c74b07f8102bf6cd",
+      "baseline_sha256": "6486526456e11585a41080958b97a0c8821da856e93b2059c74b07f8102bf6cd",
+      "current_sha256": "6486526456e11585a41080958b97a0c8821da856e93b2059c74b07f8102bf6cd",
+      "baseline_matches": true,
+      "current_matches": true,
+      "baseline_evidence": "Phase3A import/dependency provenance; local-only file not in Git"
+    },
+    {
+      "path": "src/thesis/models/robots/ur5e_hande/meshes/ur5e/visual/wrist1.dae",
+      "expected_sha256": "c36649cf4deec6da427d72d45163a059dcb668eb61aac760d5f2f979948fa13a",
+      "baseline_sha256": "c36649cf4deec6da427d72d45163a059dcb668eb61aac760d5f2f979948fa13a",
+      "current_sha256": "c36649cf4deec6da427d72d45163a059dcb668eb61aac760d5f2f979948fa13a",
+      "baseline_matches": true,
+      "current_matches": true,
+      "baseline_evidence": "Phase3A import/dependency provenance; local-only file not in Git"
+    },
+    {
+      "path": "src/thesis/models/robots/ur5e_hande/meshes/ur5e/visual/wrist2.dae",
+      "expected_sha256": "c99f5538357a7b42a9b207a12e52e713dd3eb7e587645144bde7ab31c1cfc76b",
+      "baseline_sha256": "c99f5538357a7b42a9b207a12e52e713dd3eb7e587645144bde7ab31c1cfc76b",
+      "current_sha256": "c99f5538357a7b42a9b207a12e52e713dd3eb7e587645144bde7ab31c1cfc76b",
+      "baseline_matches": true,
+      "current_matches": true,
+      "baseline_evidence": "Phase3A import/dependency provenance; local-only file not in Git"
+    },
+    {
+      "path": "src/thesis/models/robots/ur5e_hande/meshes/ur5e/visual/wrist3.dae",
+      "expected_sha256": "9f5d4f544ae72698a41f75ed4897a76386a91b814dff22e30e93a5bd105a717c",
+      "baseline_sha256": "9f5d4f544ae72698a41f75ed4897a76386a91b814dff22e30e93a5bd105a717c",
+      "current_sha256": "9f5d4f544ae72698a41f75ed4897a76386a91b814dff22e30e93a5bd105a717c",
+      "baseline_matches": true,
+      "current_matches": true,
+      "baseline_evidence": "Phase3A import/dependency provenance; local-only file not in Git"
+    },
+    {
+      "path": "src/thesis/models/robots/ur5e_hande/urdf/ur5e_hande.urdf",
+      "expected_sha256": "7733e47c9b7ecafdd58102507b0e37edb7ca276570b6947bb77bd60094eb2b56",
+      "baseline_sha256": "7733e47c9b7ecafdd58102507b0e37edb7ca276570b6947bb77bd60094eb2b56",
+      "current_sha256": "7733e47c9b7ecafdd58102507b0e37edb7ca276570b6947bb77bd60094eb2b56",
+      "baseline_matches": true,
+      "current_matches": true,
+      "baseline_evidence": "Phase3A import/dependency provenance; local-only file not in Git"
+    },
+    {
+      "path": "src/thesis/models/robots/ur5e_hande/urdf/ur5e_hande_kitting.urdf",
+      "expected_sha256": "c2bfa2cebdde8d6910ea5b6e8ac3f65dcb770d8eab2ef63912f0c2c0db7a499c",
+      "baseline_sha256": "c2bfa2cebdde8d6910ea5b6e8ac3f65dcb770d8eab2ef63912f0c2c0db7a499c",
+      "current_sha256": "c2bfa2cebdde8d6910ea5b6e8ac3f65dcb770d8eab2ef63912f0c2c0db7a499c",
+      "baseline_matches": true,
+      "current_matches": true,
+      "baseline_evidence": "Phase3A import/dependency provenance; local-only file not in Git"
+    }
+  ],
+  "baseline_git_lookup_missing": [
+    "assets/industrial_kitting/cad/source/07160-12X80.stp",
+    "assets/industrial_kitting/cad/source/22004-051524.stp",
+    "assets/industrial_kitting/cad/source/K2060.0030.stp",
+    "assets/industrial_kitting/meshes/collision/07160-12X80.stl",
+    "assets/industrial_kitting/meshes/collision/22004-051524.stl",
+    "assets/industrial_kitting/meshes/collision/K2060.0030.stl",
+    "assets/industrial_kitting/meshes/mesh_manifest.json",
+    "assets/industrial_kitting/meshes/visual/07160-12X80.stl",
+    "assets/industrial_kitting/meshes/visual/22004-051524.stl",
+    "assets/industrial_kitting/meshes/visual/K2060.0030.stl",
+    "src/thesis/models/robots/ur5e_hande/meshes/hande/finger.dae",
+    "src/thesis/models/robots/ur5e_hande/meshes/hande/finger_collision.dae",
+    "src/thesis/models/robots/ur5e_hande/meshes/hande/hande.dae",
+    "src/thesis/models/robots/ur5e_hande/meshes/hande/io_coupler.dae",
+    "src/thesis/models/robots/ur5e_hande/meshes/ur5e/collision/base.stl",
+    "src/thesis/models/robots/ur5e_hande/meshes/ur5e/collision/forearm.stl",
+    "src/thesis/models/robots/ur5e_hande/meshes/ur5e/collision/shoulder.stl",
+    "src/thesis/models/robots/ur5e_hande/meshes/ur5e/collision/upperarm.stl",
+    "src/thesis/models/robots/ur5e_hande/meshes/ur5e/collision/wrist1.stl",
+    "src/thesis/models/robots/ur5e_hande/meshes/ur5e/collision/wrist2.stl",
+    "src/thesis/models/robots/ur5e_hande/meshes/ur5e/collision/wrist3.stl",
+    "src/thesis/models/robots/ur5e_hande/meshes/ur5e/visual/base.dae",
+    "src/thesis/models/robots/ur5e_hande/meshes/ur5e/visual/forearm.dae",
+    "src/thesis/models/robots/ur5e_hande/meshes/ur5e/visual/shoulder.dae",
+    "src/thesis/models/robots/ur5e_hande/meshes/ur5e/visual/upperarm.dae",
+    "src/thesis/models/robots/ur5e_hande/meshes/ur5e/visual/wrist1.dae",
+    "src/thesis/models/robots/ur5e_hande/meshes/ur5e/visual/wrist2.dae",
+    "src/thesis/models/robots/ur5e_hande/meshes/ur5e/visual/wrist3.dae",
+    "src/thesis/models/robots/ur5e_hande/urdf/ur5e_hande.urdf",
+    "src/thesis/models/robots/ur5e_hande/urdf/ur5e_hande_kitting.urdf"
+  ],
+  "baseline_pin_matches": 48,
+  "current_pin_matches": 35,
+  "current_mismatched_paths": [
+    "src/thesis/benchmarks/industrial_kitting_benchmark.py",
+    "src/thesis/benchmarks/industrial_kitting_calibration.py",
+    "src/thesis/benchmarks/industrial_kitting_domain.py",
+    "src/thesis/benchmarks/industrial_kitting_layout.py",
+    "src/thesis/benchmarks/industrial_kitting_metrics.py",
+    "src/thesis/benchmarks/industrial_kitting_objective.py",
+    "src/thesis/benchmarks/industrial_kitting_problem.py",
+    "src/thesis/benchmarks/industrial_kitting_references.py",
+    "src/thesis/benchmarks/industrial_kitting_sampling.py",
+    "src/thesis/benchmarks/industrial_kitting_scene.py",
+    "src/thesis/benchmarks/industrial_kitting_search_space.py",
+    "src/thesis/benchmarks/industrial_kitting_task.py",
+    "src/thesis/benchmarks/industrial_kitting_waypoints.py"
+  ],
+  "conclusion": "Unchanged historical Case1 V2 frozen_hashes gate would reject this migrated checkout. Not qualified for starting/resuming that frozen campaign. No checksum, guard, old manifest or protocol is changed.",
+  "source_closure_limit": "Historical V2 SOURCE_PATHS refers to legacy strategy/provider files now containing aliases; a future opt-in provenance contract must include canonical implementation files, not reuse the historical source list unchanged.",
+  "qualification_method": "Read-only reproduction of the 48-file checksum comparison from inspected function body; build_provenance, RCP verification child, API, simulation and campaigns not executed."
+}

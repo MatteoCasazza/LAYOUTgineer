@@ -1,0 +1,636 @@
+{
+  "baseline": "54c23e8",
+  "implementation_commit": "36534fe16648ad6c306b2209f174b232b64937f2",
+  "pinned_owners": [
+    {
+      "path": "src/thesis/models/robots/ur5e_hande/urdf/ur5e_hande_kitting.urdf",
+      "expected_sha256": "c2bfa2cebdde8d6910ea5b6e8ac3f65dcb770d8eab2ef63912f0c2c0db7a499c",
+      "actual_sha256": "c2bfa2cebdde8d6910ea5b6e8ac3f65dcb770d8eab2ef63912f0c2c0db7a499c",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/kinematics/ur5e_kinematics.py",
+      "expected_sha256": "afeb2008860202096079b20249a57183b2cb35e78b876b7384d2285b3d4f31fb",
+      "actual_sha256": "afeb2008860202096079b20249a57183b2cb35e78b876b7384d2285b3d4f31fb",
+      "matched": true
+    },
+    {
+      "path": "src/thesis/kinematics/ur5e_analytic_ik.py",
+      "expected_sha256": "cf8aeacc0a67bd332a12a89466d84caa7011e75b58818967a3e9da48e38df445",
+      "actual_sha256": "cf8aeacc0a67bd332a12a89466d84caa7011e75b58818967a3e9da48e38df445",
+      "matched": true
+    }
+  ],
+  "unchanged_scientific_owners": [
+    {
+      "path": "src/thesis/configs/case2_fanuc_vacuum_config.py",
+      "matched": true,
+      "sha256": "1870169ead248b3339d186579037ff6c4e253ab5cffae57120928663a100d8b4"
+    },
+    {
+      "path": "src/thesis/configs/robot_config.py",
+      "matched": true,
+      "sha256": "a7866b48cdbd42a940346a49832b7d989d46120d04e722234b65f273fa60776e"
+    },
+    {
+      "path": "src/thesis/evaluator/industrial_kitting_sequence_validator.py",
+      "matched": true,
+      "sha256": "7e4550f025f2ab6532885b0c734543d2d98c8df56ef047a7e54e25f09ae22243"
+    },
+    {
+      "path": "src/thesis/evaluator/multi_pick_place_sequence_validator.py",
+      "matched": true,
+      "sha256": "d65428aa6fdf221e977f38812b677da095f13286cfaace8c90e432ccacfabad2"
+    },
+    {
+      "path": "src/thesis/evaluator/waypoint_motion_validator.py",
+      "matched": true,
+      "sha256": "1a2f136bc8b2c2331d01e7cbdd7cd69fd9dcb04d9a85222443914eb4ebe9d359"
+    },
+    {
+      "path": "src/thesis/experiments/case2_final_protocol_v1.py",
+      "matched": true,
+      "sha256": "aa66bd7c89257df5e330066034a3844f1666590ae4c2b7aecc41d4fe1605262a"
+    },
+    {
+      "path": "src/thesis/experiments/case2_historical_fixtures.py",
+      "matched": true,
+      "sha256": "25d4c987cb230f19467207f3567d8277e01565865922bbc206a39bb3b087638a"
+    },
+    {
+      "path": "src/thesis/experiments/case2_layout_sampling_v2.py",
+      "matched": true,
+      "sha256": "1b093b8f2466139684daad3fbe97c5dbbc54e582b3df4eacbe9bae70c0bc8b34"
+    },
+    {
+      "path": "src/thesis/experiments/case2_pilot_v1.py",
+      "matched": true,
+      "sha256": "81f86eff61ebaca2c6379db582837ba0c257c1cdf27024072d56f99ce91154f4"
+    },
+    {
+      "path": "src/thesis/experiments/case2_vlm_feedback_v3.py",
+      "matched": true,
+      "sha256": "7d5fc83f378ea6536180f7748a3381916d1f299ba517e32363f255b72c0d364a"
+    },
+    {
+      "path": "src/thesis/experiments/case2_vlm_iterative_v2.py",
+      "matched": true,
+      "sha256": "05d6d72993fa26d36b2ebda08554906f8bee2bc4cd4e42d2b9bf9fc99423a724"
+    },
+    {
+      "path": "src/thesis/experiments/case2_vlm_loop_v1.py",
+      "matched": true,
+      "sha256": "78d91703619f1a978f6266877e212649cf7700ccce9a7cd1dd67545b3e98e41f"
+    },
+    {
+      "path": "src/thesis/experiments/case2_vlm_prompt_v3.py",
+      "matched": true,
+      "sha256": "4f2ba26e2f86ccefea59cfb5ef482d5807b342a0146a31e8d7cdfecf04356865"
+    },
+    {
+      "path": "src/thesis/experiments/case2_vlm_prompt_v4.py",
+      "matched": true,
+      "sha256": "ae97d86c252f448111092f640d70bd99fee254a3ff2bf093a76e70240d2ed0f0"
+    },
+    {
+      "path": "src/thesis/experiments/case2_vlm_protocol_v1.py",
+      "matched": true,
+      "sha256": "61d4bd5fb5fa698217a19b6a52805902a1a02c69e2b933a6da8690f547468615"
+    },
+    {
+      "path": "src/thesis/experiments/case2_vlm_protocol_v2.py",
+      "matched": true,
+      "sha256": "9a8df16e834a56d265d3ed7e6f4de3bd13e4c13a134efc64e405db0e4a292353"
+    },
+    {
+      "path": "src/thesis/experiments/case2_vlm_rcp_block_v2.py",
+      "matched": true,
+      "sha256": "6a6b1b0ca5f877d52f49a19af20d12814d041f9eccbb33ddc2e19d69e6e685cc"
+    },
+    {
+      "path": "src/thesis/experiments/constructive_layout_v1.py",
+      "matched": true,
+      "sha256": "7b62b17219b28ecb488ab669f63db2800a4545acc788f988df18c5c8a1d0dc54"
+    },
+    {
+      "path": "src/thesis/experiments/exploratory_five_v1.py",
+      "matched": true,
+      "sha256": "06a406de4a3a5f8de52656677cc323b00ab74781b8d8294c6badda3fe3befea9"
+    },
+    {
+      "path": "src/thesis/experiments/final2_generation.py",
+      "matched": true,
+      "sha256": "eee763290cf059410848f5c2f722ae67073278ea8320a260196cba420c8e7a94"
+    },
+    {
+      "path": "src/thesis/experiments/final3_protocol.py",
+      "matched": true,
+      "sha256": "fe8f7f8461c75402696006850fd6256a2604fae11eb215914abbfeef3f090ccf"
+    },
+    {
+      "path": "src/thesis/experiments/fixed_reach_feedback_v2.py",
+      "matched": true,
+      "sha256": "5db33a73939f9bf9777434db6e60bf15b29698ab308292687015e7de1fc01c1e"
+    },
+    {
+      "path": "src/thesis/experiments/fixed_reach_layout_v1.py",
+      "matched": true,
+      "sha256": "0e1d67387df4b7c25265e3333780aa991811bc3439adec36ab63969cba324f0f"
+    },
+    {
+      "path": "src/thesis/experiments/fixed_sources_campaign_v1.py",
+      "matched": true,
+      "sha256": "50272d528f94509b3b94d11d648987ca6fcb108e445bd93faac2165dc53323b8"
+    },
+    {
+      "path": "src/thesis/experiments/free_footprint_transport_v1.py",
+      "matched": true,
+      "sha256": "74bab95be95e689effefe50675a3bef53184f948d157d9d811c7cf5a880d0a69"
+    },
+    {
+      "path": "src/thesis/experiments/ga_case1_configurable_v1.py",
+      "matched": true,
+      "sha256": "0ae76a9200fc5e60e7333794e4f89b32d9d9bf64a3aa4ff4e0b4de85401844d2"
+    },
+    {
+      "path": "src/thesis/experiments/ga_case1_population6_v1.py",
+      "matched": true,
+      "sha256": "6c92a9fc90cba87d6c3bc642352855caab33db4c0a949b4d9b673e05814e5a42"
+    },
+    {
+      "path": "src/thesis/experiments/ga_case1_selection_v1.py",
+      "matched": true,
+      "sha256": "5fac3abe72451cc2243ba272384f45285ef6ddbc2adfc027e581f7cc98da6118"
+    },
+    {
+      "path": "src/thesis/experiments/ga_selection_configurable_v2.py",
+      "matched": true,
+      "sha256": "2f6d3bcb0c4528ecdb2bf98bd270390c0f890d1eb7a6e74ce91edfec73304d61"
+    },
+    {
+      "path": "src/thesis/experiments/industrial_kitting_multimodal.py",
+      "matched": true,
+      "sha256": "4aaa1704e446ec9177fead183bb0df9687f826c349a827a5eed810e63681f267"
+    },
+    {
+      "path": "src/thesis/experiments/industrial_kitting_protocol.py",
+      "matched": true,
+      "sha256": "946742a7a09dc0bf4d4d0ca0c8f60bf25aaaf3e3f05e3ca137075c61ec86a361"
+    },
+    {
+      "path": "src/thesis/experiments/industrial_kitting_v2.py",
+      "matched": true,
+      "sha256": "a0b42450e3386c440acbd6da7c8b17b286c7f620aec469d2c6c2daa5397d8c38"
+    },
+    {
+      "path": "src/thesis/experiments/industrial_kitting_v2_provenance.py",
+      "matched": true,
+      "sha256": "48b64c473fd1eb366578db7fb1ac07aef715126be4835356ad4bdb5ac0a0d37c"
+    },
+    {
+      "path": "src/thesis/experiments/industrial_kitting_v2_runner.py",
+      "matched": true,
+      "sha256": "97d03325ecae5e0cd05573b8fea2b0a95d4d49e9217f05ef6fd29f0b5fbd30a9"
+    },
+    {
+      "path": "src/thesis/experiments/industrial_kitting_v2_runtime.py",
+      "matched": true,
+      "sha256": "298f76ef7c0e5f63854d330a5c902d22ca0e9806a6f42ec1de1a2c9c887395ef"
+    },
+    {
+      "path": "src/thesis/experiments/industrial_kitting_visual_input.py",
+      "matched": true,
+      "sha256": "08a1d52e7028f2a94e45aa69d25d25377fd422994936e11d5d9c92bfbe951158"
+    },
+    {
+      "path": "src/thesis/experiments/industrial_kitting_vlm_resume.py",
+      "matched": true,
+      "sha256": "698cd0fe6ba977b7f659acfaf8b73e068cd05b3f6c43ca713e5dc07f0e34a7bf"
+    },
+    {
+      "path": "src/thesis/experiments/iteration_protocol_v1.py",
+      "matched": true,
+      "sha256": "514ce61021f63ac55f92bdae24d27b070853aa3baab28f576974eee08895474a"
+    },
+    {
+      "path": "src/thesis/experiments/main_free_protocol_v1.py",
+      "matched": true,
+      "sha256": "b10a54014741ff34148345887ccef7ae4e6d301b7c5c1d7e13319d5099454612"
+    },
+    {
+      "path": "src/thesis/experiments/pilot_iteration_protocol_v1.py",
+      "matched": true,
+      "sha256": "9bc1be69bb2ad7392904b355fd29891050e113f029a733adc6439133d51e6772"
+    },
+    {
+      "path": "src/thesis/experiments/reach_region_transport_v1.py",
+      "matched": true,
+      "sha256": "b357f5384ac985fc800b1ceba80b6f54d7685d80bf7ca46398b122909fefe34c"
+    },
+    {
+      "path": "src/thesis/experiments/reduced_batch_v1.py",
+      "matched": true,
+      "sha256": "7f8bfaa7395ef80ce3a549d2a7129fe950c73851fc09897fe707ca757c2f47da"
+    },
+    {
+      "path": "src/thesis/experiments/reduced_selector_v1.py",
+      "matched": true,
+      "sha256": "c4aaaa0a1bd863ac6e10bc4dbc65d35d9b58959fdfaccb2974d429d2cc8f2283"
+    },
+    {
+      "path": "src/thesis/experiments/relative_layout_domain_v1_proposed.py",
+      "matched": true,
+      "sha256": "090717aa6a162ffd068d5d119cd418fdda08f429fa3bd80d59f9478563393c77"
+    },
+    {
+      "path": "src/thesis/experiments/relative_layout_protocol_v2.py",
+      "matched": true,
+      "sha256": "ccf9a72322348a15c69c028742a84171e2f996cf481a6b8bba8898e6eb0aa346"
+    },
+    {
+      "path": "src/thesis/experiments/vlm_self_incumbent_v2.py",
+      "matched": true,
+      "sha256": "e0dc66d02dddcbae018148924a55dc617c3b814830ea13e4065901cc85b8f001"
+    },
+    {
+      "path": "src/thesis/experiments/wf20_closed_history_maintenance_v3.py",
+      "matched": true,
+      "sha256": "686456aa89d06120fd2d73b7a3c8ceaa12aed0f99a152f1c34808fc6e89bb29e"
+    },
+    {
+      "path": "src/thesis/experiments/wf20_compact_projection_v2.py",
+      "matched": true,
+      "sha256": "3174eb3fa3d68b044535f976219ffd2408ecdd17f66a28427c394adcb59acba5"
+    },
+    {
+      "path": "src/thesis/experiments/wf20_compact_retention_v1.py",
+      "matched": true,
+      "sha256": "0054e063cba490eba67fddd7691dab01f410a0376425794740b5f2118ae640d2"
+    },
+    {
+      "path": "src/thesis/experiments/wf20_compact_retention_v2.py",
+      "matched": true,
+      "sha256": "5e663e4453329b0c16000e9676c54edb57b903a90559cdb1eff5a9e0de8db7a7"
+    },
+    {
+      "path": "src/thesis/experiments/wf20_compact_schema_v1.py",
+      "matched": true,
+      "sha256": "ebe24f5b33ef27efa5c896dfc6d4116854c48d8afb46bb5b4cfd3df6b8714aed"
+    },
+    {
+      "path": "src/thesis/experiments/wf20_compact_schema_v2.py",
+      "matched": true,
+      "sha256": "eea631c7d17965dd7c30708dd1cf6d1ca755306973b91e3341594eb7cc6c68ba"
+    },
+    {
+      "path": "src/thesis/experiments/wf20_compact_verify_v1.py",
+      "matched": true,
+      "sha256": "e47963034d9545550be1a7d418d6278244250300f1e2873c1880857e8c4c042c"
+    },
+    {
+      "path": "src/thesis/experiments/wf20_compact_verify_v2.py",
+      "matched": true,
+      "sha256": "120ed0de202b3ff7a14b630ed00c5e6bdfff15b8363fc29295c3e30b03e86dd6"
+    },
+    {
+      "path": "src/thesis/experiments/wf20_maintenance_optimized_v1.py",
+      "matched": true,
+      "sha256": "008441a8dc35f60fb847adda5b8750c47bd49d7e44faca8a215ff009f680aeaf"
+    },
+    {
+      "path": "src/thesis/experiments/wf20_readonly_hash_epoch_v1.py",
+      "matched": true,
+      "sha256": "36adfc9f0b66f0a58bdd3504926221dc2cf3884b03878722d7bf74c9646754b6"
+    },
+    {
+      "path": "src/thesis/experiments/world_campaign_four_normalized_v1.py",
+      "matched": true,
+      "sha256": "878a55539565f70f2c13ce41002d12483a6deba466122f6df96c7b3bc9c8fcc5"
+    },
+    {
+      "path": "src/thesis/experiments/world_campaign_four_v1.py",
+      "matched": true,
+      "sha256": "9711a761d3aa97b223b8e19eb437a67520d3e2860a5e4d6830c74435077cfdb6"
+    },
+    {
+      "path": "src/thesis/experiments/world_campaign_groups_v1.py",
+      "matched": true,
+      "sha256": "b3d46d1538bef613c9182a68c63075f0d71d89ebd98f4c2f9395a1acf19f87fe"
+    },
+    {
+      "path": "src/thesis/experiments/world_campaign_groups_v2.py",
+      "matched": true,
+      "sha256": "424cedbb28a88ac631812c8c3b9978a72405fbbd13e5ed31d2aff869ac7c2b47"
+    },
+    {
+      "path": "src/thesis/experiments/world_refinement_v3.py",
+      "matched": true,
+      "sha256": "c84387d1b3c56db19d0e73bb864b48c8cb10a9108c2c53c58ef0523db6da3217"
+    },
+    {
+      "path": "src/thesis/experiments/world_target_groups_four_v1.py",
+      "matched": true,
+      "sha256": "f5a7d367170fa5bddc3adec5192596516c20fdf8509c33be0f264f8307467827"
+    },
+    {
+      "path": "src/thesis/experiments/world_target_groups_v3.py",
+      "matched": true,
+      "sha256": "093f62d576fdde2267fac8ffacb87437b7fe8f03ad28d06ee45a51b6eb7ff8df"
+    },
+    {
+      "path": "src/thesis/experiments/world_target_inverse_v1.py",
+      "matched": true,
+      "sha256": "a3d6067419955fa41c1aeed833e856f24f0203bca53d615f4f830b4d03ecd20c"
+    },
+    {
+      "path": "src/thesis/experiments/world_target_refinement_four_v1.py",
+      "matched": true,
+      "sha256": "1d9450b60e2d6aae05333226dec43d8e3a221eb2bf27f773299cd909215bd56c"
+    },
+    {
+      "path": "src/thesis/experiments/world_target_refinement_v1.py",
+      "matched": true,
+      "sha256": "303cdb6761f124c7e7512684379d6c4f08f32031e5fff7824a3fb5987ca605fb"
+    },
+    {
+      "path": "src/thesis/persistence/__init__.py",
+      "matched": true,
+      "sha256": "8436d6a6924faff4b296e4f8989828a66ed15d5b94c8f61d675688ab3221504e"
+    },
+    {
+      "path": "src/thesis/persistence/atomic_io.py",
+      "matched": true,
+      "sha256": "a8760d8e56dfd2d5a164b721fee2557609910a05f1064135cff79008b87c87cb"
+    },
+    {
+      "path": "src/thesis/persistence/checkpoints/__init__.py",
+      "matched": true,
+      "sha256": "b1f147c461f02ee83592d5f598bd4c7213e2177f17de26761ba6a90bb44ec7ff"
+    },
+    {
+      "path": "src/thesis/persistence/checkpoints/objects_v2.py",
+      "matched": true,
+      "sha256": "67ae2561f102ebc5738b38fa2117af81cb2251f8eefcbb1e5b9800ef8fba8079"
+    },
+    {
+      "path": "src/thesis/persistence/integrity.py",
+      "matched": true,
+      "sha256": "48d9e9a41dca9ad68eb00c08de5dfda0e2eb90d25e40893f891d4170e5f6a3b8"
+    },
+    {
+      "path": "src/thesis/persistence/serialization.py",
+      "matched": true,
+      "sha256": "31e17acd04cfea809453942b4b3a1b4c281cfb74ee4a58d7fe411d9270a7681e"
+    },
+    {
+      "path": "src/thesis/proposers/case2_rcp_v1.py",
+      "matched": true,
+      "sha256": "44f9c7123d8a2707eb548151b75aa53602958863d5e620caec7e0d4b1b81f2b4"
+    },
+    {
+      "path": "src/thesis/proposers/fanuc_rcp_context_v2.py",
+      "matched": true,
+      "sha256": "ac1bddfc72d2cb93dc03f9c1cd8568b868111816429e89952346cf4a72a77f1c"
+    },
+    {
+      "path": "src/thesis/proposers/industrial_kitting_rcp.py",
+      "matched": true,
+      "sha256": "653663a4f5bc3eb0be9ca80b1f7fc0f23f83d74b0986cd2422915bc9e346fa90"
+    },
+    {
+      "path": "src/thesis/proposers/industrial_kitting_vlm_proposer.py",
+      "matched": true,
+      "sha256": "42d0a55040db04e0ce08c816e857006115502c291cd72a8136c0234e867c9de9"
+    },
+    {
+      "path": "src/thesis/proposers/rcp_resources.py",
+      "matched": true,
+      "sha256": "a23c003668be7877c230e8a90d1192d2f55761f828b10fef29a4a598d8c2a8ee"
+    },
+    {
+      "path": "src/thesis/proposers/refinement_distinct_v1.py",
+      "matched": true,
+      "sha256": "93b541e776a94c935972af2a5a2bf1468774391f567c5893bd82c310a266212f"
+    },
+    {
+      "path": "src/thesis/proposers/seven_pregrasp_card_v1.py",
+      "matched": true,
+      "sha256": "62405a32603b3591ec5e9ec259c9d863101a92c55a53cf178f63047195e6e0ac"
+    },
+    {
+      "path": "src/thesis/proposers/ur5e_constraint_card_v4_proposed.py",
+      "matched": true,
+      "sha256": "b38ad41ef2aaa50864aa30bd9651baad00edb09d7db7a8cfcbf1075ce636cde3"
+    },
+    {
+      "path": "src/thesis/proposers/ur5e_rcp_card_v4.py",
+      "matched": true,
+      "sha256": "28ff7831693c12b651658a3ad54bdef4cb70d271ecd8c14fd586062dcdebd4c3"
+    },
+    {
+      "path": "src/thesis/proposers/ur5e_rcp_context_v3.py",
+      "matched": true,
+      "sha256": "f8d20399dc185b910cddfdc90b94f35fa10b30c265bafbc68e2490374d8dce8b"
+    },
+    {
+      "path": "src/thesis/simulation/__init__.py",
+      "matched": true,
+      "sha256": "4c2c5efa3fd7ae229d57544c5a6a5bca8a89c0ad12d4b5d10d5fc480b21abf53"
+    },
+    {
+      "path": "src/thesis/simulation/case2/__init__.py",
+      "matched": true,
+      "sha256": "719531fd9f4832fb4b18136e4b1bfc198138d2a5afdc749b541679071dc75c12"
+    },
+    {
+      "path": "src/thesis/simulation/case2/cad_primitives.py",
+      "matched": true,
+      "sha256": "6087e53201f43fd6be2bce6b9a1c6868954e48134a847195acd6ddf3d9b2309a"
+    },
+    {
+      "path": "src/thesis/simulation/case2/cad_reference.py",
+      "matched": true,
+      "sha256": "6681a9e1a1085e605a27d936d82df558205bbc005e2a9c854dc8eb9bdb44adc6"
+    },
+    {
+      "path": "src/thesis/simulation/case2/cad_worker.py",
+      "matched": true,
+      "sha256": "30310bb4c20e393367dbb2bdab8c6cd3cdec5abb05a297e740b18d612b0eeac5"
+    },
+    {
+      "path": "src/thesis/simulation/case2/home.py",
+      "matched": true,
+      "sha256": "d90499fb8d9d522ab93769657d1ee708429a7b460884ebe5b2f35c28df7140cb"
+    },
+    {
+      "path": "src/thesis/simulation/case2/p1_fallback.py",
+      "matched": true,
+      "sha256": "5f9b3a6aa2597074918f06d3e6b98e81d4618556366c991b50f8812e464557cb"
+    },
+    {
+      "path": "src/thesis/simulation/case2/p3_fallback.py",
+      "matched": true,
+      "sha256": "cb475a9960dc55274c95ebd64e7d1bd199e102903456de118ce47b4cb3436a58"
+    },
+    {
+      "path": "src/thesis/simulation/case2/release.py",
+      "matched": true,
+      "sha256": "a4fefe45d06a850db3bdb1fbc383c43e0b670f1f99846d0aeecfda7bb90cfcc5"
+    },
+    {
+      "path": "src/thesis/simulation/case2/release_contact.py",
+      "matched": true,
+      "sha256": "da272a33468854deba567bb21f6ff6354fb3f3f19ffe06112a9e8db2c3d52523"
+    },
+    {
+      "path": "src/thesis/simulation/case2/robot_loading.py",
+      "matched": true,
+      "sha256": "326af70d756a8c3f04ba6ab8c39fc88a99c0e5ffc8ee32b3829490df47934662"
+    },
+    {
+      "path": "src/thesis/simulation/loading.py",
+      "matched": true,
+      "sha256": "fc541e256d511eee29be52ea001fb29aa1d82d00ac5da753268cd65ba59c72ab"
+    },
+    {
+      "path": "src/thesis/simulation/resources.py",
+      "matched": true,
+      "sha256": "9bb3bbcef083d4040c057534e18c2f3f4bbb615e8c757b5ee14bdcb89f346f11"
+    }
+  ],
+  "unexpected_scientific_source_changes": [],
+  "relocated_module_constant_checks": [
+    {
+      "old": "src/thesis/benchmarks/industrial_kitting_domain.py",
+      "new": "src/thesis/benchmarks/industrial_kitting/domain.py",
+      "changed_assignments": []
+    },
+    {
+      "old": "src/thesis/benchmarks/industrial_kitting_layout.py",
+      "new": "src/thesis/benchmarks/industrial_kitting/candidate.py",
+      "changed_assignments": []
+    },
+    {
+      "old": "src/thesis/benchmarks/industrial_kitting_objective.py",
+      "new": "src/thesis/benchmarks/industrial_kitting/objective.py",
+      "changed_assignments": []
+    },
+    {
+      "old": "src/thesis/benchmarks/industrial_kitting_references.py",
+      "new": "src/thesis/benchmarks/industrial_kitting/references.py",
+      "changed_assignments": []
+    },
+    {
+      "old": "src/thesis/benchmarks/industrial_kitting_metrics.py",
+      "new": "src/thesis/benchmarks/industrial_kitting/metrics.py",
+      "changed_assignments": []
+    },
+    {
+      "old": "src/thesis/benchmarks/industrial_kitting_sampling.py",
+      "new": "src/thesis/benchmarks/industrial_kitting/sampling.py",
+      "changed_assignments": []
+    },
+    {
+      "old": "src/thesis/benchmarks/industrial_kitting_search_space.py",
+      "new": "src/thesis/benchmarks/industrial_kitting/search_space.py",
+      "changed_assignments": []
+    },
+    {
+      "old": "src/thesis/benchmarks/industrial_kitting_task.py",
+      "new": "src/thesis/benchmarks/industrial_kitting/tasks.py",
+      "changed_assignments": []
+    },
+    {
+      "old": "src/thesis/benchmarks/industrial_kitting_scene.py",
+      "new": "src/thesis/benchmarks/industrial_kitting/scene.py",
+      "changed_assignments": []
+    },
+    {
+      "old": "src/thesis/benchmarks/industrial_kitting_waypoints.py",
+      "new": "src/thesis/benchmarks/industrial_kitting/waypoints.py",
+      "changed_assignments": []
+    },
+    {
+      "old": "src/thesis/benchmarks/industrial_kitting_problem.py",
+      "new": "src/thesis/benchmarks/industrial_kitting/problem.py",
+      "changed_assignments": []
+    },
+    {
+      "old": "src/thesis/benchmarks/industrial_kitting_benchmark.py",
+      "new": "src/thesis/benchmarks/industrial_kitting/evaluation.py",
+      "changed_assignments": []
+    },
+    {
+      "old": "src/thesis/benchmarks/industrial_kitting_calibration.py",
+      "new": "src/thesis/benchmarks/industrial_kitting/calibration.py",
+      "changed_assignments": []
+    },
+    {
+      "old": "src/thesis/benchmarks/case2_candidate.py",
+      "new": "src/thesis/benchmarks/dual_robot_assembly/candidate.py",
+      "changed_assignments": []
+    },
+    {
+      "old": "src/thesis/benchmarks/case2_geometry_predicates.py",
+      "new": "src/thesis/benchmarks/dual_robot_assembly/geometry.py",
+      "changed_assignments": []
+    },
+    {
+      "old": "src/thesis/benchmarks/case2_cycle_candidate.py",
+      "new": "src/thesis/benchmarks/dual_robot_assembly/cycle_candidate.py",
+      "changed_assignments": []
+    },
+    {
+      "old": "src/thesis/benchmarks/case2_joint_representations.py",
+      "new": "src/thesis/kinematics/dual_robot_assembly/joint_representations_v1.py",
+      "changed_assignments": []
+    },
+    {
+      "old": "src/thesis/benchmarks/case2_joint_detour.py",
+      "new": "src/thesis/planning/dual_robot_assembly/detour_v1.py",
+      "changed_assignments": []
+    },
+    {
+      "old": "src/thesis/optimization/random_search.py",
+      "new": "src/thesis/optimization/strategies/random.py",
+      "changed_assignments": []
+    },
+    {
+      "old": "src/thesis/optimization/genetic_search.py",
+      "new": "src/thesis/optimization/strategies/genetic.py",
+      "changed_assignments": []
+    },
+    {
+      "old": "src/thesis/optimization/vlm_search.py",
+      "new": "src/thesis/optimization/strategies/vlm.py",
+      "changed_assignments": []
+    },
+    {
+      "old": "src/thesis/experiments/ga_industrial_case2_v1.py",
+      "new": "src/thesis/optimization/strategies/ga_industrial_v1.py",
+      "changed_assignments": []
+    },
+    {
+      "old": "src/thesis/llm/gemini_structured_generator.py",
+      "new": "src/thesis/providers/gemini.py",
+      "changed_assignments": []
+    },
+    {
+      "old": "src/thesis/llm/image_attachment.py",
+      "new": "src/thesis/providers/images.py",
+      "changed_assignments": []
+    }
+  ],
+  "original_preservation": {
+    "count": 480,
+    "matched": 480,
+    "mismatches": [],
+    "expected_aggregate_sha256": "738b10dfa01d1d7e913f6713ae60985a576a2c5ddd2dc7e80b4d415bd3ed9724",
+    "actual_aggregate_sha256": "738b10dfa01d1d7e913f6713ae60985a576a2c5ddd2dc7e80b4d415bd3ed9724"
+  },
+  "resources": {
+    "count": 122,
+    "failed": []
+  },
+  "changed_tracked_configuration_assets_results": []
+}
