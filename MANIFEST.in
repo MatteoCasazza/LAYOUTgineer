@@ -21,3 +21,12 @@ include docs/packaging/HISTORICAL_COMPATIBILITY.md
 include docs/packaging/REPRODUCIBILITY.md
 include docs/packaging/KNOWN_LIMITATIONS.md
 include docs/packaging/DEVELOPER_GUIDE.md
+
+include CONTRIBUTING.md CITATION.cff CHANGELOG.md LICENSE.md THIRD_PARTY_NOTICES.md
+include examples/offline_api.py
+include docs/README.md docs/architecture/FRAMEWORK.md
+recursive-include docs/user *.md
+recursive-include docs/benchmarks *.md
+recursive-include docs/reproducibility *.md
+include docs/release/READINESS.md docs/release/VISUALS.md docs/release/MIGRATION_HISTORY.md
+include docs/release/v0.1.0_NOTES.md docs/release/GITHUB_METADATA.md

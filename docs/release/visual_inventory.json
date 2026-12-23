@@ -1,0 +1,92 @@
+{
+  "media": [
+    {
+      "source_relative_to_original": "docs/presentation/assets/case1_initial.png",
+      "bytes": 66270,
+      "sha256": "e8092485437fd963be30df31a545ef5c4aff7f981c8e477d09cf657213d17162",
+      "benchmark": "case1",
+      "kind": "still",
+      "caption_scope": "Initial state of selected actual final_v1 text-only RCP candidate; not a new experiment.",
+      "status": "PROPOSED_ONLY_NOT_COPIED_RIGHTS_REVIEW_REQUIRED"
+    },
+    {
+      "source_relative_to_original": "docs/presentation/assets/case1_poster.png",
+      "bytes": 66228,
+      "sha256": "1e3fc1d7413643e323c2394b7e97e35ed771250be0cf5928f2c08605f51126d2",
+      "benchmark": "case1",
+      "kind": "still",
+      "caption_scope": "Inspected visually in Phase4F; presentation frame with 3/3 parts in tray; historical provenance only.",
+      "status": "PROPOSED_ONLY_NOT_COPIED_RIGHTS_REVIEW_REQUIRED"
+    },
+    {
+      "source_relative_to_original": "docs/presentation/assets/case1_validated_kitting.mp4",
+      "bytes": 1043758,
+      "sha256": "d7d802c3f8d057ea74ece94ca2800790ed5b492eeb10727e2b4f9b01f3b5e0a7",
+      "benchmark": "case1",
+      "kind": "video",
+      "caption_scope": "16 s presentation from saved selected joint edges; declared interpolation/holds; original estimated duration is not video duration.",
+      "status": "PROPOSED_ONLY_NOT_COPIED_RIGHTS_REVIEW_REQUIRED"
+    },
+    {
+      "source_relative_to_original": "docs/presentation/assets/case1_validated_kitting_contact_sheet.png",
+      "bytes": 249112,
+      "sha256": "4eeb47c61c7012b39940df89f57d8f9078a90723c610cf731f7806db9f6cf3b1",
+      "benchmark": "case1",
+      "kind": "contact_sheet",
+      "caption_scope": "Recorded video contact sheet; not independent samples.",
+      "status": "PROPOSED_ONLY_NOT_COPIED_RIGHTS_REVIEW_REQUIRED"
+    },
+    {
+      "source_relative_to_original": "docs/presentation/assets/case2_initial.png",
+      "bytes": 72446,
+      "sha256": "6e0b7cc6110ad0377765f696ceae43a0a4310b7ce1666a6ce6d8afaf7b056062",
+      "benchmark": "case2",
+      "kind": "still",
+      "caption_scope": "Historical cold-start reference execution, not WF20 winner.",
+      "status": "PROPOSED_ONLY_NOT_COPIED_RIGHTS_REVIEW_REQUIRED"
+    },
+    {
+      "source_relative_to_original": "docs/presentation/assets/case2_poster.png",
+      "bytes": 67249,
+      "sha256": "85109a97ae48d7b0e698ea871f39ac7447c456d8a61deb99aef664e8e8f1dd51",
+      "benchmark": "case2",
+      "kind": "still",
+      "caption_scope": "Inspected visually in Phase4F; complete historical cold-start reference view; not newly qualified full cycle.",
+      "status": "PROPOSED_ONLY_NOT_COPIED_RIGHTS_REVIEW_REQUIRED"
+    },
+    {
+      "source_relative_to_original": "docs/presentation/assets/case2_best_rcp_milestones.png",
+      "bytes": 114262,
+      "sha256": "c24908db47b040c1d9188970cd80b2fdb8e5907e0c861d20b6b1b210fd19679d",
+      "benchmark": "case2",
+      "kind": "still",
+      "caption_scope": "Discrete retained WF20 milestones; do not imply original continuous trajectory remains available.",
+      "status": "PROPOSED_ONLY_NOT_COPIED_RIGHTS_REVIEW_REQUIRED"
+    },
+    {
+      "source_relative_to_original": "docs/presentation/assets/case2_validated_assembly.mp4",
+      "bytes": 1240569,
+      "sha256": "41a0afa64d9b5aa0d4cbcc2d4f00abf3798cebc6fce1198f20a4771bc63b943a",
+      "benchmark": "case2",
+      "kind": "video",
+      "caption_scope": "Historical cold-start replay reference; not rcp/g11/s0 WF20; verify associated presentation provenance before reuse.",
+      "status": "PROPOSED_ONLY_NOT_COPIED_RIGHTS_REVIEW_REQUIRED"
+    },
+    {
+      "source_relative_to_original": "docs/presentation/assets/case2_collision_rrt.mp4",
+      "bytes": 312800,
+      "sha256": "19efaa1d4a43945897a37e34a70d32bdc395e37ee4b151c7b3ba4deaf6e92c73",
+      "benchmark": "case2",
+      "kind": "diagnostic_video",
+      "caption_scope": "Diagnostic collision/planning visualization, not an additional campaign result.",
+      "status": "PROPOSED_ONLY_NOT_COPIED_RIGHTS_REVIEW_REQUIRED"
+    }
+  ],
+  "new_rendering_executed": false,
+  "new_GIF_generated": false,
+  "notes": [
+    "No media copied into active repository; rights/provenance approval pending.",
+    "Exact associated media provenance must be retained separately; raw provenance has personal paths and is not copied.",
+    "docs/presentation_idsia/case2_video/VIDEO_PROVENANCE.md describes a separate 24 s video delivery; do not conflate its time mapping with other encodes."
+  ]
+}

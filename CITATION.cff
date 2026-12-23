@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Provisional software metadata. Confirm thesis citation and author list before formal release."
+title: "LAYOUTgineer: Robot Work-Cell Layout Research Framework"
+type: software
+version: 0.1.0.dev0
+authors:
+  - name: "LAYOUTgineer project contributors"
+abstract: "Research software for candidate generation and independent geometric, kinematic and motion evaluation."
+keywords:
+  - robotics
+  - work-cell layout
+  - research software

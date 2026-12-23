@@ -1,0 +1,218 @@
+{
+  "reviewed_findings": [
+    {
+      "location": "working_tree:docs/architecture/phase4d/diagnostic_failures.json",
+      "line": 221,
+      "kind": "email_address",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Python matrix-multiplication expression or its recorded diagnostic text; preserved classification_review.json corroborates source lines."
+    },
+    {
+      "location": "working_tree:docs/architecture/phase4d/diagnostic_failures.json",
+      "line": 227,
+      "kind": "email_address",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Python matrix-multiplication expression or its recorded diagnostic text; preserved classification_review.json corroborates source lines."
+    },
+    {
+      "location": "working_tree:docs/architecture/phase4d/diagnostic_failures.json",
+      "line": 233,
+      "kind": "email_address",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Python matrix-multiplication expression or its recorded diagnostic text; preserved classification_review.json corroborates source lines."
+    },
+    {
+      "location": "working_tree:docs/architecture/phase4d/diagnostic_failures.json",
+      "line": 239,
+      "kind": "email_address",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Python matrix-multiplication expression or its recorded diagnostic text; preserved classification_review.json corroborates source lines."
+    },
+    {
+      "location": "working_tree:docs/portability/isolated_no_downloads_per_test.json",
+      "line": 1983,
+      "kind": "email_address",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Python matrix-multiplication expression or its recorded diagnostic text; preserved classification_review.json corroborates source lines."
+    },
+    {
+      "location": "working_tree:docs/portability/isolated_no_downloads_per_test.json",
+      "line": 2004,
+      "kind": "email_address",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Python matrix-multiplication expression or its recorded diagnostic text; preserved classification_review.json corroborates source lines."
+    },
+    {
+      "location": "working_tree:docs/portability/isolated_no_downloads_per_test.json",
+      "line": 2025,
+      "kind": "email_address",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Python matrix-multiplication expression or its recorded diagnostic text; preserved classification_review.json corroborates source lines."
+    },
+    {
+      "location": "working_tree:docs/portability/isolated_no_downloads_per_test.json",
+      "line": 2039,
+      "kind": "email_address",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Python matrix-multiplication expression or its recorded diagnostic text; preserved classification_review.json corroborates source lines."
+    },
+    {
+      "location": "working_tree:src/thesis/experiments/fixed_reach_layout_v1.py",
+      "line": 72,
+      "kind": "email_address",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Python matrix-multiplication expression or its recorded diagnostic text; preserved classification_review.json corroborates source lines."
+    },
+    {
+      "location": "working_tree:src/thesis/proposers/fanuc_rcp_context_v2.py",
+      "line": 162,
+      "kind": "email_address",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Python matrix-multiplication expression or its recorded diagnostic text; preserved classification_review.json corroborates source lines."
+    },
+    {
+      "location": "working_tree:tests/test_world_campaign_20x4_API_v1.py",
+      "line": 128,
+      "kind": "credential_literal_review",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Synthetic unused credential in test_sdk_transport_no_hidden_retry; mocked transport test, not a production secret."
+    },
+    {
+      "location": "working_tree:tools/release/audit_candidate.py",
+      "line": 9,
+      "kind": "personal_absolute_path",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Scanner regex source containing generic /Users pattern; not a personal path value."
+    },
+    {
+      "location": "git_blob:29e6d57bb904e07df602a097709c82e641a09ee4:docs/architecture/phase4d/diagnostic_failures.json",
+      "line": 221,
+      "kind": "email_address",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Python matrix-multiplication expression or its recorded diagnostic text; preserved classification_review.json corroborates source lines."
+    },
+    {
+      "location": "git_blob:29e6d57bb904e07df602a097709c82e641a09ee4:docs/architecture/phase4d/diagnostic_failures.json",
+      "line": 227,
+      "kind": "email_address",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Python matrix-multiplication expression or its recorded diagnostic text; preserved classification_review.json corroborates source lines."
+    },
+    {
+      "location": "git_blob:29e6d57bb904e07df602a097709c82e641a09ee4:docs/architecture/phase4d/diagnostic_failures.json",
+      "line": 233,
+      "kind": "email_address",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Python matrix-multiplication expression or its recorded diagnostic text; preserved classification_review.json corroborates source lines."
+    },
+    {
+      "location": "git_blob:29e6d57bb904e07df602a097709c82e641a09ee4:docs/architecture/phase4d/diagnostic_failures.json",
+      "line": 239,
+      "kind": "email_address",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Python matrix-multiplication expression or its recorded diagnostic text; preserved classification_review.json corroborates source lines."
+    },
+    {
+      "location": "git_blob:821392599439d93e557448b7ff19a94832d39d84:docs/portability/isolated_no_downloads_per_test.json",
+      "line": 1983,
+      "kind": "email_address",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Python matrix-multiplication expression or its recorded diagnostic text; preserved classification_review.json corroborates source lines."
+    },
+    {
+      "location": "git_blob:821392599439d93e557448b7ff19a94832d39d84:docs/portability/isolated_no_downloads_per_test.json",
+      "line": 2004,
+      "kind": "email_address",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Python matrix-multiplication expression or its recorded diagnostic text; preserved classification_review.json corroborates source lines."
+    },
+    {
+      "location": "git_blob:821392599439d93e557448b7ff19a94832d39d84:docs/portability/isolated_no_downloads_per_test.json",
+      "line": 2025,
+      "kind": "email_address",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Python matrix-multiplication expression or its recorded diagnostic text; preserved classification_review.json corroborates source lines."
+    },
+    {
+      "location": "git_blob:821392599439d93e557448b7ff19a94832d39d84:docs/portability/isolated_no_downloads_per_test.json",
+      "line": 2039,
+      "kind": "email_address",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Python matrix-multiplication expression or its recorded diagnostic text; preserved classification_review.json corroborates source lines."
+    },
+    {
+      "location": "git_blob:ade54b393bd2f8dc2e92f86b8efe74e5fb226eaa:src/thesis/experiments/fixed_reach_layout_v1.py",
+      "line": 72,
+      "kind": "email_address",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Python matrix-multiplication expression or its recorded diagnostic text; preserved classification_review.json corroborates source lines."
+    },
+    {
+      "location": "git_blob:f1d22133f7f1d60dec50cd14a2f9bc86755c2a91:src/thesis/proposers/fanuc_rcp_context_v2.py",
+      "line": 162,
+      "kind": "email_address",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Python matrix-multiplication expression or its recorded diagnostic text; preserved classification_review.json corroborates source lines."
+    },
+    {
+      "location": "git_blob:f6388d5ea68ce254864f6d03ea9d94f3a64b26d8:tests/test_world_campaign_20x4_API_v1.py",
+      "line": 128,
+      "kind": "credential_literal_review",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Synthetic unused credential in test_sdk_transport_no_hidden_retry; mocked transport test, not a production secret."
+    },
+    {
+      "location": "git_blob:f56379b0fb9102ce9c3f733a2f0aef75807eaec6:src/thesis/proposers/fanuc_rcp_context_v2.py",
+      "line": 162,
+      "kind": "email_address",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Python matrix-multiplication expression or its recorded diagnostic text; preserved classification_review.json corroborates source lines."
+    },
+    {
+      "location": "artifact:layoutgineer-0.1.0.dev0-py3-none-any.whl:thesis/experiments/fixed_reach_layout_v1.py",
+      "line": 72,
+      "kind": "email_address",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Python matrix-multiplication expression or its recorded diagnostic text; preserved classification_review.json corroborates source lines."
+    },
+    {
+      "location": "artifact:layoutgineer-0.1.0.dev0-py3-none-any.whl:thesis/proposers/fanuc_rcp_context_v2.py",
+      "line": 162,
+      "kind": "email_address",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Python matrix-multiplication expression or its recorded diagnostic text; preserved classification_review.json corroborates source lines."
+    },
+    {
+      "location": "artifact:layoutgineer-0.1.0.dev0.tar.gz:layoutgineer-0.1.0.dev0/src/thesis/experiments/fixed_reach_layout_v1.py",
+      "line": 72,
+      "kind": "email_address",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Python matrix-multiplication expression or its recorded diagnostic text; preserved classification_review.json corroborates source lines."
+    },
+    {
+      "location": "artifact:layoutgineer-0.1.0.dev0.tar.gz:layoutgineer-0.1.0.dev0/src/thesis/proposers/fanuc_rcp_context_v2.py",
+      "line": 162,
+      "kind": "email_address",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Python matrix-multiplication expression or its recorded diagnostic text; preserved classification_review.json corroborates source lines."
+    },
+    {
+      "location": "artifact:layoutgineer-0.1.0.dev0.tar.gz:layoutgineer-0.1.0.dev0/tests/test_world_campaign_20x4_API_v1.py",
+      "line": 128,
+      "kind": "credential_literal_review",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Synthetic unused credential in test_sdk_transport_no_hidden_retry; mocked transport test, not a production secret."
+    }
+  ],
+  "commit_identity_metadata": "Present in all 34 baseline commits; names/emails intentionally omitted. Explicit sharing consent/identity policy remains pending.",
+  "upstream_evidence": {
+    "local_readme": "<ORIGINAL_REPOSITORY>/vlmgineer_original/README.md",
+    "local_readme_sha256": "eb05f322aaabcf30486a753c36c44ad22de8478224a5a7817edf92e67148c23a",
+    "readme_claim": "MIT badge observed",
+    "local_LICENSE_file_present": false,
+    "public_repository": "https://github.com/vlmgineer/vlmgineer",
+    "public_main_LICENSE_fetch": "404 observed 2026-12-23",
+    "repository_api_license": "null observed 2026-12-23",
+    "conclusion": "Redistribution grant and exact derived-code scope remain unverified."
+  }
+}

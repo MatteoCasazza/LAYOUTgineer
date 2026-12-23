@@ -1,0 +1,28 @@
+name: Asset-free offline release checks
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  base-offline:
+    runs-on: windows-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+      - name: Create isolated base environment
+        shell: pwsh
+        run: |
+          python -m venv .venv
+          .venv/Scripts/python -m pip install .
+      - name: Run asset-free release subset
+        shell: pwsh
+        run: .venv/Scripts/python -m unittest discover -s tests/release -v
+      - name: Run synthetic API example
+        shell: pwsh
+        run: .venv/Scripts/python examples/offline_api.py
