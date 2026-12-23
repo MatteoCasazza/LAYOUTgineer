@@ -16,6 +16,8 @@ SCHEMA = 'case2_cycle_boundary_checkpoint_v1'
 ROOT = Path(__file__).resolve().parents[3]
 
 
+from thesis.persistence.atomic_io import atomic_text_json_v1
+
 def identity(candidate, domain, profile, seed, policy, ledger, backend):
     files = [*Path(__file__).parent.glob('case2*.py'),
              ROOT/'src/thesis/evaluator/waypoint_motion_validator.py']
@@ -47,16 +49,7 @@ def write(path, payload):
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
     envelope = {'schema':SCHEMA, 'payload':payload, 'sha256':fingerprint(payload)}
-    temporary = None
-    try:
-        with tempfile.NamedTemporaryFile(mode='w', encoding='utf-8', dir=path.parent,
-                                          prefix=path.name+'.', suffix='.tmp', delete=False) as stream:
-            temporary = Path(stream.name)
-            json.dump(envelope, stream, allow_nan=False, separators=(',',':'))
-            stream.write('\n'); stream.flush(); os.fsync(stream.fileno())
-        os.replace(temporary, path)
-    finally:
-        if temporary is not None and temporary.exists(): temporary.unlink()
+    return atomic_text_json_v1(path,envelope)
 
 
 def read(path, expected, actions):

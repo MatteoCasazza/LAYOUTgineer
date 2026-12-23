@@ -25,6 +25,8 @@ from thesis.persistence.serialization import canonical_json_bytes
 from thesis.persistence.integrity import file_sha256
 from thesis.persistence.atomic_io import atomic_bytes
 
+from thesis.persistence.checkpoints import objects_v2
+
 def _encode(value):
     return canonical_json_bytes(value)
 
@@ -35,34 +37,13 @@ def _atomic(path,data,before_replace=None):
     return atomic_bytes(path,data,before_replace)
 
 def _object_path(path,ref):
-    digest=ref.get('sha256','')
-    if not re.fullmatch('[0-9a-f]{64}',digest):raise ValueError('evidence_digest_invalid')
-    root=Path(path).parent/'objects';target=root/(digest+'.json')
-    if root.is_symlink() or target.is_symlink():raise ValueError('evidence_symlink_forbidden')
-    return target
+    return objects_v2.object_path(path,ref)
 
 def _verify(path,ref):
-    target=_object_path(path,ref)
-    if not target.is_file():raise ValueError('evidence_missing:'+ref['sha256'])
-    if target.stat().st_size!=ref['bytes'] or file_sha(target)!=ref['sha256']:
-        raise ValueError('evidence_integrity_mismatch:'+ref['sha256'])
-    return target
+    return objects_v2.verify(path,ref)
 
 def _put(path,value):
-    data=_encode(value);digest=hashlib.sha256(data).hexdigest()
-    ref={'sha256':digest,'bytes':len(data)};target=_object_path(path,ref)
-    target.parent.mkdir(parents=True,exist_ok=True)
-    if target.exists():_verify(path,ref);return ref
-    temporary=None
-    try:
-        with tempfile.NamedTemporaryFile(dir=target.parent,suffix='.tmp',delete=False) as stream:
-            temporary=Path(stream.name);stream.write(data);stream.flush();os.fsync(stream.fileno())
-        # Atomic create-if-absent: never replace a published immutable object.
-        try:os.link(temporary,target)
-        except FileExistsError:_verify(path,ref)
-    finally:
-        if temporary is not None and temporary.exists():temporary.unlink()
-    return ref
+    return objects_v2.put(path,value)
 
 def _summary_commits(rows):
     return [{k:copy.deepcopy(v) for k,v in row.items() if k!='state'} for row in rows]

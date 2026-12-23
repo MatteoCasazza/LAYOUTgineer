@@ -26,6 +26,8 @@ from thesis.proposers.industrial_kitting_rcp import (
 )
 
 
+from thesis.persistence.atomic_io import atomic_result_json
+
 def parse_args(argv=None):
     parser = argparse.ArgumentParser(description="Run an industrial-kitting experiment.")
     parser.add_argument("--protocol", choices=supported_protocols())
@@ -89,20 +91,7 @@ def default_output_path(protocol_name, method, budget, seed, vlm_mode="baseline"
 
 def atomic_write_json(output_path, payload):
     """Publish a complete JSON snapshot; failed writes preserve the old file."""
-    temporary = None
-    try:
-        with tempfile.NamedTemporaryFile(
-            mode="w", encoding="utf-8", dir=output_path.parent,
-            prefix=f".{output_path.name}.", suffix=".tmp", delete=False,
-        ) as handle:
-            temporary = Path(handle.name)
-            json.dump(payload, handle, indent=2)
-            handle.flush()
-            os.fsync(handle.fileno())
-        os.replace(temporary, output_path)
-    finally:
-        if temporary is not None:
-            temporary.unlink(missing_ok=True)
+    return atomic_result_json(output_path,payload)
 
 
 def validate_random_document(document):

@@ -54,7 +54,9 @@ def main(argv=None):
     if args.suite == "simulation":
         selectors = ["tests/migration/test_rcp_resources.py", "tests/migration/test_extracted_helpers.py"]
     if args.suite == "persistence":
-        selectors = ["tests/migration/test_persistence_primitives.py"]
+        selectors = ["tests/migration/test_persistence_primitives.py",
+                     "tests/migration/test_persistence_objects.py",
+                     "tests/migration/test_persistence_journal.py"]
     if args.suite == "persistence-contracts":
         files = {"tests/test_random_resume.py", "tests/test_vlm_resume.py",
                  "tests/test_case2_checkpoint_v2.py", "tests/test_case2_cycle_portfolio_resume.py",

@@ -95,3 +95,57 @@ Group 1: 27 new byte/RNG/hash/fault tests passed; 107 existing qualified
 persistence callers passed. Receipts: `outputs/phase4c2/group1_primitives` and
 `outputs/phase4c2/group1_contracts`. Before extraction all 506 qualified offline
 tests passed (440 original, 46 resources, 20 simulation; two skips, three subtests).
+
+## Object storage extraction and lifecycle
+
+`persistence.checkpoints.objects_v2` owns only the old Case2 v2 object path,
+size/hash verification and hard-link create-if-absent publication. Its error
+codes, lowercase digest names, symlink checks, race verification and temporary
+cleanup are copied from the old helpers; old names remain wrappers. WF20's
+immutable publisher stays separate: it seals a payload, appends LF and verifies
+exact bytes of an existing named record, with additional path/retention policy.
+
+The v1 checkpoint envelope is still constructed after parent creation and before
+its temporary file; `atomic_text_json_v1` writes that envelope without sorting
+wire keys. The Case1 runner delegates to `atomic_result_json`, which retains its
+separate indented/default-NaN contract. Existing callers, validation and output
+selection remain in the original modules.
+
+Case2 v2 order is unchanged: capture pending action evidence -> publish immutable
+blobs -> optional after-evidence fault point -> verify all refs -> write/fsync
+manifest temp -> before-replace fault point -> replace manifest -> mutate caller
+refs/pop pending/context. A failure before replacement cannot mark pending work
+as durably committed in memory. An orphan blob is retained; there is no implicit
+rollback, deletion or replacement of immutable evidence.
+
+Journal v2 order remains: validate serializability -> writer lock -> repair only
+a prior pending journal event -> prepare hash-linked row and status -> publish
+pending intent -> append/fsync log -> publish status -> remove pending -> advance
+in-memory sequence. Recovery validates prefix/hash/offset/status and can complete
+a partial append matching its intent. A malformed/conflicting prefix is rejected.
+Calling recovery twice is journal-idempotent; calling write twice is a NEW event
+each time, even with equal operation IDs. There is no generic receipt deduplicator.
+
+| Durable state | Meaning and allowed next operation |
+|---|---|
+| Proposal intent, dispatch uncertain, no terminal response | preserve evidence; protocol/operator review; no automatic generic resend |
+| Response in memory, no durable batch | no claim of committed batch or free replacement request |
+| Durable Case1 pending batch | existing validated fixture resume consumes saved proposals; no new generation for those entries |
+| Physics dispatched, no terminal result | unknown physical outcome; no generic retry or checkpoint-boundary inference |
+| Physical result/terminal receipt, missing derived summary | protocol-specific bookkeeping may be repairable; not permission to rerun physics |
+| Sealed slot | immutable; verify exact identity/hash; do not dispatch it again |
+| Valid cycle boundary | action-prefix/state/consumed budget/source checks before state apply; no in-edge planner continuation |
+| Lossy compact export | archival proof with declared omitted trajectories; not physical replay/checkpoint continuity |
+
+These are ownership rules, not a new cross-protocol recovery engine. This phase
+executes existing mock-based validators/resume tests and fresh journal repair
+fixtures only; historical operator controllers and V5 remain untouched.
+
+Group 2: all 60 new tests and the same 107 existing contract tests passed.
+Receipts: `outputs/phase4c2/group2_faults` and `outputs/phase4c2/group2_contracts`.
+Controlled real-process termination was separately checked on fresh local NTFS
+fixtures, for both baseline and extracted binary writers, after temp fsync and
+after replacement (four successful checks). Before replace the old manifest
+survives and one owned temp remains; after replace the new manifest survives.
+This differs deliberately from caught-exception cleanup and proves no power-loss
+or filesystem crash guarantee. No orphan cleanup is performed automatically.
