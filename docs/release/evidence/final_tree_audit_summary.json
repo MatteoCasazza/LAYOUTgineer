@@ -1,0 +1,276 @@
+{
+  "head": "7c68bf2b72be17c5f19aa1ab26d230b94f0b7444",
+  "refs": [
+    "refs/heads/main"
+  ],
+  "summary": {
+    "working_files": 810,
+    "tracked_count": 779,
+    "ignored_files": 5719,
+    "history_blobs": 967,
+    "commits": 36,
+    "findings_by_kind": {
+      "email_address": 25,
+      "credential_literal_review": 7,
+      "personal_absolute_path": 2
+    },
+    "high_confidence_secret_findings": 0,
+    "automatic_sharing_authorization": false
+  },
+  "history_object_counts": {
+    "commit": 36,
+    "tree": 378,
+    "blob": 967
+  },
+  "history_blob_bytes": 13109706,
+  "limitations": [
+    "Regex/local provenance review is not proof of absence of secrets or confidential data.",
+    "Commit identity and personal-path findings need explicit sharing review.",
+    "Unverified third-party rights are separate mandatory release gates.",
+    "All reachable refs are scanned; reflog/unreachable objects are not part of a normal push."
+  ],
+  "reviewed_findings": [
+    {
+      "location": "working_tree:docs/architecture/phase4d/diagnostic_failures.json",
+      "line": 221,
+      "kind": "email_address",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Verified Python matrix expression or diagnostic copy."
+    },
+    {
+      "location": "working_tree:docs/architecture/phase4d/diagnostic_failures.json",
+      "line": 227,
+      "kind": "email_address",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Verified Python matrix expression or diagnostic copy."
+    },
+    {
+      "location": "working_tree:docs/architecture/phase4d/diagnostic_failures.json",
+      "line": 233,
+      "kind": "email_address",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Verified Python matrix expression or diagnostic copy."
+    },
+    {
+      "location": "working_tree:docs/architecture/phase4d/diagnostic_failures.json",
+      "line": 239,
+      "kind": "email_address",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Verified Python matrix expression or diagnostic copy."
+    },
+    {
+      "location": "working_tree:docs/portability/isolated_no_downloads_per_test.json",
+      "line": 1983,
+      "kind": "email_address",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Verified Python matrix expression or diagnostic copy."
+    },
+    {
+      "location": "working_tree:docs/portability/isolated_no_downloads_per_test.json",
+      "line": 2004,
+      "kind": "email_address",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Verified Python matrix expression or diagnostic copy."
+    },
+    {
+      "location": "working_tree:docs/portability/isolated_no_downloads_per_test.json",
+      "line": 2025,
+      "kind": "email_address",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Verified Python matrix expression or diagnostic copy."
+    },
+    {
+      "location": "working_tree:docs/portability/isolated_no_downloads_per_test.json",
+      "line": 2039,
+      "kind": "email_address",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Verified Python matrix expression or diagnostic copy."
+    },
+    {
+      "location": "working_tree:src/thesis/experiments/fixed_reach_layout_v1.py",
+      "line": 72,
+      "kind": "email_address",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Verified Python matrix expression or diagnostic copy."
+    },
+    {
+      "location": "working_tree:src/thesis/proposers/fanuc_rcp_context_v2.py",
+      "line": 162,
+      "kind": "email_address",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Verified Python matrix expression or diagnostic copy."
+    },
+    {
+      "location": "working_tree:tests/migration/test_packaging_namespace.py",
+      "line": 84,
+      "kind": "credential_literal_review",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Explicit synthetic invalid credential fixture verifies configuration rejection and error redaction; historical source variants inspected."
+    },
+    {
+      "location": "working_tree:tests/test_world_campaign_20x4_API_v1.py",
+      "line": 128,
+      "kind": "credential_literal_review",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Synthetic unused credential in mocked transport test."
+    },
+    {
+      "location": "working_tree:tools/release/audit_candidate.py",
+      "line": 9,
+      "kind": "personal_absolute_path",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Generic scanner regex source, not a personal path value."
+    },
+    {
+      "location": "git_blob:29e6d57bb904e07df602a097709c82e641a09ee4:docs/architecture/phase4d/diagnostic_failures.json",
+      "line": 221,
+      "kind": "email_address",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Verified Python matrix expression or diagnostic copy."
+    },
+    {
+      "location": "git_blob:29e6d57bb904e07df602a097709c82e641a09ee4:docs/architecture/phase4d/diagnostic_failures.json",
+      "line": 227,
+      "kind": "email_address",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Verified Python matrix expression or diagnostic copy."
+    },
+    {
+      "location": "git_blob:29e6d57bb904e07df602a097709c82e641a09ee4:docs/architecture/phase4d/diagnostic_failures.json",
+      "line": 233,
+      "kind": "email_address",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Verified Python matrix expression or diagnostic copy."
+    },
+    {
+      "location": "git_blob:29e6d57bb904e07df602a097709c82e641a09ee4:docs/architecture/phase4d/diagnostic_failures.json",
+      "line": 239,
+      "kind": "email_address",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Verified Python matrix expression or diagnostic copy."
+    },
+    {
+      "location": "git_blob:821392599439d93e557448b7ff19a94832d39d84:docs/portability/isolated_no_downloads_per_test.json",
+      "line": 1983,
+      "kind": "email_address",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Verified Python matrix expression or diagnostic copy."
+    },
+    {
+      "location": "git_blob:821392599439d93e557448b7ff19a94832d39d84:docs/portability/isolated_no_downloads_per_test.json",
+      "line": 2004,
+      "kind": "email_address",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Verified Python matrix expression or diagnostic copy."
+    },
+    {
+      "location": "git_blob:821392599439d93e557448b7ff19a94832d39d84:docs/portability/isolated_no_downloads_per_test.json",
+      "line": 2025,
+      "kind": "email_address",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Verified Python matrix expression or diagnostic copy."
+    },
+    {
+      "location": "git_blob:821392599439d93e557448b7ff19a94832d39d84:docs/portability/isolated_no_downloads_per_test.json",
+      "line": 2039,
+      "kind": "email_address",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Verified Python matrix expression or diagnostic copy."
+    },
+    {
+      "location": "git_blob:ade54b393bd2f8dc2e92f86b8efe74e5fb226eaa:src/thesis/experiments/fixed_reach_layout_v1.py",
+      "line": 72,
+      "kind": "email_address",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Verified Python matrix expression or diagnostic copy."
+    },
+    {
+      "location": "git_blob:f1d22133f7f1d60dec50cd14a2f9bc86755c2a91:src/thesis/proposers/fanuc_rcp_context_v2.py",
+      "line": 162,
+      "kind": "email_address",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Verified Python matrix expression or diagnostic copy."
+    },
+    {
+      "location": "git_blob:b4644bdec444d6bb7cf249ac0f4695b8231f1abb:tests/migration/test_packaging_namespace.py",
+      "line": 84,
+      "kind": "credential_literal_review",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Explicit synthetic invalid credential fixture verifies configuration rejection and error redaction; historical source variants inspected."
+    },
+    {
+      "location": "git_blob:f6388d5ea68ce254864f6d03ea9d94f3a64b26d8:tests/test_world_campaign_20x4_API_v1.py",
+      "line": 128,
+      "kind": "credential_literal_review",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Synthetic unused credential in mocked transport test."
+    },
+    {
+      "location": "git_blob:e91db69a3e71fd812d8a9b3720dbc2453a8036c3:tools/release/audit_candidate.py",
+      "line": 9,
+      "kind": "personal_absolute_path",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Generic scanner regex source, not a personal path value."
+    },
+    {
+      "location": "git_blob:cd19e335abdfec13870f11012a04e143cdd36a35:tests/migration/test_packaging_namespace.py",
+      "line": 84,
+      "kind": "credential_literal_review",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Explicit synthetic invalid credential fixture verifies configuration rejection and error redaction; historical source variants inspected."
+    },
+    {
+      "location": "git_blob:ee659b95253d4070aee71e05c0747b507848ed44:tests/migration/test_packaging_namespace.py",
+      "line": 84,
+      "kind": "credential_literal_review",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Explicit synthetic invalid credential fixture verifies configuration rejection and error redaction; historical source variants inspected."
+    },
+    {
+      "location": "git_blob:f56379b0fb9102ce9c3f733a2f0aef75807eaec6:src/thesis/proposers/fanuc_rcp_context_v2.py",
+      "line": 162,
+      "kind": "email_address",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Verified Python matrix expression or diagnostic copy."
+    },
+    {
+      "location": "artifact:layoutgineer-0.1.0.dev0-py3-none-any.whl:thesis/experiments/fixed_reach_layout_v1.py",
+      "line": 72,
+      "kind": "email_address",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Verified Python matrix expression or diagnostic copy."
+    },
+    {
+      "location": "artifact:layoutgineer-0.1.0.dev0-py3-none-any.whl:thesis/proposers/fanuc_rcp_context_v2.py",
+      "line": 162,
+      "kind": "email_address",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Verified Python matrix expression or diagnostic copy."
+    },
+    {
+      "location": "artifact:layoutgineer-0.1.0.dev0.tar.gz:layoutgineer-0.1.0.dev0/src/thesis/experiments/fixed_reach_layout_v1.py",
+      "line": 72,
+      "kind": "email_address",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Verified Python matrix expression or diagnostic copy."
+    },
+    {
+      "location": "artifact:layoutgineer-0.1.0.dev0.tar.gz:layoutgineer-0.1.0.dev0/src/thesis/proposers/fanuc_rcp_context_v2.py",
+      "line": 162,
+      "kind": "email_address",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Verified Python matrix expression or diagnostic copy."
+    },
+    {
+      "location": "artifact:layoutgineer-0.1.0.dev0.tar.gz:layoutgineer-0.1.0.dev0/tests/test_world_campaign_20x4_API_v1.py",
+      "line": 128,
+      "kind": "credential_literal_review",
+      "disposition": "REVIEWED_FALSE_POSITIVE",
+      "reason": "Synthetic unused credential in mocked transport test."
+    }
+  ],
+  "commit_identity_values_emitted": false,
+  "commit_identity_records": 36,
+  "confirmed_high_confidence_secrets": 0,
+  "sharing_authorized": false
+}

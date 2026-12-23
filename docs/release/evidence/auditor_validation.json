@@ -1,0 +1,9 @@
+{
+  "synthetic_cases": {
+    "provider": true,
+    "quoted_password": true,
+    "lowercase_path": true,
+    "credential_url": true
+  },
+  "matched_values_emitted": false
+}

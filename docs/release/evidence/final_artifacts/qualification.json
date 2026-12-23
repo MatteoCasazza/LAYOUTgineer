@@ -1,0 +1,43 @@
+{
+  "wheel_sha256": "02c42a2cc59704b726f78a2bc879b3ac6e319f59f5e8153de4b1e6859700a5ce",
+  "installed_cli_commands": 7,
+  "all_cli_exit_zero": true,
+  "sdist_rebuilt_wheel_all_members_identical": true,
+  "xml_counts": [
+    {
+      "suite": "baseline",
+      "xml_tests": 445,
+      "skipped": 2
+    },
+    {
+      "suite": "resources",
+      "xml_tests": 46,
+      "skipped": 0
+    },
+    {
+      "suite": "simulation",
+      "xml_tests": 20,
+      "skipped": 0
+    },
+    {
+      "suite": "persistence",
+      "xml_tests": 62,
+      "skipped": 0
+    },
+    {
+      "suite": "architecture",
+      "xml_tests": 76,
+      "skipped": 0
+    },
+    {
+      "suite": "packaging",
+      "xml_tests": 38,
+      "skipped": 0
+    }
+  ],
+  "main_passed": 682,
+  "subtests_passed": 3,
+  "skipped": 2,
+  "native_execution": false,
+  "original_environment_changed": false
+}

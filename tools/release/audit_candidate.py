@@ -1,14 +1,14 @@
-﻿"""Local release audit. Emits locators/categories only, never matched secret values."""
+"""Local release audit. Emits locators/categories only, never matched secret values."""
 import argparse,collections,hashlib,json,os,re,subprocess,tarfile,zipfile
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[2]
 PATTERNS={
  'provider_token':re.compile(r'\b(?:AIza[0-9A-Za-z_-]{30,}|gh[pousr]_[0-9A-Za-z]{30,}|github_pat_[0-9A-Za-z_]{30,}|sk-(?:proj-)?[0-9A-Za-z_-]{24,})\b'),
  'private_key':re.compile(r'-----BEGIN (?:RSA |EC |OPENSSH |DSA )?PRIVATE KEY-----'),
- 'credential_url':re.compile(r'https?://[^\s/@:]+:[^\s/@]+@'),
- 'personal_absolute_path':re.compile(r'(?:[A-Za-z]:(?:\\+|/+)Users(?:\\+|/+)(?!Public\b|Default\b|<)[^\s/\\"\'<>]+|/Users/[^\s/"\'<>]+)'),
+ 'credential_url':re.compile(r'https?://[^\s/@:]+:[^\s/@]+@',re.I),
+ 'personal_absolute_path':re.compile(r'(?:[A-Za-z]:(?:\\+|/+)Users(?:\\+|/+)(?!Public\b|Default\b|<)[^\s/\\"\'<>]+|/Users/[^\s/"\'<>]+)',re.I),
  'email_address':re.compile(r'(?<![A-Za-z0-9_.+-])[A-Za-z0-9][A-Za-z0-9_.+-]*@[A-Za-z0-9.-]+\.[A-Za-z]{2,}(?![A-Za-z0-9_])'),
- 'credential_literal_review':re.compile(r'''(?i)\b(?:api_key|password|access_token|backup_key|recovery_key|client_secret)\s*[:=]\s*["']([^"'\r\n]{8,})["']'''),
+ 'credential_literal_review':re.compile(r'''(?i)\b(?:api_key|password|access_token|backup_key|recovery_key|client_secret)["']?\s*[:=]\s*["']([^"'\r\n]{8,})["']'''),
 }
 PLACEHOLDER=re.compile(r'(?i)dummy|fake|example|fixture|test|mock|redact|placeholder|your_|environment|api_key|^x+$|^secret$')
 def sha(data):return hashlib.sha256(data).hexdigest()

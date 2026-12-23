@@ -1,0 +1,11 @@
+{
+  "status": "FAIL_PACKAGED_MANIFEST_BYTE_COMPARISON_AFTER_ALL_TESTS_PASSED",
+  "member": "layoutgineer/_data/runtime_support.manifest.json",
+  "reference_sha256": "efdad546a18663c49556bf9b5ddd175f905977cb638f90874b62675cc49b9f0c",
+  "first_clone_sha256": "a85086234b3e901a0ca11f9b0e2579916bc64a45d53c83cdfd2b42c457020c9d",
+  "json_equal": true,
+  "difference": "Git checkout LF/CRLF conversion only",
+  "all_six_offline_suites_exit_zero": true,
+  "asset_free_tests": 10,
+  "scientific_code_changes": false
+}

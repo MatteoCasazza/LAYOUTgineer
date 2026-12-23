@@ -1,0 +1,6 @@
+{
+  "original_references": 480,
+  "original_mismatches": [],
+  "scientific_source_changes_since_de24309": [],
+  "method": "Read-only original reference hashes plus tracked source/script/config/native and migration-test diff."
+}

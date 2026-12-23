@@ -16,7 +16,7 @@ This records evidence and outstanding review. It does not select an open-source 
 
 The public [VLMgineer repository](https://github.com/vlmgineer/vlmgineer) API returned license=null and a main/LICENSE request returned 404 during read-only verification on 2026-12-23. This is a narrow observation, not proof no license exists elsewhere or a legal conclusion. The local README claim and original snapshot hash are in [initial review](docs/release/initial_scan_review.json). No upstream code/model is newly vendored by this phase.
 
-[Dependency evidence](docs/release/dependency_licenses.json) records 13 installed direct distributions, declared metadata/classifiers and actual notice-file hashes. Observing declared licenses is distinct from verifying all redistribution obligations. Numerical wheels may bundle other libraries.
+[Dependency evidence](docs/release/dependency_licenses.json) records 13 installed direct distributions and actual notice-file hashes, plus 48 active main transitive distribution metadata records and eight selected CAD Conda declarations. Observing declared licenses is distinct from verifying all redistribution obligations. Numerical wheels may bundle other libraries.
 
 ## Decisions for Christian and supervisors
 

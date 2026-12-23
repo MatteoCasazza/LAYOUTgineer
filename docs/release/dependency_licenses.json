@@ -297,5 +297,579 @@
     }
   ],
   "scope": "Direct installed main environment distributions; transitive closure and CAD need separate rights review.",
-  "project_license_selected": false
+  "project_license_selected": false,
+  "transitive_metadata_closure": [
+    {
+      "distribution": "annotated-types",
+      "version": "0.7.0",
+      "license_expression": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "required_distributions": [],
+      "status": "OBSERVED_LOCAL_METADATA_NOT_REDISTRIBUTION_CLEARANCE"
+    },
+    {
+      "distribution": "anyio",
+      "version": "4.13.0",
+      "license_expression": "MIT",
+      "license_classifiers": [],
+      "required_distributions": [
+        "exceptiongroup",
+        "idna",
+        "typing_extensions"
+      ],
+      "status": "OBSERVED_LOCAL_METADATA_NOT_REDISTRIBUTION_CLEARANCE"
+    },
+    {
+      "distribution": "certifi",
+      "version": "2026.4.22",
+      "license_expression": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: Mozilla Public License 2.0 (MPL 2.0)"
+      ],
+      "required_distributions": [],
+      "status": "OBSERVED_LOCAL_METADATA_NOT_REDISTRIBUTION_CLEARANCE"
+    },
+    {
+      "distribution": "cffi",
+      "version": "2.0.0",
+      "license_expression": "MIT",
+      "license_classifiers": [],
+      "required_distributions": [
+        "pycparser"
+      ],
+      "status": "OBSERVED_LOCAL_METADATA_NOT_REDISTRIBUTION_CLEARANCE"
+    },
+    {
+      "distribution": "charset-normalizer",
+      "version": "3.4.7",
+      "license_expression": null,
+      "license_classifiers": [],
+      "required_distributions": [],
+      "status": "OBSERVED_LOCAL_METADATA_NOT_REDISTRIBUTION_CLEARANCE"
+    },
+    {
+      "distribution": "colorama",
+      "version": "0.4.6",
+      "license_expression": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "required_distributions": [],
+      "status": "OBSERVED_LOCAL_METADATA_NOT_REDISTRIBUTION_CLEARANCE"
+    },
+    {
+      "distribution": "contourpy",
+      "version": "1.3.2",
+      "license_expression": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "required_distributions": [
+        "numpy"
+      ],
+      "status": "OBSERVED_LOCAL_METADATA_NOT_REDISTRIBUTION_CLEARANCE"
+    },
+    {
+      "distribution": "cryptography",
+      "version": "47.0.0",
+      "license_expression": "Apache-2.0 OR BSD-3-Clause",
+      "license_classifiers": [],
+      "required_distributions": [
+        "cffi",
+        "typing-extensions"
+      ],
+      "status": "OBSERVED_LOCAL_METADATA_NOT_REDISTRIBUTION_CLEARANCE"
+    },
+    {
+      "distribution": "cycler",
+      "version": "0.12.1",
+      "license_expression": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "required_distributions": [],
+      "status": "OBSERVED_LOCAL_METADATA_NOT_REDISTRIBUTION_CLEARANCE"
+    },
+    {
+      "distribution": "distro",
+      "version": "1.9.0",
+      "license_expression": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "required_distributions": [],
+      "status": "OBSERVED_LOCAL_METADATA_NOT_REDISTRIBUTION_CLEARANCE"
+    },
+    {
+      "distribution": "exceptiongroup",
+      "version": "1.3.1",
+      "license_expression": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "required_distributions": [
+        "typing-extensions"
+      ],
+      "status": "OBSERVED_LOCAL_METADATA_NOT_REDISTRIBUTION_CLEARANCE"
+    },
+    {
+      "distribution": "fonttools",
+      "version": "4.62.1",
+      "license_expression": null,
+      "license_classifiers": [],
+      "required_distributions": [],
+      "status": "OBSERVED_LOCAL_METADATA_NOT_REDISTRIBUTION_CLEARANCE"
+    },
+    {
+      "distribution": "google-auth",
+      "version": "2.50.0",
+      "license_expression": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "required_distributions": [
+        "cryptography",
+        "pyasn1-modules"
+      ],
+      "status": "OBSERVED_LOCAL_METADATA_NOT_REDISTRIBUTION_CLEARANCE"
+    },
+    {
+      "distribution": "google-genai",
+      "version": "1.74.0",
+      "license_expression": "Apache-2.0",
+      "license_classifiers": [],
+      "required_distributions": [
+        "anyio",
+        "distro",
+        "google-auth",
+        "httpx",
+        "pydantic",
+        "requests",
+        "sniffio",
+        "tenacity",
+        "typing-extensions",
+        "websockets"
+      ],
+      "status": "OBSERVED_LOCAL_METADATA_NOT_REDISTRIBUTION_CLEARANCE"
+    },
+    {
+      "distribution": "h11",
+      "version": "0.16.0",
+      "license_expression": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "required_distributions": [],
+      "status": "OBSERVED_LOCAL_METADATA_NOT_REDISTRIBUTION_CLEARANCE"
+    },
+    {
+      "distribution": "httpcore",
+      "version": "1.0.9",
+      "license_expression": "BSD-3-Clause",
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "required_distributions": [
+        "certifi",
+        "h11"
+      ],
+      "status": "OBSERVED_LOCAL_METADATA_NOT_REDISTRIBUTION_CLEARANCE"
+    },
+    {
+      "distribution": "httpx",
+      "version": "0.28.1",
+      "license_expression": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "required_distributions": [
+        "anyio",
+        "certifi",
+        "httpcore",
+        "idna"
+      ],
+      "status": "OBSERVED_LOCAL_METADATA_NOT_REDISTRIBUTION_CLEARANCE"
+    },
+    {
+      "distribution": "idna",
+      "version": "3.13",
+      "license_expression": "BSD-3-Clause",
+      "license_classifiers": [],
+      "required_distributions": [],
+      "status": "OBSERVED_LOCAL_METADATA_NOT_REDISTRIBUTION_CLEARANCE"
+    },
+    {
+      "distribution": "iniconfig",
+      "version": "2.3.0",
+      "license_expression": "MIT",
+      "license_classifiers": [],
+      "required_distributions": [],
+      "status": "OBSERVED_LOCAL_METADATA_NOT_REDISTRIBUTION_CLEARANCE"
+    },
+    {
+      "distribution": "kiwisolver",
+      "version": "1.5.0",
+      "license_expression": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "required_distributions": [],
+      "status": "OBSERVED_LOCAL_METADATA_NOT_REDISTRIBUTION_CLEARANCE"
+    },
+    {
+      "distribution": "matplotlib",
+      "version": "3.10.9",
+      "license_expression": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: Python Software Foundation License"
+      ],
+      "required_distributions": [
+        "contourpy",
+        "cycler",
+        "fonttools",
+        "kiwisolver",
+        "numpy",
+        "packaging",
+        "pillow",
+        "pyparsing",
+        "python-dateutil"
+      ],
+      "status": "OBSERVED_LOCAL_METADATA_NOT_REDISTRIBUTION_CLEARANCE"
+    },
+    {
+      "distribution": "numpy",
+      "version": "2.2.6",
+      "license_expression": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "required_distributions": [],
+      "status": "OBSERVED_LOCAL_METADATA_NOT_REDISTRIBUTION_CLEARANCE"
+    },
+    {
+      "distribution": "opencv-python",
+      "version": "4.13.0.92",
+      "license_expression": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "required_distributions": [
+        "numpy"
+      ],
+      "status": "OBSERVED_LOCAL_METADATA_NOT_REDISTRIBUTION_CLEARANCE"
+    },
+    {
+      "distribution": "packaging",
+      "version": "26.0",
+      "license_expression": "Apache-2.0 OR BSD-2-Clause",
+      "license_classifiers": [],
+      "required_distributions": [],
+      "status": "OBSERVED_LOCAL_METADATA_NOT_REDISTRIBUTION_CLEARANCE"
+    },
+    {
+      "distribution": "pillow",
+      "version": "12.2.0",
+      "license_expression": "MIT-CMU",
+      "license_classifiers": [],
+      "required_distributions": [],
+      "status": "OBSERVED_LOCAL_METADATA_NOT_REDISTRIBUTION_CLEARANCE"
+    },
+    {
+      "distribution": "pluggy",
+      "version": "1.6.0",
+      "license_expression": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "required_distributions": [],
+      "status": "OBSERVED_LOCAL_METADATA_NOT_REDISTRIBUTION_CLEARANCE"
+    },
+    {
+      "distribution": "pyasn1",
+      "version": "0.6.3",
+      "license_expression": null,
+      "license_classifiers": [],
+      "required_distributions": [],
+      "status": "OBSERVED_LOCAL_METADATA_NOT_REDISTRIBUTION_CLEARANCE"
+    },
+    {
+      "distribution": "pyasn1_modules",
+      "version": "0.4.2",
+      "license_expression": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "required_distributions": [
+        "pyasn1"
+      ],
+      "status": "OBSERVED_LOCAL_METADATA_NOT_REDISTRIBUTION_CLEARANCE"
+    },
+    {
+      "distribution": "pybullet",
+      "version": "3.2.5",
+      "license_expression": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: zlib/libpng License"
+      ],
+      "required_distributions": [],
+      "status": "OBSERVED_LOCAL_METADATA_NOT_REDISTRIBUTION_CLEARANCE"
+    },
+    {
+      "distribution": "pycparser",
+      "version": "3.0",
+      "license_expression": "BSD-3-Clause",
+      "license_classifiers": [],
+      "required_distributions": [],
+      "status": "OBSERVED_LOCAL_METADATA_NOT_REDISTRIBUTION_CLEARANCE"
+    },
+    {
+      "distribution": "pydantic",
+      "version": "2.13.3",
+      "license_expression": "MIT",
+      "license_classifiers": [],
+      "required_distributions": [
+        "annotated-types",
+        "pydantic-core",
+        "typing-extensions",
+        "typing-inspection"
+      ],
+      "status": "OBSERVED_LOCAL_METADATA_NOT_REDISTRIBUTION_CLEARANCE"
+    },
+    {
+      "distribution": "pydantic_core",
+      "version": "2.46.3",
+      "license_expression": "MIT",
+      "license_classifiers": [],
+      "required_distributions": [
+        "typing-extensions"
+      ],
+      "status": "OBSERVED_LOCAL_METADATA_NOT_REDISTRIBUTION_CLEARANCE"
+    },
+    {
+      "distribution": "Pygments",
+      "version": "2.21.0",
+      "license_expression": "BSD-2-Clause",
+      "license_classifiers": [],
+      "required_distributions": [],
+      "status": "OBSERVED_LOCAL_METADATA_NOT_REDISTRIBUTION_CLEARANCE"
+    },
+    {
+      "distribution": "pyparsing",
+      "version": "3.3.2",
+      "license_expression": "MIT",
+      "license_classifiers": [],
+      "required_distributions": [],
+      "status": "OBSERVED_LOCAL_METADATA_NOT_REDISTRIBUTION_CLEARANCE"
+    },
+    {
+      "distribution": "pytest",
+      "version": "9.1.1",
+      "license_expression": "MIT",
+      "license_classifiers": [],
+      "required_distributions": [
+        "colorama",
+        "exceptiongroup",
+        "iniconfig",
+        "packaging",
+        "pluggy",
+        "pygments",
+        "tomli"
+      ],
+      "status": "OBSERVED_LOCAL_METADATA_NOT_REDISTRIBUTION_CLEARANCE"
+    },
+    {
+      "distribution": "python-dateutil",
+      "version": "2.9.0.post0",
+      "license_expression": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License",
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "required_distributions": [
+        "six"
+      ],
+      "status": "OBSERVED_LOCAL_METADATA_NOT_REDISTRIBUTION_CLEARANCE"
+    },
+    {
+      "distribution": "requests",
+      "version": "2.33.1",
+      "license_expression": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "required_distributions": [
+        "certifi",
+        "charset_normalizer",
+        "idna",
+        "urllib3"
+      ],
+      "status": "OBSERVED_LOCAL_METADATA_NOT_REDISTRIBUTION_CLEARANCE"
+    },
+    {
+      "distribution": "scipy",
+      "version": "1.15.3",
+      "license_expression": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "required_distributions": [
+        "numpy"
+      ],
+      "status": "OBSERVED_LOCAL_METADATA_NOT_REDISTRIBUTION_CLEARANCE"
+    },
+    {
+      "distribution": "setuptools",
+      "version": "82.0.1",
+      "license_expression": "MIT",
+      "license_classifiers": [],
+      "required_distributions": [],
+      "status": "OBSERVED_LOCAL_METADATA_NOT_REDISTRIBUTION_CLEARANCE"
+    },
+    {
+      "distribution": "six",
+      "version": "1.17.0",
+      "license_expression": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License"
+      ],
+      "required_distributions": [],
+      "status": "OBSERVED_LOCAL_METADATA_NOT_REDISTRIBUTION_CLEARANCE"
+    },
+    {
+      "distribution": "sniffio",
+      "version": "1.3.1",
+      "license_expression": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: MIT License",
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "required_distributions": [],
+      "status": "OBSERVED_LOCAL_METADATA_NOT_REDISTRIBUTION_CLEARANCE"
+    },
+    {
+      "distribution": "tenacity",
+      "version": "9.1.4",
+      "license_expression": null,
+      "license_classifiers": [
+        "License :: OSI Approved :: Apache Software License"
+      ],
+      "required_distributions": [],
+      "status": "OBSERVED_LOCAL_METADATA_NOT_REDISTRIBUTION_CLEARANCE"
+    },
+    {
+      "distribution": "tomli",
+      "version": "2.4.1",
+      "license_expression": "MIT",
+      "license_classifiers": [],
+      "required_distributions": [],
+      "status": "OBSERVED_LOCAL_METADATA_NOT_REDISTRIBUTION_CLEARANCE"
+    },
+    {
+      "distribution": "typing-inspection",
+      "version": "0.4.2",
+      "license_expression": "MIT",
+      "license_classifiers": [],
+      "required_distributions": [
+        "typing-extensions"
+      ],
+      "status": "OBSERVED_LOCAL_METADATA_NOT_REDISTRIBUTION_CLEARANCE"
+    },
+    {
+      "distribution": "typing_extensions",
+      "version": "4.15.0",
+      "license_expression": "PSF-2.0",
+      "license_classifiers": [],
+      "required_distributions": [],
+      "status": "OBSERVED_LOCAL_METADATA_NOT_REDISTRIBUTION_CLEARANCE"
+    },
+    {
+      "distribution": "urllib3",
+      "version": "2.6.3",
+      "license_expression": "MIT",
+      "license_classifiers": [],
+      "required_distributions": [],
+      "status": "OBSERVED_LOCAL_METADATA_NOT_REDISTRIBUTION_CLEARANCE"
+    },
+    {
+      "distribution": "websockets",
+      "version": "16.0",
+      "license_expression": "BSD-3-Clause",
+      "license_classifiers": [],
+      "required_distributions": [],
+      "status": "OBSERVED_LOCAL_METADATA_NOT_REDISTRIBUTION_CLEARANCE"
+    },
+    {
+      "distribution": "wheel",
+      "version": "0.46.3",
+      "license_expression": "MIT",
+      "license_classifiers": [],
+      "required_distributions": [
+        "packaging"
+      ],
+      "status": "OBSERVED_LOCAL_METADATA_NOT_REDISTRIBUTION_CLEARANCE"
+    }
+  ],
+  "unresolved_distribution_metadata": [],
+  "transitive_scope": "Direct optional/build/dev groups evaluated under current Windows Python3.10 environment with extra empty; inactive extra requirements excluded, bundled native libraries not automatically cleared.",
+  "cad_conda_declarations": [
+    {
+      "name": "cadquery",
+      "version": "2.8.0",
+      "build": "pyh5ded981_0",
+      "license": "Apache-2.0",
+      "license_family": null
+    },
+    {
+      "name": "numpy",
+      "version": "2.4.6",
+      "build": "py311h65cb7f3_0",
+      "license": "BSD-3-Clause",
+      "license_family": null
+    },
+    {
+      "name": "ocp",
+      "version": "7.9.3.1",
+      "build": "py311hd30ca1a_4",
+      "license": "Apache-2.0",
+      "license_family": null
+    },
+    {
+      "name": "python",
+      "version": "3.11.16",
+      "build": "hb12b558_2_cpython",
+      "license": "Python-2.0",
+      "license_family": null
+    },
+    {
+      "name": "scipy",
+      "version": "1.17.1",
+      "build": "py311h9c22a71_1",
+      "license": "BSD-3-Clause",
+      "license_family": null
+    },
+    {
+      "name": "tbb",
+      "version": "2023.1.0",
+      "build": "hdcfe883_0",
+      "license": "Apache-2.0",
+      "license_family": null
+    },
+    {
+      "name": "vtk",
+      "version": "9.6.1",
+      "build": "py311hcd2b73d_4",
+      "license": "BSD-3-Clause",
+      "license_family": null
+    },
+    {
+      "name": "vtk-base",
+      "version": "9.6.1",
+      "build": "py311h62f29b8_4",
+      "license": "BSD-3-Clause",
+      "license_family": null
+    }
+  ],
+  "cad_license_scope": "Selected local Conda declarations only; complete native/transitive redistribution review pending."
 }

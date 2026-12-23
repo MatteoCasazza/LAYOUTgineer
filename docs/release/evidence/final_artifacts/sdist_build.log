@@ -1,0 +1,9 @@
+Processing <TEMP>\layoutgineer_4f_final_bs2c3qwk\sdist\layoutgineer-0.1.0.dev0
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: layoutgineer
+  Building wheel for layoutgineer (pyproject.toml): started
+  Building wheel for layoutgineer (pyproject.toml): finished with status 'done'
+  Created wheel for layoutgineer: filename=layoutgineer-0.1.0.dev0-py3-none-any.whl size=1263428 sha256=033dcbee9eb2b17192a5a8356c1f080c3a16b2d656c191db4f643a6b82ccf058
+  Stored in directory: <TEMP>\pip-ephem-wheel-cache-hbxt8jzw\wheels\29\12\02\424fd4c94973afec850952b6985bd84c7a27c80d85f98873bc
+Successfully built layoutgineer

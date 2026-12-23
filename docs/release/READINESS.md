@@ -5,7 +5,7 @@ Technical preparation does not grant distribution rights. No remote, push, tag o
 | Gate | State |
 | --- | --- |
 | Approved Phase4E packaging/CLI/offline/native scope | GO within recorded boundaries |
-| Current phase final clone/build/example/test checks | See PHASE4F_REPORT.md and actual receipts |
+| Current phase final clone/build/example/test checks | GO: 682 main +10 base release checks; 2 skips /3 subtests; installed CLI and sdist payload checks |
 | Original assets/results/checkpoints excluded | Mandatory; no media copied |
 | Project/institution/source ownership and upstream obligations | NO-GO pending review |
 | Commit author/committer identity sharing consent | NO-GO pending explicit policy; values not reported |
@@ -19,3 +19,5 @@ Technical preparation does not grant distribution rights. No remote, push, tag o
 Full existing history was audited locally and is preserved. A file allowlist does not remove older blobs from a push. Do not rewrite history or assume a clean export is authorized. User approval for a concrete selected payload/history is the last publication step after rights/privacy gates are resolved.
 
 Future public GO also requires chosen project license, complete notices/asset permissions, participant/privacy policy, verified citation, supported environment matrix and accurate scientific reproducibility statement. See the root THIRD_PARTY_NOTICES.md and PHASE4F_REPORT.md for decisions.
+
+Technical artifact/source scope and exact remaining gates: [Phase4F report](PHASE4F_REPORT.md). Per-file membership is [SHARING_INVENTORY.json](SHARING_INVENTORY.json), with every entry conditional.
