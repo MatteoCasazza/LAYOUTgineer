@@ -71,7 +71,7 @@ def module_name(path):
     return path.removeprefix('src/').removesuffix('.py').replace('/','.')
 
 
-@pytest.mark.parametrize('row',[r for r in MODULE_MAP if r['kind']!='partial_extraction'],ids=lambda row:row['new'])
+@pytest.mark.parametrize('row',[r for r in MODULE_MAP if r['kind'] in ('relocated','preserved_owner_alias')],ids=lambda row:row['new'])
 def test_compatibility_paths_share_module_objects_and_patches(row,monkeypatch):
     old=importlib.import_module(module_name(row['old']));new=importlib.import_module(module_name(row['new']))
     assert old is new
@@ -86,7 +86,7 @@ def test_relocated_algorithm_and_benchmark_bodies_are_frozen(row):
     assert observed==BASELINE['modules'][row['old']]['definitions']
 
 
-@pytest.mark.parametrize('row',[r for r in MODULE_MAP if r['kind']=='partial_extraction'])
+@pytest.mark.parametrize('row',[r for r in MODULE_MAP if r['kind']=='pinned_definition_exports'])
 def test_transform_extraction_preserves_fk_and_each_original_body(row):
     combined=definition_hashes(ROOT/row['old']);moved=definition_hashes(ROOT/row['new'])
     combined.update(moved)
@@ -168,3 +168,12 @@ def test_current_identity_includes_canonical_implementation_files():
                     'benchmarks/industrial_kitting','benchmarks/dual_robot_assembly']:
         paths=list((ROOT/'src/thesis'/package).rglob('*.py'));assert paths
         for path in paths:assert value['runtime_sha256'][str(path)]==hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+
+def test_transform_api_preserves_pinned_owner_bytes_and_callable_identity():
+    from thesis.geometry import transforms
+    from thesis.kinematics import ur5e_kinematics as owner
+    expected=BASELINE['modules']['src/thesis/kinematics/ur5e_kinematics.py']['file_sha256']
+    assert hashlib.sha256(Path(owner.__file__).read_bytes()).hexdigest()==expected
+    for name in transforms.__all__:assert getattr(transforms,name) is getattr(owner,name)

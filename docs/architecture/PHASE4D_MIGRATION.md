@@ -78,3 +78,19 @@ new VLM golden fixture used candidate_metadata instead of the proposer metadata
 field; it failed on the frozen baseline before reaching relocated code. Only
 that NEW fixture was corrected. Raw failed and successful receipts are preserved.
 No algorithm, historical assertion, prompt, schema or provider setting changed.
+
+Group E corrects a genuine pin-compatibility regression found by the FULL isolated
+baseline (28 failed + 12 setup errors, all rooted in the changed literal UR5e
+kinematics hash). Restore that NEW-repository file byte-for-byte from 54c23e8;
+geometry.transforms becomes an explicit six-function export bridge. Keep old
+MODEL_PINS, historical manifests/readers and all existing assertions unchanged.
+This supersedes the physical transform extraction in Group C; no duplicate math
+implementation remains. Add a new exact-source-hash/callable-identity regression.
+The full failed attempt remains under outputs/phase4d/final_isolated. Current
+software identities still include new implementation/bridge files and remain
+distinct from historical campaign identities.
+
+Group E verification: 76 new architecture tests passed; the complete original
+offline baseline passed again (440 passed, 2 skipped, 3 subtests), with frozen
+UR5e model pins intact. Final isolated native and five-suite regression follow
+the correction, with failed attempts retained separately.
