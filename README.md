@@ -47,3 +47,9 @@ Native qualification: [Phase 4C.1 report](docs/qualification/PHASE4C1_REPORT.md)
 [Phase 4C.2 persistence proposal](docs/qualification/PHASE4C2_PLAN.md).
 The report preserves three incompatible historical scene assertions and an
 inconclusive P1 attempt; it does not claim complete campaign/hardware reproducibility.
+
+
+Persistence qualification: [Phase 4C.2 report](docs/qualification/PHASE4C2_REPORT.md),
+[format contracts](docs/qualification/PHASE4C2_FORMATS.md),
+[offline example](examples/offline_persistence.py), and
+[proposed Phase 4D](docs/qualification/PHASE4D_PLAN.md).

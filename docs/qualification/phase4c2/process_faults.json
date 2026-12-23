@@ -1,0 +1,48 @@
+{
+  "scope": "owned local NTFS process termination; no native/API/campaign",
+  "python": "3.10.20",
+  "tests": [
+    {
+      "implementation": "baseline_77829ee",
+      "stage": "after_fsync",
+      "cap_s": 15,
+      "passed": true,
+      "exit_code": 124,
+      "manifest_sha256": "dd5bd9926ee66fb517ac5a2617d13c198732f640705f5edc0438c9fe0b257d3e",
+      "orphan_temps": 1,
+      "wall_s": 0.17199999990407377
+    },
+    {
+      "implementation": "baseline_77829ee",
+      "stage": "after_replace",
+      "cap_s": 15,
+      "passed": true,
+      "exit_code": 124,
+      "manifest_sha256": "dae0388955e212f5b5d1bf7dc703f0f1816a80b25620f537668239a1824d5c4e",
+      "orphan_temps": 0,
+      "wall_s": 0.15600000007543713
+    },
+    {
+      "implementation": "current",
+      "stage": "after_fsync",
+      "cap_s": 15,
+      "passed": true,
+      "exit_code": 124,
+      "manifest_sha256": "dd5bd9926ee66fb517ac5a2617d13c198732f640705f5edc0438c9fe0b257d3e",
+      "orphan_temps": 1,
+      "wall_s": 0.1720000000204891
+    },
+    {
+      "implementation": "current",
+      "stage": "after_replace",
+      "cap_s": 15,
+      "passed": true,
+      "exit_code": 124,
+      "manifest_sha256": "dae0388955e212f5b5d1bf7dc703f0f1816a80b25620f537668239a1824d5c4e",
+      "orphan_temps": 0,
+      "wall_s": 0.17199999990407377
+    }
+  ],
+  "passed": true,
+  "power_failure_qualified": false
+}

@@ -1,0 +1,30 @@
+{
+  "schema": "phase4c2_qualification_evidence_v1",
+  "files": {
+    "isolation.json": {
+      "sha256": "aa97d7564cb50676f6c15ccafea15cac86b522c48db12ff3435bccea88b2c97d",
+      "bytes": 888
+    },
+    "native_reference_comparison.json": {
+      "sha256": "e62ef2b83602e1d3d2b777ad97b280b3fddf8b0a62ebaf9076f07c51ad2430bf",
+      "bytes": 537
+    },
+    "process_faults.json": {
+      "sha256": "c475c3d7359aba84f1e67f49eaae9e0d32af4350e58557fca616ee0af007a9cd",
+      "bytes": 1381
+    },
+    "regression_per_test.json": {
+      "sha256": "7ba63417d8ebb4a54dffc0ce4fcfe978df15b0d10e088973604d5567e8cc3226",
+      "bytes": 149299
+    },
+    "regression_summary.json": {
+      "sha256": "bd13356df81d8d224e58285b3f4e32c2287ee926e43ce5a46171c97656fe8360",
+      "bytes": 4598
+    },
+    "source_audit.json": {
+      "sha256": "0bc0aff1926f7824ad05afcc268049b70b8059542230ac0b48fc49a61a4af2e5",
+      "bytes": 364767
+    }
+  },
+  "note": "Hashes identify this qualified evidence set; no historical experiment manifest is modified."
+}

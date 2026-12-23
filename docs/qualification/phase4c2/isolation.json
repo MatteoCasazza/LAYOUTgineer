@@ -1,0 +1,35 @@
+{
+  "clone": "<ISOLATED_CHECKOUT>",
+  "source_commit": "35e5ccca30c9ea3ef61e7bb58b8942f6560e0d03",
+  "protected_count": 522,
+  "input_drift": [],
+  "working_directory": "C:\\Windows\\Temp",
+  "forbidden_roots": [
+    "<ACTIVE_REPO>",
+    "<ORIGINAL_THESIS>",
+    "<DOWNLOADS>"
+  ],
+  "results": [
+    {
+      "suite": "baseline",
+      "exit_code": 0,
+      "output": "<ISOLATED_CHECKOUT>\\outputs\\phase4c2\\final_baseline"
+    },
+    {
+      "suite": "resources",
+      "exit_code": 0,
+      "output": "<ISOLATED_CHECKOUT>\\outputs\\phase4c2\\final_resources"
+    },
+    {
+      "suite": "simulation",
+      "exit_code": 0,
+      "output": "<ISOLATED_CHECKOUT>\\outputs\\phase4c2\\final_simulation"
+    },
+    {
+      "suite": "persistence",
+      "exit_code": 0,
+      "output": "<ISOLATED_CHECKOUT>\\outputs\\phase4c2\\final_persistence"
+    }
+  ],
+  "native_reference_equal": true
+}

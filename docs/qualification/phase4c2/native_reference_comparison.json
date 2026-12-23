@@ -1,0 +1,17 @@
+{
+  "full_evaluation_equal": true,
+  "differing_keys": [],
+  "fixture_sha256": "39f7d64d5bd1924bf9b5e444a78989d0c0ab787963668294b928b5df75546e54",
+  "wall_s": 207.34299999999348,
+  "external_limit_s": 300.0,
+  "source_commit": "35e5ccca30c9ea3ef61e7bb58b8942f6560e0d03",
+  "historical_resume": false,
+  "new_campaign": false,
+  "metrics": {
+    "cycle_time_s": 28.449804744423595,
+    "workcell_area_m2": 0.37958308457696843,
+    "objective": 0.10744694361912022,
+    "T_hat": 0.3074852899161616,
+    "A_hat": -0.09259140267792114
+  }
+}
