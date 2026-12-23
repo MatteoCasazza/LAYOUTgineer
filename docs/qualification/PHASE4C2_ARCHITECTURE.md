@@ -149,3 +149,41 @@ after replacement (four successful checks). Before replace the old manifest
 survives and one owned temp remains; after replace the new manifest survives.
 This differs deliberately from caught-exception cleanup and proves no power-loss
 or filesystem crash guarantee. No orphan cleanup is performed automatically.
+
+## Offline example and execution
+
+`examples/offline_persistence.py` constructs a synthetic Random checkpoint,
+persists a pending fixture candidate, roundtrips JSON, validates the unchanged
+schema and verifies subsequent uniform/Gaussian/integer draws exactly. The
+checkpoint retains zero completed evaluations and budget 3, with null M/A/J.
+No candidate evaluator, provider, physics or historical campaign is invoked.
+Existing output directories are rejected. The example is an illustration of the
+existing codec/schema, not a new experiment or a validated robot layout.
+
+From PowerShell, with the qualified interpreter and an explicit checkout:
+
+```powershell
+$env:PYTHONPATH = Join-Path (Get-Location) 'src'
+python -B examples/offline_persistence.py outputs/my_new_offline_fixture
+```
+
+For guard-enforced execution from another working directory, use the new explicit
+`--suite persistence` in `tools/run_offline_baseline.py`, with the portable
+resource contract/config and forbidden original/Downloads roots as in the final
+report. This executes the example against a NEW pytest temporary directory.
+The unchanged historical selectors are available as `--suite baseline`,
+`resources`, `simulation`; `persistence-contracts` selects only already-qualified
+nodeids from the eight documented caller test files.
+
+`tools/qualification/run_persistence_faults.py` is a separate Windows supervisor:
+it terminates only its owned Job Object after explicit readiness markers. Four
+stdlib-only child fixtures compare baseline/current writers, with 15-second
+readiness caps. It never grants the general offline pytest guard child-process
+permission. All writes are confined to newly created fault directories; owned
+orphan temps are kept as evidence. Run with a NEW `--output` under
+`outputs/phase4c2`. Network and nested subprocess calls are denied in children.
+
+Group 3: 62 new tests passed, including explicit persistence-source pins and the
+offline example/output protection. The independent four real-process fault checks
+also passed. These checks do not qualify provider/physics retry or native boundary
+restoration; those remain protocol-specific and require their own gates.

@@ -139,3 +139,26 @@ def test_checkpoint_state_restore_does_not_spend_or_change_budget(tmp_path):
     assert applied==[p['state']] and engine.state==p['state']
     assert saved['consumed']==cost and target.read_bytes()==before
     assert result=={'actions':[],'operations':[]}
+
+
+def test_current_identity_explicitly_pins_extracted_sources():
+    class FixtureBackend:pass
+    ledger=SimpleNamespace(task=SimpleNamespace(limit=7),candidate=SimpleNamespace(limit=9))
+    value=v1.identity({},dict(input_sha256='fixture'),dict(sha256='fixture'),7,{},ledger,FixtureBackend)
+    files=list((v1.ROOT/'src/thesis/persistence').rglob('*.py'))
+    assert files and all(str(p) in value['runtime_sha256'] for p in files)
+    assert all(value['runtime_sha256'][str(p)]==v2.file_sha(p) for p in files)
+
+
+def test_offline_example_roundtrip_and_existing_output_protection(tmp_path):
+    import importlib.util
+    source=Path(__file__).resolve().parents[2]/'examples/offline_persistence.py'
+    spec=importlib.util.spec_from_file_location('offline_persistence_fixture',source)
+    example=importlib.util.module_from_spec(spec);spec.loader.exec_module(example)
+    output=tmp_path/'example';receipt=example.run(output)
+    assert receipt['next_draws_equal'] and receipt['restored_state_equal']
+    assert receipt['completed_evaluations']==0 and receipt['budget']==3
+    assert receipt['provider_calls']==receipt['native_calls']==0
+    before={p.name:p.read_bytes() for p in output.iterdir()}
+    with pytest.raises(FileExistsError):example.run(output)
+    assert {p.name:p.read_bytes() for p in output.iterdir()}==before
