@@ -15,3 +15,5 @@ artifacts/case2_compact_save_20261031/validated_source_bytes/*.txt binary
 /tests/** -text
 /docs/case2/evaluator_contract_v1.md -text
 /environment.yaml -text
+# Current build-support identity must be byte-stable across Git checkouts.
+/config/runtime_support.manifest.json -text
