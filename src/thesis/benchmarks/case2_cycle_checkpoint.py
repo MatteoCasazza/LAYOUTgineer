@@ -20,6 +20,7 @@ def identity(candidate, domain, profile, seed, policy, ledger, backend):
     files = [*Path(__file__).parent.glob('case2*.py'),
              ROOT/'src/thesis/evaluator/waypoint_motion_validator.py']
     files += list((ROOT/"src/thesis/simulation").rglob("*.py"))
+    files += list((ROOT/"src/thesis/persistence").rglob("*.py"))
     files += [ROOT/"src/thesis/proposers/rcp_resources.py",
               ROOT/"src/thesis/benchmarks/industrial_kitting_pybullet.py"]
     if backend is None:

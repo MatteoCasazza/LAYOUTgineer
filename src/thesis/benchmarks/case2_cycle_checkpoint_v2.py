@@ -21,24 +21,18 @@ RUNTIME_FIELDS=('queries','terminal_PLACE_witnesses','release_contact_audits',
                 'joint_target_generation','PLACE_refinements')
 identity=legacy.identity
 
+from thesis.persistence.serialization import canonical_json_bytes
+from thesis.persistence.integrity import file_sha256
+from thesis.persistence.atomic_io import atomic_bytes
+
 def _encode(value):
-    return json.dumps(value,sort_keys=True,separators=(',',':'),allow_nan=False).encode('utf-8')
+    return canonical_json_bytes(value)
 
 def file_sha(path):
-    digest=hashlib.sha256()
-    with Path(path).open('rb') as stream:
-        for block in iter(lambda:stream.read(1048576),b''):digest.update(block)
-    return digest.hexdigest()
+    return file_sha256(path)
 
 def _atomic(path,data,before_replace=None):
-    path=Path(path);path.parent.mkdir(parents=True,exist_ok=True);temporary=None
-    try:
-        with tempfile.NamedTemporaryFile(dir=path.parent,prefix=path.name+'.',suffix='.tmp',delete=False) as stream:
-            temporary=Path(stream.name);stream.write(data);stream.flush();os.fsync(stream.fileno())
-        if before_replace:before_replace()
-        os.replace(temporary,path)
-    finally:
-        if temporary is not None and temporary.exists():temporary.unlink()
+    return atomic_bytes(path,data,before_replace)
 
 def _object_path(path,ref):
     digest=ref.get('sha256','')

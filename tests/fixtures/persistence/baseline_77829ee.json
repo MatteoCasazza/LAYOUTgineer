@@ -1,0 +1,50 @@
+{
+  "baseline_commit": "77829ee",
+  "scope": "stdlib-only extracted function definitions, never a campaign or historical checkpoint",
+  "modules": {
+    "case1": {
+      "path": "scripts/industrial_kitting/run_industrial_kitting_experiment.py",
+      "file_sha256": "969e0f9bb92667903201fac0bdd2bfc61bfd6a6275d500308622c29f3207966f",
+      "functions": {
+        "atomic_write_json": "def atomic_write_json(output_path, payload):\n    \"\"\"Publish a complete JSON snapshot; failed writes preserve the old file.\"\"\"\n    temporary = None\n    try:\n        with tempfile.NamedTemporaryFile(\n            mode=\"w\", encoding=\"utf-8\", dir=output_path.parent,\n            prefix=f\".{output_path.name}.\", suffix=\".tmp\", delete=False,\n        ) as handle:\n            temporary = Path(handle.name)\n            json.dump(payload, handle, indent=2)\n            handle.flush()\n            os.fsync(handle.fileno())\n        os.replace(temporary, output_path)\n    finally:\n        if temporary is not None:\n            temporary.unlink(missing_ok=True)\n"
+      }
+    },
+    "boundary_v1": {
+      "path": "src/thesis/benchmarks/case2_cycle_checkpoint.py",
+      "file_sha256": "2272b9e6fcb4e01536b82b391ddfc36474ea997a3d6071ca41ce668c3bd2f415",
+      "functions": {
+        "write": "def write(path, payload):\n    path = Path(path)\n    path.parent.mkdir(parents=True, exist_ok=True)\n    envelope = {'schema':SCHEMA, 'payload':payload, 'sha256':fingerprint(payload)}\n    temporary = None\n    try:\n        with tempfile.NamedTemporaryFile(mode='w', encoding='utf-8', dir=path.parent,\n                                          prefix=path.name+'.', suffix='.tmp', delete=False) as stream:\n            temporary = Path(stream.name)\n            json.dump(envelope, stream, allow_nan=False, separators=(',',':'))\n            stream.write('\\n'); stream.flush(); os.fsync(stream.fileno())\n        os.replace(temporary, path)\n    finally:\n        if temporary is not None and temporary.exists(): temporary.unlink()\n"
+      }
+    },
+    "boundary_v2": {
+      "path": "src/thesis/benchmarks/case2_cycle_checkpoint_v2.py",
+      "file_sha256": "a1c0b5208ad8fbf4f44a2ba290ac49b0e9bf40354a6c947af09c09f7434012f0",
+      "functions": {
+        "_encode": "def _encode(value):\n    return json.dumps(value,sort_keys=True,separators=(',',':'),allow_nan=False).encode('utf-8')\n",
+        "file_sha": "def file_sha(path):\n    digest=hashlib.sha256()\n    with Path(path).open('rb') as stream:\n        for block in iter(lambda:stream.read(1048576),b''):digest.update(block)\n    return digest.hexdigest()\n",
+        "_atomic": "def _atomic(path,data,before_replace=None):\n    path=Path(path);path.parent.mkdir(parents=True,exist_ok=True);temporary=None\n    try:\n        with tempfile.NamedTemporaryFile(dir=path.parent,prefix=path.name+'.',suffix='.tmp',delete=False) as stream:\n            temporary=Path(stream.name);stream.write(data);stream.flush();os.fsync(stream.fileno())\n        if before_replace:before_replace()\n        os.replace(temporary,path)\n    finally:\n        if temporary is not None and temporary.exists():temporary.unlink()\n",
+        "_object_path": "def _object_path(path,ref):\n    digest=ref.get('sha256','')\n    if not re.fullmatch('[0-9a-f]{64}',digest):raise ValueError('evidence_digest_invalid')\n    root=Path(path).parent/'objects';target=root/(digest+'.json')\n    if root.is_symlink() or target.is_symlink():raise ValueError('evidence_symlink_forbidden')\n    return target\n",
+        "_verify": "def _verify(path,ref):\n    target=_object_path(path,ref)\n    if not target.is_file():raise ValueError('evidence_missing:'+ref['sha256'])\n    if target.stat().st_size!=ref['bytes'] or file_sha(target)!=ref['sha256']:\n        raise ValueError('evidence_integrity_mismatch:'+ref['sha256'])\n    return target\n",
+        "_put": "def _put(path,value):\n    data=_encode(value);digest=hashlib.sha256(data).hexdigest()\n    ref={'sha256':digest,'bytes':len(data)};target=_object_path(path,ref)\n    target.parent.mkdir(parents=True,exist_ok=True)\n    if target.exists():_verify(path,ref);return ref\n    temporary=None\n    try:\n        with tempfile.NamedTemporaryFile(dir=target.parent,suffix='.tmp',delete=False) as stream:\n            temporary=Path(stream.name);stream.write(data);stream.flush();os.fsync(stream.fileno())\n        # Atomic create-if-absent: never replace a published immutable object.\n        try:os.link(temporary,target)\n        except FileExistsError:_verify(path,ref)\n    finally:\n        if temporary is not None and temporary.exists():temporary.unlink()\n    return ref\n"
+      }
+    },
+    "journal": {
+      "path": "scripts/case2/journal_windows_v2.py",
+      "file_sha256": "31cf09cfe7a6c5c85b1d00222998f3fcf2b75b5aed7cf1efa43807880f3916ad",
+      "functions": {
+        "encode": "def encode(value):return json.dumps(value,sort_keys=True,separators=(',',':'),allow_nan=False).encode('utf-8')\r\n",
+        "digest": "def digest(value):return hashlib.sha256(encode(value)).hexdigest()\r\n",
+        "atomic_json": "def atomic_json(path,data,*,delays=DELAYS,sleep=time.sleep,on_retry=None):\r\n    \"\"\"Serialize/fsync once; retry ONLY os.replace's Windows 5/32/33.\r\n\r\n    ACL denial also returns 5: the fixed finite bound makes it fail visibly.\r\n    Opening, writing, fsync, serialization and unrelated errors never retry.\r\n    \"\"\"\r\n    path=Path(path);raw=encode(data)+b'\\n';temporary=None\r\n    try:\r\n        with tempfile.NamedTemporaryFile(dir=path.parent,prefix=path.name+'.',suffix='.tmp',delete=False) as stream:\r\n            temporary=Path(stream.name);stream.write(raw);stream.flush();os.fsync(stream.fileno())\r\n        for attempt in range(len(delays)+1):\r\n            try:os.replace(temporary,path);return\r\n            except OSError as exc:\r\n                if os.name!='nt' or getattr(exc,'winerror',None) not in ACCESS_CONFLICTS or attempt==len(delays):raise\r\n                if on_retry:on_retry(attempt+1,exc)\r\n                sleep(delays[attempt])\r\n    finally:\r\n        if temporary is not None and temporary.exists():temporary.unlink()\r\n",
+        "read_status": "def read_status(path,*,delays=DELAYS,sleep=time.sleep):\r\n    \"\"\"Optional monitor reader: bounded sharing-conflict retries, strict JSON.\"\"\"\r\n    for attempt in range(len(delays)+1):\r\n        try:raw=Path(path).read_bytes()\r\n        except OSError as exc:\r\n            if os.name!='nt' or getattr(exc,'winerror',None) not in ACCESS_CONFLICTS or attempt==len(delays):raise\r\n            sleep(delays[attempt]);continue\r\n        return json.loads(raw)\r\n"
+      }
+    },
+    "rng": {
+      "path": "src/thesis/optimization/random_checkpoint.py",
+      "file_sha256": "e24121016d5dc6646f23a8ade21c791784d1f56e6c8b787a644477ded3dfca0a",
+      "functions": {
+        "encode_rng": "def encode_rng(rng):\n    version, internal, gaussian = rng.getstate()\n    return {\"version\": version, \"internal\": list(internal), \"gaussian\": gaussian}\n",
+        "restore_rng": "def restore_rng(state):\n    rng = random.Random()\n    rng.setstate((state[\"version\"], tuple(state[\"internal\"]), state[\"gaussian\"]))\n    return rng\n"
+      }
+    }
+  }
+}

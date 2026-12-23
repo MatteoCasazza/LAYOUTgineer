@@ -22,36 +22,18 @@ ACCESS_CONFLICTS=frozenset((5,32,33))
 ZERO='0'*64
 SCHEMA='case2_durable_journal_intent_v2'
 
-def encode(value):return json.dumps(value,sort_keys=True,separators=(',',':'),allow_nan=False).encode('utf-8')
+from thesis.persistence.serialization import canonical_json_bytes
+from thesis.persistence.atomic_io import atomic_json_windows_v2, read_json_windows_v2
+
+def encode(value):
+    return canonical_json_bytes(value)
 def digest(value):return hashlib.sha256(encode(value)).hexdigest()
 
 def atomic_json(path,data,*,delays=DELAYS,sleep=time.sleep,on_retry=None):
-    """Serialize/fsync once; retry ONLY os.replace's Windows 5/32/33.
-
-    ACL denial also returns 5: the fixed finite bound makes it fail visibly.
-    Opening, writing, fsync, serialization and unrelated errors never retry.
-    """
-    path=Path(path);raw=encode(data)+b'\n';temporary=None
-    try:
-        with tempfile.NamedTemporaryFile(dir=path.parent,prefix=path.name+'.',suffix='.tmp',delete=False) as stream:
-            temporary=Path(stream.name);stream.write(raw);stream.flush();os.fsync(stream.fileno())
-        for attempt in range(len(delays)+1):
-            try:os.replace(temporary,path);return
-            except OSError as exc:
-                if os.name!='nt' or getattr(exc,'winerror',None) not in ACCESS_CONFLICTS or attempt==len(delays):raise
-                if on_retry:on_retry(attempt+1,exc)
-                sleep(delays[attempt])
-    finally:
-        if temporary is not None and temporary.exists():temporary.unlink()
+    return atomic_json_windows_v2(path,data,delays=delays,sleep=sleep,on_retry=on_retry)
 
 def read_status(path,*,delays=DELAYS,sleep=time.sleep):
-    """Optional monitor reader: bounded sharing-conflict retries, strict JSON."""
-    for attempt in range(len(delays)+1):
-        try:raw=Path(path).read_bytes()
-        except OSError as exc:
-            if os.name!='nt' or getattr(exc,'winerror',None) not in ACCESS_CONFLICTS or attempt==len(delays):raise
-            sleep(delays[attempt]);continue
-        return json.loads(raw)
+    return read_json_windows_v2(path,delays=delays,sleep=sleep)
 
 class Journal(LegacyJournal):
     def __init__(self,directory,*,fault=None,delays=DELAYS,sleep=time.sleep,on_retry=None):

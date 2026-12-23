@@ -6,20 +6,19 @@ import random
 import sys
 
 
+from thesis.persistence.serialization import encode_rng as _encode_rng, restore_rng as _restore_rng
+
 def python_compatibility():
     return {"implementation": platform.python_implementation(),
             "version": list(sys.version_info[:3])}
 
 
 def encode_rng(rng):
-    version, internal, gaussian = rng.getstate()
-    return {"version": version, "internal": list(internal), "gaussian": gaussian}
+    return _encode_rng(rng)
 
 
 def restore_rng(state):
-    rng = random.Random()
-    rng.setstate((state["version"], tuple(state["internal"]), state["gaussian"]))
-    return rng
+    return _restore_rng(state)
 
 
 def best_from_records(records):

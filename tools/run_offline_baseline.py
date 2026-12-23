@@ -43,7 +43,7 @@ def main(argv=None):
     parser.add_argument("--output", type=Path)
     parser.add_argument("--working-directory", type=Path)
     parser.add_argument("--forbid-root", type=Path, action="append", default=[])
-    parser.add_argument("--suite", choices=["baseline", "resources", "simulation"], default="baseline")
+    parser.add_argument("--suite", choices=["baseline", "resources", "simulation", "persistence", "persistence-contracts"], default="baseline")
     parser.add_argument("--resource-config", type=Path)
     parser.add_argument("--resource-contract", choices=["legacy_v1", "fanuc_resources_v1"], default="legacy_v1")
     args = parser.parse_args(argv)
@@ -53,6 +53,16 @@ def main(argv=None):
                  json.loads((ROOT / "docs/migration/offline_nodeids.json").read_text("utf-8"))["nodeids"])
     if args.suite == "simulation":
         selectors = ["tests/migration/test_rcp_resources.py", "tests/migration/test_extracted_helpers.py"]
+    if args.suite == "persistence":
+        selectors = ["tests/migration/test_persistence_primitives.py"]
+    if args.suite == "persistence-contracts":
+        files = {"tests/test_random_resume.py", "tests/test_vlm_resume.py",
+                 "tests/test_case2_checkpoint_v2.py", "tests/test_case2_cycle_portfolio_resume.py",
+                 "tests/test_industrial_kitting_runner.py", "tests/test_case2_pilot_v1.py",
+                 "tests/test_wf20_compact_projection_v2.py", "tests/test_wf20_compact_storage_v1.py"}
+        selectors = [node for node in selectors if node.split("::")[0] in files]
+        if not selectors:
+            parser.error("The recorded persistence contract selection is empty")
     output = args.output.resolve() if args.output else ROOT / "outputs" / (
         "offline_" + datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%dT%H%M%S%fZ"))
     cwd = args.working_directory.resolve() if args.working_directory else ROOT
