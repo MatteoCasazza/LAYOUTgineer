@@ -1,0 +1,23 @@
+{
+  "main": {
+    "python": "3.10.20",
+    "distributions": {
+      "numpy": "2.2.6",
+      "scipy": "1.15.3",
+      "pybullet": "3.2.5",
+      "pytest": "9.1.1",
+      "pillow": "12.2.0",
+      "google-genai": "1.74.0",
+      "pydantic": "2.13.3"
+    }
+  },
+  "cad_native_observed": {
+    "python": "3.11.16",
+    "cadquery": "2.8.0",
+    "OCP": "7.9.3.1",
+    "numpy": "2.4.6"
+  },
+  "platform": "Windows x86_64; same installed qualified Conda environments",
+  "installations_or_updates": false,
+  "portable_across_OS_or_fresh_environment": false
+}

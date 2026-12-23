@@ -1,0 +1,347 @@
+{
+  "operation_completed": false,
+  "outcome": "path_search_exhausted",
+  "reason": "task_max_wall_time_s",
+  "budgets": {
+    "task": {
+      "max_ik_trials": 156,
+      "max_trials_per_endpoint": 26,
+      "max_cad_verifications": 32,
+      "max_segments": 512,
+      "max_samples": 2000,
+      "max_wall_time_s": 30.0,
+      "progress_every_samples": 32
+    },
+    "candidate": {
+      "max_wall_time_s": 240.0,
+      "max_ik_trials": 1092,
+      "max_segments": 3584,
+      "max_samples": 14000,
+      "max_cad_verifications": 224
+    }
+  },
+  "ledger": {
+    "samples": 626,
+    "segments": 28,
+    "ik_trials": 26,
+    "cad_verifications": 0,
+    "wall_time_s": 32.40395619999617
+  },
+  "state": {
+    "schema": "case2_persistent_state_v2",
+    "time_s": 0.0,
+    "robots": {
+      "UR5e": {
+        "joints_rad": [
+          0.0,
+          -1.57,
+          1.57,
+          -1.57,
+          -1.57,
+          0.0
+        ],
+        "tool_closed": false,
+        "holding": null,
+        "stage": "HOME_start"
+      },
+      "Fanuc": {
+        "joints_rad": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "tool_closed": false,
+        "holding": null,
+        "stage": "HOME_start"
+      }
+    },
+    "parts": {
+      "P0": {
+        "phase": "released",
+        "world_transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.16
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.77
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "holder": null,
+        "attachment": null
+      },
+      "P1": {
+        "phase": "source",
+        "world_transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            -0.4
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            -0.09
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.752
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "holder": null,
+        "attachment": null
+      },
+      "P2": {
+        "phase": "source",
+        "world_transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            -0.22
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            -0.22
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.7533999999761581
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "holder": null,
+        "attachment": null
+      },
+      "P3": {
+        "phase": "source",
+        "world_transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            -0.03
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            -0.22
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.753
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "holder": null,
+        "attachment": null
+      },
+      "P4": {
+        "phase": "source",
+        "world_transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.17
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            -0.22
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.752
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "holder": null,
+        "attachment": null
+      },
+      "P5": {
+        "phase": "source",
+        "world_transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.39
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            -0.18
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.752
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "holder": null,
+        "attachment": null
+      },
+      "P6": {
+        "phase": "source",
+        "world_transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.4
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.015
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.783
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "holder": null,
+        "attachment": null
+      },
+      "P7": {
+        "phase": "source",
+        "world_transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            -0.4
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.18
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.7995
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "holder": null,
+        "attachment": null
+      }
+    },
+    "inventory": {
+      "P0": "installed_goal",
+      "P1": "source",
+      "P2": "source",
+      "P3": "source",
+      "P4": "source",
+      "P5": "source",
+      "P6": "source",
+      "P7": "source"
+    }
+  },
+  "inventory_commits": [],
+  "connections": [
+    {
+      "task": "P1",
+      "from": "HOME_start",
+      "to": "pre_grasp",
+      "status": null,
+      "search_status": "path_search_exhausted",
+      "search_reason": "task_max_wall_time_s"
+    }
+  ],
+  "events": [],
+  "query_count": 626,
+  "CAD": {
+    "requests": 0,
+    "cache_hits": 0,
+    "CAD_verifications": 0,
+    "CAD_wall_time_s": 0.0,
+    "worker_metadata": null,
+    "cache_key": "moving/static identities and exact float64 bytes of BOTH world matrices; no rounding"
+  },
+  "M": null,
+  "A": null,
+  "J": null,
+  "scope": "One fresh P1 attempt, not a campaign/full cycle/resume. Compact diagnostic; no independently replayable trajectory artifact asserted."
+}

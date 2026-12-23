@@ -1,0 +1,139 @@
+{
+  "python": "3.11.16",
+  "cadquery": "2.8.0",
+  "OCP": "7.9.3.1",
+  "numpy": "2.4.6",
+  "part": "P1",
+  "source_sha256": {
+    "assets\\case2\\electronic_control_box\\v2_1_1\\design_manifest.json": "6209196e8ed0d6448aa38d79de1c4e1197e27ef3ea553491df58f74fe87d55a4",
+    "assets\\case2\\electronic_control_box\\v2_1_1\\validation_report.json": "ecfcde831ec3bd911c2e859eaf0d595c20f200e8ee3c68c33414925cb2fcf74c",
+    "assets\\case2\\electronic_control_box\\v2_1_1\\STEP\\P0_lower_enclosure.step": "289bbeb5b46c072bed791a2823c524e973a61557a6b113003bf02181c92d2185",
+    "assets\\case2\\electronic_control_box\\v2_1_1\\STEP\\P1_pcb_mounting_tray.step": "eb95af1a0b01706b4dd0c99520ffb3488823c2b08929f69c44564b05d1009955",
+    "assets\\case2\\electronic_control_box\\v2_1_1\\STEP\\P2_pcb_dummy.step": "08251f30c0a83fb54f52c87bf4ed8ff87284652cf7b8276f7c8edb807c49d88d",
+    "assets\\case2\\electronic_control_box\\v2_1_1\\STEP\\P3_terminal_block_A.step": "a154ed0196213fb2192e8ca5cd760f201115231ccdffd9f24e7f9a3f799c076a",
+    "assets\\case2\\electronic_control_box\\v2_1_1\\STEP\\P4_power_mounting_tray.step": "bfd07e34077151a5cdb82301919f2d807562448f717014bd78dca6e4b5ab21f4",
+    "assets\\case2\\electronic_control_box\\v2_1_1\\STEP\\P5_power_module.step": "271613ba4fe7c0861e4c01880faafe956657fc3d3900f713ee7ff362909d72d0",
+    "assets\\case2\\electronic_control_box\\v2_1_1\\STEP\\P6_terminal_block_B.step": "353a79fb4b11a6d13a6ae03be80ca7fec221734d68fbbac248523dea31591e0a",
+    "assets\\case2\\electronic_control_box\\v2_1_1\\STEP\\P7_ventilated_lid.step": "a9f3eccf67c92165a70c26d40c32684e924fda6b67c92579233cb111c61963ff"
+  },
+  "source_volume_mm3": 55001.2494446402,
+  "manifest_volume_mm3": 55001.2494446402,
+  "volume_difference_mm3": 0.0,
+  "self_common": {
+    "reliable": true,
+    "intersection_volume_mm3": 55001.2494446402,
+    "forward": {
+      "reliable": true,
+      "intersection_volume_mm3": 55001.2494446402,
+      "common_valid": true,
+      "common_solid_count": 1,
+      "IsDone": true,
+      "kernel_fuzzy_value_mm": 1e-07
+    },
+    "reverse": {
+      "reliable": true,
+      "intersection_volume_mm3": 55001.2494446402,
+      "common_valid": true,
+      "common_solid_count": 1,
+      "IsDone": true,
+      "kernel_fuzzy_value_mm": 1e-07
+    },
+    "moving_AABB_mm": [
+      [
+        -52.5,
+        -65.0,
+        0.0
+      ],
+      [
+        52.5,
+        65.0,
+        7.2
+      ]
+    ],
+    "obstacle_AABB_mm": [
+      [
+        -52.5,
+        -65.0,
+        0.0
+      ],
+      [
+        52.5,
+        65.0,
+        7.2
+      ]
+    ],
+    "classification": "CAD_volumetric_collision"
+  },
+  "separated_common": {
+    "reliable": true,
+    "intersection_volume_mm3": 0.0,
+    "forward": {
+      "reliable": true,
+      "intersection_volume_mm3": 0.0,
+      "common_valid": true,
+      "common_solid_count": 0,
+      "IsDone": true,
+      "kernel_fuzzy_value_mm": 1e-07
+    },
+    "reverse": {
+      "reliable": true,
+      "intersection_volume_mm3": 0.0,
+      "common_valid": true,
+      "common_solid_count": 0,
+      "IsDone": true,
+      "kernel_fuzzy_value_mm": 1e-07
+    },
+    "moving_AABB_mm": [
+      [
+        -52.5,
+        -65.0,
+        0.0
+      ],
+      [
+        52.5,
+        65.0,
+        7.2
+      ]
+    ],
+    "obstacle_AABB_mm": [
+      [
+        152.5,
+        -65.0,
+        0.0
+      ],
+      [
+        257.5,
+        65.0,
+        7.2
+      ]
+    ],
+    "classification": "no_CAD_volumetric_intersection"
+  },
+  "separation_transform_mm": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      205.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "units": "Original STEP mm, unchanged move_step rigid transform; no fuzzy override"
+}

@@ -12,9 +12,10 @@ There were zero inventory commits and zero CAD requests in this attempt. All
 M/A/J fields remain null. The partial logical clock is not makespan.
 
 The technical test passed its state/cleanup invariants; this MUST NOT be reported
-as a successful P1 assembly. The cooperative internal clock reported about32.4s
-including cleanup; external process wall was35.969s, below the unchanged300s cap.
-No budget was increased or reduced to force success. Any extension needs a
+as a successful P1 assembly. The cooperative internal clock reported about 32.4s
+including cleanup; external process wall was 35.969s, below the unchanged 300s cap.
+These are the existing API defaults, not a declaration of a historical campaign budget.
+No campaign protocol budget was rewritten, increased or reduced to force success. Any extension needs a
 separate approved technical protocol/budget, not a reinterpretation of this run.
 
 The compact diagnostic is not an independently replayable trajectory artifact or

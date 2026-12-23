@@ -1,0 +1,85 @@
+{
+  "expected_object_ids": [
+    "component_A",
+    "component_B",
+    "component_C",
+    "table",
+    "tray"
+  ],
+  "actual_object_ids": [
+    "component_A",
+    "component_B",
+    "component_C",
+    "table",
+    "tray"
+  ],
+  "body_count": 6,
+  "positions": {
+    "table": {
+      "expected": [
+        0.0,
+        0.0,
+        0.725
+      ],
+      "actual": [
+        0.0,
+        0.0,
+        0.725
+      ],
+      "exact_equal": true
+    },
+    "tray": {
+      "expected": [
+        0.0,
+        0.28,
+        0.76
+      ],
+      "actual": [
+        0.0,
+        0.28,
+        0.76
+      ],
+      "exact_equal": true
+    },
+    "component_A": {
+      "expected": [
+        -0.35,
+        0.05,
+        0.759
+      ],
+      "actual": [
+        -0.35,
+        0.05,
+        0.759
+      ],
+      "exact_equal": true
+    },
+    "component_B": {
+      "expected": [
+        0.0,
+        0.05,
+        0.7535
+      ],
+      "actual": [
+        0.0,
+        0.05,
+        0.7535
+      ],
+      "exact_equal": true
+    },
+    "component_C": {
+      "expected": [
+        0.35,
+        0.05,
+        0.7640985555648804
+      ],
+      "actual": [
+        0.35,
+        0.05,
+        0.7640985555648804
+      ],
+      "exact_equal": true
+    }
+  },
+  "scope": "Authoritative current scene; the three historical nine-body/station assertions remain unchanged and failed"
+}

@@ -1,0 +1,151 @@
+{
+  "exit_status": 0,
+  "tests": [
+    {
+      "nodeid": "tests/migration/test_rcp_resources.py::test_scientific_profile_matches_frozen_reference",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.22572570003103465,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_rcp_resources.py::test_relocation_preserves_entire_profile_and_hash_without_global_patch",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.2332958000479266,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_rcp_resources.py::test_corrupt_external_model_is_not_substituted",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.06872960005421191,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_rcp_resources.py::test_missing_external_model_fails_explicitly",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.04629809991456568,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_rcp_resources.py::test_default_legacy_contract_and_source_bytes_remain_unchanged",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0008677999721840024,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_rcp_resources.py::test_unknown_contract_fails_closed",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.05722000007517636,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_rcp_resources.py::test_runner_hash_contract_is_explicit_and_location_independent",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.37959939998108894,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_extracted_helpers.py::test_extracted_bodies_match_recorded_ast_and_explicit_exceptions",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.2281213999958709,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_extracted_helpers.py::test_backend_private_home_globals_are_independent",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.013262999942526221,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_extracted_helpers.py::test_existing_contact_threshold_is_exact[0.0-nominal_touch]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0003559000324457884,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_extracted_helpers.py::test_existing_contact_threshold_is_exact[1e-07-nominal_touch]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0003709000302478671,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_extracted_helpers.py::test_existing_contact_threshold_is_exact[1.00001e-07-unexpected_penetration]",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002536000683903694,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_extracted_helpers.py::test_parent_child_and_structural_pairs_preserve_existing_scope",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.00022740010172128677,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_extracted_helpers.py::test_query_results_keep_measured_distances_and_nulls",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002470000181347132,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_extracted_helpers.py::test_boolean_audit_both_orders_without_loading_CAD",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0002543000737205148,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_extracted_helpers.py::test_CAD_file_identity_and_private_compatibility_exports",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.0400672999676317,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_extracted_helpers.py::test_compatibility_release_and_lip_are_library_functions",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.008173800073564053,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_extracted_helpers.py::test_simulation_resource_boundaries_validate_external_bytes",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.1829563999781385,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_extracted_helpers.py::test_robot_loader_changes_only_location_with_same_byte_model",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.18972050002776086,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/migration/test_extracted_helpers.py::test_VLM_RCP_block_uses_explicit_context_without_calling_provider",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 0.02607599995099008,
+      "reason": null
+    }
+  ],
+  "guard_events": [],
+  "network_allowed": false,
+  "physics_allowed": false,
+  "subprocess_allowed": false,
+  "code_modified_for_pass": false,
+  "removed_forbidden_import_paths": 1
+}

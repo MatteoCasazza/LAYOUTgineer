@@ -40,3 +40,10 @@ Phase 4B: [simulation architecture and RCP resource contracts](docs/simulation/P
 For explicitly portable offline development, use `--resource-contract fanuc_resources_v1`
 and an explicit `--resource-config` with the offline runner. Legacy remains the
 unchanged lookup default; no historical resume compatibility is implied.
+
+
+Native qualification: [Phase 4C.1 report](docs/qualification/PHASE4C1_REPORT.md),
+[bounded test controller](tools/qualification/README.md), and
+[Phase 4C.2 persistence proposal](docs/qualification/PHASE4C2_PLAN.md).
+The report preserves three incompatible historical scene assertions and an
+inconclusive P1 attempt; it does not claim complete campaign/hardware reproducibility.

@@ -1,0 +1,127 @@
+{
+  "metric_comparison": {
+    "in_domain": {
+      "reference": true,
+      "actual": true,
+      "exact_equal": true
+    },
+    "motion_feasible": {
+      "reference": true,
+      "actual": true,
+      "exact_equal": true
+    },
+    "cycle_time_s": {
+      "reference": 28.449804744423595,
+      "actual": 28.449804744423595,
+      "exact_equal": true,
+      "difference": 0.0
+    },
+    "workcell_area_m2": {
+      "reference": 0.37958308457696843,
+      "actual": 0.37958308457696843,
+      "exact_equal": true,
+      "difference": 0.0
+    },
+    "objective": {
+      "reference": 0.10744694361912022,
+      "actual": 0.10744694361912022,
+      "exact_equal": true,
+      "difference": 0.0
+    },
+    "T_hat": {
+      "reference": 0.3074852899161616,
+      "actual": 0.3074852899161616,
+      "exact_equal": true,
+      "difference": 0.0
+    },
+    "A_hat": {
+      "reference": -0.09259140267792114,
+      "actual": -0.09259140267792114,
+      "exact_equal": true,
+      "difference": 0.0
+    },
+    "task_count": {
+      "reference": 3,
+      "actual": 3,
+      "exact_equal": true,
+      "difference": 0
+    }
+  },
+  "detailed_comparison": {
+    "waypoint_results": {
+      "exact_deep_equal": true,
+      "difference_count": 0,
+      "difference_locations": []
+    },
+    "segment_results": {
+      "exact_deep_equal": true,
+      "difference_count": 0,
+      "difference_locations": []
+    },
+    "manipulability_metrics": {
+      "exact_deep_equal": true,
+      "difference_count": 0,
+      "difference_locations": []
+    },
+    "cycle_time_model": {
+      "exact_deep_equal": true,
+      "difference_count": 0,
+      "difference_locations": []
+    },
+    "task_cycle_time_s": {
+      "exact_deep_equal": true,
+      "difference_count": 0,
+      "difference_locations": []
+    },
+    "workcell_bbox": {
+      "exact_deep_equal": true,
+      "difference_count": 0,
+      "difference_locations": []
+    }
+  },
+  "stale_test_regression_attribution": {
+    "src/thesis/benchmarks/industrial_kitting_scene.py": {
+      "unchanged_since_phase3a": true,
+      "sha256": "6bb353e6b92068ccebc13b0e22aa86825b6d9b021e52398354c41f9dc95c0d9c"
+    },
+    "src/thesis/benchmarks/industrial_kitting_pybullet.py": {
+      "unchanged_since_phase3a": true,
+      "sha256": "111d368f0331cea3cc6efa83896c9211e4853ea2d34e1274d481b63bff6061ce"
+    },
+    "tests/test_industrial_kitting_pybullet.py": {
+      "unchanged_since_phase3a": true,
+      "sha256": "393c6801d2fbfede38366fbc0efadf707d5db582c228543040dc4b3eeea7c31c"
+    }
+  },
+  "producing_revision_of_frozen_result_not_proven_by_result_alone": true,
+  "entire_evaluation_deep_equal": true,
+  "fixture_sha256": "39f7d64d5bd1924bf9b5e444a78989d0c0ab787963668294b928b5df75546e54",
+  "candidate": {
+    "robot": {
+      "x": -0.34336314973669085,
+      "y": 0.034751105292809795,
+      "yaw": -1.2616012828314895
+    },
+    "station_A": {
+      "x": -0.04127609311172831,
+      "y": -0.045713262136528945,
+      "yaw": -2.153376685879965
+    },
+    "station_B": {
+      "x": 0.033589854947827985,
+      "y": -0.2572323942001448,
+      "yaw": -2.6678610564307994
+    },
+    "station_C": {
+      "x": -0.3210864187935723,
+      "y": -0.233653981078663,
+      "yaw": -0.8030971334538299
+    },
+    "tray": {
+      "x": 0.23097590605451113,
+      "y": -0.14319034443461423,
+      "yaw": -1.2429141096969438
+    }
+  },
+  "scope": "One fixed saved candidate, no optimizer or campaign reproduction"
+}

@@ -1,0 +1,19 @@
+{
+  "library_baseline": "9037dc0",
+  "qualification_test_tools_commits": [
+    "bab232b",
+    "b87fb39"
+  ],
+  "selected_native_pytest_outcomes": {
+    "failed": 3,
+    "passed": 10
+  },
+  "standalone_CAD_primitive_qualified": true,
+  "P1_installation_qualified": false,
+  "native_child_wall_s": 353.96999999985565,
+  "native_external_timeouts": 0,
+  "scientific_library_changed": false,
+  "old_test_assertions_changed": false,
+  "final_original_import_paths_checked": 480,
+  "scope": "Technical subsystem qualification; not complete reproducibility"
+}

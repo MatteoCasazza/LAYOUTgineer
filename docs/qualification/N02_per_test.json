@@ -1,0 +1,25 @@
+{
+  "exit_status": 0,
+  "tests": [
+    {
+      "nodeid": "tests/test_industrial_kitting_sequence_validator.py::TestIndustrialKittingSequenceValidator::test_all_twenty_seven_6d_waypoints_have_analytical_ik",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 1.0556719000451267,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/test_industrial_kitting_sequence_validator.py::TestIndustrialKittingSequenceValidator::test_all_6d_waypoints_have_collision_free_endpoint_branch",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 41.56956159998663,
+      "reason": null
+    }
+  ],
+  "guard_events": [
+    {
+      "kind": "network",
+      "event": "socket.bind"
+    }
+  ]
+}

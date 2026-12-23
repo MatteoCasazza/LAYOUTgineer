@@ -1,0 +1,301 @@
+{
+  "smoke_software": {
+    "pybullet": "3.2.5",
+    "pybullet_api": 202010061,
+    "numpy": "2.2.6"
+  },
+  "smoke_results": [
+    {
+      "robot": "UR5e",
+      "task": "P3",
+      "endpoint": "grasp",
+      "status": "collision_free_solution_found",
+      "FK_valid_solution_count": 8,
+      "selected_solution_residual": {
+        "position_error_m": 2.911920623506477e-08,
+        "orientation_error_rad": 0.0
+      }
+    },
+    {
+      "robot": "UR5e",
+      "task": "P3",
+      "endpoint": "place",
+      "status": "collision_free_solution_found",
+      "FK_valid_solution_count": 4,
+      "selected_solution_residual": {
+        "position_error_m": 1.6406871166987706e-08,
+        "orientation_error_rad": 0.0
+      }
+    },
+    {
+      "robot": "Fanuc",
+      "task": "P1",
+      "endpoint": "grasp",
+      "status": "collision_free_solution_found",
+      "FK_valid_solution_count": 1,
+      "selected_solution_residual": {
+        "position_error_m": 1.863214882298e-08,
+        "orientation_error_rad": 0.0
+      }
+    },
+    {
+      "robot": "Fanuc",
+      "task": "P1",
+      "endpoint": "place",
+      "status": "collision_free_solution_found",
+      "FK_valid_solution_count": 1,
+      "selected_solution_residual": {
+        "position_error_m": 5.792393953472916e-09,
+        "orientation_error_rad": 5.16191365590357e-08
+      }
+    }
+  ],
+  "cleanup": {
+    "temporary_directory_removed": true,
+    "clients_disconnected": true
+  },
+  "robot_mapping": {
+    "UR5e": {
+      "tcp_name": "robotiq_hande_end",
+      "tcp_index": 13,
+      "joint_indices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "joint_names": [
+        "shoulder_pan_joint",
+        "shoulder_lift_joint",
+        "elbow_joint",
+        "wrist_1_joint",
+        "wrist_2_joint",
+        "wrist_3_joint"
+      ],
+      "joint_limits_rad": [
+        [
+          -6.28318530718,
+          6.28318530718
+        ],
+        [
+          -6.28318530718,
+          6.28318530718
+        ],
+        [
+          -3.14159265359,
+          3.14159265359
+        ],
+        [
+          -6.28318530718,
+          6.28318530718
+        ],
+        [
+          -6.28318530718,
+          6.28318530718
+        ],
+        [
+          -6.28318530718,
+          6.28318530718
+        ]
+      ],
+      "home_joints_rad": [
+        0.0,
+        -1.57,
+        1.57,
+        -1.57,
+        -1.57,
+        0.0
+      ],
+      "T_world_base": [
+        [
+          0.7399401138373435,
+          -0.67267274951077,
+          0.0,
+          -0.55
+        ],
+        [
+          0.67267274951077,
+          0.7399401138373435,
+          0.0,
+          -0.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.75
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "home_TCP_world": [
+        [
+          0.6726720768939811,
+          -0.7399398702356865,
+          -0.001124901210502409,
+          -0.2761257588863373
+        ],
+        [
+          -0.739940296801836,
+          -0.6726725461168941,
+          5.356701825507651e-05,
+          -0.06965165585279465
+        ],
+        [
+          -0.0007963265339352059,
+          0.0007963266981492373,
+          -0.9999993658637192,
+          1.0814204216003418
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "mapping_fk_residual": {
+        "position_error_m": 2.834103743176352e-08,
+        "orientation_error_rad": 2.9802322387695312e-08
+      }
+    },
+    "Fanuc": {
+      "tcp_name": "vacuum_tcp",
+      "tcp_index": 10,
+      "joint_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "joint_names": [
+        "J1",
+        "J2",
+        "J3",
+        "J4",
+        "J5",
+        "J6"
+      ],
+      "joint_limits_rad": [
+        [
+          -3.13984732434,
+          3.13984732434
+        ],
+        [
+          -3.13984732434,
+          3.13984732434
+        ],
+        [
+          -4.71238898038,
+          4.71238898038
+        ],
+        [
+          -3.31612557879,
+          3.31612557879
+        ],
+        [
+          -3.13984732434,
+          3.13984732434
+        ],
+        [
+          -3.92699081699,
+          3.92699081699
+        ]
+      ],
+      "home_joints_rad": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "T_world_base": [
+        [
+          -0.7399403468580055,
+          -0.6726724931879219,
+          0.0,
+          0.55
+        ],
+        [
+          0.6726724931879219,
+          -0.7399403468580055,
+          0.0,
+          -0.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.75
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "home_TCP_world": [
+        [
+          1.5724516222448415e-07,
+          0.6726724751571405,
+          -0.7399403632495942,
+          0.07374740391969681
+        ],
+        [
+          -6.079202180542254e-08,
+          0.7399403632496084,
+          0.6726724751571405,
+          0.1356755942106247
+        ],
+        [
+          0.9999999999999858,
+          -6.079202180542254e-08,
+          1.5724516222448415e-07,
+          1.7050000429153442
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "mapping_fk_residual": {
+        "position_error_m": 1.2821768861136709e-08,
+        "orientation_error_rad": 0.0
+      }
+    }
+  },
+  "initial_state_checks": {
+    "UR5e": "pass",
+    "Fanuc": "pass"
+  },
+  "initial_inventory": {
+    "P0": "installed_goal",
+    "P1": "source",
+    "P2": "source",
+    "P3": "source",
+    "P4": "source",
+    "P5": "source",
+    "P6": "source",
+    "P7": "source"
+  },
+  "ledger": {
+    "samples": 0,
+    "segments": 0,
+    "ik_trials": 0,
+    "cad_verifications": 0,
+    "wall_time_s": 2.825912900036201
+  },
+  "scope": "Four endpoint probes and initial-state operations only; no complete assembly or certified makespan"
+}

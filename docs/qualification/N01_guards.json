@@ -1,0 +1,14 @@
+{
+  "guard_27416.json": {
+    "pid": 27416,
+    "events": [
+      {
+        "kind": "network",
+        "event": "socket.bind"
+      }
+    ],
+    "removed_forbidden_import_paths": 1,
+    "python": "3.10.20",
+    "interpreter": "<USER_HOME>\\miniconda3\\envs\\vlmgineer\\python.exe"
+  }
+}

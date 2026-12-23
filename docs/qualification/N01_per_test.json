@@ -1,0 +1,46 @@
+{
+  "exit_status": 1,
+  "tests": [
+    {
+      "nodeid": "tests/test_industrial_kitting_pybullet.py::TestIndustrialKittingPyBullet::test_complete_scene_loads",
+      "phase": "call",
+      "outcome": "failed",
+      "duration_s": 1.069511100067757,
+      "reason": "self = <test_industrial_kitting_pybullet.TestIndustrialKittingPyBullet testMethod=test_complete_scene_loads>\n\n    def test_complete_scene_loads(self):\n        loaded = (\n            load_industrial_kitting_scene(\n                self.scene\n            )\n        )\n    \n        self.assertGreaterEqual(\n            loaded[\"robot_id\"],\n            0,\n        )\n    \n>       self.assertEqual(\n            set(\n                loaded[\n                    \"object_ids\"\n                ].keys()\n            ),\n            {\n                \"table\",\n                \"station_A\",\n                \"station_B\",\n                \"station_C\",\n                \"tray\",\n                \"component_A\",\n                \"component_B\",\n                \"component_C\",\n            },\n        )\nE       AssertionError: Items in the second set but not the first:\nE       'station_C'\nE       'station_A'\nE       'station_B'\n\ntests\\test_industrial_kitting_pybullet.py:83: AssertionError"
+    },
+    {
+      "nodeid": "tests/test_industrial_kitting_pybullet.py::TestIndustrialKittingPyBullet::test_scene_contains_nine_bodies",
+      "phase": "call",
+      "outcome": "failed",
+      "duration_s": 1.0610923999920487,
+      "reason": "self = <test_industrial_kitting_pybullet.TestIndustrialKittingPyBullet testMethod=test_scene_contains_nine_bodies>\n\n    def test_scene_contains_nine_bodies(self):\n        load_industrial_kitting_scene(\n            self.scene\n        )\n    \n>       self.assertEqual(\n            p.getNumBodies(),\n            9,\n        )\nE       AssertionError: 6 != 9\n\ntests\\test_industrial_kitting_pybullet.py:106: AssertionError"
+    },
+    {
+      "nodeid": "tests/test_industrial_kitting_pybullet.py::TestIndustrialKittingPyBullet::test_station_position_matches_resolved_scene",
+      "phase": "call",
+      "outcome": "failed",
+      "duration_s": 1.0367236000020057,
+      "reason": "self = <test_industrial_kitting_pybullet.TestIndustrialKittingPyBullet testMethod=test_station_position_matches_resolved_scene>\n\n    def test_station_position_matches_resolved_scene(self):\n        loaded = (\n            load_industrial_kitting_scene(\n                self.scene\n            )\n        )\n    \n>       station_id = loaded[\n            \"object_ids\"\n        ][\n            \"station_A\"\n        ]\nE       KeyError: 'station_A'\n\ntests\\test_industrial_kitting_pybullet.py:118: KeyError"
+    },
+    {
+      "nodeid": "tests/test_industrial_kitting_pybullet.py::TestIndustrialKittingPyBullet::test_robot_base_matches_candidate",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 1.0485011000419036,
+      "reason": null
+    },
+    {
+      "nodeid": "tests/native/test_native_qualification.py::test_case1_native_asset_readback",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 1.0450842999853194,
+      "reason": null
+    }
+  ],
+  "guard_events": [
+    {
+      "kind": "network",
+      "event": "socket.bind"
+    }
+  ]
+}

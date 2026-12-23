@@ -1,0 +1,9 @@
+{
+  "guard_8716.json": {
+    "pid": 8716,
+    "events": [],
+    "removed_forbidden_import_paths": 0,
+    "python": "3.11.16",
+    "interpreter": "<USER_HOME>\\miniconda3\\envs\\thesis-cad\\python.exe"
+  }
+}

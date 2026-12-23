@@ -1,0 +1,18 @@
+{
+  "exit_status": 0,
+  "tests": [
+    {
+      "nodeid": "tests/native/test_native_qualification.py::test_case2_endpoint_smoke_from_resolver",
+      "phase": "call",
+      "outcome": "passed",
+      "duration_s": 4.068838999955915,
+      "reason": null
+    }
+  ],
+  "guard_events": [
+    {
+      "kind": "network",
+      "event": "socket.bind"
+    }
+  ]
+}
