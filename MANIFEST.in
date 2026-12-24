@@ -30,3 +30,5 @@ recursive-include docs/benchmarks *.md
 recursive-include docs/reproducibility *.md
 include docs/release/READINESS.md docs/release/VISUALS.md docs/release/MIGRATION_HISTORY.md
 include docs/release/v0.1.0_NOTES.md docs/release/GITHUB_METADATA.md
+
+include NOTICE.md LICENSES/ur_kinematics-BSD-3-Clause.txt

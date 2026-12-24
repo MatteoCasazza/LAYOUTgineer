@@ -6,7 +6,7 @@
 
 LAYOUTgineer studies how Random Search, genetic algorithms and vision-language models propose robotic work-cell layouts, and how robot/task context and evaluator feedback inform subsequent proposals. Developed from a Master's thesis at Politecnico di Milano, it supports Industrial Kitting and Dual-Robot Assembly. The completed thesis remains the scientific reference for methodology, results and conclusions.
 
-**Status:** private development package `0.1.0.dev0`. The owner authorized private GitHub bootstrap, but publication is on hold for a specific UR5e analytical-IK provenance/attribution clarification. No remote or formal release has been created. Windows CPython 3.10.20 is qualified for the main environment; CAD uses separate CPython 3.11.16. See [current readiness](docs/release/READINESS.md).
+**Status:** authorized private development bootstrap, package `0.1.0.dev0`; no formal release. The UR analytical-IK provenance uncertainty is documented without asserting direct derivation, with the full component copyright/license in [NOTICE.md](NOTICE.md) and [LICENSES](LICENSES/ur_kinematics-BSD-3-Clause.txt). The numerical implementation and historical scientific hashes are unchanged. Windows CPython 3.10.20 and separate CAD Python 3.11.16 retain their qualified scope. See [current readiness](docs/release/READINESS.md).
 
 ## Research motivation and contribution
 
@@ -145,4 +145,4 @@ The completed thesis is the scientific reference:
 
 Thesis author: Matteo Casazza. Advisor: **Prof. Andrea Maria Zanchettin**. Co-advisors: **Christian Cella, Marco Faroni, Prof. Paolo Rocco**. Institution: Politecnico di Milano. These academic roles do not automatically establish co-authorship of the code or of a future scientific article. Future article authorship will be agreed separately.
 
-VLMgineer is acknowledged as a scientific reference and source of inspiration. The targeted comparison found no substantial exact Python file/function/block matches against the preserved VLMgineer reference, including historical source versions. A separate [UR5e IK provenance finding](docs/release/PHASE5_IK_PROVENANCE.md) requires clarification before sharing. No project-wide open-source license or institutional endorsement is implied.
+VLMgineer is acknowledged as a scientific reference and source of inspiration. The targeted comparison found no substantial exact Python file/function/block matches against the preserved VLMgineer reference, including historical source versions. The [UR5e IK provenance evidence](docs/release/PHASE5_IK_PROVENANCE.md) is accompanied conservatively by the full upstream copyright/conditions/disclaimer in [NOTICE.md](NOTICE.md); direct lineage remains unestablished. No project-wide open-source license or institutional endorsement is implied.

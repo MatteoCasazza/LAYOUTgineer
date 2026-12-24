@@ -4,5 +4,7 @@
   "ik_history_presence.json": "6acbeca2cc215f48cb5ac3f63d02800d4f9bcb0d8922cd7e3f2dc2bfb545ce4a",
   "local_validation.json": "6f0440b59f26ef34c536534158ec3d9424751803a7713c6446a24088d1a64fe7",
   "security_summary.json": "c17d5897370aaf293537d135c8113dd816c23a547dc48239cbf62ccef9cac838",
-  "vlmgineer_current_comparison.json": "ddd41cafc397ef790d9a9bc872697d37f2b161c2f3b0a051b1c9571e214930b5"
+  "vlmgineer_current_comparison.json": "ddd41cafc397ef790d9a9bc872697d37f2b161c2f3b0a051b1c9571e214930b5",
+  "notice_resolution.json": "f2468da35225db482950a1f2b057e02a56885fd838c5de3f3b6ecdb5ba2bc980",
+  "notice_packaging_checks.json": "d5e9e4df9dcc33c907086fa2ad5c5c3beb8e2ccf8eb2ad19eeae11628081e386"
 }

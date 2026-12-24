@@ -1,0 +1,40 @@
+{
+  "resolution": "CONSERVATIVE_COMPONENT_NOTICE_WITHOUT_ASSERTED_DIRECT_DERIVATION",
+  "user_authorization": "Authorize component-specific attribution/copyright/notice and resume private publication if resolved; no scientific/history changes.",
+  "upstream_history": {
+    "reference_commit": "39ad110d8f2e8f66856a201cca88aa7a7025e3eb",
+    "reference_commit_date": "2026-07-20T12:26:35Z",
+    "header_history_entries": 7,
+    "header_oldest_observed_commit": "e1b5f2dc6dc212cb171bd8c5bb64bba4f8c39555",
+    "header_oldest_observed_date": "2013-05-24T02:30:06Z",
+    "implementation_history_entries": 12,
+    "implementation_oldest_observed_commit": "e1b5f2dc6dc212cb171bd8c5bb64bba4f8c39555",
+    "implementation_oldest_observed_date": "2013-05-24T02:30:06Z",
+    "old_header_sha256": "9ffa8edecdb45cfa6b4940e9d715fe0779e635807ef90b9225364bd8634ef426",
+    "reference_header_sha256": "027164ea247afcb0778ed59ef0e53b90ef3319e03a17e9b5e7d8cc7bde0cee1d",
+    "old_header_BSD_Georgia_notice_present": true,
+    "local_file_history_commits": [
+      "709434706d0082433b926b80ff441a91b64718aa"
+    ],
+    "known_import_revision_not_claimed": true
+  },
+  "license_text_same_in_2013_and_2026_headers": true,
+  "license_path": "LICENSES/ur_kinematics-BSD-3-Clause.txt",
+  "license_sha256": "44140daad3b642b502330a466f8a5ff8e2f9b21345cd55fc49049da3c4ae477f",
+  "notice_path": "NOTICE.md",
+  "coverage": [
+    {
+      "path": "src/thesis/kinematics/ur5e_analytic_ik.py",
+      "git_blob": "92b774417c0a0f8744cda6d6e17a715854ef32f7",
+      "sha256": "cf8aeacc0a67bd332a12a89466d84caa7011e75b58818967a3e9da48e38df445",
+      "reachable_commits": 37
+    }
+  ],
+  "history_commits_examined": 38,
+  "commits_without_component": 1,
+  "history_coverage": "Notices accompany the entire delivered main history; isolated old snapshots/binaries require carrying notices separately.",
+  "direct_derivation_claimed": false,
+  "implementation_modified": false,
+  "history_rewritten": false,
+  "extraction": "C comment decoration and closing separator removed; copyright, all conditions and disclaimer prose retained."
+}

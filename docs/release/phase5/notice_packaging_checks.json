@@ -1,0 +1,10 @@
+{
+  "wheel_sha256": "8d4f1c0556a3f765b8de2809f3d893caf308c61c7e8b7640507629268cff9040",
+  "sdist_sha256": "e5775ab69100bfe1b48636c154a1983e5a5e6a1c3f8d5c40f68cfe72ed2b45a3",
+  "notice_and_full_license_exact_in_both": true,
+  "all_scientific_runtime_members_identical_to_phase4f": true,
+  "asset_free_tests_passed": 10,
+  "solver_raw_sha256": "cf8aeacc0a67bd332a12a89466d84caa7011e75b58818967a3e9da48e38df445",
+  "scientific_diff": [],
+  "original_environment_changed": false
+}

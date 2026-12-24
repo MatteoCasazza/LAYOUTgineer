@@ -35,3 +35,8 @@ The header records author Kelsey Hawkins, copyright 2013 Georgia Institute of Te
 This finding is separate from VLMgineer: comparisons against its 47 preserved Python files found zero substantial exact matches in 438 current candidate files and 555 historical source-blob versions. That bounded result supports the user's originality statement but cannot prove universal independent authorship.
 
 Private sharing of original code and existing author metadata was already confirmed; no repetition of those general approvals is needed. Publication resumes only after this component-specific clarification is resolved.
+
+
+## Resolution authorized after the initial hold
+
+The owner confirmed uncertainty about direct lineage and authorized component-specific copyright/attribution/notices on evidence, without asserting unsupported derivation. Private redistribution is prepared with [NOTICE.md](../../NOTICE.md) and the [full BSD text](../../LICENSES/ur_kinematics-BSD-3-Clause.txt), applicable to any corresponding upstream-derived material that may be carried. The earlier origin is not reconstructed or claimed. Historical source is one unchanged blob; complete notices accompany the delivered Git history and source/binary distributions. Older standalone snapshots must not be redistributed without those accompanying notices. See [notice_resolution.json](phase5/notice_resolution.json). No scientific code or history rewrite is needed. The initial hold is resolved for the authorized private delivery on this conservative basis; earlier findings remain preserved.

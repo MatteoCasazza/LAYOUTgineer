@@ -9,6 +9,7 @@ description = "Research framework for robot-cell layout generation and qualifica
 readme = "README.md"
 requires-python = ">=3.10,<3.11"
 license = "LicenseRef-Proprietary"
+license-files = ["LICENSE.md", "NOTICE.md", "LICENSES/ur_kinematics-BSD-3-Clause.txt"]
 dependencies = []
 classifiers = [
   "Development Status :: 2 - Pre-Alpha",
