@@ -15,4 +15,4 @@ Current guides are separated from preserved historical reports. The completed th
 | Historical compatibility | [Identity and legacy namespace](packaging/HISTORICAL_COMPATIBILITY.md) |
 | Known limitations | [Exclusions](packaging/KNOWN_LIMITATIONS.md) |
 | Migration history | [History index](release/MIGRATION_HISTORY.md) |
-| Release preparation | [Readiness](release/READINESS.md), [Report](release/PHASE4F_REPORT.md), [Media](release/VISUALS.md), [Rights](../THIRD_PARTY_NOTICES.md) |
+| Release preparation | [Readiness](release/READINESS.md), [Private GitHub report](release/PHASE5_REPORT.md), [Phase4F report](release/PHASE4F_REPORT.md), [Media](release/VISUALS.md), [Rights](../THIRD_PARTY_NOTICES.md) |

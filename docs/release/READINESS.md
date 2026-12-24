@@ -11,12 +11,12 @@ The owner authorized private sharing of original thesis code and existing author
 | Historical component coverage | One unchanged solver blob; notice accompanies all delivered main history; isolated old exports require the notices too |
 | Packaging | NOTICE and full BSD text explicitly included in source/binary metadata; no whole-framework BSD selection |
 | Assets/original data | Remain excluded; no model/CAD/archive/raw original campaign/checkpoint upload |
-| GitHub target | MatteoCasazza/LAYOUTgineer, PRIVATE only; recheck account and nonexistence before creation |
-| Publication | Authorized to proceed only after clean-tree, complete reachable-history/security and packaging checks pass |
+| GitHub target | Created and verified PRIVATE: https://github.com/MatteoCasazza/LAYOUTgineer; owner MatteoCasazza |
+| Publication | Completed normal main-only push after clean-tree/history/security/notice/package checks; original history retained |
 | Version /formal release | 0.1.0.dev0; no tags or formal releases |
 | Citation | Official thesis author/title/institution/degree/year and academic roles recorded separately from software/future article authorship |
-| CI | Only existing asset-free workflow; hosted result must be observed, no speculative badge |
+| CI | Existing asset-free workflow first hosted run PASS, ten tests plus synthetic API example; no speculative badge |
 | Collaborators | No invitation; Christian's username remains unknown |
 | Native/scientific claims | Existing narrow qualification preserved; no new campaign, VLM call, full Case2 or old resume claim |
 
-See [NOTICE](../../NOTICE.md), [component resolution](phase5/notice_resolution.json), [original finding and resolution](PHASE5_IK_PROVENANCE.md), and [Phase5 report](PHASE5_REPORT.md). Earlier phase NO-GO reports are dated history, superseded only for this authorized private scope. No historical commit, checkpoint, result or scientific hash is rewritten. Final GitHub identity/visibility/branch/history/Actions checks remain execution gates, not assumed PASS. Future public visibility, project terms and media/data permissions require separate decisions.
+See [NOTICE](../../NOTICE.md), [component resolution](phase5/notice_resolution.json), [original finding and resolution](PHASE5_IK_PROVENANCE.md), and [Phase5 report](PHASE5_REPORT.md). Earlier phase NO-GO reports are dated history, superseded only for this authorized private scope. No historical commit, checkpoint, result or scientific hash is rewritten. GitHub identity/private visibility/main/history, 70 current internal links, citation, README HTML/Mermaid markup and real first Actions run are verified. Final doc-only delivery is closed by a fresh remote-tip/workflow check; no interactive browser visual inspection is claimed. Future public visibility, project terms and media/data permissions require separate decisions.

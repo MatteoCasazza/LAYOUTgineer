@@ -6,7 +6,7 @@
 
 LAYOUTgineer studies how Random Search, genetic algorithms and vision-language models propose robotic work-cell layouts, and how robot/task context and evaluator feedback inform subsequent proposals. Developed from a Master's thesis at Politecnico di Milano, it supports Industrial Kitting and Dual-Robot Assembly. The completed thesis remains the scientific reference for methodology, results and conclusions.
 
-**Status:** authorized private development bootstrap, package `0.1.0.dev0`; no formal release. The UR analytical-IK provenance uncertainty is documented without asserting direct derivation, with the full component copyright/license in [NOTICE.md](NOTICE.md) and [LICENSES](LICENSES/ur_kinematics-BSD-3-Clause.txt). The numerical implementation and historical scientific hashes are unchanged. Windows CPython 3.10.20 and separate CAD Python 3.11.16 retain their qualified scope. See [current readiness](docs/release/READINESS.md).
+**Status:** [private research repository](https://github.com/MatteoCasazza/LAYOUTgineer), package `0.1.0.dev0`; no formal release. The uncertain UR analytical-IK lineage is documented conservatively with complete component notices in [NOTICE.md](NOTICE.md); numerical implementation and historical scientific hashes are unchanged. Windows CPython 3.10.20 and separate CAD Python 3.11.16 retain their qualified scope. See [current readiness](docs/release/READINESS.md).
 
 ## Research motivation and contribution
 
@@ -127,7 +127,7 @@ A narrow technical reference is the stored Case1 final_v1 GA seed7/budget100 bes
 
 The approved Phase4E baseline has 682 main tests passed, two skips and three passing subtests. Bounded native checks cover the one Case1 reference, dual-robot endpoint smoke and real CAD worker IPC. Software tests, mock contracts, native subsystem checks and thesis campaign evidence are distinct. [Reproduction steps](docs/user/REPRODUCING.md) and [qualification scope](docs/packaging/REPRODUCIBILITY.md).
 
-The proposed GitHub workflow runs an additional asset-free offline release subset. It has not been run on GitHub and has no active CI badge. It does not replace the asset-dependent research baseline. Current Phase4F outcomes: [release report](docs/release/PHASE4F_REPORT.md).
+The GitHub workflow passed its **10 asset-free checks** on the first private push: [actual successful run](https://github.com/MatteoCasazza/LAYOUTgineer/actions/runs/51624524076). This does not replace the asset-dependent 682-test research baseline or native qualification. No speculative CI badge is used. See [private bootstrap report](docs/release/PHASE5_REPORT.md) and [Phase4F qualification](docs/release/PHASE4F_REPORT.md).
 
 ## Known limitations
 

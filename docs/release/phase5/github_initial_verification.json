@@ -1,0 +1,31 @@
+{
+  "repository_url": "https://github.com/MatteoCasazza/LAYOUTgineer",
+  "private": true,
+  "branch": "main",
+  "initial_head": "59b021d8caa362cf3f14d1d97a97a36ba6e04c1b",
+  "initial_commit_count": 39,
+  "remote_history_matches_local": true,
+  "description": "Modular research framework for VLM-guided robotic workcell layout optimization, integrating robot capability profiles, simulation-based validation, motion planning and feedback-driven search.",
+  "topics": [
+    "industrial-robotics",
+    "machine-learning",
+    "motion-planning",
+    "optimization",
+    "pybullet",
+    "python",
+    "robotic-manipulation",
+    "robotics",
+    "vision-language-models",
+    "workcell-optimization"
+  ],
+  "case_sensitive_internal_links_checked": 70,
+  "broken_internal_links": [],
+  "notice_license_and_solver_bytes_match_git": true,
+  "tags": 0,
+  "formal_releases": 0,
+  "pending_invitations": 0,
+  "readme_github_html_verified": true,
+  "mermaid_markup_recognized": true,
+  "interactive_browser_inspection": false,
+  "github_reported_size_KiB_at_initial_check": 0
+}

@@ -1,6 +1,6 @@
 # External researcher walkthrough
 
-This is a staged technical reproduction path. The repository has not been published: obtain the approved private source URL or source bundle from the maintainer after sharing clearance, rather than inventing a GitHub URL.
+This is a staged technical reproduction path. The repository is private at https://github.com/MatteoCasazza/LAYOUTgineer. Obtain access from the maintainer; no collaborator invitation has been issued automatically.
 
 ## 1. Obtain code and record identity
 
@@ -23,7 +23,7 @@ Editable development uses pip install -e . in a new environment. Base is stdlib-
 
 Activate the new environment or prefix commands with its Scripts path. Run `python -m unittest discover -s tests/release -v`, `python examples/offline_api.py`, `layoutgineer example --output NEW_DIRECTORY`, and `layoutgineer plan --seed 7 --budget 3 --protocol offline_example_v1 --output NEW_FILE.json`. These are synthetic/non-executable, not campaigns.
 
-The proposed GitHub workflow runs only this asset-free subset, without credentials/proprietary assets/physics. It has not been executed on GitHub and has no active badge. It does not replace the research baseline.
+The GitHub workflow runs only this asset-free subset, without provider credentials/proprietary assets/physics. Its first hosted run passed all ten checks; actual run evidence is linked in the Phase5 report. It does not replace the research baseline.
 
 ## 4. Configure authorized resources
 
